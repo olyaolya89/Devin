@@ -450,7 +450,24 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     finally { button.disabled = false; }
   }
 
+  const reviewFilters = {
+    recent: { onlyRef: false, onlyVerified: false },
+    catalogue: { onlyRef: true, onlyVerified: true },
+  };
+  let reviewFilterScope = 'catalogue';
+  function syncReviewFilters() {
+    const scope = state.tab === 'new' ? 'recent' : 'catalogue';
+    if (scope === reviewFilterScope) return;
+    for (const [id, checked] of Object.entries(reviewFilters[scope])) {
+      const field = $('#' + id);
+      reviewFilters[reviewFilterScope][id] = field.checked;
+      field.checked = checked;
+    }
+    reviewFilterScope = scope;
+  }
+
   function render() {
+    syncReviewFilters();
     const ready = state.loadStatus === 'ready';
     const nich = state.tab === 'niches';
     const topic = state.tab === 'topic';
@@ -507,7 +524,8 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     }
   }
 
-  function resetFilters({ useCriteria = true } = {}) {
+  function resetFilters({ useCriteria = state.tab !== 'new' } = {}) {
+    syncReviewFilters();
     $$('#filters select').forEach(select => { select.selectedIndex = 0; });
     $$('#filters input[type="range"]').forEach(input => {
       input.value = input.id.endsWith('Min') ? input.min : input.max;
@@ -943,10 +961,12 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       (res.competition || []).forEach(p => map.set(p.id, { ...(map.get(p.id) || {}), ...p }));
       localStorage.setItem(LS.live, JSON.stringify([...map.values()]));
       localStorage.setItem(LS.liveAt, new Date().toISOString());
-      const measured = (res.competition || []).length + (res.channels || []).filter(c => c.competition).length;
-      $('#refreshLog').textContent = `Готово: ${res.channels.length} новых каналов, конкуренция измерена у ${measured}. `
-        + `Запросов: ${res.mined} по кластерам, ${res.explored} на разведку`
-        + (res.stopped ? ' · ' + res.stopped : '');
+      const scope = `Запросов выполнено: ${res.queries} из ${res.plannedQueries}. Новых кандидатов в выдаче: ${res.newCandidates}.`;
+      const empty = res.newCandidates
+        ? 'Кандидаты не прошли проверку по языку, стране, подписчикам или свежести роликов.'
+        : 'В обработанной выдаче новых кандидатов нет.';
+      $('#refreshLog').textContent = [`Добавлено каналов: ${res.channels.length}.`, scope,
+        res.stopped || (!res.channels.length && empty)].filter(Boolean).join(' ');
       applyCatalogue(state.baseData);
       $('#viewLive').hidden = !state.all.some(channel => channel.live);
     } catch (err) { $('#refreshLog').textContent = err.message || String(err); }

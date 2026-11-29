@@ -67,7 +67,8 @@ const SEARCH_PAGE = [
 
 // ---- fake environment -------------------------------------------------------------
 const calls = [];
-function makeSandbox() {
+function makeSandbox({ searchLimit = Infinity } = {}) {
+  let searchesMade = 0;
   const win = {};
   const fakeFetch = async (input) => {
     const url = String(input);
@@ -77,6 +78,9 @@ function makeSandbox() {
     const resource = u.pathname.split('/').pop();
     calls.push({ resource, params: Object.fromEntries(u.searchParams) });
     if (resource === 'search') {
+      if (++searchesMade > searchLimit) return {
+        ok: false, status: 403, json: async () => ({ error: { errors: [{ reason: 'quotaExceeded' }] } }),
+      };
       if (u.searchParams.get('q') === 'empty topic') return { ok: true, json: async () => ({ items: [] }) };
       if (u.searchParams.get('q') === 'cruise ships') return { ok: true, json: async () => ({ items: [
         { id: { videoId: 'topic1' }, snippet: { channelId: 'UCnext' } },
@@ -161,11 +165,11 @@ searches.forEach(s => console.log(`     q="${s.params.q}" dur=${s.params.videoDu
 // with seeds. The 2:1 ratio is checked separately against a catalogue big enough for it.
 eq(res.mined, 2, 'mines every minable channel in the catalogue');
 eq(res.mined + res.explored, res.queries, 'mined + explored accounts for every query');
-// Only mined queries use order=relevance and the 180-day window; seeds use viewCount.
-ok(searches.slice(0, 2).every(s => s.params.order === 'relevance'),
-  'mined titles are searched first', searches.slice(0, 2).map(s => s.params.order));
-ok(searches.slice(2).every(s => s.params.order === 'viewCount'), 'seed queries sort by views');
-eq((NOW - Date.parse(searches[2].params.publishedAfter)) / 86400000, 120, 'seed queries use the same 120-day window as the collector');
+// A fresh discovery search comes first even when the quota allows just one request.
+eq(searches[0].params.order, 'date', 'discovery starts with recent videos');
+ok(searches.slice(1, 3).every(s => s.params.order === 'relevance'), 'mined titles follow discovery');
+ok(searches.slice(3).some(s => s.params.order === 'viewCount'), 'discovery also searches popular videos');
+eq((NOW - Date.parse(searches[0].params.publishedAfter)) / 86400000, 120, 'seed queries use the same 120-day window as the collector');
 ok(searches.some(s => s.params.videoDuration === 'long'), 'searches long-form, not only medium');
 ok(searches.every(s => s.params.maxResults === '50'), 'asks for a full result page');
 
@@ -225,6 +229,14 @@ const res2 = await win2.NR_LIVE.run({ key: 'k', markets: MARKETS, maxQueries: 9,
 console.log(`     mined=${res2.mined} explored=${res2.explored}`);
 eq(res2.mined, 6, 'two of every three queries dig into clusters');
 eq(res2.explored, 3, 'one of every three queries explores new niches');
+
+const partial = await makeSandbox({ searchLimit: 1 }).NR_LIVE.run({
+  key: 'k', markets: MARKETS, maxQueries: 4, catalogue: CATALOGUE,
+});
+eq(partial.queries, 1, 'reports only completed search requests');
+eq(partial.plannedQueries, 4, 'reports the planned search request count');
+ok(partial.channels.some(channel => channel.id === 'UCnext'), 'imports candidates after search quota runs out');
+ok(partial.stopped.includes('квота поисковых запросов'), 'identifies search quota exhaustion');
 
 console.log('\nfilters restrict the plan');
 calls.length = 0;

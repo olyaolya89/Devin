@@ -89,7 +89,13 @@
     if (res.ok) return res.json();
     let err = {}; try { err = (await res.json()).error || {}; } catch { /* ignore */ }
     const reason = (err.errors || []).map(e => e.reason).join(',');
-    if (res.status === 403 && /quotaExceeded|dailyLimitExceeded|rateLimitExceeded/.test(reason)) throw new QuotaExhausted('Квота YouTube API на сегодня исчерпана');
+    if ((res.status === 403 || res.status === 429) && /quotaExceeded|dailyLimitExceeded|RESOURCE_EXHAUSTED/i.test(reason + (err.status || ''))) {
+      throw new QuotaExhausted(resource === 'search' ? 'YouTube остановил поиск: дневная квота поисковых запросов исчерпана'
+        : 'YouTube остановил загрузку данных каналов: дневная квота исчерпана');
+    }
+    if (res.status === 429 || (res.status === 403 && /rateLimitExceeded/i.test(reason))) {
+      throw new QuotaExhausted('YouTube временно ограничил частоту запросов');
+    }
     if (res.status === 403 && /accessNotConfigured|SERVICE_DISABLED/.test(reason + (err.message || ''))) throw new ApiDisabled(err.message || 'YouTube Data API v3 не включён в проекте');
     if (res.status === 400 && /keyInvalid|API key not valid/.test(reason + (err.message || ''))) throw new ApiDisabled('Ключ API недействителен');
     throw new Error(`${resource}: HTTP ${res.status} ${err.message || ''}`);
@@ -510,8 +516,8 @@
          what fills a cluster out. The same result page is checked for language and country to measure competition.
        * `explore` — seed queries, weighted toward niches that already look alive, so the
          catalogue deepens where there is something to find instead of spreading evenly.
-     Two mining queries per exploring one: keep growing what is proven, keep a path open
-     to something new. */
+     Start each group with discovery so a small or partly used quota can still find
+     new channels. The remaining two searches look for channels on proven topics. */
   const MINE_RATIO = 2;
 
   function nicheWeights(channels) {
@@ -579,8 +585,8 @@
     const plan = [];
     let mi = 0, si = 0;
     while (plan.length < want && (mi < mine.length || si < seeds.length)) {
+      if (si < seeds.length) plan.push(seeds[si++]);
       for (let k = 0; k < MINE_RATIO && mi < mine.length && plan.length < want; k++) plan.push(mine[mi++]);
-      if (si < seeds.length && plan.length < want) plan.push(seeds[si++]);
     }
     return plan;
   }
@@ -671,7 +677,7 @@
     // Every search response is kept so competition can be read off it afterwards without
     // spending another 100 units.
     const pages = [];
-    let stopped = null;
+    let searchStop = null, detailStop = null, mined = 0, explored = 0;
     for (let i = 0; i < chosen.length; i++) {
       const q = chosen[i];
       const mining = q.kind === 'mine';
@@ -686,45 +692,38 @@
           // Long-form is where these formats live; searching only `medium` (4-20 min) hid
           // the 20-minute documentaries entirely.
           videoDuration: q.duration || (i % 2 ? 'long' : 'medium'),
-          order: mining ? 'relevance' : 'viewCount',
+          order: mining ? 'relevance' : explored % 2 ? 'viewCount' : 'date',
           publishedAfter: mining ? mineAfter : exploreAfter,
           maxResults: 50, relevanceLanguage: q.lang, regionCode: q.region, q: text,
         }, st, 100);
         const items = d.items || [];
-        if (mining) {
-          const checked = await checkedPage(items, q.lang, opts.markets, knownLanguages, st);
-          pages.push({ query: q, text, ...checked });
+        if (mining) mined++;
+        else explored++;
+        for (const item of items) {
+          const id = item.snippet?.channelId;
+          if (id && !foundBy.has(id)) foundBy.set(id, { ...q, text });
         }
-        items.forEach(it => { const id = it.snippet?.channelId; if (id && !foundBy.has(id)) foundBy.set(id, { ...q, text }); });
-      } catch (e) { if (e instanceof QuotaExhausted || e instanceof ApiDisabled) { stopped = e; break; } log(`Пропуск запроса: ${e.message}`); }
-    }
-    if (stopped instanceof ApiDisabled) throw stopped;
-
-    // The pages for mined titles already contain the verified rivals.
-    const channelsById = new Map(knownChannels.map(channel => [channel.id, channel]));
-    const pagesBySource = new Map();
-    for (const page of pages) {
-      const id = page.query.source_id;
-      if (!pagesBySource.has(id)) pagesBySource.set(id, []);
-      pagesBySource.get(id).push({ ...page, sourceTitle: page.query.source_title });
-    }
-    const competitionUpdates = [];
-    for (const [id, sourcePages] of pagesBySource) {
-      const channel = channelsById.get(id);
-      if (!channel || competitionFor(channel)) continue;
-      const measured = measureFromPages(id, sourcePages, now, channelLanguage(channel), channel.country, nicheFor(channel));
-      if (measured) competitionUpdates.push({ id, ...measured });
+        if (mining) pages.push({ query: q, text, items });
+      } catch (error) {
+        if (error instanceof ApiDisabled) throw error;
+        if (error instanceof QuotaExhausted) { searchStop = error; break; }
+        searchStop = error;
+        log(`Пропуск запроса: ${error.message}`);
+      }
     }
 
     // The catalogue already holds details for known channels.
     const ids = [...foundBy.keys()].filter(id => !knownLanguages.has(id));
     log(`Найдено каналов: ${foundBy.size}, из них новых: ${ids.length}. Загружаю данные…`, 0.5);
     const channels = [];
-    for (let i = 0; i < ids.length && !stopped; i += 50) {
+    for (let i = 0; i < ids.length && !detailStop; i += 50) {
       try {
         const d = await ytGet('channels', { part: 'snippet,statistics,contentDetails', id: ids.slice(i, i + 50).join(','), maxResults: 50, hl: 'en' }, st, 1);
         channels.push(...(d.items || []));
-      } catch (e) { if (e instanceof QuotaExhausted) stopped = e; }
+      } catch (error) {
+        detailStop = error;
+        log(error.message);
+      }
     }
     // Same gate as collect.eligible, so the browser and the daily run keep one standard.
     const eligible = channels.filter(c => {
@@ -733,7 +732,7 @@
     });
     log(`Подходит по числу видео и подписчикам: ${eligible.length}`, 0.55);
     const out = [];
-    for (let i = 0; i < eligible.length && !stopped; i++) {
+    for (let i = 0; i < eligible.length; i++) {
       const ch = eligible[i];
       log(`Анализ ${i + 1}/${eligible.length}: ${ch.snippet?.title || ch.id}`, 0.55 + 0.45 * i / eligible.length);
       try {
@@ -772,14 +771,40 @@
         checked.cluster = `${nicheFor(checked)}|${checked.style_group}|${checked.language}`;
         checked.score = score(checked);
         out.push(checked);
-      } catch (e) { if (e instanceof QuotaExhausted) stopped = e; else log(`Пропуск канала: ${e.message}`); }
+      } catch (error) {
+        if (error instanceof QuotaExhausted || error instanceof ApiDisabled) { detailStop = error; break; }
+        log(`Пропуск канала: ${error.message}`);
+      }
     }
-    const mined = chosen.filter(q => q.kind === 'mine').length;
-    log(`Готово: ${out.length} новых каналов, конкуренция измерена у ${competitionUpdates.length + out.filter(c => c.competition).length}, ${st.units} ед. квоты${stopped ? ' · ' + stopped.message : ''}`, 1);
+    // Use the saved search results only after importing new channels.
+    const channelsById = new Map(knownChannels.map(channel => [channel.id, channel]));
+    const pagesBySource = new Map();
+    for (const page of pages) {
+      if (detailStop) break;
+      const id = page.query.source_id;
+      const channel = channelsById.get(id);
+      if (!channel || competitionFor(channel)) continue;
+      try {
+        const checked = await checkedPage(page.items, page.query.lang, opts.markets, knownLanguages, st);
+        if (!pagesBySource.has(id)) pagesBySource.set(id, []);
+        pagesBySource.get(id).push({ ...checked, text: page.text, sourceTitle: page.query.source_title });
+      } catch (error) {
+        if (error instanceof QuotaExhausted || error instanceof ApiDisabled) detailStop = error;
+        else log(`Пропуск проверки конкурентов: ${error.message}`);
+      }
+    }
+    const competitionUpdates = [];
+    for (const [id, sourcePages] of pagesBySource) {
+      const channel = channelsById.get(id);
+      const measured = measureFromPages(id, sourcePages, now, channelLanguage(channel), channel.country, nicheFor(channel));
+      if (measured) competitionUpdates.push({ id, ...measured });
+    }
+    const stopped = [...new Set([searchStop?.message, detailStop?.message].filter(Boolean))].join(' · ');
+    log(`Новых каналов добавлено: ${out.length}${stopped ? ' · ' + stopped : ''}`, 1);
     return {
       channels: out, competition: competitionUpdates, units: st.units,
-      stopped: stopped ? stopped.message : null,
-      queries: chosen.length, mined, explored: chosen.length - mined,
+      stopped, queries: mined + explored, plannedQueries: chosen.length, mined, explored,
+      matchedChannels: foundBy.size, newCandidates: ids.length,
     };
   }
 

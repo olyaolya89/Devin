@@ -25,6 +25,7 @@ CACHE_PATH = os.path.join(BASE_DIR, "nexlev_cache.json")
 LABELS_PATH = os.path.join(BASE_DIR, "labels.json")
 API_URL = "https://www.googleapis.com/youtube/v3"
 SEARCH_LIMIT = 7500
+DEFAULT_DISCOVERY_QUERIES = 36
 SEARCH_WINDOW_DAYS = 120
 ENRICHMENT_LIMIT = 1500
 MAX_VIDEOS = 100
@@ -423,7 +424,7 @@ def search(
         modifiers = [""]
     published_after = (now - dt.timedelta(days=SEARCH_WINDOW_DAYS)).isoformat().replace("+00:00", "Z")
     duration = query.get("duration") or ("medium" if query_index % 2 == 0 else "long")
-    passes = [(query["text"], "viewCount", duration)]
+    passes = [(query["text"], query.get("order", "viewCount"), duration)]
     results = []
     for text, order, duration in passes:
         params = {
@@ -1037,10 +1038,17 @@ def main(argv: list[str] | None = None) -> int:
     rpm_data = _load_json(RPM_PATH, {})
     previous_markets = [c for c in previous.get("channels", []) if allowed_market(channel_language(c), c.get("country"))]
     seeds = [q for q in queries_data.get("queries", []) if language_code(q.get("lang")) in MARKETS]
-    queries = snowball_queries(previous_markets, now) + rotate_queries(seeds, now)
-    run_lang_checks(queries_data.get("queries", []), state, now)
-    if args.max_queries is not None:
-        queries = queries[: max(0, args.max_queries)]
+    discovery = rotate_queries(seeds, now)
+    related = snowball_queries(previous_markets, now)
+    queries = []
+    for index in range(max(len(discovery), len(related))):
+        if index < len(discovery):
+            queries.append({**discovery[index], "order": "date" if index % 2 == 0 else "viewCount"})
+        if index < len(related):
+            queries.append(related[index])
+    limit = DEFAULT_DISCOVERY_QUERIES if args.max_queries is None else max(0, args.max_queries)
+    queries = queries[:limit]
+    discovery_quota_exhausted = False
     candidates: dict[str, tuple[dict[str, Any], dict[str, Any]]] = {}
     forced_ids: set[str] = set()
     forced_roles: dict[str, str] = {}
@@ -1055,7 +1063,8 @@ def main(argv: list[str] | None = None) -> int:
         try:
             items = search(query, index, state, queries_data.get("modifiers", []))
         except QuotaExhausted:
-            _log("Search quota exhausted; stopping search")
+            _log(f"Search quota exhausted after {queries_run}/{len(queries)} queries; processing available candidates")
+            discovery_quota_exhausted = True
             break
         queries_run += 1
         for item in items:
@@ -1105,7 +1114,10 @@ def main(argv: list[str] | None = None) -> int:
     channels: dict[str, dict[str, Any]] = {}
     if candidates:
         try:
-            regular_ids = [channel_id for channel_id in candidates if channel_id not in forced_channels]
+            regular_ids = sorted(
+                (channel_id for channel_id in candidates if channel_id not in forced_channels),
+                key=lambda channel_id: channel_id in state["channel_languages"],
+            )
             channels = dict(forced_channels)
             if regular_ids:
                 channels.update(fetch_channels(regular_ids, state))
@@ -1136,6 +1148,10 @@ def main(argv: list[str] | None = None) -> int:
             break
         except Exception as error:  # a malformed channel must not stop the run
             _log(f"Skipping channel {channel_id}: {error}")
+    if not discovery_quota_exhausted:
+        run_lang_checks(queries_data.get("queries", []), state, now)
+    added = sum(channel["id"] not in state["channel_languages"] for channel in current)
+    _log(f"New channels added: {added}; discovery queries completed: {queries_run}/{len(queries)}")
     channels = merge(previous, current, now=now, keep_ids=forced_ids)
     clusters = entry_scores(channels, now=now, labels=labels)
     _decorate_channels(channels, clusters)
