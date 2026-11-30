@@ -55,6 +55,7 @@ for (const filename of ['catalogue.js', 'niche-analysis.js', 'live.js']) {
   vm.runInContext(readFileSync(new URL('../' + filename, import.meta.url), 'utf8'), context);
 }
 const { build, timeline, queryPlan } = window.NR_NICHE_ANALYSIS;
+const { entryAssessment, entryPoints, readingIsFresh, channelScope } = window.NR_NICHE_ANALYSIS;
 const model = build([
   { id: 'new', title: 'New', subs: 12, videos: [
     video('a', 100000, 12), video('b', 1500, 16), video('c', 1200, 20), video('new', 0, 2),
@@ -76,6 +77,53 @@ assert.equal(timeline(model, 7, 4, 'median').at(-1).value, 0);
 assert.equal(timeline(build([], { now }), 7, 4, 'median').at(-1).value, null);
 assert.equal(model.packaging.phrases[0].channels, 3);
 assert.equal(build([{ id: 'short', videos: [video('short', 50, 2, { duration_sec: 59 })] }], { now, minSeconds: 180 }).videos.length, 0);
+
+// In the broadcast, Portuguese 3D had 3 of 5 growing and five recent entrants.
+// English Real ATC had 4 of 16 growing and three recent entrants. Their same-age
+// demand medians are unknown, so compare bounds over the demand component.
+const portugueseWorst = entryPoints({ growing: 3, comparable: 5, ordinary: 0, weekly: 5 });
+const englishBest = entryPoints({ growing: 4, comparable: 16, ordinary: 20000, weekly: 3 });
+assert(portugueseWorst.score > englishBest.score);
+
+const entryScope = {
+  niche: 'custom', query: 'bridge engineering', language: 'en', country: 'US', minSeconds: 180, format: '3d_animation',
+};
+const entryChannel = (id, recurring, props = {}) => ({
+  id, title: id, country: 'US', language: 'en', production_style: '3d_animation',
+  first_public_at: ago(48), subs: 1200, direct_match: true,
+  videos: [video(id + 'a', 3000000, 12), video(id + 'b', recurring, 16), video(id + 'c', recurring, 21)],
+  ...props,
+});
+const cohort = [4000, 4600, 6200, 250, 300].map((views, i) => entryChannel('entrant-' + i, views));
+const sourceForEntry = {
+  date: ago(0),
+  searches: ['bridge engineering', 'engineering bridge failure', 'bridge structural analysis'].map((query, index) =>
+    ({ query, region: 'US', order: index === 1 ? 'date' : 'relevance' })),
+  channels: [...cohort, cohort[0],
+    entryChannel('wrong-language', 5000, { language: 'es' }),
+    entryChannel('wrong-format', 5000, { production_style: 'stock_footage' }),
+    entryChannel('wrong-country', 5000, { country: 'GB' }),
+    entryChannel('one-hit', 5000, { direct_match: false }),
+    entryChannel('older-channel', 5000, { first_public_at: ago(250) }),
+  ],
+};
+const reading = entryAssessment(entryScope, sourceForEntry);
+assert.equal(reading.rivals, 6);
+assert.equal(reading.comparable, 5);
+assert.equal(reading.growing, 3);
+assert.equal(reading.ordinary, 4000);
+assert.equal(reading.evidence.length, 5);
+assert(readingIsFresh(reading, now));
+assert(!readingIsFresh(reading, now + 7 * 86400000));
+assert.equal(entryAssessment(entryScope, { ...sourceForEntry, stop: 'quota' }).score, null);
+assert.equal(entryAssessment(entryScope, { ...sourceForEntry, truncated: true }).score, null);
+assert.equal(entryAssessment(entryScope, { ...sourceForEntry, searches: sourceForEntry.searches.slice(0, 2) }).score, null);
+assert.equal(entryAssessment(entryScope, { ...sourceForEntry, channels: cohort.slice(0, 2) }).score, null);
+assert.equal(entryAssessment(entryScope, { ...sourceForEntry, channels: cohort.map(channel => ({ ...channel, history_limited: true })) }).score, null);
+assert.equal(entryAssessment(entryScope, { ...sourceForEntry,
+  channels: [...cohort, ...[0, 1, 2].map(i => entryChannel('hidden-' + i, 7000, { subs: null }))],
+}).score, null);
+assert.equal(channelScope({ id: 'example', niche: 'engineering', language: 'en', country: 'US', production_style: '3d_animation' }).anchorId, 'example');
 
 const markets = { en: ['US', 'GB'] };
 const plan = queryPlan({ query: 'bridge engineering', label: 'Engineering', regions: ['US'], language: 'en' });

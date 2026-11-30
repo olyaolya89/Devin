@@ -53,6 +53,34 @@ Use `--channel UC...` for a specific channel or `--dry-run` to print query
 plans. Only readings tagged with the supported market and verified language
 are shown. A search with zero verified videos leaves competition unknown.
 
+## Entry index
+
+The entry index is specific to a subtopic, language, channel profile country
+and production format. A fresh report checks three distinct queries including
+recent uploads, then checks publication histories and uses channels with at
+least two distinct titles in the subtopic. Unknown format and unmeasurable
+newcomers reduce coverage. Partial searches show their coverage with no new
+score. The catalogue shows the most recent complete reading for seven days.
+
+The first version allocates 65 points to the share of comparable newcomers
+with sustained traction, 20 to the median of channel medians and 15 to weekly
+entrant pressure. Traction means at least three comparable public uploads
+aged 7–30 days, a median of at least 1,000 views and at least 2× the public
+subscriber count. The score needs five measurable newcomers and 70% coverage.
+Two examples from the public Razgon broadcast check direction. The case with
+3 of 5 growing and five entrants stays above the case with 4 of 16 growing and
+three entrants across the full range of the unknown demand component. The
+weights are a starting point. Publicly featured channels are useful search
+seeds and have selection bias.
+
+Run `node niche-radar/collector/entry-index.mjs` with the collection project's
+YouTube Data API key to refresh up to two manually labelled references and
+one recent discovery or previously scored channel.
+The daily workflow runs the same code as the browser report and publishes to
+`data/entry-index.json`. The score is labelled as Niche Radar analytics.
+The collection project should have the [YouTube analytics amendment](https://developers.google.com/youtube/terms/derived-metrics-policy)
+in place for scheduled derived metrics.
+
 Run the browser-side tests without an API key:
 
 ```sh

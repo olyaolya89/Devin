@@ -44,6 +44,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
         run: python niche-radar/collector/enrich.py --data niche-radar/data/channels.json --limit 400
+      - name: Recheck entry index for reference channels
+        if: ${{ !cancelled() }}
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node niche-radar/collector/entry-index.mjs
       - name: Commit changed data
         if: ${{ !cancelled() }}
         run: |
@@ -51,6 +56,7 @@ jobs:
           git config user.email "niche-radar-bot@users.noreply.github.com"
           git add niche-radar/data/channels.json niche-radar/data/lang_checks.json
           git add niche-radar/data/history
+          if [ -f niche-radar/data/entry-index.json ]; then git add niche-radar/data/entry-index.json; fi
           git diff --cached --quiet && exit 0
           git commit -m "Update niche-radar channel data"
           git pull --rebase

@@ -98,7 +98,7 @@
   }
   function nichesTable() {
     const styleNames = { live: 'Живое видео', ai: 'ИИ' };
-    const rows = Object.entries(state.clusters).sort(([, a], [, b]) => (b.entry_score || 0) - (a.entry_score || 0)).map(([key, g]) => {
+    const rows = Object.entries(state.clusters).sort(([, a], [, b]) => b.n - a.n).map(([key, g]) => {
       const label = state.labels[key] || g.label;
       const [niche, sg, language] = key.split('|');
       return `<tr><td><b>${esc(g.niche_ru || niche)}</b></td><td>${esc(styleNames[sg] || sg || '—')}</td><td>${esc(langName(language))}</td><td>${g.n}</td><td>${Math.round((g.share_growing || 0) * 100)}%</td><td>${fmt(g.median_vpv)}</td><td>${g.newcomers_30d}</td><td>${money(g.median_rpm)}</td><td><span class="badge ${VERDICT_CLASS[g.verdict] || ''}" title="${esc(VERDICT_HINT[g.verdict] || '')}">${esc(g.verdict_ru || g.verdict || '—')}</span></td><td class="nowrap"><button type="button" class="icon ${label === 'good' ? 'on' : ''}" data-label="${esc(key)}" data-val="good" title="Хорошая ниша">👍</button> <button type="button" class="icon ${label === 'bad' ? 'on' : ''}" data-label="${esc(key)}" data-val="bad" title="Плохая ниша">👎</button></td><td><button type="button" class="more" data-niche-open="${esc(niche)}" data-niche-lang="${esc(language)}">Каналы →</button> <button type="button" class="text-link" data-report-niche="${esc(niche)}" data-report-lang="${esc(language)}">Разбор ниши</button></td></tr>`;
@@ -185,9 +185,16 @@
     ['Последний длинный ролик вышел не позже 90 дней назад — канал живой', c => lastDays(c) <= 90],
   ];
   const refMatch = c => CRITERIA.every(([, f]) => f(c));
-  const entryResult = c => catalogue.entryAssessment(c, clusterOf(c), compCount(c));
+  const entryResult = c => {
+    const scope = research.channelScope(c);
+    const key = JSON.stringify(scope);
+    const candidates = [entryReadings.get(key), state.publishedEntries?.[c.id]];
+    return candidates.filter(reading => reading?.scopeKey === key && research.readingIsFresh(reading))
+      .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))[0]
+      || { score: null, reason: 'Откройте разбор, чтобы проверить прямых конкурентов.' };
+  };
   const entryIndex = c => entryResult(c).score;
-  const entryLabel = v => v >= 80 ? ['Сильные сигналы', 'badge-green'] : v >= 65 ? ['Хорошие сигналы', 'badge-blue'] : v >= 45 ? ['Вход с отстройкой', 'badge-amber'] : ['Слабые сигналы', 'badge-red'];
+  const entryLabel = v => research.entryLabel(v);
   const plural = (n, a, b, c5) => { n = Math.abs(Math.round(n)); const m = n % 10, h = n % 100; return m === 1 && h !== 11 ? a : m >= 2 && m <= 4 && (h < 12 || h > 14) ? b : c5; };
   function describeRu(c) {
     if (c.description_ru) return c.description_ru;
@@ -302,10 +309,11 @@
     $('#rpmLab').textContent = '$' + $('#rpmMin').value + ' — $' + $('#rpmMax').value;
   }
   function entryBox(c, full) {
-    const { score, reason } = entryResult(c);
-    if (score == null) return `<div class="entry-box"><small>Индекс точки входа</small><div class="entry-val"><b>Вход не оценён</b></div><small class="muted">${esc(reason)}</small></div>`;
+    const { score, reason, growing, comparable, date } = entryResult(c);
+    const open = `<button type="button" class="text-link" data-report-niche="${esc(nicheOf(c))}" data-report-lang="${esc(primaryLang(c))}" data-report-country="${esc(c.country)}" data-report-channel="${esc(c.id)}">Разбор ниши</button>`;
+    if (score == null) return `<div class="entry-box"><small>Индекс Niche Radar</small><div class="entry-val"><b>Вход не оценён</b></div><small class="muted">${esc(reason)}</small> ${full ? '' : open}</div>`;
     const [label, color] = entryLabel(score);
-    return `<div class="entry-box"><small>Индекс точки входа по выборке</small><div class="entry-val">${gauge(score, color)}<b>${label} (${score}/100)</b></div>${full ? '<p class="muted">Индекс учитывает просмотры и рост сопоставимой группы, число каналов категории и результаты тематического поиска.</p>' : ''}</div>`;
+    return `<div class="entry-box"><small>Индекс Niche Radar · ${esc(countryName(c.country))}</small><div class="entry-val">${gauge(score, color)}<b>${label} (${score}/100)</b></div><small class="muted">${growing} из ${comparable} новичков набирают просмотры · ${esc(dateRu(date))}</small> ${full ? '' : open}</div>`;
   }
   const vthumb = (c, v) => { const x = outX(c, v); return `<a class="vt" href="${vUrl(v.id)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(v.thumbnail || 'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg')}" alt=""><p>${x >= 2 ? `<span class="x">${x.toFixed(1)}×</span> ` : ''}${esc(v.title)}</p><small>${fmt(v.views)} просм.</small><small>${agoRu(v.published_at)}</small></a>`; };
   // One pill per language the channel publishes in, so a channel that runs the same
@@ -353,7 +361,7 @@
 
   function entryBlock(c) {
     const g = clusterOf(c);
-    return `<div class="block"><h3>Вход в нишу</h3>${entryBox(c, true)}${g ? `<div class="meta-grid"><div><small>Каналов того же формата и языка</small><b>${g.n}</b></div><div><small>От 20 тыс. в среднем на первых 5</small><b>${Math.round(g.share_growing * 100)}%</b></div><div><small>Медиана средних просмотров</small><b>${fmt(g.median_vpv)}</b></div><div><small>Добавлено в каталог за 30 дней</small><b>${g.newcomers_30d}</b></div></div>` : ''}</div>`;
+    return `<div class="block"><h3>Вход в нишу</h3>${entryBox(c, true)}${g ? `<h4>Сводка группы каталога</h4><div class="meta-grid"><div><small>Каналов того же формата и языка</small><b>${g.n}</b></div><div><small>От 20 тыс. в среднем на первых 5</small><b>${Math.round(g.share_growing * 100)}%</b></div><div><small>Медиана средних просмотров</small><b>${fmt(g.median_vpv)}</b></div><div><small>Добавлено в каталог за 30 дней</small><b>${g.newcomers_30d}</b></div></div>` : ''}</div>`;
   }
   function prospectsBlock(c) {
     const rows = prospects(c); if (!rows.length) return '';
@@ -389,7 +397,7 @@ ${rows ? `<h3 class="h">Кто ещё делает эти темы</h3><div clas
     const extra = (c.extra_monetization || []).map(x => EXTRA_RU[x] || x).join(', ');
     const kpi = [['Подписчики', num(c.subs)], ['Просмотры', num(c.total_views)], ['Видео', num(c.videos_count)], ['RPM (оценка)', money(c.rpm)], ['RPM Shorts', money(c.rpm_short ?? (c.rpm == null ? null : c.rpm * 0.08))], ['RPM длинных видео', money(c.rpm_long ?? c.rpm)], ['Прострелов', outliers(c)], ['Страна', countryName(c.country)], ['Язык', langsOf(c).map(langName).join(', ')], ['Конкуренция на YouTube', realComp(c) != null ? `${COMP_RU[compVerdict(c)] || ''} ${realComp(c)}/100` : 'не проверена'], ['Каналов той же категории', primaryLang(c) ? `${compCount(c)} · ${langName(primaryLang(c))}` : 'Язык не определён'], ['Сложность производства', c.difficulty_ru || '—'], ['Использование ИИ', AI_RU[aiMode(c)]], ['Доп. монетизация', extra || '—'], ['Доход / мес.', catalogueIncome(c)], ['Монетизация YouTube', c.is_monetized ? 'Монетизирован' : c.is_monetized === false ? 'Не монетизирован' : 'Неизвестно'], ['До монетизации', c.is_monetized ? '—' : c.monetization_forecast || '—'], ['Формат контента', CONTENT_RU[contentType(c)]]];
     const trow = (label, items, cls) => items.length ? `<div class="trow"><span>${label}</span>${items.map(x => `<span class="tag ${cls}">${esc(x)}</span>`).join('')}</div>` : '';
-    $('#drawerPanel').innerHTML = `<button type="button" class="x-close" data-close>× Закрыть</button>${banner ? `<img class="banner" src="${esc(banner)}" alt="">` : ''}<div class="m-head"><img class="av" src="${esc(c.thumbnail || '')}" alt=""><div><h2>${esc(c.title)}</h2><div class="handle">${esc(handleOf(c))}</div></div><div class="m-act"><button type="button" class="ic ${state.liked.has(c.id) ? 'on' : ''}" data-like="${esc(c.id)}" title="Нравится">${ICON.heart}</button><button type="button" class="ic ${state.saved.has(c.id) ? 'on' : ''}" data-save="${esc(c.id)}" title="Сохранить">${ICON.save}</button><a class="ic" href="${yt(c.id, c.handle)}" target="_blank" rel="noopener" title="Открыть на YouTube">${ICON.ext}</a><button type="button" class="btn-out" id="showComps">Каналы категории</button><button type="button" class="btn" data-report-niche="${esc(nicheOf(c))}" data-report-lang="${esc(primaryLang(c))}" data-report-country="${esc(c.country)}" data-report-channel>Разбор ниши</button></div></div>
+    $('#drawerPanel').innerHTML = `<button type="button" class="x-close" data-close>× Закрыть</button>${banner ? `<img class="banner" src="${esc(banner)}" alt="">` : ''}<div class="m-head"><img class="av" src="${esc(c.thumbnail || '')}" alt=""><div><h2>${esc(c.title)}</h2><div class="handle">${esc(handleOf(c))}</div></div><div class="m-act"><button type="button" class="ic ${state.liked.has(c.id) ? 'on' : ''}" data-like="${esc(c.id)}" title="Нравится">${ICON.heart}</button><button type="button" class="ic ${state.saved.has(c.id) ? 'on' : ''}" data-save="${esc(c.id)}" title="Сохранить">${ICON.save}</button><a class="ic" href="${yt(c.id, c.handle)}" target="_blank" rel="noopener" title="Открыть на YouTube">${ICON.ext}</a><button type="button" class="btn-out" id="showComps">Каналы категории</button><button type="button" class="btn" data-report-niche="${esc(nicheOf(c))}" data-report-lang="${esc(primaryLang(c))}" data-report-country="${esc(c.country)}" data-report-channel="${esc(c.id)}">Разбор ниши</button></div></div>
 <div class="kpi">${kpi.map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('')}</div>${c.verified === false ? `<div class="warn"><b>Отклонён ИИ.</b> ${esc(c.reject_reason || '')}</div>` : c.verified !== true ? '<div class="warn">Канал ещё не проверен ИИ — ниша и подниша определены автоматически по названиям роликов и могут быть неточными.</div>' : ''}${risky(c) ? '<div class="warn"><b>Высокие риски.</b> Ниша может чаще получать ограничения монетизации.</div>' : ''}
 ${isMixed(c) ? trow('Смешанное производство', mix(c).map(x => `${styleName(x.style)} ${x.share}%`), 'tag-mix') : ''}${trow('Стиль производства', styles(c).map(styleName), 'tag-o')}${trow('Категории', categories(c).slice(0, 6), 'tag-g')}${trow('Ниша', [c.niche_ai_ru || c.niche_ru || 'Другое'], 'tag-b')}${trow('Подниша', subniches(c).slice(0, 3), 'tag-p')}${trow('Метки', flags(c), 'tag-o')}
 <h3 class="h">Описание ниши</h3><p class="notes">${esc(c.notes_ru || describeRu(c))}</p>${c.notes_ru ? `<details><summary class="muted">Сводка по цифрам</summary><p class="notes">${esc(describeRu(c))}</p></details>` : ''}
@@ -547,11 +555,13 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     }
     if (t.dataset.reportNiche) {
       const fromTopic = state.tab === 'topic' && !t.hasAttribute('data-report-channel');
-      openNicheReport({
+      const channel = t.dataset.reportChannel && state.pool.find(item => item.id === t.dataset.reportChannel);
+      openNicheReport(channel ? research.channelScope(channel) : {
         niche: t.dataset.reportNiche,
         language: t.dataset.reportLang || $('#topicLang').value,
         country: t.dataset.reportCountry || (fromTopic ? $('#topicCountry').value : ''),
         query: fromTopic ? $('#topicQuery').value : '',
+        minSeconds: research.ENTRY_MIN_LENGTH,
       }, { collect: true });
       return;
     }
@@ -662,6 +672,8 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
   }
 
   const research = window.NR_NICHE_ANALYSIS;
+  const entryStoreKey = 'nr:entryReadingsV1';
+  const entryReadings = new Map(loadArr(entryStoreKey).filter(item => Array.isArray(item) && research.readingIsFresh(item[1])));
   let reportSession;
   let reportRequests;
   const freshReports = new Map();
@@ -676,7 +688,9 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
   function reportCatalogue(scope) {
     const terms = catalogue.words(scope.query);
     return state.pool.filter(channel => (scope.niche === 'custom' || catalogue.topicConfirmed(channel) && nicheOf(channel) === scope.niche)
-      && primaryLang(channel) === scope.language && (!scope.country || channel.country === scope.country)).map(channel => {
+      && primaryLang(channel) === scope.language && (!scope.country || channel.country === scope.country)
+      && (!scope.anchorId || terms.length || channel.id === scope.anchorId)
+      && (!scope.format || channel.production_style === scope.format)).map(channel => {
       const videos = channel.videos?.filter(video => {
         const language = catalogue.languageCode(video.audio_language) || catalogue.languageCode(video.text_language);
         if (language && language !== scope.language) return false;
@@ -699,10 +713,13 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     if (country && !catalogue.allowedMarket(state.supportedMarkets, language, country)) return null;
     const canonical = catalogue.words(nicheName(niche)).join(' ');
     const normalized = catalogue.words(query).join(' ');
+    const anchorId = state.pool.some(channel => channel.id === input.anchorId && nicheOf(channel) === niche
+      && primaryLang(channel) === language && channel.country === country) ? input.anchorId : '';
     return {
       niche, language, country,
       query: niche !== 'custom' && (normalized === canonical || normalized === catalogue.words(niche).join(' ')) ? '' : query,
       minSeconds: [180, 600].includes(Number(input.minSeconds)) ? Number(input.minSeconds) : 0,
+      anchorId, format: Object.hasOwn(STYLE_RU, input.format) ? input.format : '',
     };
   }
 
@@ -736,16 +753,25 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     const { scope } = session;
     const data = reportCatalogue(scope);
     const catalogueModel = research.build(data, { minSeconds: scope.minSeconds });
-    const label = scope.niche === 'custom' ? 'Разбор темы' : nicheName(scope.niche);
+    const anchor = scope.anchorId && state.pool.find(channel => channel.id === scope.anchorId);
+    const label = scope.niche === 'custom' ? 'Разбор темы' : anchor && !scope.query ? subniche(anchor) : nicheName(scope.niche);
     const similar = [...new Set(state.pool.filter(channel => primaryLang(channel) === scope.language
       && (!scope.country || channel.country === scope.country)).map(nicheOf))]
       .filter(niche => niche !== scope.niche).map(id => ({ id, label: nicheName(id) }))
       .sort((a, b) => a.label.localeCompare(b.label, 'ru'));
-    const scopeLabel = [langName(scope.language), scope.country ? countryName(scope.country) : 'Все поддерживаемые страны языка'].join(' · ');
+    const scopeLabel = [langName(scope.language), scope.country ? countryName(scope.country) : 'Все поддерживаемые страны языка',
+      scope.format ? styleName(scope.format) : 'Любой формат'].join(' · ');
+    const localEntry = entryReadings.get(session.key);
+    const savedEntry = research.readingIsFresh(localEntry) ? localEntry : anchor && entryResult(anchor);
+    const matchingEntry = savedEntry?.scopeKey === session.key && research.readingIsFresh(savedEntry) ? savedEntry : null;
+    const entry = source ? research.entryAssessment(scope, source) : matchingEntry || research.entryAssessment(scope);
+    const liveModel = source && research.build(source.channels.filter(channel => !scope.format || channel.production_style === scope.format),
+      { now: Date.parse(source.date), minSeconds: scope.minSeconds });
     const root = $('#nicheReport');
     window.NR_NICHE_REPORT.mount(root, {
-      scope, label, scopeLabel, similar, source,
-      model: source ? research.build(source.channels, { minSeconds: scope.minSeconds }) : catalogueModel,
+      scope, label, scopeLabel, similar, source, entry, matchingEntry,
+      markets: state.supportedMarkets[scope.language], formats: STYLE_RU,
+      model: liveModel || catalogueModel,
       actions: {
         back() {
           leaveReportUrl(session.back);
@@ -753,15 +779,25 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
           render();
           window.scrollTo({ top: 0 });
         },
-        scope(query, minSeconds) { openNicheReport({ ...scope, query, minSeconds }, { focus: false }); },
+        scope(query, minSeconds, country, format) { openNicheReport({ ...scope, query, minSeconds, country, format }, { focus: false }); },
         baseline() { return { label, model: catalogueModel }; },
         comparison(id) {
           if (!id) return null;
-          const other = { ...scope, niche: id, query: '' };
+          const other = { ...scope, niche: id, query: '', anchorId: '' };
           return { label: nicheName(id), model: research.build(reportCatalogue(other), { minSeconds: scope.minSeconds }) };
         },
         snapshot() { showNicheReport(); },
         showSource(result) {
+          const reading = research.entryAssessment(scope, result);
+          if (research.readingIsFresh(reading)) {
+            entryReadings.delete(session.key);
+            entryReadings.set(session.key, { ...reading, scopeKey: session.key });
+            for (const [key, saved] of entryReadings) {
+              if (!research.readingIsFresh(saved)) entryReadings.delete(key);
+            }
+            while (entryReadings.size > 50) entryReadings.delete(entryReadings.keys().next().value);
+            try { localStorage.setItem(entryStoreKey, JSON.stringify([...entryReadings])); } catch {}
+          }
           freshReports.set(session.key, result);
           if (freshReports.size > 4) freshReports.delete(freshReports.keys().next().value);
           if (reportSession === session && state.tab === 'report') showNicheReport(result);
@@ -781,11 +817,12 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
             const seeds = (await seedsRequest)?.queries?.filter(item => item.niche === scope.niche && item.lang === scope.language)
               .map(item => item.text) || [];
             const plan = research.queryPlan({
-              query: scope.query, label, seeds, channels: data, regions, language: scope.language,
+              query: scope.query, label, seeds, channels: anchor && !scope.query ? [anchor] : data,
+              regions, language: scope.language, focused: Boolean(anchor),
             });
             const result = await window.NR_LIVE.researchNiche({
               key, language: scope.language, country: scope.country, plan, markets: state.supportedMarkets,
-              catalogue: state.knownChannels, minSeconds: scope.minSeconds,
+              catalogue: state.knownChannels, minSeconds: scope.minSeconds, topic: scope.query,
             }, progress);
             try { localStorage.setItem(LS.key, key); } catch {}
             return result;
@@ -982,11 +1019,12 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     state.loadStatus = 'loading';
     render();
     try {
-      const [data, markets, rpm, langChecks] = await Promise.all([
+      const [data, markets, rpm, langChecks, entries] = await Promise.all([
         fetchJson('data/channels.json'),
         fetchJson('collector/markets.json'),
         fetchJson('collector/rpm_baseline.json').catch(() => null),
         fetchJson('data/lang_checks.json').catch(() => null),
+        fetchJson('data/entry-index.json').catch(() => null),
       ]);
       if (!Array.isArray(data?.channels) || !Object.keys(markets || {}).length) {
         throw new Error('Invalid catalogue data');
@@ -994,6 +1032,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       state.supportedMarkets = markets;
       state.rpm = rpm;
       state.langChecks = langChecks;
+      state.publishedEntries = entries?.channels || {};
       fillTopicLanguages();
       state.baseData = data;
       state.loadStatus = 'ready';
