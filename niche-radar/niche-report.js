@@ -263,18 +263,41 @@
       }).join('')}</tr>`).join('')}</tbody></table></div><p class="report-note">Обе колонки рассчитаны по сохранённому каталогу и одним правилам, с одинаковыми языком и страной.</p>`;
   }
 
-  function mount(root, { scope, model, source, label, scopeLabel, similar, actions }) {
+  function entrySummary(entry, previous, source) {
+    if (entry.score == null) {
+      const backup = previous ? `<p class="report-note">Последний полный замер · ${fmt(previous.score)}/100 · ${date(previous.date)}</p>` : '';
+      const coverage = entry.comparable == null ? '' : `<p class="report-note">Сопоставимых новичков: ${fmt(entry.comparable)}. Недостаточно данных: ${fmt(entry.unknown)}. Формат не установлен: ${fmt(entry.unknownFormat)}.</p>`;
+      return `<div class="entry-box"><small>Индекс Niche Radar</small><div class="entry-val"><b>Вход не оценён</b></div><p>${esc(entry.reason)}</p>${coverage}${backup}</div>`;
+    }
+    const [label, color] = analysis.entryLabel(entry.score);
+    const examples = entry.evidence.map(item => `<li>${channelLink(item)} · ${item.state === 'growing' ? 'Набирает просмотры' : 'Буксует'} · медиана ${fmt(item.ordinary)} · ${videoLink({ id: item.videoId }, 'Сопоставимый ролик')}</li>`).join('');
+    return `<div class="entry-box"><small>Индекс Niche Radar · ${source ? 'Замер' : 'Сохранённый замер'} ${date(entry.date)}</small>
+      <div class="entry-val"><span class="badge ${color}">${esc(label)}</span><b>${fmt(entry.score)}/100</b></div>
+      <p>${fmt(entry.growing)} из ${fmt(entry.comparable)} сопоставимых новичков набирают просмотры. Каналов в проверенном формате: ${fmt(entry.rivals)}.</p>
+      <details><summary>Из чего получился индекс</summary>
+        <ul><li>Доля новичков с откликом · ${fmt(entry.growth)} из 65</li>
+        <li>Медиана обычных роликов ${fmt(entry.ordinary)} просмотров · ${fmt(entry.demand)} из 20</li>
+        <li>Найдено новых участников за 7 дней: ${fmt(entry.weekly)} · ${fmt(entry.pressure)} из 15</li></ul>
+        ${entry.cap < 100 ? `<p>Потолок балла при такой доле растущих или таком притоке: ${fmt(entry.cap)}.</p>` : ''}
+        <p>Сравниваются накопленные просмотры роликов возрастом 7–30 дней. Новичок — канал до 180 дней от первой доступной публичной загрузки. Для отклика нужны хотя бы три ролика, медиана от 1 000 просмотров и не меньше двух просмотров на подписчика. Индекс отражает найденную выборку.</p>
+        <ul>${examples}</ul>
+      </details></div>`;
+  }
+
+  function mount(root, { scope, model, source, entry, matchingEntry, markets, formats, label, scopeLabel, similar, actions }) {
     const title = scope.query ? label + ' · ' + scope.query : label;
     const anchors = [['reportNumbers', 'Цифры'], ['reportRivals', 'Каналы'], ['reportPackaging', 'Упаковка'], ['reportCompare', 'Сравнение'], ['reportOwn', 'Свой канал'], ['reportPlan', 'План']];
     root.innerHTML = `<div class="report-toolbar"><button type="button" class="btn" id="reportBack">← К списку ниш</button></div>
       <header class="report-hero">
         <p class="report-scope">${esc(scopeLabel)} · ${source ? 'Свежий сбор YouTube' : 'Снимок каталога'}</p>
-        <h1 tabindex="-1" id="reportTitle">${esc(title)}</h1>${findings(model)}
+        <h1 tabindex="-1" id="reportTitle">${esc(title)}</h1>${entrySummary(entry, matchingEntry, source)}${findings(model)}
       </header>
       <nav class="report-nav" aria-label="Разделы разбора">${anchors.map(([id, text]) => `<button type="button" data-report-jump="${id}">${text}</button>`).join('')}</nav>
       <div class="report-controls">
         <form id="reportScopeForm" class="report-inline">
           <label>Уточнить поднишу <input id="reportQuery" type="search" maxlength="150" value="${esc(scope.query)}" placeholder="Уточнение на языке ниши"></label>
+          <label>Страна профиля канала <select id="reportCountry"><option value="">Все поддерживаемые</option>${markets.map(code => `<option value="${esc(code)}">${esc(region(code))}</option>`).join('')}</select></label>
+          <label>Формат <select id="reportFormat"><option value="">Любой</option>${Object.entries(formats).map(([id, name]) => `<option value="${esc(id)}">${esc(name)}</option>`).join('')}</select></label>
           <label>Длина роликов <select id="reportLength"><option value="0">Любая доступная</option><option value="180">От 3 минут</option><option value="600">От 10 минут</option></select></label>
           <button type="submit" class="btn">Применить</button>
         </form>
@@ -308,10 +331,12 @@
 
     const find = selector => root.querySelector(selector);
     find('#reportLength').value = String(scope.minSeconds);
+    find('#reportCountry').value = scope.country;
+    find('#reportFormat').value = scope.format;
     find('#reportBack').addEventListener('click', actions.back);
     find('#reportScopeForm').addEventListener('submit', event => {
       event.preventDefault();
-      actions.scope(find('#reportQuery').value.trim(), Number(find('#reportLength').value));
+      actions.scope(find('#reportQuery').value.trim(), Number(find('#reportLength').value), find('#reportCountry').value, find('#reportFormat').value);
     });
     root.querySelectorAll('[data-report-jump]').forEach(button => button.addEventListener('click', () => {
       const section = find('#' + button.dataset.reportJump);

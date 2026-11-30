@@ -267,18 +267,31 @@
     return overlap >= Math.min(2, terms.size) && terms.size ? overlap / terms.size : 0;
   }
 
-  async function researchNiche({ key, language, markets, country, plan, catalogue = [], minSeconds = 0 }, progress = () => {}) {
+  function reportStyle(channel, videos, known) {
+    if (known?.production_style && (known.verified === true || known.labeled_role)) return known.production_style;
+    const text = [channel.snippet?.description, ...videos.flatMap(video => [video.title_original, ...video.tags])].filter(Boolean).join(' ');
+    if (/\b(?:3d (?:reconstruction|animation)|reconstru\p{L}*\s+3d|3d[- ]rekonstruktion)\b/iu.test(text)) return '3d_animation';
+    if (/\b(?:stock footage|archival footage|archive footage|images d.archive|material de archivo|archivaufnahmen)\b/iu.test(text)) {
+      return 'stock_footage';
+    }
+    const candidates = Object.entries(STYLE_KEYWORDS).filter(([, terms]) =>
+      terms.filter(term => countHits(term, text) > 0).length >= 2);
+    return candidates.length === 1 ? candidates[0][0] : null;
+  }
+
+  async function researchNiche({ key, language, markets, country, plan, catalogue = [], minSeconds = 0, topic = '' }, progress = () => {}) {
     if (!plan.length || plan.some(item => !allowedMarket(markets, language, item.region))) {
       throw new Error('Для разбора нужны поисковые запросы для выбранного языка и страны.');
     }
     const now = new Date();
     const st = { key, units: 0 };
     const searches = [];
+    const queue = plan.slice();
     const searchIds = new Set();
     const matchedQuery = new Map();
     let stop = '';
-    for (const step of plan) {
-      progress(`Поиск ${searches.length + 1}/${plan.length} · «${step.query}»`);
+    for (const step of queue) {
+      progress(`Поиск ${searches.length + 1}/${queue.length} · «${step.query}»`);
       try {
         const data = await ytGet('search', {
           part: 'snippet', type: 'video', q: step.query, maxResults: 50, order: step.order,
@@ -293,13 +306,26 @@
           if (!matchedQuery.has(id)) matchedQuery.set(id, new Set());
           matchedQuery.get(id).add(step.query);
         }
+        if (topic && searches.length === 1 && queue.length < 4) {
+          const knownQueries = new Set(queue.map(item => window.NR_CATALOGUE_TOOLS.words(item.query).join(' ')));
+          for (const item of data.items || []) {
+            const title = item.snippet?.title?.trim();
+            if (!title || reportOverlap(topic, title, language) < 0.6) continue;
+            const query = title.split(/\s+/).slice(0, 7).join(' ');
+            const fingerprint = window.NR_CATALOGUE_TOOLS.words(query).join(' ');
+            if (!fingerprint || knownQueries.has(fingerprint)) continue;
+            knownQueries.add(fingerprint);
+            queue.push({ ...step, query, order: queue.length % 2 ? 'relevance' : 'date' });
+            if (queue.length >= 4) break;
+          }
+        }
       } catch (error) {
         if (!searches.length || error instanceof ApiDisabled) throw error;
         stop = error.message;
         break;
       }
     }
-    const languageByChannel = new Map(catalogue.map(channel => [channel.id, channelLanguage(channel)]));
+    const knownChannels = new Map(catalogue.map(channel => [channel.id, channel]));
     const rawVideos = searchIds.size;
     progress('Проверяю язык роликов и страну каналов…');
     const videoData = await fetchByIds('videos', 'snippet,statistics,contentDetails', [...searchIds], st);
@@ -308,12 +334,13 @@
     let topicRejected = 0;
     for (const item of videoData) {
       const snippet = item.snippet || {};
-      const primary = languageByChannel.get(snippet.channelId);
+      const primary = knownChannels.has(snippet.channelId) ? channelLanguage(knownChannels.get(snippet.channelId)) : '';
       if (videoLanguage(snippet) !== language || (primary && primary !== language)) { languageRejected++; continue; }
       const video = normVideo(item);
       if (!snippet.channelId || video.duration_sec < minSeconds || snippet.liveBroadcastContent === 'upcoming') continue;
-      const related = [...(matchedQuery.get(item.id) || [])].some(query =>
-        reportOverlap(query, [reportTitle(video), ...(video.tags || [])].join(' '), language) >= 0.45);
+      const text = [reportTitle(video), ...(video.tags || [])].join(' ');
+      const related = (!topic || reportOverlap(topic, text, language) >= 0.45)
+        && [...(matchedQuery.get(item.id) || [])].some(query => reportOverlap(query, text, language) >= 0.45);
       if (!related) { topicRejected++; continue; }
       if (!matches.has(snippet.channelId)) matches.set(snippet.channelId, []);
       matches.get(snippet.channelId).push(video);
@@ -321,8 +348,8 @@
     const details = await fetchByIds('channels', 'snippet,statistics,contentDetails', [...matches.keys()], st);
     const eligible = details.filter(channel =>
       allowedMarket(markets, language, channel.snippet?.country) && (!country || channel.snippet.country === country));
-    eligible.sort((a, b) => matches.get(b.id).length - matches.get(a.id).length
-      || String(matches.get(b.id)[0]?.published_at || '').localeCompare(String(matches.get(a.id)[0]?.published_at || '')));
+    const latestMatch = channel => matches.get(channel.id).reduce((time, video) => Math.max(time, Date.parse(video.published_at) || 0), 0);
+    eligible.sort((a, b) => latestMatch(b) - latestMatch(a) || a.id.localeCompare(b.id));
     const selected = eligible.slice(0, REPORT_MAX_CHANNELS);
     const channels = [];
     let playlistFailures = 0;
@@ -337,25 +364,36 @@
         const uploaded = listing.status === 'fulfilled' ? listing.value : [];
         if (listing.status === 'rejected') playlistFailures++;
         const declarations = uploaded.map(reportVideoLanguage).filter(Boolean);
-        if (declarations.length >= 3 && declarations.filter(code => code === language).length * 2 < declarations.length) {
+        if (declarations.length >= 3 && declarations.filter(code => code === language).length * 2 <= declarations.length) {
           otherPrimary++;
           return;
         }
         const scoped = new Map(anchors.map(video => [video.id, video]));
         for (const video of uploaded) {
           if (reportVideoLanguage(video) !== language || video.duration_sec < minSeconds) continue;
-          const matchesAnchor = anchors.some(anchor => reportOverlap(reportTitle(anchor), reportTitle(video), language) >= 0.55);
+          const matchesAnchor = topic
+            ? reportOverlap(topic, [reportTitle(video), ...video.tags].join(' '), language) >= 0.55
+            : anchors.some(anchor => reportOverlap(reportTitle(anchor), reportTitle(video), language) >= 0.55);
           if (scoped.has(video.id) || matchesAnchor) scoped.set(video.id, video);
         }
-        channels.push(reportChannel(channel, [...scoped.values()], now,
-          listing.status === 'rejected' || num(channel.statistics?.videoCount) > uploaded.length));
+        const videos = [...scoped.values()];
+        const historyLimited = listing.status === 'rejected' || channel.statistics?.videoCount == null
+          || num(channel.statistics.videoCount) > uploaded.length || !uploaded.length
+          || uploaded.some(video => !Number.isFinite(Date.parse(video.published_at)));
+        const firstPublic = historyLimited ? null : uploaded.map(video => video.published_at).sort()[0];
+        const distinctTitles = new Set(videos.map(video => window.NR_CATALOGUE_TOOLS.words(reportTitle(video)).join(' ')).filter(Boolean));
+        channels.push({
+          ...reportChannel(channel, videos, now, historyLimited), language, first_public_at: firstPublic,
+          production_style: reportStyle(channel, videos, knownChannels.get(channel.id)),
+          direct_match: distinctTitles.size >= 2,
+        });
       });
     }
     return {
       channels, date: now.toISOString(), searches, stop, rawVideos, checkedVideos: videoData.length,
       languageRejected, topicRejected, marketRejected: details.length - eligible.length,
       matchedChannels: matches.size, eligibleChannels: eligible.length, checkedChannels: selected.length,
-      playlistFailures, otherPrimary, limit: REPORT_MAX_CHANNELS,
+      playlistFailures, otherPrimary, limit: REPORT_MAX_CHANNELS, truncated: selected.length < eligible.length,
     };
   }
 

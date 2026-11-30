@@ -5,6 +5,12 @@
   const MIN_RECENT_VIDEOS = 3;
   const TRACTION_VIEWS = 1000;
   const HIT_VIEWS = 100000;
+  const ENTRY_VERSION = 1;
+  const ENTRY_MIN_VIDEOS = 3;
+  const ENTRY_MIN_NEWCOMERS = 5;
+  const ENTRY_MIN_LENGTH = 180;
+  const ENTRY_TTL = WEEK;
+  const MAX_EVIDENCE_AGE = 30;
   const { words } = window.NR_CATALOGUE_TOOLS;
   const STOP = new Set('the a an of in to for how why what with from was are is this that and or you your el la los las un una de del en por para que con y le les une des du et der die das ein eine und mit von il lo gli che em com uma os as do da um og och en ett'.split(' '));
 
@@ -58,6 +64,94 @@
       medianViews: median(videos.filter(hasViews).map(video => video.views)),
       best: videos.filter(hasViews).sort(byViews)[0] || null,
       measuredAt: channel.updated_at || null, historyLimited: channel.history_limited === true,
+    };
+  }
+
+  function entryPoints({ growing, comparable, ordinary, weekly }) {
+    const clamp = value => Math.min(1, Math.max(0, value));
+    const share = growing / comparable;
+    const growth = 65 * clamp((share - 0.12) / 0.75);
+    const demand = 20 * clamp(Math.log1p(ordinary / 1000) / Math.log(21));
+    const pressure = 15 * (1 - clamp(weekly / 10));
+    const cap = share < 0.4 ? 44 : share < 0.6 || growing < 2 || weekly >= 10 ? 64 : 100;
+    return { score: Math.min(cap, Math.round(growth + demand + pressure)), growth, demand, pressure, cap };
+  }
+
+  function entryAssessment(scope, source) {
+    const result = { version: ENTRY_VERSION, score: null, date: source?.date || null };
+    if (!scope.country || (!scope.query && !scope.anchorId) || !scope.format) {
+      return { ...result, reason: 'Укажите поднишу, формат и одну страну для расчёта индекса.' };
+    }
+    if (scope.minSeconds < ENTRY_MIN_LENGTH) {
+      return { ...result, reason: 'Для индекса выберите ролики от 3 минут.' };
+    }
+    if (!source) return { ...result, reason: 'Соберите свежий разбор прямых конкурентов.' };
+    const searches = (source.searches || []).filter(step => step.region === scope.country);
+    const queries = new Set(searches.map(step => words(step.query).join(' ')).filter(Boolean));
+    if (source.stop || source.truncated || source.playlistFailures > 0) {
+      return { ...result, reason: 'Сбор завершился частично. Нужен полный замер.' };
+    }
+    if (queries.size < 3 || !searches.some(step => step.order === 'date')) {
+      return { ...result, reason: 'Нужно три разных запроса, включая поиск свежих публикаций.' };
+    }
+    const now = Date.parse(result.date);
+    if (!Number.isFinite(now)) return { ...result, reason: 'Дата замера отсутствует.' };
+    const seen = new Set();
+    let unknownFormat = 0;
+    const rows = source.channels.flatMap(channel => {
+      if (!channel.id || seen.has(channel.id) || channel.country !== scope.country || channel.language !== scope.language) return [];
+      seen.add(channel.id);
+      if (channel.direct_match !== true) return [];
+      if (!channel.production_style) unknownFormat++;
+      if (channel.production_style !== scope.format) return [];
+      const videos = collectVideos(channel, now, scope.minSeconds);
+      const nicheStart = videos.at(-1)?.time ?? null;
+      const publicStart = Date.parse(channel.first_public_at || '');
+      const active = videos.some(video => now - video.time < 30 * DAY);
+      const ageKnown = !channel.history_limited && Number.isFinite(publicStart) && publicStart <= now;
+      const recent = videos.filter(video => hasViews(video) && ageDays(now, video.time) >= 7 && ageDays(now, video.time) <= MAX_EVIDENCE_AGE);
+      const ordinary = recent.length >= ENTRY_MIN_VIDEOS ? median(recent.map(video => video.views)) : null;
+      const subs = validNumber(channel.subs);
+      const state = ordinary == null || subs == null ? 'unknown'
+        : ordinary >= TRACTION_VIEWS && ordinary >= 2 * subs ? 'growing' : 'low';
+      return [{ channel, nicheStart, active, ageKnown, newcomer: ageKnown && now - publicStart <= NEWCOMER_DAYS * DAY, ordinary, state, recent }];
+    });
+    const newcomers = rows.filter(row => row.active && row.newcomer);
+    const comparable = newcomers.filter(row => row.state !== 'unknown');
+    const growing = comparable.filter(row => row.state === 'growing');
+    const unknown = rows.filter(row => row.active && !row.ageKnown).length + newcomers.length - comparable.length;
+    const weekly = rows.filter(row => row.ageKnown && row.nicheStart != null && now - row.nicheStart < WEEK).length;
+    const stats = { rivals: rows.length, growing: growing.length, comparable: comparable.length, unknown, unknownFormat, weekly };
+    if (unknownFormat && rows.length / (rows.length + unknownFormat) < 0.7) {
+      return { ...result, ...stats, reason: 'У слишком многих сопоставимых по теме каналов формат не установлен.' };
+    }
+    if (comparable.length < ENTRY_MIN_NEWCOMERS || comparable.length / (comparable.length + unknown) < 0.7) {
+      return { ...result, ...stats, reason: 'Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки.' };
+    }
+    const ordinary = median(comparable.map(row => row.ordinary));
+    const evidence = ['growing', 'low'].flatMap(state => comparable.filter(row => row.state === state)
+      .sort((a, b) => b.ordinary - a.ordinary).slice(0, 3).map(row => {
+        const sample = row.recent.slice().sort((a, b) => Math.abs(a.views - row.ordinary) - Math.abs(b.views - row.ordinary))[0];
+        return { id: row.channel.id, title: row.channel.title, state, ordinary: row.ordinary,
+          firstPublic: row.channel.first_public_at, firstInNiche: new Date(row.nicheStart).toISOString(), videoId: sample.id };
+      }));
+    return { ...result, ...stats, ...entryPoints({ ...stats, ordinary }), ordinary, evidence, reason: '' };
+  }
+
+  function readingIsFresh(reading, now = Date.now()) {
+    const measured = Date.parse(reading?.date);
+    return reading?.version === ENTRY_VERSION && Number.isFinite(reading.score)
+      && measured <= now && now - measured < ENTRY_TTL;
+  }
+
+  const entryLabel = score => score >= 80 ? ['Сильные сигналы', 'badge-green']
+    : score >= 65 ? ['Хорошие сигналы', 'badge-blue'] : score >= 45 ? ['Вход с отстройкой', 'badge-amber'] : ['Слабые сигналы', 'badge-red'];
+
+  function channelScope(channel) {
+    const catalogue = window.NR_CATALOGUE_TOOLS;
+    return {
+      niche: catalogue.nicheFor(channel), language: catalogue.channelLanguage(channel), country: channel.country || '',
+      query: '', minSeconds: ENTRY_MIN_LENGTH, anchorId: channel.id, format: channel.production_style || '',
     };
   }
 
@@ -174,10 +268,10 @@
     });
   }
 
-  function queryPlan({ query, label, seeds = [], channels = [], regions = [], limit = 6, language }) {
+  function queryPlan({ query, label, seeds = [], channels = [], regions = [], limit = 6, language, focused = false }) {
     const scoped = query?.trim();
     const unique = new Set();
-    const samples = channels.flatMap(channel => (channel.videos || []).slice().sort((a, b) => (b.views ?? -1) - (a.views ?? -1)).slice(0, 1))
+    const samples = channels.flatMap(channel => (channel.videos || []).slice().sort((a, b) => (b.views ?? -1) - (a.views ?? -1)).slice(0, focused ? 8 : 1))
       .sort((a, b) => (b.views ?? -1) - (a.views ?? -1));
     const hits = samples.slice(0, 30).flatMap(video => {
       const title = titleOf(video);
@@ -185,7 +279,7 @@
       const westernQuery = language !== 'ja' && language !== 'ko';
       return compact && (!westernQuery || words(compact).length >= 3) ? [compact] : [];
     });
-    const candidates = scoped ? [scoped, ...hits] : [...seeds.slice(0, 3), ...hits, ...seeds.slice(3), label];
+    const candidates = scoped ? [scoped, ...hits] : focused ? hits : [...seeds.slice(0, 3), ...hits, ...seeds.slice(3), label];
     const phrases = candidates.filter(candidate => {
       const normalized = words(candidate).join(' ');
       if (!normalized || unique.has(normalized)) return false;
@@ -207,5 +301,6 @@
     return searches;
   }
 
-  window.NR_NICHE_ANALYSIS = { build, timeline, analyseChannel, queryPlan, HIT_VIEWS, TRACTION_VIEWS, MIN_RECENT_VIDEOS };
+  window.NR_NICHE_ANALYSIS = { build, timeline, analyseChannel, queryPlan, entryAssessment, entryPoints, entryLabel, channelScope,
+    readingIsFresh, ENTRY_MIN_LENGTH, HIT_VIEWS, TRACTION_VIEWS, MIN_RECENT_VIDEOS };
 })();

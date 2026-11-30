@@ -1,0 +1,75 @@
+import { readFile, rename, writeFile } from 'node:fs/promises';
+import vm from 'node:vm';
+
+const directory = new URL('../', import.meta.url);
+const output = new URL('data/entry-index.json', directory);
+const temporary = new URL('data/entry-index.json.tmp', directory);
+const readJson = async path => JSON.parse(await readFile(new URL(path, directory), 'utf8'));
+
+const key = process.env.YOUTUBE_API_KEY?.split(',')[0].trim();
+if (!key) {
+  console.log('No YouTube API key. Entry index refresh skipped.');
+  process.exit(0);
+}
+
+const window = {};
+const context = vm.createContext({ window, fetch, URL, URLSearchParams });
+for (const file of ['catalogue.js', 'niche-analysis.js', 'live.js']) {
+  vm.runInContext(await readFile(new URL(file, directory), 'utf8'), context, { filename: file });
+}
+const catalogue = window.NR_CATALOGUE_TOOLS;
+const analysis = window.NR_NICHE_ANALYSIS;
+const [data, markets, previous] = await Promise.all([
+  readJson('data/channels.json'),
+  readJson('collector/markets.json'),
+  readJson('data/entry-index.json').catch(error => {
+    if (error.code === 'ENOENT') return { channels: {}, attempts: {} };
+    throw error;
+  }),
+]);
+const channels = data.channels.map(catalogue.checkTopic);
+const catalogueEntries = new Map(channels.map(channel => [channel.id, channel]));
+const readings = Object.fromEntries(Object.entries(previous.channels || {}).filter(([id, reading]) =>
+  catalogueEntries.has(id) && analysis.readingIsFresh(reading)
+  && reading.scopeKey === JSON.stringify(analysis.channelScope(catalogueEntries.get(id)))));
+const attempted = previous.attempts || {};
+const candidates = channels.filter(channel => channel.production_style &&
+  catalogue.allowedMarket(markets, catalogue.channelLanguage(channel), channel.country) &&
+  (channel.labeled_role === 'reference' || (channel.verified === true && !channel.stale && !channel.graduated &&
+    (Date.now() - Date.parse(channel.added_at) < 7 * 86400000 || readings[channel.id]))));
+const attempts = Object.fromEntries(candidates.flatMap(channel => attempted[channel.id] ? [[channel.id, attempted[channel.id]]] : []));
+const now = new Date().toISOString();
+const oldestFirst = (a, b) => String(attempts[a.id] || '').localeCompare(String(attempts[b.id] || ''))
+  || a.id.localeCompare(b.id);
+const references = candidates.filter(channel => channel.labeled_role === 'reference').sort(oldestFirst).slice(0, 2);
+const discovery = candidates.filter(channel => channel.labeled_role !== 'reference').sort(oldestFirst).slice(0, 1);
+const batch = [...references, ...discovery];
+
+for (const channel of batch) {
+  const scope = analysis.channelScope(channel);
+  const plan = analysis.queryPlan({
+    channels: [channel], language: scope.language, regions: [scope.country], focused: true,
+  });
+  if (new Set(plan.map(step => catalogue.words(step.query).join(' '))).size < 3) {
+    attempts[channel.id] = now;
+    continue;
+  }
+  try {
+    const result = await window.NR_LIVE.researchNiche({ key, ...scope, markets, plan, catalogue: channels });
+    if (result.stop || result.playlistFailures) break;
+    attempts[channel.id] = now;
+    const reading = analysis.entryAssessment(scope, result);
+    if (analysis.readingIsFresh(reading)) {
+      readings[channel.id] = { ...reading, scopeKey: JSON.stringify(scope) };
+    }
+    console.log(`${channel.id}: ${reading.score ?? reading.reason}`);
+  } catch (error) {
+    // API errors may include the credential used for the request.
+    console.log(`Entry-index refresh stopped at ${channel.id}: ${error instanceof window.NR_LIVE.QuotaExhausted ? 'quota' : 'data source unavailable'}`);
+    break;
+  }
+}
+
+const snapshot = JSON.stringify({ channels: readings, attempts }, null, 2) + '\n';
+await writeFile(temporary, snapshot, 'utf8');
+await rename(temporary, output);

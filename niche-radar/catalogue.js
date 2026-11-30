@@ -70,21 +70,6 @@
     return reading && competitionCoverage(reading) && Number.isFinite(reading.index) ? reading : null;
   };
 
-  function entryAssessment(channel, grouping, categoryPeers, now = Date.now()) {
-    if (!topicConfirmed(channel)) return { score: null, reason: 'Проверьте тему канала' };
-    const latest = Math.max(0, ...(channel.videos || []).map(video => Date.parse(video.published_at || '') || 0));
-    if (!latest || latest > now || now - latest > 90 * DAY || channel.stale || channel.graduated) {
-      return { score: null, reason: 'Нет свежих данных по каналу' };
-    }
-    const measure = competitionFor(channel, now);
-    if (!measure || !grouping || grouping.n < 3 || !Number.isFinite(grouping.entry_score)) {
-      return { score: null, reason: 'Недостаточно данных для оценки входа' };
-    }
-    const marketCap = categoryPeers > 20 ? 64 : 100;
-    const groupCap = grouping.verdict === 'crowded' ? 64 : grouping.verdict === 'unproven' ? 55 : 100;
-    const competitionCap = measure.index > 75 ? 35 : measure.index > 50 ? 55 : measure.index > 25 ? 74 : 100;
-    return { score: Math.min(grouping.entry_score, marketCap, groupCap, competitionCap), reason: '' };
-  }
   const marketKey = (channel, markets) => {
     const language = channelLanguage(channel);
     const niche = nicheFor(channel);
@@ -183,6 +168,6 @@
   window.NR_CATALOGUE_TOOLS = {
     words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange,
     languageCode, channelLanguage, videoLanguage, competitionFor, competitionEvidence, competitionCoverage,
-    marketKey, allowedMarket, clusterKey, clusters, checkTopic, topicConfirmed, nicheFor, entryAssessment, COMPETITION_METHOD,
+    marketKey, allowedMarket, clusterKey, clusters, checkTopic, topicConfirmed, nicheFor, COMPETITION_METHOD,
   };
 })();

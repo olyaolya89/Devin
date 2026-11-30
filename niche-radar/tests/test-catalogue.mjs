@@ -5,7 +5,7 @@ import vm from 'node:vm';
 const window = {};
 vm.runInNewContext(readFileSync(new URL('../catalogue.js', import.meta.url), 'utf8'), { window });
 const { words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange,
-  channelLanguage, marketKey, competitionFor, competitionEvidence, checkTopic, entryAssessment, clusters } = window.NR_CATALOGUE_TOOLS;
+  channelLanguage, marketKey, competitionFor, competitionEvidence, checkTopic, clusters } = window.NR_CATALOGUE_TOOLS;
 const markets = JSON.parse(readFileSync(new URL('../collector/markets.json', import.meta.url), 'utf8'));
 
 const index = makeSearchIndex({
@@ -56,7 +56,6 @@ const measured = {
   queries: ['container ships', 'ship propellers'], videos_seen: 12, related_videos: 6, rival_channels: 3, index: 20,
 };
 const current = { ...english, videos: [{ published_at: '2026-11-21' }], competition: measured };
-const grouping = { n: 4, entry_score: 82, verdict: 'open' };
 assert.equal(competitionFor({ ...english, competition: oldReading }, today), null);
 assert.equal(competitionFor(current, today).index, 20);
 assert.equal(competitionFor({ ...current, competition: { ...measured, niche: 'aviation' } }, today), null);
@@ -64,10 +63,6 @@ assert.equal(competitionFor(current, today + 31 * 86400000), null);
 const oneQuery = { ...current, competition: { ...measured, queries: ['container ships'], index: 0 } };
 assert.equal(competitionEvidence(oneQuery, today).queries.length, 1);
 assert.equal(competitionFor(oneQuery, today), null);
-assert.equal(entryAssessment(oneQuery, grouping, 187, today).score, null);
-assert.equal(entryAssessment(current, grouping, 187, today).score, 64);
-assert.equal(entryAssessment(current, grouping, 4, today).score, 82);
-assert.equal(entryAssessment({ ...current, verified: undefined }, grouping, 4, today).score, null);
 
 const previous = {
   niche: 'finance', niche_ai: 'finance', verified: true, rpm: 14, rpm_source: 'baseline',
