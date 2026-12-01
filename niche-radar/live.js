@@ -83,21 +83,39 @@
   async function ytGet(resource, params, st, cost) {
     const url = new URL(`${API}/${resource}`);
     Object.entries(params).forEach(([k, v]) => v != null && url.searchParams.set(k, v));
-    url.searchParams.set('key', st.key);
-    const res = await fetch(url);
+    let res;
+    try { res = await fetch(url, { headers: { 'x-goog-api-key': st.key } }); }
+    catch { throw new Error('Не удалось подключиться к YouTube Data API. Проверьте соединение и повторите попытку.'); }
     st.units += cost;
     if (res.ok) return res.json();
     let err = {}; try { err = (await res.json()).error || {}; } catch { /* ignore */ }
-    const reason = (err.errors || []).map(e => e.reason).join(',');
-    if ((res.status === 403 || res.status === 429) && /quotaExceeded|dailyLimitExceeded|RESOURCE_EXHAUSTED/i.test(reason + (err.status || ''))) {
+    const reasons = [...(err.details || []), ...(err.errors || [])].map(detail => detail.reason).filter(Boolean).join(' ');
+    if (/rateLimitExceeded|RATE_LIMIT_EXCEEDED/i.test(reasons)) {
+      throw new QuotaExhausted('YouTube временно ограничил частоту запросов. Повторите попытку позже.');
+    }
+    if (/quotaExceeded|dailyLimitExceeded|QUOTA_EXCEEDED/i.test(reasons) || err.status === 'RESOURCE_EXHAUSTED') {
       throw new QuotaExhausted(resource === 'search' ? 'YouTube остановил поиск: дневная квота поисковых запросов исчерпана'
         : 'YouTube остановил загрузку данных каналов: дневная квота исчерпана');
     }
-    if (res.status === 429 || (res.status === 403 && /rateLimitExceeded/i.test(reason))) {
-      throw new QuotaExhausted('YouTube временно ограничил частоту запросов');
+    if (res.status === 429) throw new QuotaExhausted('YouTube временно ограничил частоту запросов. Повторите попытку позже.');
+    if (/accessNotConfigured|SERVICE_DISABLED/i.test(reasons + ' ' + err.message)) {
+      throw new ApiDisabled('В проекте этого ключа выключен YouTube Data API v3. Включите его в Google Cloud.');
     }
-    if (res.status === 403 && /accessNotConfigured|SERVICE_DISABLED/.test(reason + (err.message || ''))) throw new ApiDisabled(err.message || 'YouTube Data API v3 не включён в проекте');
-    if (res.status === 400 && /keyInvalid|API key not valid/.test(reason + (err.message || ''))) throw new ApiDisabled('Ключ API недействителен');
+    if (/API_KEY_SERVICE_BLOCKED/i.test(reasons)) {
+      throw new ApiDisabled('Этот ключ не разрешает вызовы YouTube Data API v3. Добавьте API в список разрешённых для ключа в Google Cloud.');
+    }
+    if (/API_KEY_HTTP_REFERRER_BLOCKED|refererBlocked/i.test(reasons)) {
+      throw new ApiDisabled('Этот ключ не разрешён для текущего сайта. Проверьте адрес сайта в ограничениях ключа в Google Cloud.');
+    }
+    if (/API_KEY_(IP_ADDRESS|ANDROID_APP|IOS_APP)_BLOCKED|ipRefererBlocked/i.test(reasons)) {
+      throw new ApiDisabled('Ограничения ключа не разрешают запросы из этого браузера. Используйте ключ с ограничением «Веб-сайты» для адреса поисковика.');
+    }
+    if (/keyInvalid|API_KEY_INVALID|API key not valid/i.test(reasons + ' ' + err.message)) {
+      throw new ApiDisabled('Ключ YouTube Data API недействителен. Скопируйте действующий ключ из Google Cloud и вставьте его снова.');
+    }
+    if (res.status === 401 || res.status === 403) {
+      throw new ApiDisabled('YouTube отклонил запрос (HTTP ' + res.status + '). Проверьте ключ, доступ к YouTube Data API v3 и ограничения сайта в Google Cloud.');
+    }
     throw new Error(`${resource}: HTTP ${res.status} ${err.message || ''}`);
   }
 

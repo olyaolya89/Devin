@@ -67,17 +67,20 @@ const SEARCH_PAGE = [
 
 // ---- fake environment -------------------------------------------------------------
 const calls = [];
-function makeSandbox({ searchLimit = Infinity } = {}) {
+function makeSandbox({ searchLimit = Infinity, searchError } = {}) {
   let searchesMade = 0;
   const win = {};
-  const fakeFetch = async (input) => {
+  const fakeFetch = async (input, options) => {
     const url = String(input);
     if (url.includes('queries.json')) return { ok: true, json: async () => QUERIES };
     if (url.includes('rpm_baseline.json')) return { ok: true, json: async () => RPM };
     const u = new URL(url);
     const resource = u.pathname.split('/').pop();
-    calls.push({ resource, params: Object.fromEntries(u.searchParams) });
+    calls.push({ resource, params: Object.fromEntries(u.searchParams), apiKey: options?.headers?.['x-goog-api-key'] });
     if (resource === 'search') {
+      if (searchError) return {
+        ok: false, status: searchError.status, json: async () => ({ error: searchError.body }),
+      };
       if (++searchesMade > searchLimit) return {
         ok: false, status: 403, json: async () => ({ error: { errors: [{ reason: 'quotaExceeded' }] } }),
       };
@@ -265,6 +268,33 @@ const probe = await win.NR_LIVE.probeCompetition({ key: 'k', channelId: 'UCself'
   { id: 'UCnext', language: 'pt', country: 'PT' },
 ] });
 ok(!probe.patch.competition.top_rivals.some(rival => rival.id === 'UCnext'), 'excludes a known Portuguese channel even when a result has English audio');
+
+console.log('\nYouTube API access errors');
+const accessCases = [
+  [403, 'ACCESS_DENIED', 'Permission denied on the service.', /проверьте ключ/i],
+  [403, 'SERVICE_DISABLED', 'Permission denied', /выключен YouTube Data API/],
+  [403, 'API_KEY_SERVICE_BLOCKED', 'Permission denied', /список разрешённых/],
+  [403, 'API_KEY_HTTP_REFERRER_BLOCKED', 'Permission denied', /не разрешён для текущего сайта/],
+  [403, 'API_KEY_IP_ADDRESS_BLOCKED', 'Permission denied', /ограничением «Веб-сайты»/],
+  [400, 'API_KEY_INVALID', 'API key not valid', /ключ YouTube Data API недействителен/i],
+];
+for (const [status, reason, message, expected] of accessCases) {
+  calls.length = 0;
+  const { NR_LIVE: live } = makeSandbox({ searchError: { status, body: { message, details: [{ reason }] } } });
+  let error;
+  try { await live.run({ key: 'test-key', markets: MARKETS, maxQueries: 4, catalogue: CATALOGUE }); }
+  catch (caught) { error = caught; }
+  ok(error instanceof live.ApiDisabled && expected.test(error.message), 'explains ' + reason, error?.message);
+  eq(calls.map(call => call.resource), ['search'], 'stops further calls after ' + reason);
+  ok(calls[0]?.apiKey === 'test-key' && !('key' in calls[0].params), 'sends the API key only in the request header');
+}
+const { NR_LIVE: deniedProbe } = makeSandbox({ searchError: {
+  status: 403, body: { message: 'Permission denied on the service.', errors: [{ reason: 'forbidden' }] },
+} });
+let probeError;
+try { await deniedProbe.probeCompetition({ key: 'k', channelId: 'UCself', title: PROBE, language: 'en', region: 'US', markets: MARKETS }); }
+catch (error) { probeError = error; }
+ok(probeError instanceof deniedProbe.ApiDisabled && /HTTP 403/.test(probeError.message), 'reports an access denial when probing competition');
 
 console.log(`\n${assertions - failures}/${assertions} checks passed`);
 process.exit(failures ? 1 : 0);
