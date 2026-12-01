@@ -2,8 +2,9 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const catalogue = window.NR_CATALOGUE_TOOLS;
+  const liveStorage = window.NR_LIVE_STORAGE;
   const searchIndexes = new WeakMap();
-  const LS = { saved: 'nr:saved', liked: 'nr:liked', seen: 'nr:seen', live: 'nr:live', liveAt: 'nr:liveAt', key: 'nr:apiKey', maxQ: 'nr:maxQueries', support: 'nr:support', labels: 'nr:labels' };
+  const LS = { saved: 'nr:saved', liked: 'nr:liked', seen: 'nr:seen', key: 'nr:apiKey', maxQ: 'nr:maxQueries', support: 'nr:support', labels: 'nr:labels' };
   const loadSet = k => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch { return new Set(); } };
   const saveSet = (k, set) => localStorage.setItem(k, JSON.stringify([...set]));
   const loadArr = k => { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch { return []; } };
@@ -432,6 +433,8 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     button.disabled = true;
     status.textContent = 'Ищу тематические совпадения и проверяю язык и страну…';
     try {
+      await liveStorage.ready();
+      localStorage.setItem(LS.key, key);
       const { patch } = await window.NR_LIVE.probeCompetition({
         key, channelId: channel.id, videos: channel.videos, niche: nicheOf(channel),
         language: primaryLang(channel), region: channel.country,
@@ -441,10 +444,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
         status.textContent = 'В выдаче не нашлось роликов с подтверждённым языком от каналов на этом рынке.';
         return;
       }
-      const records = new Map(loadArr(LS.live).map(record => [record.id, record]));
-      records.set(channel.id, { ...records.get(channel.id), id: channel.id, ...patch });
-      localStorage.setItem(LS.live, JSON.stringify([...records.values()]));
-      localStorage.setItem(LS.key, key);
+      await liveStorage.save([], [{ id: channel.id, ...patch }]);
       Object.assign(channel, patch);
       render();
       if (form.isConnected && !$('#drawer').hidden) {
@@ -454,7 +454,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
         result.textContent = patch.competition.index == null ? 'Замер сохранён. Совпадений для индекса пока недостаточно.' : 'Замер сохранён в этом браузере.';
         $('#competitionBlock').scrollIntoView({ block: 'start' });
       }
-    } catch (error) { status.textContent = error.message || 'Не удалось измерить конкуренцию.'; }
+    } catch (error) { status.textContent = refreshError(error, 'Не удалось измерить конкуренцию.'); }
     finally { button.disabled = false; }
   }
 
@@ -618,7 +618,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       return;
     }
     if (t.id === 'refreshBtn') { openRefresh(); return; }
-    if (t.id === 'liveClear') { localStorage.removeItem(LS.live); localStorage.removeItem(LS.liveAt); location.reload(); return; }
+    if (t.id === 'liveClear') { clearLive(); return; }
     if (t.id === 'auditRun') { runCatalogueAudit(); return; }
     if (t.id === 'refreshRun') runLive();
     if (t.id === 'supportBtn') { $('#supportModal').hidden = false; return; }
@@ -927,6 +927,22 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     const q = localStorage.getItem(LS.maxQ);
     if (q) { $('#maxQueries').value = q; $('#maxQueriesVal').textContent = q; }
   }
+  function refreshError(error, fallback) {
+    if (error?.name === 'QuotaExceededError') return 'Хранилище браузера заполнено. Освободите место и повторите попытку.';
+    if (error?.name === 'SecurityError' || error?.name === 'InvalidStateError') return 'Хранилище браузера недоступно. Разрешите сайту сохранять данные и повторите попытку.';
+    return error?.message || fallback;
+  }
+  async function clearLive() {
+    if (state.liveRunning) return;
+    state.liveRunning = true;
+    try {
+      await liveStorage.clear();
+      location.reload();
+    } catch (error) {
+      $('#refreshLog').textContent = refreshError(error, 'Не удалось удалить результаты из браузера.');
+      state.liveRunning = false;
+    }
+  }
   async function runCatalogueAudit() {
     if (state.liveRunning || !state.baseData || !window.NR_LIVE) return;
     const key = $('#apiKey').value.trim();
@@ -941,13 +957,13 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     if (budget < 2) { status.textContent = 'Выберите минимум два поисковых запроса для проверки.'; return; }
     const button = $('#auditRun');
     const progress = $('#refreshBar');
-    const records = new Map(loadArr(LS.live).map(record => [record.id, record]));
     const initialBudget = budget;
     let checked = 0, scored = 0, stop = '';
     state.liveRunning = button.disabled = true;
     $('#refreshProgress').hidden = false;
     progress.style.width = '0%';
     try {
+      await liveStorage.ready();
       localStorage.setItem(LS.key, key);
       for (const channel of candidates) {
         const cost = competitionSources(channel.videos).size;
@@ -960,53 +976,52 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
         });
         if (result.stopped) { stop = result.stopped; break; }
         const patch = result.patch;
-        records.set(channel.id, { ...records.get(channel.id), id: channel.id, ...patch });
-        localStorage.setItem(LS.live, JSON.stringify([...records.values()]));
+        await liveStorage.save([], [{ id: channel.id, ...patch }]);
         checked++;
         if (patch.competition.index != null) scored++;
         budget -= cost;
         progress.style.width = Math.round((initialBudget - budget) / initialBudget * 100) + '%';
       }
     } catch (error) {
-      stop = error.message || 'Проверка прервалась';
-    } finally {
-      if (checked) applyCatalogue(state.baseData);
-      status.textContent = `Проверено: ${checked}. Индекс рассчитан: ${scored}. В очереди: ${candidates.length - checked}.${stop ? ' ' + stop : ''}`;
-      state.liveRunning = button.disabled = false;
+      stop = refreshError(error, 'Проверка прервалась.');
     }
+    if (checked) {
+      try { applyCatalogue(state.baseData, await liveStorage.load()); }
+      catch (error) { stop ||= refreshError(error, 'Замеры сохранены. Обновите страницу, чтобы их увидеть.'); }
+    }
+    status.textContent = `Проверено: ${checked}. Индекс рассчитан: ${scored}. В очереди: ${candidates.length - checked}.${stop ? ' ' + stop : ''}`;
+    state.liveRunning = button.disabled = false;
   }
 
   async function runLive() {
-    if (state.liveRunning) return;
+    if (state.liveRunning || !state.baseData) return;
     const key = ($('#apiKey').value || '').trim();
     if (!key) { $('#refreshLog').textContent = 'Вставь ключ YouTube Data API v3'; return; }
     if (!window.NR_LIVE) { $('#refreshLog').textContent = 'Скрипт поиска не загрузился'; return; }
     state.liveRunning = true;
     $('#viewLive').hidden = true;
-    localStorage.setItem(LS.key, key); localStorage.setItem(LS.maxQ, $('#maxQueries').value); $('#refreshProgress').hidden = false;
+    $('#refreshProgress').hidden = false;
+    $('#refreshBar').style.width = '0%';
     try {
+      await liveStorage.ready();
+      localStorage.setItem(LS.key, key);
+      localStorage.setItem(LS.maxQ, $('#maxQueries').value);
       const res = await window.NR_LIVE.run({
         key, maxQueries: +$('#maxQueries').value, niche: $('#fNiche').value, lang: $('#fLang').value,
         // Searches are planned from what the catalogue already knows, so a run digs into
         // proven clusters instead of sampling unrelated niches at random.
         catalogue: state.pool, knownCatalogue: state.knownChannels, markets: state.supportedMarkets, region: $('#fCountry').value,
       }, (t, f) => { $('#refreshLog').textContent = t; $('#refreshBar').style.width = Math.round((f || 0) * 100) + '%'; });
-      const prev = loadArr(LS.live); const map = new Map(prev.map(c => [c.id, c])); (res.channels || []).forEach(c => map.set(c.id, c));
-      // Competition readings for channels already in channels.json are stored as
-      // id-plus-competition patches; boot() spreads live records over the catalogue entry,
-      // so a partial record updates that channel instead of replacing it.
-      (res.competition || []).forEach(p => map.set(p.id, { ...(map.get(p.id) || {}), ...p }));
-      localStorage.setItem(LS.live, JSON.stringify([...map.values()]));
-      localStorage.setItem(LS.liveAt, new Date().toISOString());
+      await liveStorage.save(res.channels, res.competition || [], new Date().toISOString());
+      applyCatalogue(state.baseData, await liveStorage.load());
       const scope = `Запросов выполнено: ${res.queries} из ${res.plannedQueries}. Новых кандидатов в выдаче: ${res.newCandidates}.`;
       const empty = res.newCandidates
         ? 'Кандидаты не прошли проверку по языку, стране, подписчикам или свежести роликов.'
         : 'В обработанной выдаче новых кандидатов нет.';
       $('#refreshLog').textContent = [`Добавлено каналов: ${res.channels.length}.`, scope,
         res.stopped || (!res.channels.length && empty)].filter(Boolean).join(' ');
-      applyCatalogue(state.baseData);
       $('#viewLive').hidden = !state.all.some(channel => channel.live);
-    } catch (err) { $('#refreshLog').textContent = err.message || String(err); }
+    } catch (error) { $('#refreshLog').textContent = refreshError(error, 'Не удалось обновить список каналов.'); }
     finally { state.liveRunning = false; }
   }
   async function fetchJson(path) {
@@ -1034,9 +1049,15 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       state.langChecks = langChecks;
       state.publishedEntries = entries?.channels || {};
       fillTopicLanguages();
+      let live;
+      try { live = await liveStorage.load(); }
+      catch (error) {
+        live = liveStorage.readLegacy();
+        $('#refreshLog').textContent = refreshError(error, 'Не удалось открыть хранилище найденных каналов.');
+      }
       state.baseData = data;
       state.loadStatus = 'ready';
-      applyCatalogue(data);
+      applyCatalogue(data, live);
       if (location.hash.startsWith('#report?')) {
         const scope = Object.fromEntries(new URLSearchParams(location.hash.slice(8)));
         openNicheReport(scope);
@@ -1048,8 +1069,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     }
   }
 
-  function applyCatalogue(data) {
-    const live = loadArr(LS.live).filter(c => c && c.id);
+  function applyCatalogue(data, { records: live, updatedAt }) {
     const fresh = new Map(live.map(c => [c.id, c]));
     // Market-eligible graduated channels remain available to competitor tables.
     // A live record may be a whole channel or just a competition patch ({id, competition,
@@ -1079,7 +1099,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     state.clusters = catalogue.clusters(state.all, state.supportedMarkets);
     for (const [key, group] of Object.entries(state.clusters)) group.label = data.clusters?.[key]?.label;
     const fileAt = data.generated_at ? new Date(data.generated_at) : null;
-    const rawAt = live.length ? localStorage.getItem(LS.liveAt) : null;
+    const rawAt = live.length ? updatedAt : null;
     const liveAt = rawAt && !isNaN(new Date(rawAt)) ? new Date(rawAt) : null;
     const when = liveAt && (!fileAt || liveAt > fileAt) ? liveAt : fileAt;
     $('#generatedAt').textContent = when ? 'Обновлено ' + when.toLocaleString('ru-RU') + (when === liveAt ? ' · в браузере: ' + live.length : '') : '';
