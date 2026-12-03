@@ -344,52 +344,92 @@
     "checked_at": "2026-11-30"
   },
   "science|es": {
-    "channels": 44,
-    "videos": 50,
+    "channels": 7,
+    "videos": 7,
     "query": "lo que pasa en tu cuerpo al consumir",
-    "checked_at": "2026-11-18"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-03"
   },
   "lifehacks|es": {
-    "channels": 18,
-    "videos": 50,
+    "channels": 3,
+    "videos": 4,
     "query": "peinados para cabello fino después de los 60",
-    "checked_at": "2026-11-18"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-03"
   },
   "geography|es": {
-    "channels": 38,
-    "videos": 50,
+    "channels": 8,
+    "videos": 19,
     "query": "lugares prohibidos que no puedes visitar",
-    "checked_at": "2026-11-18"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-03"
   },
   "finance|es": {
-    "channels": 43,
-    "videos": 47,
-    "query": "negocios invisibles que ganan más",
-    "checked_at": "2026-11-19"
-  },
-  "lifehacks|de": {
-    "channels": 11,
-    "videos": 18,
-    "query": "pflanzen die deinen boden vergiften",
-    "checked_at": "2026-11-19"
-  },
-  "science|pt": {
-    "channels": 26,
-    "videos": 50,
-    "query": "o que acontece no seu corpo quando",
-    "checked_at": "2026-11-19"
-  },
-  "disasters|pt": {
     "channels": 5,
     "videos": 5,
+    "query": "negocios invisibles que ganan más",
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 44,
+    "checked_at": "2026-12-03"
+  },
+  "lifehacks|de": {
+    "channels": 6,
+    "videos": 8,
+    "query": "pflanzen die deinen boden vergiften",
+    "language_verified": true,
+    "market_verified": true,
+    "language": "de",
+    "region_code": "DE",
+    "raw_videos": 19,
+    "checked_at": "2026-12-03"
+  },
+  "science|pt": {
+    "channels": 0,
+    "videos": 0,
+    "query": "o que acontece no seu corpo quando",
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 50,
+    "checked_at": "2026-12-03"
+  },
+  "disasters|pt": {
+    "channels": 0,
+    "videos": 0,
     "query": "abriu uma fenda na terra",
-    "checked_at": "2026-11-19"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 7,
+    "checked_at": "2026-12-03"
   },
   "military|en": {
-    "channels": 32,
-    "videos": 50,
+    "channels": 25,
+    "videos": 43,
     "query": "what boot camp does to a recruit",
-    "checked_at": "2026-11-19"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "AU",
+    "raw_videos": 50,
+    "checked_at": "2026-12-03"
   },
   "military|es": {
     "channels": 37,
