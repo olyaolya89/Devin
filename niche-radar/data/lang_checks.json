@@ -432,52 +432,92 @@
     "checked_at": "2026-12-03"
   },
   "military|es": {
-    "channels": 37,
-    "videos": 39,
+    "channels": 3,
+    "videos": 3,
     "query": "la batalla olvidada de la segunda guerra mundial",
-    "checked_at": "2026-11-19"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 46,
+    "checked_at": "2026-12-04"
   },
   "military|de": {
-    "channels": 25,
-    "videos": 50,
+    "channels": 16,
+    "videos": 45,
     "query": "zweiter weltkrieg dokumentation geschichte",
-    "checked_at": "2026-11-19"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "de",
+    "region_code": "AT",
+    "raw_videos": 50,
+    "checked_at": "2026-12-04"
   },
   "aviation|en": {
-    "channels": 48,
-    "videos": 50,
+    "channels": 22,
+    "videos": 24,
     "query": "what happens when you flush the toilet on a plane",
-    "checked_at": "2026-11-19"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "NZ",
+    "raw_videos": 50,
+    "checked_at": "2026-12-04"
   },
   "aviation|fr": {
-    "channels": 33,
-    "videos": 50,
+    "channels": 5,
+    "videos": 9,
     "query": "les secrets de l'aviation",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "fr",
+    "region_code": "LU",
+    "raw_videos": 50,
+    "checked_at": "2026-12-04"
   },
   "aviation|es": {
-    "channels": 42,
-    "videos": 50,
+    "channels": 6,
+    "videos": 8,
     "query": "accidente aéreo explicado",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-04"
   },
   "earth_science|en": {
-    "channels": 10,
-    "videos": 11,
+    "channels": 3,
+    "videos": 3,
     "query": "the ground opened up and no one told you",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "NZ",
+    "raw_videos": 9,
+    "checked_at": "2026-12-04"
   },
   "earth_science|pt": {
-    "channels": 38,
-    "videos": 38,
+    "channels": 1,
+    "videos": 1,
     "query": "o que existe embaixo da terra",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 48,
+    "checked_at": "2026-12-04"
   },
   "earth_science|es": {
-    "channels": 38,
-    "videos": 39,
+    "channels": 5,
+    "videos": 5,
     "query": "el volcán que podría despertar",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 37,
+    "checked_at": "2026-12-04"
   },
   "real_estate|en": {
     "channels": 23,
