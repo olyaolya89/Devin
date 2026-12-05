@@ -520,52 +520,92 @@
     "checked_at": "2026-12-04"
   },
   "real_estate|en": {
-    "channels": 23,
-    "videos": 50,
+    "channels": 12,
+    "videos": 26,
     "query": "dirt cheap farmhouses with land for sale",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 50,
+    "checked_at": "2026-12-05"
   },
   "real_estate|es": {
-    "channels": 20,
-    "videos": 35,
+    "channels": 6,
+    "videos": 11,
     "query": "casas baratas con terreno en venta",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 47,
+    "checked_at": "2026-12-05"
   },
   "real_estate|pt": {
-    "channels": 9,
-    "videos": 10,
+    "channels": 0,
+    "videos": 0,
     "query": "casas pequenas com quintal baratas",
-    "checked_at": "2026-11-20"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 7,
+    "checked_at": "2026-12-05"
   },
   "education|en": {
-    "channels": 34,
-    "videos": 50,
+    "channels": 21,
+    "videos": 33,
     "query": "learn english with an easy story",
-    "checked_at": "2026-11-21"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 50,
+    "checked_at": "2026-12-05"
   },
   "education|es": {
-    "channels": 14,
-    "videos": 50,
+    "channels": 0,
+    "videos": 0,
     "query": "aprende inglés con una historia fácil",
-    "checked_at": "2026-11-21"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-05"
   },
   "education|pt": {
-    "channels": 25,
-    "videos": 50,
+    "channels": 0,
+    "videos": 0,
     "query": "aprenda inglês com histórias",
-    "checked_at": "2026-11-21"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 50,
+    "checked_at": "2026-12-05"
   },
   "education|de": {
-    "channels": 13,
-    "videos": 50,
+    "channels": 10,
+    "videos": 43,
     "query": "deutsch lernen mit geschichten",
-    "checked_at": "2026-11-21"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "de",
+    "region_code": "CH",
+    "raw_videos": 50,
+    "checked_at": "2026-12-05"
   },
   "business|en": {
-    "channels": 38,
-    "videos": 50,
+    "channels": 12,
+    "videos": 20,
     "query": "the rise and fall of the company",
-    "checked_at": "2026-11-21"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 50,
+    "checked_at": "2026-12-05"
   },
   "business|es": {
     "channels": 18,
