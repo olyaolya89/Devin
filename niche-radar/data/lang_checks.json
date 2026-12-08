@@ -696,52 +696,92 @@
     "checked_at": "2026-12-06"
   },
   "gardening|en": {
-    "channels": 37,
-    "videos": 50,
+    "channels": 19,
+    "videos": 23,
     "query": "raising backyard chickens mistakes",
-    "checked_at": "2026-11-22"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "CA",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "gardening|es": {
-    "channels": 33,
-    "videos": 50,
+    "channels": 1,
+    "videos": 2,
     "query": "cómo cultivar un huerto en casa",
-    "checked_at": "2026-11-22"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "gear|en": {
-    "channels": 42,
-    "videos": 50,
+    "channels": 24,
+    "videos": 32,
     "query": "everyday carry items you need",
-    "checked_at": "2026-11-22"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "CA",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "reviews|en": {
-    "channels": 12,
-    "videos": 13,
+    "channels": 5,
+    "videos": 5,
     "query": "watches ranked by popularity and price",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "CA",
+    "raw_videos": 17,
+    "checked_at": "2026-12-08"
   },
   "reviews|es": {
-    "channels": 33,
-    "videos": 50,
+    "channels": 7,
+    "videos": 10,
     "query": "los mejores relojes baratos",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "fashion|en": {
-    "channels": 33,
-    "videos": 50,
+    "channels": 18,
+    "videos": 26,
     "query": "style tips for women over 60",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "CA",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "fashion|es": {
-    "channels": 22,
-    "videos": 50,
+    "channels": 3,
+    "videos": 3,
     "query": "moda para mujeres de 60 años",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "celebrities|en": {
-    "channels": 40,
-    "videos": 50,
+    "channels": 17,
+    "videos": 20,
     "query": "the tragic story of the son of",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "CA",
+    "raw_videos": 50,
+    "checked_at": "2026-12-08"
   },
   "celebrities|es": {
     "channels": 42,
