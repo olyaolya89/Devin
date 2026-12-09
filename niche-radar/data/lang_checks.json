@@ -1,15 +1,25 @@
 {
   "engineering|en": {
-    "channels": 43,
-    "videos": 50,
+    "channels": 15,
+    "videos": 15,
     "query": "the engineering behind",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "AU",
+    "raw_videos": 50,
+    "checked_at": "2026-12-09"
   },
   "geography|en": {
-    "channels": 18,
-    "videos": 18,
+    "channels": 7,
+    "videos": 7,
     "query": "why this country's geography is a curse",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "AU",
+    "raw_videos": 21,
+    "checked_at": "2026-12-09"
   },
   "science|en": {
     "channels": 43,
@@ -784,40 +794,70 @@
     "checked_at": "2026-12-08"
   },
   "celebrities|es": {
-    "channels": 42,
-    "videos": 50,
+    "channels": 6,
+    "videos": 8,
     "query": "final explicado de la película",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-09"
   },
   "gaming|en": {
-    "channels": 47,
-    "videos": 49,
+    "channels": 23,
+    "videos": 23,
     "query": "gta lore mysteries explained",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "AU",
+    "raw_videos": 40,
+    "checked_at": "2026-12-09"
   },
   "gaming|es": {
-    "channels": 23,
-    "videos": 24,
+    "channels": 2,
+    "videos": 2,
     "query": "misterios de gta explicados",
-    "checked_at": "2026-11-23"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 37,
+    "checked_at": "2026-12-09"
   },
   "comics|en": {
-    "channels": 21,
-    "videos": 26,
+    "channels": 8,
+    "videos": 12,
     "query": "every marvel villain ranked by strength",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "AU",
+    "raw_videos": 31,
+    "checked_at": "2026-12-09"
   },
   "comics|es": {
-    "channels": 37,
-    "videos": 50,
+    "channels": 1,
+    "videos": 1,
     "query": "qué pasaría si marvel",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-09"
   },
   "geopolitics|en": {
-    "channels": 21,
-    "videos": 21,
+    "channels": 8,
+    "videos": 8,
     "query": "why this country controls the strait",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "AU",
+    "raw_videos": 19,
+    "checked_at": "2026-12-09"
   },
   "geopolitics|es": {
     "channels": 3,
