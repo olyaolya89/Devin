@@ -76,6 +76,34 @@ assert.equal(corrected.niche_ai, undefined);
 const otherFinance = checkTopic({ ...previous, videos: ['Retirement planning', 'Personal Finance', 'How to invest', 'Bible Stories'].map(title => ({ title })) });
 assert.equal(otherFinance.niche, 'finance');
 assert.equal(otherFinance.rpm, 14);
+const asTitles = titles => titles.map(title => ({ title, duration_sec: 1500 }));
+const wrongPropertyTag = { niche: 'real_estate', niche_ai: 'real_estate', verified: true,
+  subniche_ru: 'Недвижимость и дома', rpm_source: 'baseline', rpm: 9 };
+const romanticStories = checkTopic({ ...wrongPropertyTag, videos: asTitles([
+  'Escapó de un matrimonio obligado y el joven conde se enamoró de ella',
+  'La institutriz llegó por trabajo pero él se casó con ella',
+  'Ella salió a la calle sin saber que era la dueña de la mansión',
+  'Su esposa tuvo que servir a su amante sin saber la condición del testamento',
+  'La viuda no le tenía miedo al duque y él enloqueció por ella',
+  'La duquesa contó su secreto y ella escapó',
+]) });
+assert.equal(romanticStories.niche, 'pov_stories');
+assert.equal(romanticStories.subniche_ru, 'Исторические мелодрамы о браке и аристократии');
+assert.equal(romanticStories.rpm, undefined);
+assert.equal(window.NR_CATALOGUE_TOOLS.topicConfirmed(romanticStories), true);
+const realProperty = checkTopic({ ...wrongPropertyTag, videos: asTitles([
+  'Casas baratas con terreno en venta en España', 'Cómo comprar una vivienda sin hipoteca',
+  'Precios de vivienda y costes de alquiler en Valencia', 'Mercado inmobiliario de Madrid',
+]) });
+assert.equal(realProperty.niche, 'real_estate');
+assert.equal(realProperty.rpm, 9);
+const ambiguous = checkTopic({ ...wrongPropertyTag, videos: asTitles([
+  'La casa de los abuelos', 'Visitamos el pueblo', 'El castillo y sus jardines', 'La historia de la mansión',
+]) });
+assert.equal(ambiguous.niche, 'other');
+assert.equal(ambiguous.subniche_ru, '');
+assert.equal(window.NR_CATALOGUE_TOOLS.topicConfirmed(ambiguous), false);
+
 const groups = clusters([english, portuguese, { ...portuguese, country: 'BR' }], markets);
 assert.equal(groups['engineering|live|en'].n, 1);
 assert.equal(groups['engineering|live|pt'].n, 1);

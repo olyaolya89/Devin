@@ -2,7 +2,7 @@
    Mirrors collector/collect.py (filters, metrics, score) so that the button
    "Обновить каналы" produces records in the same schema as data/channels.json. */
 (() => {
-  const { languageCode, channelLanguage, videoLanguage, allowedMarket, competitionFor, competitionEvidence, competitionCoverage, COMPETITION_METHOD, checkTopic, nicheFor } = window.NR_CATALOGUE_TOOLS;
+  const { languageCode, channelLanguage, videoLanguage, allowedMarket, competitionFor, competitionEvidence, competitionCoverage, COMPETITION_METHOD, checkTopic, nicheFor, topicSignals, isPropertyTopic } = window.NR_CATALOGUE_TOOLS;
   const API = 'https://www.googleapis.com/youtube/v3';
   const STYLE_KEYWORDS = {
     stickman: ['stickman', 'stick figure', 'stick-figure', 'stickly', 'палочный'],
@@ -301,7 +301,7 @@
 
   async function researchNiche({
     key, language, markets, country, plan, catalogue = [], minSeconds = 0, topic = '',
-    marketResearch = false, relatedQueries = [], format = '',
+    marketResearch = false, relatedQueries = [], format = '', expectedNiche = '',
   }, progress = () => {}) {
     if (!plan.length || plan.some(item => !allowedMarket(markets, language, item.region))) {
       throw new Error('Для разбора нужны поисковые запросы для выбранного языка и страны.');
@@ -359,6 +359,7 @@
       [topic, ...relatedQueries].some(phrase => reportOverlap(phrase, text, language) >= threshold);
     const videoPart = marketResearch ? 'snippet,statistics,contentDetails,status' : 'snippet,statistics,contentDetails';
     const channelPart = marketResearch ? 'snippet,statistics,contentDetails,status' : 'snippet,statistics,contentDetails';
+    const requiresProperty = marketResearch && (expectedNiche === 'real_estate' || isPropertyTopic(topic));
     const checkedVideos = new Map();
     const checkedChannels = new Map();
 
@@ -398,6 +399,10 @@
       const knownQueries = new Set(queue.map(step => window.NR_CATALOGUE_TOOLS.words(step.query).join(' ')));
       const candidates = firstPass.eligible.flatMap(channel => {
         const anchors = firstPass.matches.get(channel.id);
+        const known = knownChannels.get(channel.id);
+        const signal = topicSignals({ videos: anchors });
+        if (requiresProperty && (signal?.niche === 'pov_stories' || known?.topic_source === 'video-titles' &&
+            nicheFor(known) === 'pov_stories')) return [];
         const best = anchors.slice().sort((a, b) => b.views - a.views).find(video => video.views_available);
         const style = reportStyle(channel, anchors, knownChannels.get(channel.id));
         return best && (!format || !style || style === format) ? [{ best, style }] : [];
@@ -447,11 +452,18 @@
           || num(channel.statistics.videoCount) > uploaded.length || !uploaded.length
           || uploaded.some(video => !Number.isFinite(Date.parse(video.published_at)));
         const firstPublic = historyLimited ? null : uploaded.map(video => video.published_at).sort()[0];
-        const distinctTitles = new Set(videos.map(video => window.NR_CATALOGUE_TOOLS.words(reportTitle(video)).join(' ')).filter(Boolean));
+        const normalizedTitle = video => window.NR_CATALOGUE_TOOLS.words(reportTitle(video)).join(' ');
+        const distinctTitles = new Set(videos.map(normalizedTitle).filter(Boolean));
+        const latestLong = marketResearch ? uploaded.filter(video =>
+          reportVideoLanguage(video) === language && !video.made_for_kids && video.duration_sec >= minSeconds
+        ).sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at)).slice(0, 12) : [];
+        const titlesInSample = new Set(latestLong.map(normalizedTitle).filter(Boolean));
+        const inScope = [...titlesInSample].filter(title => distinctTitles.has(title)).length;
+        if (requiresProperty && topicSignals({ videos: latestLong })?.niche !== 'real_estate') return;
         channels.push({
           ...reportChannel(channel, videos, now, historyLimited), language, first_public_at: firstPublic,
           production_style: reportStyle(channel, videos, knownChannels.get(channel.id)),
-          direct_match: distinctTitles.size >= 2,
+          direct_match: marketResearch ? inScope >= 3 && inScope * 2 >= titlesInSample.size : distinctTitles.size >= 2,
         });
       });
     }

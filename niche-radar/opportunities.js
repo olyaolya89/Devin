@@ -1,11 +1,11 @@
 /* Hypotheses from public catalogue videos and the December case-study method.
    A hypothesis only becomes a recommendation after a fresh, scoped measurement. */
 (() => {
-  const { allowedMarket, channelLanguage, nicheFor, words } = window.NR_CATALOGUE_TOOLS;
+  const { allowedMarket, channelLanguage, nicheFor, topicConfirmed, words } = window.NR_CATALOGUE_TOOLS;
   const analysis = window.NR_NICHE_ANALYSIS;
   const DAY = 86400000;
   const MIN_RPM = 4;
-  const VERSION = 1;
+  const VERSION = 2;
   const STOP = new Set(('the a an how why what if to in on at for from with into about is are was were and or of this that ' +
     'your you they we i me her him his she their them when then can will could would did do does most best all every more ' +
     'really life explained documentary full story episode part ever before afterward nobody thing things said got ' +
@@ -48,7 +48,7 @@
       const language = channelLanguage(channel);
       const format = channel.production_style;
       if (!channel.id || !format || format === 'talking_head' || channel.is_faceless === false ||
-          channel.made_for_kids === true || channel.stale || channel.graduated || channel.verified === false ||
+          channel.made_for_kids === true || channel.stale || channel.graduated || channel.verified === false || !topicConfirmed(channel) ||
           !allowedMarket(markets, language, channel.country)) return [];
       const niche = nicheFor(channel);
       const model = analysis.analyseChannel(channel, now, analysis.ENTRY_MIN_LENGTH);
@@ -175,7 +175,7 @@
     for (const query of phrases.slice(1)) plan.push({ query, order: 'relevance', region: scope.country, days: 180 });
     const data = await window.NR_LIVE.researchNiche({
       key, ...scope, markets, plan, catalogue: channels, topic: scope.query,
-      marketResearch: true, relatedQueries: item.source === 'case_study' ? phrases.slice(1) : [],
+      marketResearch: true, expectedNiche: item.niche, relatedQueries: item.source === 'case_study' ? phrases.slice(1) : [],
     }, progress);
     const reading = analysis.entryAssessment(scope, data);
     const now = Date.parse(data.date);

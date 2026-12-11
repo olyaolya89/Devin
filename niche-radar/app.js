@@ -21,7 +21,7 @@
   const primaryLang = catalogue.channelLanguage;
   const langsOf = c => [primaryLang(c)].filter(Boolean);
   const nicheOf = catalogue.nicheFor;
-  const nicheLabel = c => c.topic_audit_version && !catalogue.topicConfirmed(c) ? 'Тема не установлена' : c.niche_ai_ru || c.niche_ru || 'Другое';
+  const nicheLabel = c => !catalogue.topicConfirmed(c) ? 'Тема уточняется' : c.niche_ai_ru || c.niche_ru || 'Другое';
   const catalogueIncome = c => Number.isFinite(c.rpm) ? '~' + num(monthly(c)) + ' $' : '—';
   // Channels collected before the language fix can still carry YouTube's default-locale
   // language while sitting in an English-speaking market — the exact shape of the bug that
@@ -36,10 +36,12 @@
   // emptiest exactly when its winners had grown — the rivals worth knowing about were the
   // ones being filtered out.
   function competitors(c) {
+    if (!catalogue.topicConfirmed(c)) return [];
     const group = state.markets?.get(catalogue.marketKey(c, state.supportedMarkets)) || [];
     return group.filter(channel => channel.id !== c.id);
   }
   const compCount = c => {
+    if (!catalogue.topicConfirmed(c)) return 0;
     const group = state.markets?.get(catalogue.marketKey(c, state.supportedMarkets));
     return group ? group.length - 1 : 0;
   };
@@ -134,7 +136,7 @@
     ['Личные финансы', /\b(money|financ\w*|invest\w*|tax|taxes|income|wealth\w*|dinero|negocios?)\b/i],
     ['Авто и техника', /\b(cars?|suvs?|trucks?|pickups?|engines?|motorcycles?)\b/i],
     ['Авиация и самолёты', /\b(aviation|aircraft|planes?|airplanes?|pilots?|airlines?|aviação|avión|aviones|l'aviation)\b/i],
-    ['Недвижимость и дома', /\b(real estate|houses?|homes?|farmhouses?|mansions?|acreage|land for sale|casas?|terreno)\b/i],
+    ['Недвижимость и дома', /\b(real estate|housing market|property prices|houses? for sale|land for sale|casas? en venta|mercado inmobiliario)\b/i],
     ['Компании и бренды', /\b(compan(y|ies)|brands?|rise and fall|billionaires?|richest|factor(y|ies)|empresas?|firma)\b/i],
     ['Кулинария и продукты', /\b(cooking|recipes?|meats?|butcher|kitchen|beans|cocina|recetas?)\b/i],
     ['Сад и хозяйство', /\b(garden\w*|chickens?|homestead\w*|plants?|farm\w*|huerto)\b/i],
@@ -146,7 +148,7 @@
   ];
 
   const textOf = c => [...(c.tags || []), c.title, ...(c.videos || []).map(v => v.title)].join(' ');
-  const subniches = c => { if (c.subniche_ru) return c.subniche_ru.split(', '); if (c._sub) return c._sub; const texts = [c.title, (c.tags || []).join(' '), ...(c.videos || []).map(v => v.title)].filter(Boolean); const need = (c.videos || []).length >= 5 ? 2 : 1; const hits = SUBNICHES.map(([n, re]) => [n, texts.filter(t => re.test(t)).length]).filter(([, k]) => k >= need).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([n]) => n); c._sub = hits.length ? hits : [c.niche_ru || 'Другое']; return c._sub; };
+  const subniches = c => { if (!catalogue.topicConfirmed(c)) return ['Подниша уточняется']; if (c.subniche_ru) return c.subniche_ru.split(', '); if (c._sub) return c._sub; const texts = [c.title, (c.tags || []).join(' '), ...(c.videos || []).map(v => v.title)].filter(Boolean); const need = (c.videos || []).length >= 5 ? 2 : 1; const hits = SUBNICHES.filter(([label]) => label !== 'Недвижимость и дома' || nicheOf(c) === 'real_estate').map(([n, re]) => [n, texts.filter(t => re.test(t)).length]).filter(([, k]) => k >= need).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([n]) => n); c._sub = hits.length ? hits : [c.niche_ru || 'Другое']; return c._sub; };
   const subniche = c => subniches(c).slice(0, 2).join(', ');
   const ageDays = c => { const t = Date.parse(c.first_video_at || ''); return Number.isFinite(t) ? (Date.now() - t) / 864e5 : (c.channel_age_days || 0); };
   const longCount = c => c.videos_count_long ?? c.videos_count ?? 0;
@@ -246,7 +248,7 @@
       const fc = $('#fComp').value; if (fc) { const [lo, hi] = fc.split('-').map(Number); const k = compCount(c); if (k < lo || (hi >= 0 && k > hi)) return false; }
       const fr = $('#fRealComp').value;
       if (fr) { const v = realComp(c); if (v == null || v > +fr) return false; }
-      if (niche && nicheOf(c) !== niche) return false;
+      if (niche && (!catalogue.topicConfirmed(c) || nicheOf(c) !== niche)) return false;
       if (sub && !subniches(c).includes(sub)) return false;
       if (cat && !categories(c).includes(cat)) return false;
       if (lang && primaryLang(c) !== lang) return false;
@@ -287,7 +289,7 @@
     const fill = (id, arr, labelFn) => { const el = $(id); const cur = el.value; el.innerHTML = el.options[0].outerHTML + arr.map(v => `<option value="${esc(v)}">${esc(labelFn ? labelFn(v) : v)}</option>`).join(''); el.value = [...el.options].some(o => o.value === cur) ? cur : ''; };
     fill('#fTag', [...new Set([...state.all.flatMap(flags), ...uniq('tags')])].slice(0, 40));
     fill('#fExtra', Object.keys(EXTRA_RU), v => EXTRA_RU[v]);
-    fill('#fNiche', [...new Set(state.all.map(nicheOf))].sort(), nicheName);
+    fill('#fNiche', [...new Set(state.all.filter(catalogue.topicConfirmed).map(nicheOf))].sort(), nicheName);
     fill('#fSub', [...new Set(state.all.flatMap(subniches))].sort());
     fill('#fCat', [...new Set(state.all.flatMap(categories))].filter(Boolean).sort().slice(0, 60));
     fill('#fLang', Object.keys(state.supportedMarkets).sort((a, b) => langName(a).localeCompare(langName(b), 'ru')), langName);
@@ -400,7 +402,7 @@ ${rows ? `<h3 class="h">Кто ещё делает эти темы</h3><div clas
     const trow = (label, items, cls) => items.length ? `<div class="trow"><span>${label}</span>${items.map(x => `<span class="tag ${cls}">${esc(x)}</span>`).join('')}</div>` : '';
     $('#drawerPanel').innerHTML = `<button type="button" class="x-close" data-close>× Закрыть</button>${banner ? `<img class="banner" src="${esc(banner)}" alt="">` : ''}<div class="m-head"><img class="av" src="${esc(c.thumbnail || '')}" alt=""><div><h2>${esc(c.title)}</h2><div class="handle">${esc(handleOf(c))}</div></div><div class="m-act"><button type="button" class="ic ${state.liked.has(c.id) ? 'on' : ''}" data-like="${esc(c.id)}" title="Нравится">${ICON.heart}</button><button type="button" class="ic ${state.saved.has(c.id) ? 'on' : ''}" data-save="${esc(c.id)}" title="Сохранить">${ICON.save}</button><a class="ic" href="${yt(c.id, c.handle)}" target="_blank" rel="noopener" title="Открыть на YouTube">${ICON.ext}</a><button type="button" class="btn-out" id="showComps">Каналы категории</button><button type="button" class="btn" data-report-niche="${esc(nicheOf(c))}" data-report-lang="${esc(primaryLang(c))}" data-report-country="${esc(c.country)}" data-report-channel="${esc(c.id)}">Разбор ниши</button></div></div>
 <div class="kpi">${kpi.map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('')}</div>${c.verified === false ? `<div class="warn"><b>Отклонён ИИ.</b> ${esc(c.reject_reason || '')}</div>` : c.verified !== true ? '<div class="warn">Канал ещё не проверен ИИ — ниша и подниша определены автоматически по названиям роликов и могут быть неточными.</div>' : ''}${risky(c) ? '<div class="warn"><b>Высокие риски.</b> Ниша может чаще получать ограничения монетизации.</div>' : ''}
-${isMixed(c) ? trow('Смешанное производство', mix(c).map(x => `${styleName(x.style)} ${x.share}%`), 'tag-mix') : ''}${trow('Стиль производства', styles(c).map(styleName), 'tag-o')}${trow('Категории', categories(c).slice(0, 6), 'tag-g')}${trow('Ниша', [c.niche_ai_ru || c.niche_ru || 'Другое'], 'tag-b')}${trow('Подниша', subniches(c).slice(0, 3), 'tag-p')}${trow('Метки', flags(c), 'tag-o')}
+${isMixed(c) ? trow('Смешанное производство', mix(c).map(x => `${styleName(x.style)} ${x.share}%`), 'tag-mix') : ''}${trow('Стиль производства', styles(c).map(styleName), 'tag-o')}${trow('Категории', categories(c).slice(0, 6), 'tag-g')}${trow('Ниша', [nicheLabel(c)], 'tag-b')}${trow('Подниша', subniches(c).slice(0, 3), 'tag-p')}${trow('Метки', flags(c), 'tag-o')}
 <h3 class="h">Описание ниши</h3><p class="notes">${esc(c.notes_ru || describeRu(c))}</p>${c.notes_ru ? `<details><summary class="muted">Сводка по цифрам</summary><p class="notes">${esc(describeRu(c))}</p></details>` : ''}
 <div style="margin-top:18px">${entryBox(c, true)}</div><p class="muted small">Обновлено: ${esc(dateRu(c.updated_at))}</p>
 ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.description)}</p>` : ''}
@@ -868,7 +870,8 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     const groups = new Map();
     let channelCount = 0;
     for (const channel of state.all) {
-      if (primaryLang(channel) !== language || (country && channel.country !== country)) continue;
+      if (!catalogue.topicConfirmed(channel) || primaryLang(channel) !== language ||
+          (country && channel.country !== country)) continue;
       if (!channelMatches(channel, terms)) continue;
       const niche = nicheOf(channel);
       if (!groups.has(niche)) groups.set(niche, []);
@@ -1119,6 +1122,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     state.all = state.pool.filter(channel => (!channel.graduated && (channel.videos_count || 0) <= MAX_VIDEOS) || channel.labeled_role);
     state.markets = new Map();
     for (const channel of state.pool) {
+      if (!catalogue.topicConfirmed(channel)) continue;
       const key = catalogue.marketKey(channel, state.supportedMarkets);
       if (!state.markets.has(key)) state.markets.set(key, []);
       state.markets.get(key).push(channel);

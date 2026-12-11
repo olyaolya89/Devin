@@ -16,36 +16,96 @@
   const CHRISTIAN_HISTORY = /\b(?:christian(?:s|ity)?|church histor(?:y|ies)|early church|church fathers|theolog(?:y|ical)|bible|biblical|nicene|reformation|trinity|jesus christ|cristianismo|cristiandad|iglesia primitiva|igreja primitiva|teologia|jesus cristo|cristo|christianisme|christentum|fruhe kirche|jesus christus)\b/i;
   const FINANCIAL_TOPIC = /\b(?:retire(?:ment|e|es)?|pensions?|401k|ira contributions?|social security|tax(?:es|ation)?|personal finances?|invest(?:ments?|ing)?|savings|budgeting|mortgages?|jubilacion|aposentadoria|finanzas personales|financas pessoais|hipotecas?|inversiones|investimentos|retraite|altersvorsorge|rente|geldanlage)\b/i;
 
-  function topicCorrection(channel) {
-    if (channel.id === CHRISTIAN_STORY) {
-      return { niche: 'religion', label: 'История христианства и богословие', source: 'public-review' };
+  const PROPERTY = /\b(?:real estate|property market|housing market|home prices|housing costs|mortgages?|foreclosures?|house tour|home tour|land for sale|housing affordability|affordable housing|bien(?:es)? raices|mercado inmobiliario|precio(?:s)? de (?:la )?vivienda|agentes? inmobiliari[oa]s?|hipotecas?|alquiler(?:es)? (?:de|en)|viviendas? asequibles?|mercado imobiliario|imoveis|imobiliaria|financiamento imobiliario|march(?:e|es) immobiliers?|immobilier|immobilienmarkt|wohnungspreise)\b/i;
+  const HOME = /\b(?:houses?|homes?|land|properties|acreage|farmhouses?|mansions?|apartments?|casas?|viviendas?|pisos?|terrenos?|departamentos?|moradias?|apartamentos?|logements?|maisons?|wohnungen|hauser|haus)\b/i;
+  const TRANSACTION = /\b(?:for (?:sale|rent)|buy(?:ing)?|rent(?:ing)?|listing(?:s)?|auction(?:s)?|costs?|prices?|en venta|a la venta|comprar|venta de|tasacion|alquilar|financiar|muy barat[oa]s?|barat[oa]s?|a venda|comprar|alugar|barat[oa]s?|a vendre|acheter|prix|kaufen|mieten|verkauf)\b/i;
+  const ROMANCE = /\b(?:matrimonio|cas(?:ar|arse|arsele|aron|ada)|se caso|espos[oa]s?|novi[oa]s?|boda|enamor\w+|amante|amor|lazo|marri(?:age|ed|es)|wed(?:ding|ded|s)?|bride|wife|husband|romance|casamento|esposa|noiva|enamorada|mariage|epouse)\b/i;
+  const PERIOD = /\b(?:duques?[ae]?s?|condes?|condesas?|joven conde|marques(?:a|es|as)?|baron(?:esa)?|institutriz|gouvernante|duke|duchess|earl|countess|governess|viscount|duque|duquesa|conde|condessa|duc|duchesse)\b/i;
+  const STORY = /\b(?:ella|el hombre|le oblig\w+|la oblig\w+|sin saber|nunca esper\w+|por envidia|escap\w+|enloqueci\w+|era su|no sabia que|nadie imagino|le pidio|susurr\w+|por ella|por el|relatos?|novela|cuento|stories|story|relat\w+|fiction|he never|she never|historias?)\b/i;
+  const FICTION = /\b(?:mansion embrujada|casa embrujada|haunted (?:house|mansion)|cuento de terror|relatos? de terror|historias? de terror|novela romantica)\b/i;
+  const topicCache = new WeakMap();
+
+  const isPropertyTopic = text => {
+    const title = normalize(text);
+    return !FICTION.test(title) && (PROPERTY.test(title) || HOME.test(title) && TRANSACTION.test(title));
+  };
+
+  function topicSignals(channel) {
+    const titles = [...new Set((channel.videos || [])
+      .filter(video => !Number.isFinite(video.duration_sec) || video.duration_sec >= 90)
+      .map(video => normalize(video.title_original || video.title))
+      .filter(Boolean))].slice(0, 15);
+    let romance = 0, period = 0, property = 0;
+    for (const title of titles) {
+      const romanticStory = STORY.test(title) && (ROMANCE.test(title) || PERIOD.test(title));
+      if (romanticStory) romance++;
+      if (romanticStory && PERIOD.test(title)) period++;
+      if (!romanticStory && isPropertyTopic(title)) property++;
     }
-    if (!['finance', 'nostalgia_finance'].includes(channel.niche_ai || channel.niche)) return null;
-    const titles = [...new Set((channel.videos || []).map(video => normalize(video.title_original || video.title)).filter(Boolean))];
-    const religious = titles.filter(title => CHRISTIAN_HISTORY.test(title)).length;
-    const financial = titles.filter(title => FINANCIAL_TOPIC.test(title)).length;
-    return religious >= 3 && religious * 2 > titles.length && financial * 4 < titles.length
-      ? { niche: 'religion', label: 'Религия', source: 'video-titles' } : null;
+    const majority = Math.max(3, Math.floor(titles.length / 2) + 1);
+    if (romance >= majority && romance > property) {
+      return { niche: 'pov_stories', nicheLabel: 'Сюжетные истории',
+        label: period >= 2 ? 'Исторические мелодрамы о браке и аристократии' : 'Романтические истории об отношениях' };
+    }
+    if (property >= majority && property > romance) {
+      return { niche: 'real_estate', nicheLabel: 'Недвижимость', label: 'Жильё и рынок недвижимости' };
+    }
+    return null;
+  }
+
+  function topicCorrection(channel) {
+    if (topicCache.has(channel)) return topicCache.get(channel);
+    const proposed = channel.niche_ai || channel.topic_proposed_niche || channel.niche;
+    let correction = null;
+    if (channel.id === CHRISTIAN_STORY) {
+      correction = { niche: 'religion', label: 'История христианства и богословие', source: 'public-review' };
+    } else {
+      const signal = topicSignals(channel);
+      if (signal && (signal.niche === 'pov_stories' || !channel.verified || ['other', 'real_estate', 'pov_stories'].includes(proposed))) {
+        correction = { ...signal, source: 'video-titles' };
+      } else if (proposed === 'real_estate') {
+        correction = { niche: 'other', nicheLabel: 'Тема уточняется', label: '', source: 'unconfirmed' };
+      } else if (['finance', 'nostalgia_finance'].includes(proposed)) {
+        const titles = [...new Set((channel.videos || []).map(video => normalize(video.title_original || video.title)).filter(Boolean))];
+        const religious = titles.filter(title => CHRISTIAN_HISTORY.test(title)).length;
+        const financial = titles.filter(title => FINANCIAL_TOPIC.test(title)).length;
+        if (religious >= 3 && religious * 2 > titles.length && financial * 4 < titles.length) {
+          correction = { niche: 'religion', label: 'Религия', source: 'video-titles' };
+        }
+      }
+    }
+    topicCache.set(channel, correction);
+    return correction;
   }
 
   const nicheFor = channel => topicCorrection(channel)?.niche || channel.niche_ai || channel.niche || '';
-  const topicConfirmed = channel => Boolean(['public-review', 'video-titles'].includes(channel.topic_source)
-    || channel.verified === true && channel.niche_ai);
+  function topicConfirmed(channel) {
+    const correction = topicCorrection(channel);
+    if (correction) return correction.source !== 'unconfirmed';
+    return Boolean(['public-review', 'video-titles'].includes(channel.topic_source) ||
+      channel.verified === true && channel.niche_ai && channel.niche_ai !== 'other');
+  }
 
   function checkTopic(channel) {
     const correction = topicCorrection(channel);
     if (!correction && (topicConfirmed(channel) || channel.rpm_source !== 'baseline')) return channel;
     const checked = { ...channel };
     if (correction) {
+      const oldNiche = channel.niche_ai || channel.niche;
       checked.niche = correction.niche;
-      checked.niche_ru = 'Религия';
+      checked.niche_ru = correction.nicheLabel || 'Религия';
       checked.topic_source = correction.source;
-      checked.subniche_ru = correction.label;
-      for (const key of ['niche_ai', 'niche_ai_ru', 'notes_ru', 'description_ru', 'categories', 'tags', '_sub']) {
-        delete checked[key];
+      checked.topic_proposed_niche = channel.topic_proposed_niche || oldNiche;
+      checked.subniche_ru = correction.source === 'unconfirmed' ? '' :
+        correction.niche === oldNiche && channel.subniche_ru ? channel.subniche_ru : correction.label;
+      if (correction.niche !== oldNiche || correction.source === 'unconfirmed') {
+        for (const key of ['niche_ai', 'niche_ai_ru', 'notes_ru', 'description_ru', 'categories', 'tags', '_sub']) {
+          delete checked[key];
+        }
       }
     }
-    if (channel.rpm_source === 'baseline' || (correction && !channel.rpm_source)) {
+    if (channel.rpm_source === 'baseline' && (!topicConfirmed(checked) || (channel.niche_ai || channel.niche) !== checked.niche) ||
+        correction && !channel.rpm_source) {
       for (const key of ['rpm', 'rpm_short', 'rpm_long', 'monthly_income_est']) delete checked[key];
     }
     return checked;
@@ -168,6 +228,6 @@
   window.NR_CATALOGUE_TOOLS = {
     words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange,
     languageCode, channelLanguage, videoLanguage, competitionFor, competitionEvidence, competitionCoverage,
-    marketKey, allowedMarket, clusterKey, clusters, checkTopic, topicConfirmed, nicheFor, COMPETITION_METHOD,
+    marketKey, allowedMarket, clusterKey, clusters, checkTopic, topicConfirmed, topicSignals, isPropertyTopic, nicheFor, COMPETITION_METHOD,
   };
 })();

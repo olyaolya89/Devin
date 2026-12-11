@@ -13,7 +13,7 @@ class TestDate extends Date {
 const releases = [2, 8, 14, 21, 33];
 const subjects = [
   'frozen northern runways', 'private regional carriers', 'coastal rescue helicopters',
-  'aboriginal transport routes', 'early electric turbines', 'kids colouring animation',
+  'aboriginal transport routes', 'early electric turbines', 'kids colouring animation', 'one-off aviation stories',
 ];
 const channels = subjects.map((topic, index) => {
   const id = 'channel-' + index;
@@ -25,14 +25,15 @@ const channels = subjects.map((topic, index) => {
 });
 const videos = channels.flatMap((channel, i) => releases.map((age, j) => ({
   id: 'video-' + i + '-' + j,
-  snippet: { title: 'Canadian aviation ' + subjects[i] + ' chapter ' + j, channelId: channel.id,
+  snippet: { title: i === 6 && j >= 2 ? 'Canadian gardening season chapter ' + j :
+    'Canadian aviation ' + subjects[i] + ' chapter ' + j, channelId: channel.id,
     publishedAt: date(age), defaultAudioLanguage: 'en', tags: [] },
   contentDetails: { duration: 'PT12M' },
   statistics: { viewCount: String(i < 3 ? (j === 1 ? 60000 : 13000) : 500) },
 })));
 const known = channels.map((channel, index) => ({
   id: channel.id, title: channel.snippet.title, country: 'CA', language: 'en',
-  niche: 'aviation', production_style: 'stock_footage', verified: true, is_faceless: true,
+  niche: 'aviation', niche_ai: 'aviation', production_style: 'stock_footage', verified: true, is_faceless: true,
   rpm: [5, 4.2, 18, 30, null, null][index], rpm_source: ['nexlev', 'nexlev', 'baseline', 'ai', null, null][index],
   videos: videos.filter(video => video.snippet.channelId === channel.id).map(video => ({
     id: video.id, title: video.snippet.title, published_at: video.snippet.publishedAt,
@@ -68,7 +69,8 @@ const item = engine.custom('canadian aviation', { language: 'en', country: 'CA',
 const result = await engine.measure(item, { key: 'dummy', markets, channels: known, rates: {} });
 assert.equal(searches.length, 4, 'bounded two-stage search');
 assert.equal(result.hops, 2, 'searches additional rival titles in the verified market');
-assert.equal(result.reading.rivals, 5, 'second circle adds one rival and screens out the children’s channel');
+assert.equal(result.reading.rivals, 5, 'adds the second-round rival and excludes children’s content and incidental hits');
+assert.ok(!result.rivals.some(channel => channel.id === 'channel-6'));
 assert.equal(result.reading.growing, 3);
 assert.equal(result.weeklyPressure, 0);
 assert.equal(result.rpm.count, 2, 'broad and AI estimates cannot count as channel evidence');
