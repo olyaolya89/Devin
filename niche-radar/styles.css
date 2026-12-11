@@ -106,3 +106,24 @@ details summary{cursor:pointer;margin-top:10px}
 @media (max-width:1100px){.cards{grid-template-columns:minmax(0,1fr)}.f-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.main{padding:28px 24px 120px}}
 @media (max-width:900px){.burger{display:flex}.side{position:fixed;left:0;top:84px;z-index:35;transform:translateX(-100%);transition:transform .2s}body.side-open .side{transform:none}.top{padding:0 14px}.top-right .muted{display:none}}
 @media (max-width:640px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:16px}.kpis3 b{font-size:15px}.pills{flex-wrap:wrap}.ttl{font-size:16px}.foot{flex-wrap:wrap}.tabs{display:flex}.toolbar .sel{width:100%}.sliders{grid-template-columns:1fr}.sel{min-width:0;flex:1}.btn-filters{margin-left:0}.main h1{font-size:26px}.tab{padding:10px 14px;font-size:14px}.sheet{padding:20px 16px}.m-head{flex-wrap:wrap}.m-act{margin-left:0}}
+
+/* Opportunity discovery */
+.opportunity-form, .opportunity-method { margin-bottom: 16px; }
+.opportunity-form > button { margin-top: 12px; }
+.opportunity-form input { width: 100%; }
+.opportunity-form [role="status"]:empty { display: none; }
+.opportunity-filters { grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); }
+.opportunity-section { margin: 24px 0; }
+.opportunity-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 12px; }
+.opportunity-card { margin: 0; min-width: 0; }
+.opportunity-heading { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+.opportunity-heading h3 { margin: 0; overflow-wrap: anywhere; }
+.opportunity-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px 14px; }
+.opportunity-metrics dt { font-size: .83em; }
+.opportunity-metrics dd { margin: 3px 0 0; font-weight: 700; }
+.opportunity-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+
+.opportunity-rpm { margin-top: 12px; }
+.opportunity-rpm form { display: grid; gap: 8px; }
+.opportunity-rpm form .btn { justify-self: start; }
+.opportunity-compare { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; margin-top: 8px; }

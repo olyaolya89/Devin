@@ -44,10 +44,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
         run: python niche-radar/collector/enrich.py --data niche-radar/data/channels.json --limit 400
-      - name: Recheck entry index for reference channels
+      - name: Recheck entry index and promising subniches
         if: ${{ !cancelled() }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          NEXLEV_API_KEY: ${{ secrets.NEXLEV_API_KEY }}
         run: node niche-radar/collector/entry-index.mjs
       - name: Commit changed data
         if: ${{ !cancelled() }}

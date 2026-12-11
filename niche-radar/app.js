@@ -8,7 +8,7 @@
   const loadSet = k => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch { return new Set(); } };
   const saveSet = (k, set) => localStorage.setItem(k, JSON.stringify([...set]));
   const loadArr = k => { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch { return []; } };
-  const state = { tab: location.hash === '#topic' || location.hash.startsWith('#report?') ? 'topic' : 'all', loadStatus: 'loading', q: '', sort: 'new', group: 'channels', supportedMarkets: {}, all: [], saved: loadSet(LS.saved), liked: loadSet(LS.liked), seen: loadSet(LS.seen), clusters: {}, size: {}, rpm: null, labels: (() => { try { return JSON.parse(localStorage.getItem('nr:labels') || '{}'); } catch { return {}; } })() };
+  const state = { tab: location.hash === '#opportunities' ? 'opportunities' : (location.hash === '#topic' || location.hash.startsWith('#report?') ? 'topic' : 'all'), loadStatus: 'loading', q: '', sort: 'new', group: 'channels', supportedMarkets: {}, all: [], saved: loadSet(LS.saved), liked: loadSet(LS.liked), seen: loadSet(LS.seen), clusters: {}, size: {}, rpm: null, labels: (() => { try { return JSON.parse(localStorage.getItem('nr:labels') || '{}'); } catch { return {}; } })() };
   const LANG = { en: 'Английский', ru: 'Русский', es: 'Испанский', pt: 'Португальский', fr: 'Французский', de: 'Немецкий', it: 'Итальянский' };
   const fmt = n => { n = Number(n) || 0; if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace('.0', '') + ' млн'; if (n >= 1e3) return (n / 1e3).toFixed(n >= 1e4 ? 0 : 1).replace('.0', '') + ' тыс.'; return String(Math.round(n)); };
   const money = n => Number.isFinite(n) ? n.toFixed(2).replace('.', ',') + ' $' : '—';
@@ -480,16 +480,18 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     const nich = state.tab === 'niches';
     const topic = state.tab === 'topic';
     const report = state.tab === 'report';
-    $('#catalogueTitle').hidden = report;
-    $('#catalogueIntro').hidden = report;
+    const opportunities = state.tab === 'opportunities';
+    $('#catalogueTitle').hidden = report || opportunities;
+    $('#catalogueIntro').hidden = report || opportunities;
+    $('#opportunities').hidden = !ready || !opportunities;
     $('#nicheReport').hidden = !ready || !report;
     const notice = $('#catalogueNotice');
     notice.hidden = ready;
     notice.querySelector('span').textContent = state.loadStatus === 'failed' ? 'Не удалось загрузить каталог ниш.' : 'Загружаю каталог ниш…';
     $('#retryCatalogue').hidden = state.loadStatus !== 'failed';
     $('#niches').hidden = !ready || !nich;
-    $('#grid').hidden = !ready || nich || topic || report;
-    $('#catalogueControls').hidden = !ready || topic || nich || report;
+    $('#grid').hidden = !ready || nich || topic || report || opportunities;
+    $('#catalogueControls').hidden = !ready || topic || nich || report || opportunities;
     $('#topic').hidden = !ready || !topic;
     $$('[data-tab]').forEach(button => button.classList.toggle('is-on', button.dataset.tab === state.tab));
     if (!ready || report) {
@@ -500,6 +502,13 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     const counts = { new: state.all.filter(isNew).length, all: state.all.length, saved: state.all.filter(c => state.saved.has(c.id)).length, liked: state.all.filter(c => state.liked.has(c.id)).length, fire: state.all.filter(isFire).length };
     $$('[data-count]').forEach(el => { el.textContent = counts[el.dataset.count] ?? 0; });
     $('#liveTab').hidden = !state.all.some(channel => channel.live);
+    if (opportunities) {
+      $('#resultsInfo').textContent = '';
+      $('#empty').hidden = true;
+      opportunityPage.update({ channels: state.knownChannels, markets: state.supportedMarkets,
+        rates: state.rpm, published: state.publishedOpportunities });
+      return;
+    }
     if (topic) {
       $('#resultsInfo').textContent = '';
       $('#empty').hidden = true;
@@ -602,7 +611,17 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       return;
     }
     if (t.dataset.tab === 'topic') { openTopic(); return; }
-    if (t.dataset.tab) { leaveReportUrl(t.dataset.tab); state.tab = t.dataset.tab; document.body.classList.remove('side-open'); render(); window.scrollTo({ top: 0 }); return; }
+    if (t.dataset.tab) {
+      leaveReportUrl(t.dataset.tab);
+      state.tab = t.dataset.tab;
+      if (state.tab === 'opportunities' || location.hash === '#opportunities') {
+        history.replaceState(null, '', state.tab === 'opportunities' ? '#opportunities' : location.pathname + location.search);
+      }
+      document.body.classList.remove('side-open');
+      render();
+      window.scrollTo({ top: 0 });
+      return;
+    }
     if (t.dataset.save) { e.stopPropagation(); toggle(state.saved, LS.saved, t.dataset.save); return; }
     if (t.dataset.like) { e.stopPropagation(); toggle(state.liked, LS.liked, t.dataset.like); return; }
     if (t.dataset.comps) { e.stopPropagation(); openDrawer(t.dataset.comps); const b = $('#compsBlock'); if (b) { b.hidden = false; setTimeout(() => b.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50); } return; }
@@ -681,7 +700,8 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
 
   function leaveReportUrl(tab) {
     if (location.hash.startsWith('#report?')) {
-      history.replaceState(null, '', location.pathname + location.search + (tab === 'topic' ? '#topic' : ''));
+      const hash = ['topic', 'opportunities'].includes(tab) ? '#' + tab : '';
+      history.replaceState(null, '', location.pathname + location.search + hash);
     }
   }
 
@@ -726,6 +746,12 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
   function getReportKey() {
     try { return localStorage.getItem(LS.key) || ''; } catch { return ''; }
   }
+
+  const opportunityPage = window.NR_OPPORTUNITY_UI.create($('#opportunities'), {
+    languageName: langName, countryName, formatNames: STYLE_RU, nicheName, getKey: getReportKey,
+    saveKey: key => { try { localStorage.setItem(LS.key, key); } catch {} },
+    openReport: scope => openNicheReport(scope),
+  });
 
   function openNicheReport(input, { focus = true, collect = false } = {}) {
     if (state.loadStatus !== 'ready') return;
@@ -1048,6 +1074,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       state.rpm = rpm;
       state.langChecks = langChecks;
       state.publishedEntries = entries?.channels || {};
+      state.publishedOpportunities = entries?.opportunities || {};
       fillTopicLanguages();
       let live;
       try { live = await liveStorage.load(); }

@@ -7,7 +7,7 @@
 <meta name="description" content="Найдите нишу для своего YouTube-канала: отобранные каналы, их контент, монетизация и динамика роста.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=39">
+<link rel="stylesheet" href="styles.css?v=40">
 <link rel="stylesheet" href="niche-report.css?v=1">
 </head>
 <body>
@@ -21,6 +21,7 @@
     <button type="button" class="side-min-btn" id="sideToggle"><span>×</span> Свернуть</button>
     <nav>
       <button type="button" class="nav" data-tab="all"><i class="dot"></i><span>Поисковик ниш</span></button>
+      <button type="button" class="nav" data-tab="opportunities"><i aria-hidden="true">◎</i><span>Перспективные ниши</span></button>
       <button type="button" class="nav" data-tab="topic"><i aria-hidden="true">⌕</i><span>Поиск на YouTube</span></button>
       <button type="button" class="nav" data-tab="live" id="liveTab" hidden><i aria-hidden="true">↻</i><span>Мои находки</span></button>
       <button type="button" class="nav" data-tab="new"><i>✦</i><span>Недавно добавленные</span></button>
@@ -70,6 +71,7 @@
     </div>
     <div class="search-row">
       <label class="search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="#9aa0ab" stroke-width="2"/><path d="M20 20l-4-4" stroke="#9aa0ab" stroke-width="2"/></svg><input id="search" type="search" aria-label="Поиск по каталогу" placeholder="Тема, канал или название ролика" autocomplete="off"></label>
+      <button type="button" class="btn" data-tab="opportunities">Ниши с RPM от $4</button>
       <button type="button" class="btn" id="openTopic">Искать тему на YouTube →</button>
     </div>
     <section class="filters" id="filters" hidden>
@@ -116,6 +118,32 @@
     <div id="grid"></div>
     <section id="niches" hidden></section>
     <section id="nicheReport" aria-labelledby="reportTitle" hidden></section>
+    <section id="opportunities" aria-labelledby="opportunitiesTitle" hidden>
+      <h1 id="opportunitiesTitle">Перспективные ниши</h1>
+      <p class="lede">Найдите подниши для длинных видео без ведущего в кадре. Выдача учитывает рост новичков, свежие повторы и оценки RPM от $4.</p>
+      <form class="block opportunity-form">
+        <label>Тема или подниша<input type="search" name="query" maxlength="140" placeholder="Например, авиация или Canadian airlines" autocomplete="off"></label>
+        <div class="topic-options opportunity-filters">
+          <label>Язык<select name="language"></select></label>
+          <label>Страна каналов<select name="country"></select></label>
+          <label>Формат<select name="format"></select></label>
+        </div>
+        <p class="muted">Для нового запроса выберите язык, страну и формат. Формулируйте запрос на языке роликов.</p>
+        <details data-opportunities-key>
+          <summary>Ключ YouTube Data API для свежих замеров</summary>
+          <label>Ключ API<input type="password" name="key" autocomplete="off"></label>
+        </details>
+        <button type="submit" class="btn btn-red" data-opportunities-scan>Проверить до 2 подниш</button>
+        <p class="muted" role="status" data-opportunities-status></p>
+      </form>
+      <details class="block opportunity-method">
+        <summary>Как проходит отбор</summary>
+        <p>Поиск начинается со свежих роликов молодых каналов и тем из декабрьских разборов. Сервис ищет каналы той же темы, языка, страны и формата, затем проверяет заголовки каналов, найденных в первом круге.</p>
+        <p>Чтобы пройти отбор, нужны свежий ИТВ от 65, до пяти новых каналов и до четырёх каналов с похожими заголовками за неделю в выборке. Для RPM берётся медиана оценок не менее двух прямых конкурентов. Средний RPM страны и общей категории показывается как ориентир.</p>
+        <p>Страна берётся из профиля канала. RPM конкурентов остаётся оценкой. Публичная выдача YouTube покрывает только часть рынка.</p>
+      </details>
+      <div data-opportunities-results></div>
+    </section>
     <section id="topic" hidden>
       <h2>Поиск на YouTube</h2>
       <form id="topicForm" class="block">
@@ -182,10 +210,12 @@
   </div>
 </div>
 <script src="catalogue.js?v=4"></script>
-<script src="live.js?v=9"></script>
+<script src="live.js?v=10"></script>
 <script src="live-storage.js?v=1"></script>
 <script src="niche-analysis.js?v=2"></script>
 <script src="niche-report.js?v=2"></script>
-<script src="app.js?v=47"></script>
+<script src="opportunities.js?v=1"></script>
+<script src="opportunities-ui.js?v=1"></script>
+<script src="app.js?v=48"></script>
 </body>
 </html>

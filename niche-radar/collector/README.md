@@ -34,6 +34,33 @@ provides a YouTube Data API key, which stays in browser storage.
 explores new topics using seed queries. The niche, language, and country filters
 limit the run. **Мои находки** shows the channels discovered in this browser.
 
+## Opportunity discovery
+
+**Перспективные ниши** uses young channels with recent hits and repeated topics,
+plus seven starting hypotheses informed by the December case studies. It
+measures one language, declared channel country and production format per
+hypothesis, with up to two searches from titles found in the first round. It
+compares growth and the median of comparable young channels and counts first
+entries and repeated headlines over the last seven days.
+
+A recommendation requires a complete reading less than seven days old, an entry
+index of 65, no more than five new channels and no more than four channels
+reusing similar headlines in the sampled week, and median RPM of at least $4
+from two distinct direct competitors. Category RPM is displayed as a benchmark.
+Channel RPM comes from labelled NexLev estimates or provided YouTube Studio
+readings. A user can add evidence for matched channels locally in the browser.
+
+The existing entry-index job spends one of its discovery slots on a subniche and
+writes its latest readings under `opportunities` in `data/entry-index.json`.
+No additional browser credentials are required to read those published
+snapshots. Manual refresh uses the user's YouTube Data API key. The optional
+`NEXLEV_API_KEY` repository secret enables scheduled RPM checks for up to four
+representative long videos from different direct competitors, and only for a
+subniche that already meets the growth and competition gates. This uses the
+[NexLev video RPM endpoint](https://docs.nexlev.io/docs/api/video-content#get-rpm).
+Without the secret, channel estimates already in the catalogue and locally
+entered evidence remain available.
+
 ## Competition
 
 Catalogue competitors share the query channel's niche and primary language.

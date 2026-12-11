@@ -1,5 +1,6 @@
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { estimateVideoRpm } from './nexlev-rpm.mjs';
 
 const directory = new URL('../', import.meta.url);
 const output = new URL('data/entry-index.json', directory);
@@ -14,14 +15,16 @@ if (!key) {
 
 const window = {};
 const context = vm.createContext({ window, fetch, URL, URLSearchParams });
-for (const file of ['catalogue.js', 'niche-analysis.js', 'live.js']) {
+for (const file of ['catalogue.js', 'niche-analysis.js', 'live.js', 'opportunities.js']) {
   vm.runInContext(await readFile(new URL(file, directory), 'utf8'), context, { filename: file });
 }
 const catalogue = window.NR_CATALOGUE_TOOLS;
 const analysis = window.NR_NICHE_ANALYSIS;
-const [data, markets, previous] = await Promise.all([
+const opportunityModel = window.NR_OPPORTUNITIES;
+const [data, markets, rates, previous] = await Promise.all([
   readJson('data/channels.json'),
   readJson('collector/markets.json'),
+  readJson('collector/rpm_baseline.json'),
   readJson('data/entry-index.json').catch(error => {
     if (error.code === 'ENOENT') return { channels: {}, attempts: {} };
     throw error;
@@ -43,7 +46,20 @@ const oldestFirst = (a, b) => String(attempts[a.id] || '').localeCompare(String(
   || a.id.localeCompare(b.id);
 const references = candidates.filter(channel => channel.labeled_role === 'reference').sort(oldestFirst).slice(0, 2);
 const discovery = candidates.filter(channel => channel.labeled_role !== 'reference').sort(oldestFirst).slice(0, 1);
-const batch = [...references, ...discovery];
+const today = Date.parse(now);
+const day = Math.floor(today / 86400000);
+const hypotheses = opportunityModel.hypotheses(channels, markets, today);
+const attemptsForNiches = Object.fromEntries(Object.entries(previous.opportunity_attempts || {}).filter(([, date]) =>
+  today - Date.parse(date) < 30 * 86400000));
+const opportunities = Object.fromEntries(Object.entries(previous.opportunities || {}).filter(([, result]) =>
+  opportunityModel.status(result, today) !== 'stale'));
+const byOldestAttempt = (a, b) => String(attemptsForNiches[a.id] || '').localeCompare(String(attemptsForNiches[b.id] || ''));
+const preferred = day % 3 === 0 ? 'case_study' : 'catalogue';
+const eligibleNiches = hypotheses.filter(item => today - (Date.parse(attemptsForNiches[item.id]) || 0) >= 7 * 86400000);
+const next = eligibleNiches.filter(item => item.source === preferred).sort(byOldestAttempt)[0]
+  || eligibleNiches.sort(byOldestAttempt)[0];
+// Keep the existing batch size. One niche scan occupies the discovery channel's slot.
+const batch = next ? references : [...references, ...discovery];
 
 for (const channel of batch) {
   const scope = analysis.channelScope(channel);
@@ -70,6 +86,23 @@ for (const channel of batch) {
   }
 }
 
-const snapshot = JSON.stringify({ channels: readings, attempts }, null, 2) + '\n';
+if (next) {
+  try {
+    const result = await opportunityModel.measure(next, { key, markets, channels, rates });
+    if (!result.partial) {
+      attemptsForNiches[next.id] = now;
+      if (opportunityModel.status(result, Date.now()) === 'rpm_unknown') {
+        result.providerRpm = await estimateVideoRpm(result.references, process.env.NEXLEV_API_KEY?.trim());
+        result.rpm = opportunityModel.rpmEvidence(next, result.rivals, channels, rates, Date.now(), {}, result.providerRpm);
+      }
+      opportunities[next.id] = result;
+    }
+    console.log(`Opportunity: ${opportunityModel.status(result, Date.now())}`);
+  } catch (error) {
+    console.log(`Opportunity refresh skipped: ${error instanceof window.NR_LIVE.QuotaExhausted ? 'quota' : 'data source unavailable'}`);
+  }
+}
+
+const snapshot = JSON.stringify({ channels: readings, attempts, opportunities, opportunity_attempts: attemptsForNiches }, null, 2) + '\n';
 await writeFile(temporary, snapshot, 'utf8');
 await rename(temporary, output);
