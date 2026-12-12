@@ -66,34 +66,59 @@
     "checked_at": "2026-12-11"
   },
   "religion|en": {
-    "channels": 26,
-    "videos": 32,
+    "channels": 16,
+    "videos": 18,
     "query": "every archangel explained",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "US",
+    "raw_videos": 30,
+    "checked_at": "2026-12-12"
   },
   "psychology|en": {
-    "channels": 20,
-    "videos": 22,
+    "channels": 5,
+    "videos": 5,
     "query": "stoic rules for life animated",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "US",
+    "raw_videos": 21,
+    "checked_at": "2026-12-12"
   },
   "religion|es": {
-    "channels": 6,
-    "videos": 6,
+    "channels": 1,
+    "videos": 1,
     "query": "cada arcángel explicado",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 3,
+    "checked_at": "2026-12-12"
   },
   "psychology|es": {
-    "channels": 22,
-    "videos": 22,
+    "channels": 2,
+    "videos": 2,
     "query": "filosofía estoica explicada",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 31,
+    "checked_at": "2026-12-12"
   },
   "animals|en": {
-    "channels": 17,
-    "videos": 17,
+    "channels": 4,
+    "videos": 4,
     "query": "dog breeds ranked cutest to most dangerous",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "US",
+    "raw_videos": 13,
+    "checked_at": "2026-12-12"
   },
   "animals|es": {
     "channels": 27,
@@ -924,22 +949,37 @@
     "checked_at": "2026-12-11"
   },
   "tech|pt": {
-    "channels": 2,
-    "videos": 2,
+    "channels": 0,
+    "videos": 0,
     "query": "nova invenção que vai mudar tudo",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 2,
+    "checked_at": "2026-12-12"
   },
   "true_crime|es": {
-    "channels": 21,
-    "videos": 50,
+    "channels": 11,
+    "videos": 14,
     "query": "crímenes reales casos resueltos",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-12"
   },
   "animals|pt": {
-    "channels": 42,
-    "videos": 50,
+    "channels": 0,
+    "videos": 0,
     "query": "os híbridos de jurassic park",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "pt",
+    "region_code": "PT",
+    "raw_videos": 50,
+    "checked_at": "2026-12-12"
   },
   "history|nl": {
     "channels": 2,
