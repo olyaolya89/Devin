@@ -17,6 +17,8 @@ jobs:
       - name: Check a single Gemini request
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FALLBACK_GOOGLE: ${{ secrets.GOOGLE }}
+          KEY_IN_VARIABLES: ${{ vars.GEMINI_API_KEY != '' }}
         run: |
           python3 - <<'PY'
           import json
@@ -26,9 +28,15 @@ jobs:
           import urllib.error
           import urllib.request
 
-          key = os.environ.get("GEMINI_API_KEY", "").strip()
+          primary = os.environ.get("GEMINI_API_KEY", "").strip()
+          fallback = os.environ.get("FALLBACK_GOOGLE", "").strip()
+          print("GEMINI_API_KEY repository secret available:", bool(primary))
+          print("GOOGLE fallback secret available:", bool(fallback))
+          print("GEMINI_API_KEY was found under Variables:", os.environ.get("KEY_IN_VARIABLES") == "true")
+          key = primary or fallback
           if not key:
-              sys.exit("GEMINI_API_KEY is missing or not available to this run.")
+              sys.exit("No usable Gemini API secret is available to this run.")
+          print("Key source:", "GEMINI_API_KEY" if primary else "GOOGLE")
 
           endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
           request = urllib.request.Request(
