@@ -290,8 +290,9 @@
   function reportStyle(channel, videos, known) {
     if (known?.production_style && (known.verified === true || known.labeled_role)) return known.production_style;
     const text = [channel.snippet?.description, ...videos.flatMap(video => [video.title_original, ...video.tags])].filter(Boolean).join(' ');
+    if (/(?:3d.{0,30}(?:reconstitui|reconstru|rekonstruktion|anima)|(?:reconstitui|reconstru|rekonstruktion|anima).{0,30}3d)/iu.test(text)) return '3d_animation';
     if (/\b(?:3d (?:reconstruction|animation)|reconstru\p{L}*\s+3d|3d[- ]rekonstruktion)\b/iu.test(text)) return '3d_animation';
-    if (/\b(?:stock footage|archival footage|archive footage|images d.archive|material de archivo|archivaufnahmen)\b/iu.test(text)) {
+    if (/\b(?:stock footage|archival footage|archive footage|imagens de arquivo|images d.archive|material de archivo|archivaufnahmen)\b/iu.test(text)) {
       return 'stock_footage';
     }
     const candidates = Object.entries(STYLE_KEYWORDS).filter(([, terms]) =>

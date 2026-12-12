@@ -6,7 +6,9 @@
   const labels = {
     recommended: ['Хорошая точка входа', 'badge-green'],
     rpm_unknown: ['Проверить RPM', 'badge-amber'],
-    rpm_low: ['RPM ниже $4', 'badge-red'],
+    early: ['Ранняя ниша · мало данных', 'badge-amber'],
+    cooling: ['Свежие новички буксуют', 'badge-red'],
+    rpm_low: ['RPM от $4 не подтверждён', 'badge-red'],
     crowded: ['Много новых каналов или повторов', 'badge-red'],
     weak: ['Слабый рост новичков', 'badge-red'],
     insufficient: ['Недостаточно данных', 'badge-amber'],
@@ -130,10 +132,26 @@
         '</select></label><button type="submit" class="btn"' + (running ? ' disabled' : '') + '>Добавить рынок</button></form></details>';
     }
 
+    function decision(type, result) {
+      if (!result || type === 'stale') return '';
+      const { reading: r, recent, rpm } = result;
+      if (result.partial) return 'Сбор неполный. Проверено каналов ' + stat(result.checked) + ' из ' + stat(result.eligible) + '. Повторите замер или уточните тему.';
+      if (type === 'early') return 'Уже есть рост, но для вывода нужны хотя бы пять сопоставимых новичков.';
+      if (r.reason) return r.reason;
+      if (!result.hops) return 'Не найдено подходящих заголовков для второго круга поиска.';
+      if (result.recentTitles < 5) return 'За неделю найдено меньше пяти роликов для проверки повторов.';
+      if (type === 'cooling') return 'Среди вошедших за 45 дней растут только ' + recent.growing + ' из ' + recent.comparable + '.';
+      if (type === 'crowded') return result.weeklyPressure > 5 ? 'За неделю вошло больше пяти каналов.' : 'Похожие заголовки повторяют больше четырёх каналов.';
+      if (type === 'weak') return 'Для отбора нужны ИТВ от 65 и рост хотя бы у 60% новичков.';
+      if (type === 'rpm_unknown') return 'Проверка конкуренции пройдена. Добавьте оценки RPM ещё для ' + (2 - rpm.count) + ' кан.';
+      if (type === 'rpm_low') return 'Нужны медиана от $4 и как минимум два канала с RPM от $4.';
+      return 'Условия отбора выполнены. Сверьте формат и свежие ролики конкурентов перед запуском.';
+    }
+
     function card(item, result) {
       const type = result ? engine.status(result) : null;
       const [tag, style] = labels[type] || (item.source === 'case_study'
-        ? ['Гипотеза из декабрьского разбора', ''] : item.source === 'custom' ? ['Свой запрос', ''] : ['По свежим роликам каталога', '']);
+        ? ['Тема для сравнения', ''] : item.source === 'custom' ? ['Свой запрос', ''] : [item.anchor?.breakout ? 'Первый хит · проверить спрос' : 'По свежим роликам каталога', '']);
       const resultFresh = type && type !== 'stale';
       const reading = resultFresh ? result.reading : null;
       const rpm = resultFresh ? result.rpm : engine.rpmEvidence(item, [], [], config.rates);
@@ -142,6 +160,7 @@
       const evidence = reading ? [
         ['ИТВ', reading.score == null ? '—' : reading.score + '/100'],
         ['Растут среди новичков', reading.comparable ? stat(reading.growing) + ' из ' + stat(reading.comparable) : '—'],
+        ['Растут из вошедших за 45 дней', result.recent?.comparable ? result.recent.growing + ' из ' + result.recent.comparable : '—'],
         ['Новые за 7 дней', stat(result.weeklyPressure)],
         ['Вошли за предыдущие 3 недели', stat(result.priorEntrants)],
         ['Каналов с похожими заголовками', stat(result.cloneChannels)],
@@ -157,6 +176,11 @@
           encodeURIComponent(item.anchor.videoId) + '" target="_blank" rel="noopener">' + escape(item.anchor.title) +
           '</a> · ' + stat(item.anchor.views) + ' просмотров · каналов с этой темой в первоначальной выборке ' +
           stat(item.anchor.creators) + '</p>' : '';
+      const entrants = reading?.entrants?.length ? '<details><summary>Все сопоставимые новички · ' + reading.entrants.length +
+        '</summary><ol>' + reading.entrants.map(row => '<li><a target="_blank" rel="noopener" href="https://youtube.com/channel/' +
+        encodeURIComponent(row.id) + '">' + escape(row.title) + '</a> · ' + dateFormat.format(Date.parse(row.firstInNiche)) +
+        ' · ' + (row.state === 'growing' ? 'растёт' : 'буксует') + ' · медиана ' + stat(row.ordinary) + '</li>').join('') + '</ol></details>' : '';
+      const why = decision(type, result);
       const timestamp = reading ? 'Замер ' + dateFormat.format(Date.parse(result.date)) +
         ' · запросов ' + stat(result.searches) + ', из них второй круг ' + stat(result.hops) : '';
       return '<article class="block opportunity-card">' +
@@ -165,7 +189,8 @@
           countryName(item.country), formatNames[item.format] || item.format].filter(Boolean).join(' · ')) + '</p>' +
         '<dl class="opportunity-metrics">' + evidence.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + escape(v) + '</dd></div>').join('') + '</dl>' +
         (timestamp ? '<p class="muted">' + escape(timestamp) + '</p>' : '') +
-        (reading?.reason ? '<p class="muted">' + escape(reading.reason) + '</p>' : '') + examples +
+        (why ? '<p>' + escape(why) + '</p>' : '') + entrants + examples +
+        '<details><summary>Поисковые фразы</summary>' + escape(item.queries.slice(0, 3).join(' · ')) + '</details>' +
         (resultFresh ? rpmForm(item, result) : '') + compareForm(item) +
         '<div class="opportunity-actions"><button type="button" class="btn' + (reading ? '' : ' btn-red') + '" data-check="' +
         escape(item.id) + '"' + (running ? ' disabled' : '') + '>' + (reading ? 'Обновить замер' : 'Проверить рынок') + '</button>' +
@@ -181,12 +206,12 @@
         return !value || engine.status(value) === 'stale';
       });
       const sections = {
-        recommended: [], measured: [], case_study: [], unmeasured: [],
+        recommended: [], early: [], measured: [], case_study: [], unmeasured: [],
       };
       for (const item of matchingItems) {
         const result = currentResults.get(item.id);
         const type = result && engine.status(result);
-        const section = type === 'recommended' ? 'recommended' : type && type !== 'stale' ? 'measured'
+        const section = type === 'recommended' || type === 'early' ? type : type && type !== 'stale' ? 'measured'
           : item.source === 'case_study' ? 'case_study' : 'unmeasured';
         sections[section].push({ item, result });
       }
@@ -203,9 +228,10 @@
         section('recommended', 'Прошли отбор', 30) +
         (matchingItems.length && !sections.recommended.length
           ? '<p class="muted">В этой выдаче пока нет подниш, которые прошли все условия отбора.</p>' : '') +
+        section('early', 'Ранние сигналы · нужен повторный замер', 12) +
         section('measured', 'Последние замеры', 24) +
         section('unmeasured', 'Новые кандидаты', 18) +
-        section('case_study', 'Темы из декабрьских разборов', 14)
+        section('case_study', 'Темы из разборов и эфира', 14)
       ) || '<p class="muted">По фильтрам ничего не найдено. Для своего запроса укажите язык, страну и формат.</p>';
     }
 
@@ -232,7 +258,7 @@
           const entries = [...local.entries()].sort((a, b) => b[1].date.localeCompare(a[1].date)).slice(0, 60);
           try { localStorage.setItem(STORE, JSON.stringify(entries)); } catch {}
           completed++;
-          if (result.partial) {
+          if (result.partial && !result.eligible) {
             stopped = ' Последний замер неполный. Он не участвует в отборе.';
             break;
           }
@@ -247,6 +273,15 @@
       }
     }
 
+    root.querySelectorAll('[data-family]').forEach(button => button.addEventListener('click', () => {
+      field('language').value = '';
+      marketsForLanguage();
+      field('country').value = '';
+      field('format').value = '';
+      field('query').value = button.dataset.family;
+      message.textContent = '';
+      render();
+    }));
     form.addEventListener('input', event => {
       if (event.target.name === 'key' || !config) return;
       if (event.target.name === 'language') marketsForLanguage();

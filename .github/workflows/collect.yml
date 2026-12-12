@@ -2,6 +2,11 @@ name: Collect YouTube Niche Radar data
 
 on:
   workflow_dispatch:
+    inputs:
+      niches_only:
+        description: Check up to three subniches using the current catalogue
+        type: boolean
+        default: false
   schedule:
     - cron: "0 4 * * *"
 
@@ -22,6 +27,7 @@ jobs:
           python-version: "3.12"
       - name: Collect channels
         id: collect_channels
+        if: ${{ !inputs.niches_only }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
@@ -36,7 +42,7 @@ jobs:
         # own search budget is already spent by then, so this gets its own allowance; at
         # 100 units per probe it covers ~18 channels and picks the least recently checked,
         # which sweeps the catalogue over a couple of weeks.
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.niches_only }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
@@ -46,7 +52,7 @@ jobs:
           fi
           python niche-radar/collector/competition.py --data niche-radar/data/channels.json --budget 2000
       - name: Describe new channels with Gemini
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.niches_only }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
         run: >-
@@ -56,6 +62,7 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          NICHES_ONLY: ${{ inputs.niches_only }}
           NEXLEV_API_KEY: ${{ secrets.NEXLEV_API_KEY }}
           YOUTUBE_DISCOVERY_SEARCHES: ${{ steps.collect_channels.outputs.search_requests || '100' }}
           YOUTUBE_COMPETITION_SEARCHES: ${{ steps.measure_competition.outputs.search_requests || '100' }}

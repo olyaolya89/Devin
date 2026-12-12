@@ -5,10 +5,10 @@
   const analysis = window.NR_NICHE_ANALYSIS;
   const DAY = 86400000;
   const MIN_RPM = 4;
-  const VERSION = 2;
+  const VERSION = 3;
   const STOP = new Set(('the a an how why what if to in on at for from with into about is are was were and or of this that ' +
     'your you they we i me her him his she their them when then can will could would did do does most best all every more ' +
-    'really life explained documentary full story episode part ever before afterward nobody thing things said got ' +
+    'these those who whose where which its our their them his her get got never back there here than out now still just really life explained documentary full story episode part ever before afterward nobody thing things said got ' +
     'el la los las un una de del en por para que con y lo su le les des du der die das ein eine und im mit von ' +
     'os as do da dos das com uma um il gli che').split(' '));
   const DECEMBER = [
@@ -20,6 +20,25 @@
     ['aviation', 'Гражданская авиация Канады', 'en', 'CA', 'stock_footage', ['Canadian aviation history documentary', 'why Canadian airlines', 'remote airports northern Canada', 'Canadian aircraft aviation industry']],
     ['reviews', 'Китайский товар против премиального бренда', 'en', 'US', 'stock_footage', ['Chinese products challenge premium brands', 'Chinese alternatives to premium brands', 'Chinese espresso machine vs expensive brands', 'Chinese HiFi vs premium audio']],
   ];
+
+  // One comparison group per topic. Every language has independent search terms and evidence.
+  const comparisons = [
+    ['tech', 'Китайские технологии', 'stock_footage', [
+      ['es', 'ES', DECEMBER[1][5]],
+      ['pt', 'PT', ['tecnologia chinesa', 'invenções chinesas', 'inovação tecnológica chinesa']],
+      ['fr', 'FR', ['technologie chinoise', 'innovations chinoises', 'inventions chinoises']],
+    ]],
+    ['aviation', 'Авиакатастрофы · 3D-реконструкция', '3d_animation', [
+      ['pt', 'PT', ['acidente aéreo', 'reconstituição 3d voo', 'desastre aéreo animação']],
+      ['es', 'ES', ['accidente aéreo', 'reconstrucción 3d vuelo', 'desastre aéreo animación']],
+      ['de', 'DE', ['Flugzeugabsturz Rekonstruktion', 'Flugzeugabsturz Animation', 'Flugunfall Rekonstruktion']],
+      ['en', 'US', ['plane crash', 'air crash reconstruction', 'aviation accident animation']],
+    ]],
+  ];
+  function languageCases() {
+    return comparisons.flatMap(([niche, label, format, markets]) =>
+      markets.map(([lang, country, queries]) => candidate(niche, label, lang, country, format, queries, 'case_study', null)));
+  }
 
   const normalized = value => words(value).join(' ');
   const number = value => typeof value === 'number' && Number.isFinite(value) && value >= 0 ? value : null;
@@ -52,7 +71,15 @@
           !allowedMarket(markets, language, channel.country)) return [];
       const niche = nicheFor(channel);
       const model = analysis.analyseChannel(channel, now, analysis.ENTRY_MIN_LENGTH);
-      if (!niche || !model.newcomer || !model.active || model.baseline == null) return [];
+      if (!niche || !model.newcomer || !model.active || channel.history_limited ||
+          Date.parse(channel.first_video_at) < now - 180 * DAY) return [];
+      // A single breakout is a lead only. It never substitutes for the competitor sample.
+      if (model.baseline == null || model.videos.length <= 3) {
+        const first = model.videos.filter(v => now - v.time <= 30 * DAY && v.views >= 100000 &&
+          model.subs != null && v.views >= 10 * model.subs).sort((a, b) => b.views - a.views)[0];
+        if (first) return [{ channel, language, format, niche, hits: [first], first, model }];
+        if (model.baseline == null) return [];
+      }
       const hits = model.videos.filter(video => video.views >= 10000 && video.views >= 3 * model.baseline &&
         now - video.time <= 60 * DAY).sort((a, b) => b.views - a.views);
       if (!hits.length && model.recentMedian < Math.max(1000, 2 * (model.subs ?? Infinity))) return [];
@@ -63,15 +90,27 @@
 
   function catalogueCandidates(channels, markets, now) {
     const groups = new Map();
+    const breakouts = [];
     for (const anchor of seedChannels(channels, markets, now)) {
       const { channel, language, format, niche } = anchor;
+      if (anchor.first) {
+        const video = anchor.first;
+        const terms = [...new Set(wordsWithMeaning(video.title))];
+        if (terms.length >= 2) {
+          const phrase = terms.slice(0, 4).join(' ');
+          breakouts.push(candidate(niche, channel.subniche_ru || phrase, language, channel.country, format,
+            [...new Set([phrase, video.title.slice(0, 120)])], 'catalogue',
+            { id: channel.id, title: channel.title, videoId: video.id, views: video.views, creators: 1, breakout: true }));
+        }
+        continue;
+      }
       const subject = normalized(channel.subniche_ru?.split(', ')[0] || '');
       const group = [niche, language, channel.country, format, subject].join('|');
       if (!groups.has(group)) groups.set(group, []);
       groups.get(group).push(anchor);
     }
 
-    return [...groups.values()].flatMap(anchors => {
+    const repeated = [...groups.values()].flatMap(anchors => {
       const phrases = new Map();
       for (const anchor of anchors.slice(0, 20)) {
         const sample = [...new Map([...anchor.hits.slice(0, 3), ...anchor.model.recent].map(v => [v.id, v])).values()];
@@ -101,18 +140,23 @@
       }
       return selected.map(({ phrase, examples, creators }) => {
         const { anchor: { channel, language, format, niche }, video } = examples[0];
+        // Keep the search anchored to a concrete subject when a two-word pattern is generic.
         const related = examples.map(item => item.video.title.trim().split(/\s+/).slice(0, 12).join(' '));
-        const variants = [...new Set([phrase, ...related])].slice(0, 4);
+        const relatedTerms = examples.slice(0, 3).map(example => wordsWithMeaning(example.video.title));
+        const common = relatedTerms[0].find(term => !phrase.split(' ').includes(term) &&
+          relatedTerms.slice(1).every(terms => terms.includes(term)));
+        const variants = [...new Set([common ? phrase + ' ' + common : phrase, ...related])].slice(0, 4);
         const label = channel.subniche_ru ? channel.subniche_ru.split(', ')[0] + ' · ' + phrase : phrase;
         return candidate(niche, label, language, channel.country, format, variants,
           'catalogue', { id: channel.id, title: channel.title, videoId: video.id, views: video.views, creators });
       });
     });
+    return [...breakouts, ...repeated];
   }
 
   function hypotheses(channels, markets, now = Date.now()) {
     const unique = new Map();
-    for (const item of [...catalogueCandidates(channels, markets, now), ...caseStudies()]) {
+    for (const item of [...catalogueCandidates(channels, markets, now), ...languageCases(), ...caseStudies()]) {
       if (allowedMarket(markets, item.language, item.country)) unique.set(item.id, item);
     }
     return [...unique.values()].sort((a, b) => (b.anchor?.creators || 0) - (a.anchor?.creators || 0) ||
@@ -175,7 +219,7 @@
     for (const query of phrases.slice(1)) plan.push({ query, order: 'relevance', region: scope.country, days: 180 });
     const data = await window.NR_LIVE.researchNiche({
       key, ...scope, markets, plan, catalogue: channels, topic: scope.query,
-      marketResearch: true, expectedNiche: item.niche, relatedQueries: item.source === 'case_study' ? phrases.slice(1) : [],
+      marketResearch: true, expectedNiche: item.niche, relatedQueries: item.source === 'case_study' ? item.queries.slice(1) : [],
     }, progress);
     const reading = analysis.entryAssessment(scope, data);
     const now = Date.parse(data.date);
@@ -207,11 +251,19 @@
         }
       }
     }
+    const recent = { growing: 0, comparable: 0 };
+    for (const row of reading.entrants || []) {
+      if (current(row.firstInNiche, 45, now)) {
+        recent.comparable++;
+        if (row.state === 'growing') recent.growing++;
+      }
+    }
     const rpm = rpmEvidence(item, rivals, channels, rates, now);
     const references = (reading.evidence || []).map(({ id, title, videoId, ordinary, state }) =>
       ({ id, title, videoId, ordinary, state }));
     return {
-      version: VERSION, item, date: data.date, reading, rpm, references,
+      version: VERSION, item, date: data.date, reading, rpm, references, recent,
+      checked: data.checkedChannels, eligible: data.eligibleChannels,
       hops: data.secondHopSearches || 0, searches: data.searches.length,
       cloneChannels: cloneChannels.size, recentTitles: recentTitles.length, weeklyPressure, priorEntrants,
       rivals: rivals.map(({ id, title }) => ({ id, title })),
@@ -222,16 +274,20 @@
   function status(result, now = Date.now()) {
     if (result?.version !== VERSION || !current(result.date, 7, now)) return 'stale';
     const { reading, rpm, partial, hops, cloneChannels, recentTitles, weeklyPressure } = result;
+    if (!partial && reading.score == null && hops > 0 && reading.growing >= 1 &&
+        reading.comparable < 5 && weeklyPressure <= 5 && cloneChannels <= 4) return 'early';
     if (partial || !Number.isFinite(reading.score) || !Number.isFinite(weeklyPressure) ||
         hops < 1 || recentTitles < 5) return 'insufficient';
     if (weeklyPressure > 5 || cloneChannels > 4) return 'crowded';
-    if (reading.score < 65) return 'weak';
-    if (rpm.count < 2) return 'rpm_unknown';
+    if (result.recent?.comparable >= 3 && result.recent.growing * 2 < result.recent.comparable) return 'cooling';
+    if (reading.score < 65 || reading.growing / reading.comparable < 0.6) return 'weak';
+    if (!(rpm.count >= 2) || !Number.isFinite(rpm.observed)) return 'rpm_unknown';
+    if (rpm.evidence && rpm.evidence.filter(row => row.value >= MIN_RPM).length < 2) return 'rpm_low';
     return rpm.observed >= MIN_RPM ? 'recommended' : 'rpm_low';
   }
 
   window.NR_OPPORTUNITIES = {
-    MIN_RPM, caseStudies, hypotheses, custom, inMarket, scopeFor, rpmEvidence, measure, status,
+    MIN_RPM, caseStudies, languageCases, hypotheses, custom, inMarket, scopeFor, rpmEvidence, measure, status,
   };
 })();
 

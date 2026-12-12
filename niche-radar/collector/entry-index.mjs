@@ -8,6 +8,7 @@ const temporary = new URL('data/entry-index.json.tmp', directory);
 const readJson = async path => JSON.parse(await readFile(new URL(path, directory), 'utf8'));
 
 const key = process.env.YOUTUBE_API_KEY?.split(',')[0].trim();
+const quick = process.env.NICHES_ONLY === 'true';
 if (!key) {
   console.log('No YouTube API key. Entry index refresh skipped.');
   process.exit(0);
@@ -56,11 +57,13 @@ const opportunities = Object.fromEntries(Object.entries(previous.opportunities |
 const byOldestAttempt = (a, b) => String(attemptsForNiches[a.id] || '').localeCompare(String(attemptsForNiches[b.id] || ''));
 const preferred = day % 3 === 0 ? 'case_study' : 'catalogue';
 const eligibleNiches = hypotheses.filter(item => today - (Date.parse(attemptsForNiches[item.id]) || 0) >= 7 * 86400000)
-  .sort(byOldestAttempt);
+  .sort((a, b) => byOldestAttempt(a, b) ||
+    Number(opportunityModel.rpmEvidence(b, [], [], rates).baseline >= 4) -
+    Number(opportunityModel.rpmEvidence(a, [], [], rates).baseline >= 4));
 
 const priorSearches = [process.env.YOUTUBE_DISCOVERY_SEARCHES, process.env.YOUTUBE_COMPETITION_SEARCHES];
 const hasSearchCounts = priorSearches.every(value => /^\d+$/.test(value || ''));
-const searchBudget = hasSearchCounts ? Math.max(0, 100 - priorSearches.reduce((sum, value) => sum + Number(value), 0)) : 18;
+const searchBudget = quick ? 18 : hasSearchCounts ? Math.max(0, 100 - priorSearches.reduce((sum, value) => sum + Number(value), 0)) : 18;
 let remaining = searchBudget;
 
 async function measureOpportunity(item) {
@@ -70,15 +73,16 @@ async function measureOpportunity(item) {
   remaining -= maximum;
   try {
     const result = await opportunityModel.measure(item, { key, markets, channels, rates });
+    // Keep an incomplete observation visible for diagnostics. Never promote it.
+    if (!result.partial || !opportunities[item.id]) opportunities[item.id] = result;
     if (!result.partial) {
       attemptsForNiches[item.id] = now;
       if (opportunityModel.status(result, Date.now()) === 'rpm_unknown') {
         result.providerRpm = await estimateVideoRpm(result.references, process.env.NEXLEV_API_KEY?.trim());
         result.rpm = opportunityModel.rpmEvidence(item, result.rivals, channels, rates, Date.now(), {}, result.providerRpm);
       }
-      opportunities[item.id] = result;
     }
-    console.log(`Opportunity: ${opportunityModel.status(result, Date.now())}`);
+    console.log(`Opportunity ${item.id}: ${opportunityModel.status(result, Date.now())}, channels ${result.checked}/${result.eligible}, direct ${result.rivals.length}, hops ${result.hops}, partial ${result.partial}`);
     return true;
   } catch (error) {
     console.log(`Opportunity refresh stopped: ${error instanceof window.NR_LIVE.QuotaExhausted ? 'quota' : 'data source unavailable'}`);
@@ -86,9 +90,12 @@ async function measureOpportunity(item) {
   }
 }
 
+// Reserve checks for both original discoveries and comparison topics before individual channel refreshes.
 const first = eligibleNiches.find(item => item.source === preferred) || eligibleNiches[0];
+const other = eligibleNiches.find(item => item.source !== first?.source);
 let sourceAvailable = !first || await measureOpportunity(first);
-const batch = first ? references : [...references, ...discovery];
+if (sourceAvailable && other && remaining >= 6) sourceAvailable = await measureOpportunity(other);
+const batch = quick ? [] : first ? references : [...references, ...discovery];
 for (const channel of batch) {
   if (!sourceAvailable) break;
   const scope = analysis.channelScope(channel);
@@ -121,9 +128,9 @@ for (const channel of batch) {
   }
 }
 
-if (sourceAvailable && hasSearchCounts) {
+if (sourceAvailable && (quick || hasSearchCounts)) {
   for (const item of eligibleNiches) {
-    if (item === first) continue;
+    if (item === first || item === other) continue;
     if (!await measureOpportunity(item)) break;
   }
 }

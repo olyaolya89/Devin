@@ -115,5 +115,16 @@ const estimates = await estimateVideoRpm([
 });
 assert.deepEqual(providerCalls, ['v'.repeat(11), 'x'.repeat(11)]);
 assert.equal(estimates['UC' + 'a'.repeat(22)].value, 5.2);
+assert.equal(result.recent.comparable, 5);
+assert.equal(result.recent.growing, 3);
+assert.equal(engine.status({ ...result, recent: { comparable: 3, growing: 1 } }, now), 'cooling');
+assert.equal(engine.status({ ...result, reading: { ...result.reading, score: null, comparable: 3, growing: 1 } }, now), 'early');
+assert.equal(engine.status({ ...result, rpm: { observed: 6, count: 2, evidence: [{value: 1}, {value: 11}] } }, now), 'rpm_low');
+const single = { ...known[0], subs: 500, videos: [{ ...known[0].videos[0], views: 150000 }] };
+assert.ok(engine.hypotheses([single], markets, now).some(i => i.anchor?.breakout));
+assert.ok(!engine.hypotheses([{ ...single, history_limited: true }], markets, now).some(i => i.anchor));
+const variants = engine.languageCases();
+assert.equal(new Set(variants.map(i => i.id)).size, 7);
+assert.equal(variants.filter(i => i.format === '3d_animation').length, 4);
 console.log('Opportunity ranking, expansion, freshness and RPM checks passed.');
 

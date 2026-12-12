@@ -121,7 +121,11 @@
     const growing = comparable.filter(row => row.state === 'growing');
     const unknown = rows.filter(row => row.active && !row.ageKnown).length + newcomers.length - comparable.length;
     const weekly = rows.filter(row => row.ageKnown && row.nicheStart != null && now - row.nicheStart < WEEK).length;
-    const stats = { rivals: rows.length, growing: growing.length, comparable: comparable.length, unknown, unknownFormat, weekly };
+    const entrants = comparable.map(row => ({
+      id: row.channel.id, title: row.channel.title, state: row.state, ordinary: row.ordinary,
+      firstInNiche: new Date(row.nicheStart).toISOString(),
+    })).sort((a, b) => b.firstInNiche.localeCompare(a.firstInNiche));
+    const stats = { entrants, rivals: rows.length, growing: growing.length, comparable: comparable.length, unknown, unknownFormat, weekly };
     if (unknownFormat && rows.length / (rows.length + unknownFormat) < 0.7) {
       return { ...result, ...stats, reason: 'У слишком многих сопоставимых по теме каналов формат не установлен.' };
     }
