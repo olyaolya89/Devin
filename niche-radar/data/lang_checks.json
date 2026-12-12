@@ -22,28 +22,48 @@
     "checked_at": "2026-12-09"
   },
   "science|en": {
-    "channels": 43,
-    "videos": 50,
+    "channels": 10,
+    "videos": 10,
     "query": "plate tectonics explained animation",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 50,
+    "checked_at": "2026-12-11"
   },
   "history|en": {
-    "channels": 46,
-    "videos": 50,
+    "channels": 17,
+    "videos": 20,
     "query": "history explained stick figures",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 50,
+    "checked_at": "2026-12-11"
   },
   "nostalgia_finance|en": {
-    "channels": 5,
-    "videos": 8,
+    "channels": 4,
+    "videos": 4,
     "query": "forgotten money saving tricks 1970s",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 5,
+    "checked_at": "2026-12-11"
   },
   "finance|en": {
-    "channels": 45,
-    "videos": 50,
+    "channels": 14,
+    "videos": 14,
     "query": "retirement mistakes explained",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 22,
+    "checked_at": "2026-12-11"
   },
   "religion|en": {
     "channels": 26,
@@ -860,28 +880,48 @@
     "checked_at": "2026-12-09"
   },
   "geopolitics|es": {
-    "channels": 3,
-    "videos": 3,
+    "channels": 0,
+    "videos": 0,
     "query": "por qué este país es tan poderoso por su geografía",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 4,
+    "checked_at": "2026-12-11"
   },
   "tech|en": {
-    "channels": 35,
-    "videos": 42,
+    "channels": 10,
+    "videos": 11,
     "query": "japan's new invention could replace oil",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "IE",
+    "raw_videos": 38,
+    "checked_at": "2026-12-11"
   },
   "tech|es": {
-    "channels": 41,
-    "videos": 50,
+    "channels": 4,
+    "videos": 5,
     "query": "el nuevo invento que está sorprendiendo a todos",
-    "checked_at": "2026-11-24"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 50,
+    "checked_at": "2026-12-11"
   },
   "tech|de": {
-    "channels": 19,
-    "videos": 27,
+    "channels": 7,
+    "videos": 11,
     "query": "neue erfindung schockiert alle",
-    "checked_at": "2026-11-25"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "de",
+    "region_code": "CH",
+    "raw_videos": 33,
+    "checked_at": "2026-12-11"
   },
   "tech|pt": {
     "channels": 2,
