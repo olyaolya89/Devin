@@ -93,6 +93,11 @@
   }
 
   function checkTopic(channel) {
+    // Daily metadata refresh may replace the primary format with a keyword guess.
+    const watched = channel.notes_source === 'gemini+video' && channel.production_styles?.[0];
+    if (watched && watched !== channel.production_style) {
+      channel = { ...channel, production_style: watched, style_ru: '' };
+    }
     const correction = topicCorrection(channel);
     if (!correction && (topicConfirmed(channel) || channel.rpm_source !== 'baseline')) return channel;
     const checked = { ...channel };

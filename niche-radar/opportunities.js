@@ -5,7 +5,7 @@
   const analysis = window.NR_NICHE_ANALYSIS;
   const DAY = 86400000;
   const MIN_RPM = 4;
-  const VERSION = 3;
+  const VERSION = 4;
   const STOP = new Set(('the a an how why what if to in on at for from with into about is are was were and or of this that ' +
     'your you they we i me her him his she their them when then can will could would did do does most best all every more ' +
     'these those who whose where which its our their them his her get got never back there here than out now still just really life explained documentary full story episode part ever before afterward nobody thing things said got ' +
@@ -211,7 +211,7 @@
     return { observed, baseline, count: evidence.length, evidence };
   }
 
-  async function measure(item, { key, markets, channels, rates }, progress) {
+  async function measure(item, { key, markets, channels, rates, inspectFormats }, progress) {
     const scope = scopeFor(item);
     const phrases = item.queries.slice(0, 3);
     const orders = ['viewCount', 'date'];
@@ -221,6 +221,9 @@
       key, ...scope, markets, plan, catalogue: channels, topic: scope.query,
       marketResearch: true, expectedNiche: item.niche, relatedQueries: item.source === 'case_study' ? item.queries.slice(1) : [],
     }, progress);
+    if (inspectFormats && !data.stop && !data.truncated && !data.playlistFailures) {
+      await inspectFormats(data.channels.filter(row => row.direct_match && !row.production_style));
+    }
     const reading = analysis.entryAssessment(scope, data);
     const now = Date.parse(data.date);
     const sameFormat = data.channels.filter(channel => channel.production_style === item.format &&
@@ -263,6 +266,9 @@
       ({ id, title, videoId, ordinary, state }));
     return {
       version: VERSION, item, date: data.date, reading, rpm, references, recent,
+      inspected: data.channels.filter(row => row.formatFromVideo).length,
+      uncertain: data.channels.filter(row => row.direct_match && !row.production_style)
+        .map(row => ({ id: row.id, title: row.title, video: row.videos[0]?.id })),
       checked: data.checkedChannels, eligible: data.eligibleChannels,
       hops: data.secondHopSearches || 0, searches: data.searches.length,
       cloneChannels: cloneChannels.size, recentTitles: recentTitles.length, weeklyPressure, priorEntrants,

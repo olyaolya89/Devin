@@ -77,7 +77,7 @@
       for (const result of [...Object.values(config.published || {}), ...local.values()]) {
         const item = result?.item;
         if (!item?.id || !discoveryIsFresh({ added_at: result.date }, now)) continue;
-        if (item.source === 'catalogue' && item.anchor?.id && !activeIds.has(item.anchor.id)) continue;
+        if (item.source === 'catalogue' && item.anchor?.id && (!activeIds.has(item.anchor.id) || !allItems.some(candidate => candidate.id === item.id))) continue;
         if (!currentResults.has(result.item.id) || currentResults.get(result.item.id).date <= result.date) {
           const rpm = result.rivals ? engine.rpmEvidence(result.item, result.rivals, config.channels, config.rates, Date.now(), entered, result.providerRpm)
             : result.rpm;
@@ -158,6 +158,8 @@
       const rpmText = rpm.count ? usd(rpm.observed) + ' · ' + stat(rpm.count) + ' кан.'
         : rpm.baseline == null ? '—' : '≈ ' + usd(rpm.baseline) + ' · ориентир';
       const evidence = reading ? [
+        ['Проверено каналов', stat(result.checked)],
+        ['Неясен формат', stat(result.uncertain?.length)],
         ['ИТВ', reading.score == null ? '—' : reading.score + '/100'],
         ['Растут среди новичков', reading.comparable ? stat(reading.growing) + ' из ' + stat(reading.comparable) : '—'],
         ['Растут из вошедших за 45 дней', result.recent?.comparable ? result.recent.growing + ' из ' + result.recent.comparable : '—'],
@@ -180,6 +182,10 @@
         '</summary><ol>' + reading.entrants.map(row => '<li><a target="_blank" rel="noopener" href="https://youtube.com/channel/' +
         encodeURIComponent(row.id) + '">' + escape(row.title) + '</a> · ' + dateFormat.format(Date.parse(row.firstInNiche)) +
         ' · ' + (row.state === 'growing' ? 'растёт' : 'буксует') + ' · медиана ' + stat(row.ordinary) + '</li>').join('') + '</ol></details>' : '';
+      const uncertain = resultFresh && result.uncertain?.length ? '<details><summary>Без оценки формата · ' +
+        result.uncertain.length + '</summary><p class="muted">Эти каналы совпали по теме, но не вошли в расчёт ИТВ.</p><ul>' +
+        result.uncertain.map(row => '<li><a target="_blank" rel="noopener" href="https://youtu.be/' +
+          encodeURIComponent(row.video) + '">' + escape(row.title) + '</a></li>').join('') + '</ul></details>' : '';
       const why = decision(type, result);
       const timestamp = reading ? 'Замер ' + dateFormat.format(Date.parse(result.date)) +
         ' · запросов ' + stat(result.searches) + ', из них второй круг ' + stat(result.hops) : '';
@@ -189,7 +195,7 @@
           countryName(item.country), formatNames[item.format] || item.format].filter(Boolean).join(' · ')) + '</p>' +
         '<dl class="opportunity-metrics">' + evidence.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + escape(v) + '</dd></div>').join('') + '</dl>' +
         (timestamp ? '<p class="muted">' + escape(timestamp) + '</p>' : '') +
-        (why ? '<p>' + escape(why) + '</p>' : '') + entrants + examples +
+        (why ? '<p>' + escape(why) + '</p>' : '') + entrants + uncertain + examples +
         '<details><summary>Поисковые фразы</summary>' + escape(item.queries.slice(0, 3).join(' · ')) + '</details>' +
         (resultFresh ? rpmForm(item, result) : '') + compareForm(item) +
         '<div class="opportunity-actions"><button type="button" class="btn' + (reading ? '' : ' btn-red') + '" data-check="' +

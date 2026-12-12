@@ -62,6 +62,7 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
           NICHES_ONLY: ${{ inputs.niches_only }}
           NEXLEV_API_KEY: ${{ secrets.NEXLEV_API_KEY }}
           YOUTUBE_DISCOVERY_SEARCHES: ${{ steps.collect_channels.outputs.search_requests || '100' }}

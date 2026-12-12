@@ -123,6 +123,9 @@ assert.equal(engine.status({ ...result, rpm: { observed: 6, count: 2, evidence: 
 const single = { ...known[0], subs: 500, videos: [{ ...known[0].videos[0], views: 150000 }] };
 assert.ok(engine.hypotheses([single], markets, now).some(i => i.anchor?.breakout));
 assert.ok(!engine.hypotheses([{ ...single, history_limited: true }], markets, now).some(i => i.anchor));
+const watched = window.NR_CATALOGUE_TOOLS.checkTopic({ ...known[0], notes_source: 'gemini+video',
+  production_styles: ['2d_animation'], production_style: 'screencast_slides' });
+assert.equal(watched.production_style, '2d_animation');
 const variants = engine.languageCases();
 assert.equal(new Set(variants.map(i => i.id)).size, 7);
 assert.equal(variants.filter(i => i.format === '3d_animation').length, 4);
