@@ -1,0 +1,30 @@
+name: Refresh Tube reference videos
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: niche-radar-collect
+  cancel-in-progress: false
+jobs:
+  tube:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python niche-radar/collector/tube.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Save videos
+        run: |
+          git config user.name "niche-radar-bot"
+          git config user.email "niche-radar-bot@users.noreply.github.com"
+          git add niche-radar/data/tube.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh Tube reference videos"
+          git pull --rebase
+          git push
