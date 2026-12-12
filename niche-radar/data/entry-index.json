@@ -9,6 +9,193 @@
     "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z",
     "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z"
   },
-  "opportunities": {},
-  "opportunity_attempts": {}
+  "opportunities": {
+    "es|ES|stock_footage|tecnologia china documental": {
+      "version": 3,
+      "item": {
+        "niche": "tech",
+        "label": "Китайские технологии на испанском",
+        "language": "es",
+        "country": "ES",
+        "format": "stock_footage",
+        "query": "tecnología china documental",
+        "queries": [
+          "tecnología china documental",
+          "inventos chinos tecnología",
+          "innovación tecnológica china",
+          "tecnología china de fábrica"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "es|ES|stock_footage|tecnologia china documental"
+      },
+      "date": "2026-12-12T14:54:27.893Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-12T14:54:27.893Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 2,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 5.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "checked": 8,
+      "eligible": 8,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|screencast_slides|greek villain": {
+      "version": 3,
+      "item": {
+        "niche": "history",
+        "label": "Мифы · greek villain",
+        "language": "en",
+        "country": "US",
+        "format": "screencast_slides",
+        "query": "greek villain",
+        "queries": [
+          "greek villain",
+          "How Every Major Greek Villain Died (Part 1)",
+          "How Every Greek Villain Was Born - Monsters Or Just Misunderstood?",
+          "Major Greek Villain Deaths (Part 2)"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCJyk4TZMHmc2K8RBivbUF9w",
+          "title": "Mr. Discovery",
+          "videoId": "2QhsrayNzjI",
+          "views": 1835730,
+          "creators": 1
+        },
+        "id": "en|US|screencast_slides|greek villain"
+      },
+      "date": "2026-12-12T14:54:32.661Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-12T14:54:32.661Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "checked": 14,
+      "eligible": 14,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|maps_graphics|farmhouses acreage": {
+      "version": 3,
+      "item": {
+        "niche": "real_estate",
+        "label": "Дешёвая земля и фермы · farmhouses acreage",
+        "language": "en",
+        "country": "US",
+        "format": "maps_graphics",
+        "query": "farmhouses acreage",
+        "queries": [
+          "farmhouses acreage",
+          "Nobody Is Buying These Cheap Farmhouses With Acreage — Here's Why They're",
+          "Government Is Selling These Farmhouses With Acreage — Some for $100 Down",
+          "Time Capsule Farmhouses With Acreage — Untouched For Decades"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+          "title": "Property Room",
+          "videoId": "4qsD167eDpk",
+          "views": 246499,
+          "creators": 1
+        },
+        "id": "en|US|maps_graphics|farmhouses acreage"
+      },
+      "date": "2026-12-12T14:54:38.653Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-12T14:54:38.653Z",
+        "entrants": [],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 4,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 14,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "checked": 28,
+      "eligible": 28,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 2,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCTNDnN8MBqEiyiVQGBB3lCQ",
+          "title": "USA Pearls"
+        }
+      ],
+      "partial": false
+    }
+  },
+  "opportunity_attempts": {
+    "es|ES|stock_footage|tecnologia china documental": "2026-12-12T14:54:27.859Z",
+    "en|US|screencast_slides|greek villain": "2026-12-12T14:54:27.859Z",
+    "en|US|maps_graphics|farmhouses acreage": "2026-12-12T14:54:27.859Z"
+  }
 }
