@@ -1,0 +1,43 @@
+name: Niche Radar throughput smoke
+on:
+  push:
+    branches: ['codex/niche-radar-throughput-smoke-20261212']
+    paths: ['.github/workflows/niche-radar-throughput-smoke.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -W ignore::ResourceWarning -m unittest discover -s niche-radar/collector/tests
+      - name: Review up to four channels with the production credential
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
+        run: |
+          test -n "$GEMINI_API_KEY"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          catalogue = json.loads(Path("niche-radar/data/channels.json").read_text())
+          eligible = [row for row in catalogue["channels"] if row.get("videos") and row.get("topic_audit_version") != 2]
+          eligible.sort(key=lambda c: (bool(c.get("enriched_at")), bool(c.get("stale")), -(c.get("score") or 0)))
+          assert len(eligible) >= 4, "Expected four pending catalogue channels"
+          Path(os.environ["RUNNER_TEMP"], "niche-smoke.json").write_text(json.dumps({"channels": eligible[:4]}))
+          PY
+          python niche-radar/collector/enrich.py --data "$RUNNER_TEMP/niche-smoke.json" --limit 0 --workers 4 --pause 5 --max-minutes 3
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          rows = json.loads(Path(os.environ["RUNNER_TEMP"], "niche-smoke.json").read_text())["channels"]
+          checked = [row for row in rows if row.get("topic_audit_version") == 2]
+          video = sum(row.get("notes_source") == "gemini+video" for row in checked)
+          print(f"Completed {len(checked)}/{len(rows)} live reviews, including {video} from video.")
+          assert len(checked) == len(rows), "The bounded live batch did not fully complete"
+          PY
