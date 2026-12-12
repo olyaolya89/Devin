@@ -1,0 +1,16 @@
+import vm from 'node:vm';
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const elements=new Map();
+const document={querySelector:s=>{if(!elements.has(s))elements.set(s,{addEventListener(){}});return elements.get(s)},querySelectorAll:()=>[]};
+const window={};
+vm.runInNewContext(readFileSync(new URL('../tube.js',import.meta.url),'utf8'),{document,window,localStorage:{getItem:()=>null},fetch:()=>new Promise(()=>{}),Date,Intl,URLSearchParams,setTimeout});
+const now=Date.now(),date=d=>new Date(now-d*86400000).toISOString();
+const video=(id,views,age=10)=>({id:id.repeat(11),views,published_at:date(age),duration_sec:600});
+const channel={id:'UCtest',first_video_at:date(30),videos:[video('a',100),video('b',200),video('c',300),video('d',6000),video('d',6000),{...video('e',90000),kids:true},{...video('f',90000),duration_sec:60},video('g',9,-1)]};
+const rows=window.TUBE.build([channel]);
+assert.equal(rows.length,4,'Exclude duplicate videos, children, Shorts and future publications');
+assert.equal(rows.find(r=>r.v.id==='d'.repeat(11)).ratio,30,'Compare breakout against other videos, excluding itself');
+assert.equal(window.TUBE.build([{videos:[video('a',200000)]}])[0].ratio,null,'Single hit has no invented multiplier');
+assert.equal(window.TUBE.build([{videos:[video('a',200000)]}])[0].young,false,'Unknown start is not a new channel');
+console.log('Tube evidence checks passed');

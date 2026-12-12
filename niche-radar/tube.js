@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), day=86400000, now=Date.now();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=n=>n==null?'—':new Intl.NumberFormat('ru',{notation:'compact',maximumFractionDigits:1}).format(n);
-const date=d=>Number.isFinite(Date.parse(d))?new Date(d).toLocaleDateString('ru-RU'):'неизвестно';
+const date=d=>Number.isFinite(typeof d==='number'?d:Date.parse(d))?new Date(d).toLocaleDateString('ru-RU'):'неизвестно';
 const languages={en:'Английский',es:'Испанский',pt:'Португальский',fr:'Французский',de:'Немецкий',it:'Итальянский',ru:'Русский'};
 const styles={stock_footage:'Стоковые видео',photos_stock:'Фото и стоки',maps_graphics:'Карты и графика',stickman:'Стикмены','2d_animation':'2D-анимация','3d_animation':'3D-анимация',ai_video:'ИИ-видео',ai_images:'ИИ-изображения',ai_illustrations:'ИИ-иллюстрации',illustrations:'Иллюстрации',screencast_slides:'Слайды и скринкаст',talking_head:'Ведущий в кадре',highlights:'Нарезки',code_generated:'Генерация кодом'};
 const read=k=>{try{return new Set(JSON.parse(localStorage.getItem('tube:'+k)||'[]'))}catch{return new Set()}};
