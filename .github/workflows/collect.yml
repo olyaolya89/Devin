@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: niche-radar-collect
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -17,6 +21,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collect channels
+        id: collect_channels
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
@@ -26,6 +31,7 @@ jobs:
           fi
           python niche-radar/collector/collect.py --out niche-radar/data/channels.json
       - name: Measure competition on YouTube
+        id: measure_competition
         # Runs after collection so new channels get probed on the same day. The collector's
         # own search budget is already spent by then, so this gets its own allowance; at
         # 100 units per probe it covers ~18 channels and picks the least recently checked,
@@ -43,12 +49,16 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
-        run: python niche-radar/collector/enrich.py --data niche-radar/data/channels.json --limit 400
+        run: >-
+          python niche-radar/collector/enrich.py --data niche-radar/data/channels.json
+          --limit 0 --workers 4 --pause 5 --max-minutes 240
       - name: Recheck entry index and promising subniches
         if: ${{ !cancelled() }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           NEXLEV_API_KEY: ${{ secrets.NEXLEV_API_KEY }}
+          YOUTUBE_DISCOVERY_SEARCHES: ${{ steps.collect_channels.outputs.search_requests || '100' }}
+          YOUTUBE_COMPETITION_SEARCHES: ${{ steps.measure_competition.outputs.search_requests || '100' }}
         run: node niche-radar/collector/entry-index.mjs
       - name: Commit changed data
         if: ${{ !cancelled() }}

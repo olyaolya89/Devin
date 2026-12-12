@@ -317,6 +317,69 @@ class EnrichTests(unittest.TestCase):
                 self.enrich.attempt(call, {}, "k")
         self.assertEqual((len(calls), sleep.call_count), (1, 0))
 
+    def test_attempt_cools_down_workers_on_minute_rate_limit(self):
+        import io, urllib.error
+        body = b'{"message":"You exceeded your current quota PerMinute", "retryDelay":"27s"}'
+        limited = urllib.error.HTTPError("u", 429, "q", {"Retry-After": "30"}, io.BytesIO(body))
+        call = mock.Mock(side_effect=[limited, {"fits": True}])
+        gate = mock.Mock()
+        self.assertEqual(self.enrich.attempt(call, {}, "k", gate=gate), {"fits": True})
+        gate.back_off.assert_called_once_with(30)
+        gate.wait.assert_called_once_with(30)
+        gate.stopped.set.assert_not_called()
+
+    def test_batch_checks_all_pending_in_parallel_and_saves_progress(self):
+        import copy, threading
+        reached_four = threading.Event()
+        first_four = threading.Barrier(4, timeout=5, action=reached_four.set)
+
+        def generate(body, _key, **options):
+            text = body["contents"][0]["parts"][-1]["text"]
+            if any(f"Fixture {index:04d}." in text for index in range(4)):
+                first_four.wait()
+            return {"fits": True, "niche_key": "military", "subniche_ru": "Test topic"}
+
+        data = {"channels": []}
+        for index in range(410):
+            channel = copy.deepcopy(self.channel)
+            channel.update(id=f"c{index}", title=f"Fixture {index:04d}.")
+            data["channels"].append(channel)
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "channels.json")
+            with open(path, "w", encoding="utf-8") as handle:
+                json.dump(data, handle)
+            with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "fixture"}), \
+                    mock.patch.object(self.enrich, "list_models", return_value=[]), \
+                    mock.patch.object(self.enrich, "call_gemini", side_effect=generate), \
+                    mock.patch.object(self.enrich, "rebuild_clusters"), \
+                    mock.patch.object(self.enrich, "save", wraps=self.enrich.save) as save, \
+                    mock.patch("sys.stderr"):
+                self.assertEqual(self.enrich.main(["--data", path, "--limit", "0", "--workers", "4", "--pause", "0"]), 0)
+            with open(path, encoding="utf-8") as handle:
+                saved = json.load(handle)
+        self.assertTrue(reached_four.is_set())
+        self.assertTrue(all(c.get("notes_source") == "gemini+video" for c in saved["channels"]))
+        self.assertGreater(save.call_count, 1)
+        self.assertLess(save.call_count, 20)
+
+    def test_daily_quota_stops_dispatching_new_channels(self):
+        import io, urllib.error
+        calls = []
+
+        def generate(_body, _key, **options):
+            calls.append(1)
+            body = b'{"message":"GenerateRequestsPerDayPerProject", "retryDelay":"27s"}'
+            raise urllib.error.HTTPError("u", 429, "q", {}, io.BytesIO(body))
+
+        now = dt.datetime.now(dt.timezone.utc)
+        gate = self.enrich.RequestGate(0, float("inf"))
+        batch = [dict(self.channel, id=f"c{index}") for index in range(20)]
+        with mock.patch.object(self.enrich, "call_gemini", side_effect=generate):
+            done = self.enrich.enrich_batch(batch, key="k", now=now, workers=1, gate=gate, checkpoint=mock.Mock())
+        self.assertEqual(done, 0)
+        self.assertEqual(len(calls), 1)
+        self.assertTrue(gate.stopped.is_set())
+
     def test_switch_model_follows_retired_model_hint(self):
         self.enrich.MODEL = "gemini-2.5-flash"
         body = '"message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest"'

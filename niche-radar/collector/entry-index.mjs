@@ -55,13 +55,42 @@ const opportunities = Object.fromEntries(Object.entries(previous.opportunities |
   opportunityModel.status(result, today) !== 'stale'));
 const byOldestAttempt = (a, b) => String(attemptsForNiches[a.id] || '').localeCompare(String(attemptsForNiches[b.id] || ''));
 const preferred = day % 3 === 0 ? 'case_study' : 'catalogue';
-const eligibleNiches = hypotheses.filter(item => today - (Date.parse(attemptsForNiches[item.id]) || 0) >= 7 * 86400000);
-const next = eligibleNiches.filter(item => item.source === preferred).sort(byOldestAttempt)[0]
-  || eligibleNiches.sort(byOldestAttempt)[0];
-// Keep the existing batch size. One niche scan occupies the discovery channel's slot.
-const batch = next ? references : [...references, ...discovery];
+const eligibleNiches = hypotheses.filter(item => today - (Date.parse(attemptsForNiches[item.id]) || 0) >= 7 * 86400000)
+  .sort(byOldestAttempt);
 
+const priorSearches = [process.env.YOUTUBE_DISCOVERY_SEARCHES, process.env.YOUTUBE_COMPETITION_SEARCHES];
+const hasSearchCounts = priorSearches.every(value => /^\d+$/.test(value || ''));
+const searchBudget = hasSearchCounts ? Math.max(0, 100 - priorSearches.reduce((sum, value) => sum + Number(value), 0)) : 18;
+let remaining = searchBudget;
+
+async function measureOpportunity(item) {
+  // Two searches for the main phrase, up to two alternative phrases and two follow-up searches.
+  const maximum = 1 + Math.min(item.queries.length, 3) + 2;
+  if (remaining < maximum) return false;
+  remaining -= maximum;
+  try {
+    const result = await opportunityModel.measure(item, { key, markets, channels, rates });
+    if (!result.partial) {
+      attemptsForNiches[item.id] = now;
+      if (opportunityModel.status(result, Date.now()) === 'rpm_unknown') {
+        result.providerRpm = await estimateVideoRpm(result.references, process.env.NEXLEV_API_KEY?.trim());
+        result.rpm = opportunityModel.rpmEvidence(item, result.rivals, channels, rates, Date.now(), {}, result.providerRpm);
+      }
+      opportunities[item.id] = result;
+    }
+    console.log(`Opportunity: ${opportunityModel.status(result, Date.now())}`);
+    return true;
+  } catch (error) {
+    console.log(`Opportunity refresh stopped: ${error instanceof window.NR_LIVE.QuotaExhausted ? 'quota' : 'data source unavailable'}`);
+    return false;
+  }
+}
+
+const first = eligibleNiches.find(item => item.source === preferred) || eligibleNiches[0];
+let sourceAvailable = !first || await measureOpportunity(first);
+const batch = first ? references : [...references, ...discovery];
 for (const channel of batch) {
+  if (!sourceAvailable) break;
   const scope = analysis.channelScope(channel);
   const plan = analysis.queryPlan({
     channels: [channel], language: scope.language, regions: [scope.country], focused: true,
@@ -70,9 +99,14 @@ for (const channel of batch) {
     attempts[channel.id] = now;
     continue;
   }
+  if (remaining < plan.length) continue;
+  remaining -= plan.length;
   try {
     const result = await window.NR_LIVE.researchNiche({ key, ...scope, markets, plan, catalogue: channels });
-    if (result.stop || result.playlistFailures) break;
+    if (result.stop || result.playlistFailures) {
+      sourceAvailable = false;
+      break;
+    }
     attempts[channel.id] = now;
     const reading = analysis.entryAssessment(scope, result);
     if (analysis.readingIsFresh(reading)) {
@@ -81,27 +115,19 @@ for (const channel of batch) {
     console.log(`${channel.id}: ${reading.score ?? reading.reason}`);
   } catch (error) {
     // API errors may include the credential used for the request.
+    sourceAvailable = false;
     console.log(`Entry-index refresh stopped at ${channel.id}: ${error instanceof window.NR_LIVE.QuotaExhausted ? 'quota' : 'data source unavailable'}`);
     break;
   }
 }
 
-if (next) {
-  try {
-    const result = await opportunityModel.measure(next, { key, markets, channels, rates });
-    if (!result.partial) {
-      attemptsForNiches[next.id] = now;
-      if (opportunityModel.status(result, Date.now()) === 'rpm_unknown') {
-        result.providerRpm = await estimateVideoRpm(result.references, process.env.NEXLEV_API_KEY?.trim());
-        result.rpm = opportunityModel.rpmEvidence(next, result.rivals, channels, rates, Date.now(), {}, result.providerRpm);
-      }
-      opportunities[next.id] = result;
-    }
-    console.log(`Opportunity: ${opportunityModel.status(result, Date.now())}`);
-  } catch (error) {
-    console.log(`Opportunity refresh skipped: ${error instanceof window.NR_LIVE.QuotaExhausted ? 'quota' : 'data source unavailable'}`);
+if (sourceAvailable && hasSearchCounts) {
+  for (const item of eligibleNiches) {
+    if (item === first) continue;
+    if (!await measureOpportunity(item)) break;
   }
 }
+console.log(`Entry index requested up to ${searchBudget - remaining} YouTube searches`);
 
 const snapshot = JSON.stringify({ channels: readings, attempts, opportunities, opportunity_attempts: attemptsForNiches }, null, 2) + '\n';
 await writeFile(temporary, snapshot, 'utf8');

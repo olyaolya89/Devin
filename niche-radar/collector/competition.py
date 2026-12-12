@@ -410,6 +410,7 @@ def main(argv: list[str] | None = None) -> int:
                 file=sys.stderr,
             )
     finally:
+        collect.report_search_requests(state)
         collect._write_output(args.data, data)
     print(
         f"[competition] measured {done}/{len(batch)} channels, "

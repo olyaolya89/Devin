@@ -352,6 +352,7 @@ def _new_state(keys: list[str] | None = None) -> dict[str, Any]:
         "key_index": 0,
         "quota_units_used": 0,
         "search_units": 0,
+        "search_requests": 0,
         "enrichment_units": 0,
         "exhausted": False,
     }
@@ -381,6 +382,8 @@ def yt_get(
         query = dict(params)
         query["key"] = key
         url = f"{API_URL}/{resource}?{urllib.parse.urlencode(query)}"
+        if is_search:
+            state["search_requests"] = state.get("search_requests", 0) + 1
         try:
             with urllib.request.urlopen(url, timeout=30) as response:
                 result = json.load(response)
@@ -1004,6 +1007,13 @@ def _write_output(path: str, payload: dict[str, Any]) -> None:
         handle.write("\n")
 
 
+def report_search_requests(state: dict[str, Any]) -> None:
+    output = os.environ.get("GITHUB_OUTPUT")
+    if output:
+        with open(output, "a", encoding="utf-8") as handle:
+            handle.write(f"search_requests={state['search_requests']}\n")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", default=os.path.join(BASE_DIR, "..", "data", "channels.json"))
@@ -1164,6 +1174,7 @@ def main(argv: list[str] | None = None) -> int:
     }
     _write_output(args.out, output)
     write_history(history_dir, output, now)
+    report_search_requests(state)
     _log(f"Wrote {len(output['channels'])} channels; quota units used: {state['quota_units_used']}")
     return 0
 

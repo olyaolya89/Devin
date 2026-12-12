@@ -12,9 +12,11 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from typing import Any
 
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
@@ -25,7 +27,7 @@ RETRY_WAITS = tuple(float(x) for x in os.environ.get("GEMINI_RETRY_WAITS", "15,4
 RETRY_CODES = (429, 500, 503, 504)
 FALLBACKS: list[str] = []
 RETIRED: set[str] = set()
-QUOTA_EXHAUSTED = False
+MODEL_LOCK = threading.Lock()
 SKIP_MODELS = ("lite", "image", "tts", "live", "audio", "embedding", "robotics", "computer")
 EXTRA = ("own_product", "affiliate", "sponsors", "membership", "merch", "none")
 STYLES = (
@@ -190,7 +192,7 @@ def switch_model(error_body: str) -> bool:
     """Follow the API's 'no longer available ... use models/X' hint once per model."""
     global MODEL
     hint = re.search(r"use models/([\w.-]+)", error_body)
-    if "no longer available" not in error_body or not hint or hint.group(1) == MODEL:
+    if "no longer available" not in error_body or not hint or hint.group(1) == MODEL or hint.group(1) in RETIRED:
         return False
     print(f"[enrich] model {MODEL} retired, switching to {hint.group(1)}", file=sys.stderr)
     RETIRED.add(MODEL)
@@ -208,13 +210,13 @@ def list_models(key: str) -> list[str]:
     ]
 
 
-def call_gemini(body: dict[str, Any], key: str) -> dict[str, Any]:
+def call_gemini(body: dict[str, Any], key: str, *, model: str, timeout: float) -> dict[str, Any]:
     request = urllib.request.Request(
-        API.format(model=MODEL),
+        API.format(model=model),
         data=json.dumps(body).encode(),
         headers={"Content-Type": "application/json", "x-goog-api-key": key},
     )
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+    with urllib.request.urlopen(request, timeout=timeout) as response:
         payload = json.load(response)
     text = "".join(
         part.get("text", "")
@@ -290,27 +292,92 @@ class GeminiError(Exception):
         self.code, self.body = code, body
 
 
+class EnrichmentStopped(Exception):
+    pass
+
+
+class RequestGate:
+    """Share Gemini pacing, cooldown and the run deadline across workers."""
+
+    def __init__(self, interval: float, deadline: float):
+        self.interval = interval
+        self.deadline = deadline
+        self._next_request = 0.0
+        self._cooldown = 0.0
+        self._lock = threading.Lock()
+        self.stopped = threading.Event()
+
+    def check(self) -> None:
+        if self.stopped.is_set() or time.monotonic() >= self.deadline:
+            raise EnrichmentStopped
+
+    def wait(self, seconds: float) -> None:
+        self.stopped.wait(max(0, min(seconds, self.deadline - time.monotonic())))
+        self.check()
+
+    def reserve(self) -> float:
+        while True:
+            with self._lock:
+                self.check()
+                now = time.monotonic()
+                delay = max(self._next_request, self._cooldown) - now
+                if delay <= 0:
+                    self._next_request = now + self.interval
+                    return max(0.1, min(TIMEOUT, self.deadline - now))
+            self.wait(delay)
+
+    def back_off(self, seconds: float) -> None:
+        with self._lock:
+            self._cooldown = max(self._cooldown, time.monotonic() + seconds)
+
+
 def is_quota_error(code: int, body: str) -> bool:
-    """Daily/billing quota of the key is used up: waiting a minute will not help."""
-    return code == 429 and "exceeded your current quota" in (body or "")
+    """Identify quota errors that will not recover after a short cooldown."""
+    if code != 429:
+        return False
+    text = (body or "").lower()
+    if any(token in text for token in ("perday", "per day", "daily limit", "daily quota", "spend cap")):
+        return True
+    if any(token in text for token in ("perminute", "per minute", "retrydelay", "retry in")):
+        return False
+    return "exceeded your current quota" in text
 
 
-def attempt(call, body: dict[str, Any], key: str) -> dict[str, Any]:
-    """Call Gemini, retrying overload (429/5xx) and timeouts with backoff."""
-    for wait in RETRY_WAITS + (None,):
+def rate_limit_delay(error: urllib.error.HTTPError, body: str) -> float:
+    header = error.headers.get("Retry-After", "") if error.headers else ""
+    hint = re.search(r'"retryDelay"\s*:\s*"([\d.]+)s"', body)
+    durations = [float(value) for value in (header, hint[1] if hint else "") if re.fullmatch(r"\d+(?:\.\d+)?", value)]
+    return max(durations, default=0)
+
+
+def attempt(call, body: dict[str, Any], key: str, *, gate: RequestGate | None = None) -> dict[str, Any]:
+    """Retry temporary Gemini errors with backoff and coordinate rate limits."""
+    for pause in RETRY_WAITS + (None,):
+        if gate:
+            gate.check()
         try:
             return call(body, key)
         except urllib.error.HTTPError as error:
             text = error.read().decode("utf-8", "replace")
-            if error.code in RETRY_CODES and wait is not None and not is_quota_error(error.code, text):
-                time.sleep(wait)
-                continue
-            raise GeminiError(error.code, text) from None
+            exhausted = is_quota_error(error.code, text)
+            if error.code == 429:
+                if exhausted and gate:
+                    gate.stopped.set()
+                if not exhausted:
+                    delay = max(pause or 0, rate_limit_delay(error, text))
+                    if gate:
+                        gate.back_off(max(15, delay))
+                    if pause is not None:
+                        pause = delay
+            if error.code not in RETRY_CODES or pause is None or exhausted:
+                raise GeminiError(error.code, text) from None
         except OSError as error:
-            if wait is not None:
-                time.sleep(wait)
-                continue
-            raise GeminiError(0, str(error)) from None
+            if pause is None:
+                raise GeminiError(0, str(error)) from None
+        if gate:
+            gate.wait(pause)
+        else:
+            time.sleep(pause)
     raise GeminiError(0, "no attempts")
 
 
@@ -325,28 +392,47 @@ def next_model() -> bool:
     return False
 
 
-def enrich(channel: dict[str, Any], key: str, now: dt.datetime, call=call_gemini) -> bool:
+def enrich(
+    channel: dict[str, Any], key: str, now: dt.datetime, call=None, *, gate: RequestGate | None = None
+) -> bool:
     for watch in (True, False):
         video = top_video(channel) if watch else None
         if watch and not video:
             continue
-        try:
-            result = attempt(call, request_body(channel, watch=watch), key)
-        except GeminiError as error:
-            if switch_model(error.body) or (error.code in RETRY_CODES and next_model()):
-                return enrich(channel, key, now, call)
-            if is_quota_error(error.code, error.body):
-                global QUOTA_EXHAUSTED
-                QUOTA_EXHAUSTED = True
-                print("[enrich] Gemini key quota exhausted on all models", file=sys.stderr)
+        body = request_body(channel, watch=watch)
+        tried = set()
+        while True:
+            with MODEL_LOCK:
+                model = MODEL
+            if model in tried:
+                break
+            tried.add(model)
+
+            def generate(request_body, api_key):
+                timeout = gate.reserve() if gate else TIMEOUT
+                return call_gemini(request_body, api_key, model=model, timeout=timeout)
+
+            try:
+                result = attempt(call or generate, body, key, gate=gate)
+                updated = dict(channel)
+                apply(updated, result, watched=video, now=now)
+            except EnrichmentStopped:
                 return False
-            print(f"[enrich] {channel.get('id')} watch={watch}: {error}", file=sys.stderr)
-            continue
-        except (ValueError, KeyError, IndexError, TypeError) as error:
-            print(f"[enrich] {channel.get('id')} watch={watch}: bad response {error}", file=sys.stderr)
-            continue
-        apply(channel, result, watched=video, now=now)
-        return True
+            except GeminiError as error:
+                if is_quota_error(error.code, error.body) or error.code == 429:
+                    return False
+                if error.code in (404, 500, 503, 504) or "no longer available" in error.body:
+                    with MODEL_LOCK:
+                        if MODEL != model or switch_model(error.body) or next_model():
+                            continue
+                print(f"[enrich] {channel.get('id')} watch={watch}: HTTP {error.code}", file=sys.stderr)
+                break
+            except (ValueError, KeyError, IndexError, TypeError, AttributeError) as error:
+                print(f"[enrich] {channel.get('id')} watch={watch}: invalid response ({type(error).__name__})", file=sys.stderr)
+                break
+            channel.clear()
+            channel.update(updated)
+            return True
     return False
 
 
@@ -410,18 +496,69 @@ def competitor_counts(channels: list[dict[str, Any]]) -> dict[str, int]:
     return {c.get("id"): groups[key(c)] - 1 for c in channels}
 
 
+def enrich_batch(batch, *, key, now, workers, gate, checkpoint) -> int:
+    """Apply results on the main thread and keep at most one task per worker in flight."""
+    pending = iter(batch)
+    active = {}
+    done = failures = saved = 0
+    saved_at = time.monotonic()
+
+    def refill(pool):
+        while len(active) < workers and failures < 8:
+            try:
+                gate.check()
+                channel = next(pending)
+            except (StopIteration, EnrichmentStopped):
+                break
+            copy = dict(channel)
+            active[pool.submit(enrich, copy, key, now, gate=gate)] = (channel, copy)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        refill(pool)
+        while active:
+            ready, _ = wait(active, return_when=FIRST_COMPLETED)
+            for future in ready:
+                channel, updated = active.pop(future)
+                if future.result():
+                    channel.clear()
+                    channel.update(updated)
+                    done += 1
+                    failures = 0
+                    print(f"[enrich] {channel.get('title')}: {channel.get('subniche_ru')}", file=sys.stderr)
+                elif not gate.stopped.is_set():
+                    failures += 1
+            if done > saved and (done - saved >= 50 or time.monotonic() - saved_at >= 120):
+                checkpoint()
+                saved, saved_at = done, time.monotonic()
+            refill(pool)
+
+    if gate.stopped.is_set():
+        print("[enrich] stopping: daily or billing quota exhausted", file=sys.stderr)
+    elif time.monotonic() >= gate.deadline:
+        print("[enrich] stopping: run time budget reached", file=sys.stderr)
+    elif failures >= 8:
+        print("[enrich] stopping: at least 8 consecutive failures", file=sys.stderr)
+    return done
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", default=os.path.join(os.path.dirname(__file__), "..", "data", "channels.json"))
-    parser.add_argument("--limit", type=int, default=100)
-    parser.add_argument("--pause", type=float, default=7.0)
+    parser.add_argument("--limit", type=int, default=100, help="channels per run (0 for all pending)")
+    parser.add_argument("--pause", type=float, default=7.0, help="minimum seconds between API requests")
+    parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--max-minutes", type=float, default=0, help="time budget (0 for no time limit)")
     args = parser.parse_args(argv)
+    if args.limit < 0 or args.workers < 1 or args.pause < 0 or args.max_minutes < 0:
+        parser.error("limit, pause and max-minutes must be non-negative; workers must be positive")
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         print("[enrich] GEMINI_API_KEY is not set - skipping", file=sys.stderr)
         return 0
     with open(args.data, encoding="utf-8") as handle:
         data = json.load(handle)
+    deadline = time.monotonic() + args.max_minutes * 60 if args.max_minutes else float("inf")
+    gate = RequestGate(args.pause, deadline)
     global MODEL
     try:
         names = list_models(key)
@@ -436,27 +573,17 @@ def main(argv: list[str] | None = None) -> int:
     ]
     todo.sort(key=lambda c: (bool(c.get("enriched_at")), bool(c.get("stale")), -(c.get("score") or 0)))
     now = dt.datetime.now(dt.timezone.utc)
-    done = failed = 0
-    batch = todo[: args.limit]
-    try:
-        for channel in batch:
-            if enrich(channel, key, now):
-                done += 1
-                failed = 0
-                print(f"[enrich] {channel.get('title')}: {channel.get('subniche_ru')}", file=sys.stderr)
-                save(args.data, data)
-            elif QUOTA_EXHAUSTED:
-                print("[enrich] stopping: the Gemini key has no quota left (free tier daily limit or billing)", file=sys.stderr)
-                break
-            else:
-                failed += 1
-                if failed >= 8:
-                    print("[enrich] 8 channels in a row failed - Gemini unavailable, stopping", file=sys.stderr)
-                    break
-            time.sleep(args.pause)
-    finally:
+    batch = todo[: args.limit] if args.limit else todo
+
+    def checkpoint():
         rebuild_clusters(data, now)
         save(args.data, data)
+
+    try:
+        done = enrich_batch(batch, key=key, now=now, workers=args.workers, gate=gate, checkpoint=checkpoint)
+    finally:
+        if batch:
+            checkpoint()
     print(f"[enrich] enriched {done}/{len(batch)} channels with {MODEL}", file=sys.stderr)
     return 0
 
