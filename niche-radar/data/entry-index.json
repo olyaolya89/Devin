@@ -10,38 +10,37 @@
     "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z"
   },
   "opportunities": {
-    "es|ES|stock_footage|tecnologia china documental": {
-      "version": 3,
+    "pt|PT|stock_footage|tecnologia chinesa": {
+      "version": 4,
       "item": {
         "niche": "tech",
-        "label": "Китайские технологии на испанском",
-        "language": "es",
-        "country": "ES",
+        "label": "Китайские технологии",
+        "language": "pt",
+        "country": "PT",
         "format": "stock_footage",
-        "query": "tecnología china documental",
+        "query": "tecnologia chinesa",
         "queries": [
-          "tecnología china documental",
-          "inventos chinos tecnología",
-          "innovación tecnológica china",
-          "tecnología china de fábrica"
+          "tecnologia chinesa",
+          "invenções chinesas",
+          "inovação tecnológica chinesa"
         ],
         "source": "case_study",
         "anchor": null,
-        "id": "es|ES|stock_footage|tecnologia china documental"
+        "id": "pt|PT|stock_footage|tecnologia chinesa"
       },
-      "date": "2026-12-12T14:54:27.893Z",
+      "date": "2026-12-12T14:57:16.574Z",
       "reading": {
         "version": 1,
         "score": null,
-        "date": "2026-12-12T14:54:27.893Z",
+        "date": "2026-12-12T14:57:16.574Z",
         "entrants": [],
         "rivals": 0,
         "growing": 0,
         "comparable": 0,
         "unknown": 0,
-        "unknownFormat": 2,
+        "unknownFormat": 0,
         "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
       },
       "rpm": {
         "observed": null,
@@ -54,10 +53,12 @@
         "growing": 0,
         "comparable": 0
       },
-      "checked": 8,
-      "eligible": 8,
-      "hops": 2,
-      "searches": 6,
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 1,
+      "eligible": 1,
+      "hops": 1,
+      "searches": 5,
       "cloneChannels": 0,
       "recentTitles": 0,
       "weeklyPressure": 0,
@@ -65,14 +66,14 @@
       "rivals": [],
       "partial": false
     },
-    "en|US|screencast_slides|greek villain": {
-      "version": 3,
+    "en|US|2d_animation|greek villain": {
+      "version": 4,
       "item": {
         "niche": "history",
         "label": "Мифы · greek villain",
         "language": "en",
         "country": "US",
-        "format": "screencast_slides",
+        "format": "2d_animation",
         "query": "greek villain",
         "queries": [
           "greek villain",
@@ -88,13 +89,13 @@
           "views": 1835730,
           "creators": 1
         },
-        "id": "en|US|screencast_slides|greek villain"
+        "id": "en|US|2d_animation|greek villain"
       },
-      "date": "2026-12-12T14:54:32.661Z",
+      "date": "2026-12-12T14:57:19.658Z",
       "reading": {
         "version": 1,
         "score": null,
-        "date": "2026-12-12T14:54:32.661Z",
+        "date": "2026-12-12T14:57:19.658Z",
         "entrants": [],
         "rivals": 0,
         "growing": 0,
@@ -115,8 +116,10 @@
         "growing": 0,
         "comparable": 0
       },
-      "checked": 14,
-      "eligible": 14,
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 15,
+      "eligible": 15,
       "hops": 2,
       "searches": 6,
       "cloneChannels": 0,
@@ -126,14 +129,14 @@
       "rivals": [],
       "partial": false
     },
-    "en|US|maps_graphics|farmhouses acreage": {
-      "version": 3,
+    "en|US|photos_stock|farmhouses acreage": {
+      "version": 4,
       "item": {
         "niche": "real_estate",
         "label": "Дешёвая земля и фермы · farmhouses acreage",
         "language": "en",
         "country": "US",
-        "format": "maps_graphics",
+        "format": "photos_stock",
         "query": "farmhouses acreage",
         "queries": [
           "farmhouses acreage",
@@ -149,19 +152,34 @@
           "views": 246499,
           "creators": 1
         },
-        "id": "en|US|maps_graphics|farmhouses acreage"
+        "id": "en|US|photos_stock|farmhouses acreage"
       },
-      "date": "2026-12-12T14:54:38.653Z",
+      "date": "2026-12-12T14:57:24.546Z",
       "reading": {
         "version": 1,
         "score": null,
-        "date": "2026-12-12T14:54:38.653Z",
-        "entrants": [],
-        "rivals": 1,
+        "date": "2026-12-12T14:57:24.546Z",
+        "entrants": [
+          {
+            "id": "UCGRddBPKRrpAHGcEaDF9adw",
+            "title": "USA Property Hunter",
+            "state": "low",
+            "ordinary": 1792,
+            "firstInNiche": "2026-10-23T20:46:18.000Z"
+          },
+          {
+            "id": "UCZOYL0KIcEea8blBl3kLwMQ",
+            "title": "PropertyVista",
+            "state": "low",
+            "ordinary": 125.5,
+            "firstInNiche": "2026-09-27T05:57:13.000Z"
+          }
+        ],
+        "rivals": 2,
         "growing": 0,
-        "comparable": 0,
+        "comparable": 2,
         "unknown": 0,
-        "unknownFormat": 4,
+        "unknownFormat": 3,
         "weekly": 0,
         "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
       },
@@ -176,18 +194,40 @@
         "growing": 0,
         "comparable": 0
       },
-      "checked": 28,
-      "eligible": 28,
+      "inspected": 1,
+      "uncertain": [
+        {
+          "id": "UCZlV6B7GEKS5ml-aBg8vh0A",
+          "title": "PropertyTrail",
+          "video": "756eJJSeMeE"
+        },
+        {
+          "id": "UC4dE-MzGx_BHv-hpS5om8kQ",
+          "title": "Farmonomics",
+          "video": "zrw3TITOHIA"
+        },
+        {
+          "id": "UCp7vo4fT6sy6TU0Sfyl_7hQ",
+          "title": "America Decoded",
+          "video": "wHhivYpfs5o"
+        }
+      ],
+      "checked": 30,
+      "eligible": 30,
       "hops": 2,
       "searches": 6,
       "cloneChannels": 0,
-      "recentTitles": 2,
+      "recentTitles": 3,
       "weeklyPressure": 0,
       "priorEntrants": 0,
       "rivals": [
         {
-          "id": "UCTNDnN8MBqEiyiVQGBB3lCQ",
-          "title": "USA Pearls"
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter"
+        },
+        {
+          "id": "UCZOYL0KIcEea8blBl3kLwMQ",
+          "title": "PropertyVista"
         }
       ],
       "partial": false
@@ -196,6 +236,9 @@
   "opportunity_attempts": {
     "es|ES|stock_footage|tecnologia china documental": "2026-12-12T14:54:27.859Z",
     "en|US|screencast_slides|greek villain": "2026-12-12T14:54:27.859Z",
-    "en|US|maps_graphics|farmhouses acreage": "2026-12-12T14:54:27.859Z"
+    "en|US|maps_graphics|farmhouses acreage": "2026-12-12T14:54:27.859Z",
+    "pt|PT|stock_footage|tecnologia chinesa": "2026-12-12T14:57:16.547Z",
+    "en|US|2d_animation|greek villain": "2026-12-12T14:57:16.547Z",
+    "en|US|photos_stock|farmhouses acreage": "2026-12-12T14:57:16.547Z"
   }
 }
