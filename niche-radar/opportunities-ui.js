@@ -1,6 +1,6 @@
 (() => {
   const engine = window.NR_OPPORTUNITIES;
-  const { words, allowedMarket } = window.NR_CATALOGUE_TOOLS;
+  const { words, allowedMarket, discoveryIsFresh } = window.NR_CATALOGUE_TOOLS;
   const STORE = 'nr:opportunities:v1';
   const RPM_STORE = 'nr:opportunityRpm:v1';
   const labels = {
@@ -26,7 +26,7 @@
     const message = root.querySelector('[data-opportunities-status]');
     const button = root.querySelector('[data-opportunities-scan]');
     const dateFormat = new Intl.DateTimeFormat('ru-RU', { dateStyle: 'medium' });
-    let config, allItems = [], pending = new Map(), currentResults = new Map();
+    let config, allItems = [], activeIds = new Set(), pending = new Map(), currentResults = new Map();
     let running = false;
     const compared = new Map();
     let entered = {};
@@ -48,7 +48,7 @@
 
     function update(input) {
       const refresh = !config || config.markets !== input.markets;
-      const changed = refresh || config.channels !== input.channels;
+      const changed = refresh || config.activeChannels !== input.activeChannels;
       config = input;
       if (refresh) {
         setOptions(field('language'), Object.keys(config.markets), languageName, 'Все языки');
@@ -56,7 +56,10 @@
         setOptions(field('format'), Object.keys(formatNames).filter(format => format !== 'talking_head'),
           format => formatNames[format], 'Все форматы');
       }
-      if (changed) allItems = engine.hypotheses(config.channels, config.markets);
+      if (changed) {
+        allItems = engine.hypotheses(config.activeChannels, config.markets);
+        activeIds = new Set(config.activeChannels.map(channel => channel.id));
+      }
       if (!field('key').value) field('key').value = getKey();
       render();
     }
@@ -68,8 +71,11 @@
       const format = field('format').value;
       const byId = new Map();
       currentResults = new Map();
+      const now = Date.now();
       for (const result of [...Object.values(config.published || {}), ...local.values()]) {
-        if (!result?.item?.id || !Number.isFinite(Date.parse(result.date))) continue;
+        const item = result?.item;
+        if (!item?.id || !discoveryIsFresh({ added_at: result.date }, now)) continue;
+        if (item.source === 'catalogue' && item.anchor?.id && !activeIds.has(item.anchor.id)) continue;
         if (!currentResults.has(result.item.id) || currentResults.get(result.item.id).date <= result.date) {
           const rpm = result.rivals ? engine.rpmEvidence(result.item, result.rivals, config.channels, config.rates, Date.now(), entered, result.providerRpm)
             : result.rpm;

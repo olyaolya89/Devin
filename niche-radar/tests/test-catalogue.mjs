@@ -5,8 +5,16 @@ import vm from 'node:vm';
 const window = {};
 vm.runInNewContext(readFileSync(new URL('../catalogue.js', import.meta.url), 'utf8'), { window });
 const { words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange,
-  channelLanguage, marketKey, competitionFor, competitionEvidence, checkTopic, clusters } = window.NR_CATALOGUE_TOOLS;
+  channelLanguage, marketKey, competitionFor, competitionEvidence, checkTopic, clusters, discoveryIsFresh, discoveryExpiresAt } = window.NR_CATALOGUE_TOOLS;
 const markets = JSON.parse(readFileSync(new URL('../collector/markets.json', import.meta.url), 'utf8'));
+
+const now = Date.parse('2026-12-12T12:00:00Z');
+const boundary = { added_at: '2026-11-21T12:00:00Z', updated_at: '2026-12-12T11:00:00Z' };
+assert.equal(discoveryExpiresAt(boundary), now);
+assert(discoveryIsFresh(boundary, now));
+assert(!discoveryIsFresh(boundary, now + 1));
+assert(!discoveryIsFresh({ added_at: 'bad-date', updated_at: boundary.updated_at }, now));
+assert(!discoveryIsFresh({ added_at: '2026-12-13' }, now));
 
 const index = makeSearchIndex({
   id: 'UCexample',

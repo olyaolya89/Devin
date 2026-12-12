@@ -31,10 +31,7 @@
   const langDoubt = c => !c.language_source && EN_MARKETS.includes(c.country) && !langsOf(c).includes('en');
   const MAX_COMPETITORS = 20;
   const MAX_VIDEOS = 100;
-  // Competitors come from `state.pool`, not `state.all`. `state.all` drops channels that
-  // outgrew the catalogue (graduated) or stopped being re-found (stale), so a niche looked
-  // emptiest exactly when its winners had grown — the rivals worth knowing about were the
-  // ones being filtered out.
+  // The competition evidence includes historical channels after they leave the active catalogue.
   function competitors(c) {
     if (!catalogue.topicConfirmed(c)) return [];
     const group = state.markets?.get(catalogue.marketKey(c, state.supportedMarkets)) || [];
@@ -507,7 +504,7 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     if (opportunities) {
       $('#resultsInfo').textContent = '';
       $('#empty').hidden = true;
-      opportunityPage.update({ channels: state.knownChannels, markets: state.supportedMarkets,
+      opportunityPage.update({ channels: state.knownChannels, activeChannels: state.all, markets: state.supportedMarkets,
         rates: state.rpm, published: state.publishedOpportunities });
       return;
     }
@@ -1119,7 +1116,6 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
     });
     state.knownChannels = shared.concat([...fresh.values()].filter(channel => channel.title)).map(catalogue.checkTopic);
     state.pool = state.knownChannels.filter(channel => catalogue.marketKey(channel, state.supportedMarkets));
-    state.all = state.pool.filter(channel => (!channel.graduated && (channel.videos_count || 0) <= MAX_VIDEOS) || channel.labeled_role);
     state.markets = new Map();
     for (const channel of state.pool) {
       if (!catalogue.topicConfirmed(channel)) continue;
@@ -1127,15 +1123,31 @@ ${c.description ? `<h3 class="h">Описание</h3><p class="notes">${esc(c.d
       if (!state.markets.has(key)) state.markets.set(key, []);
       state.markets.get(key).push(channel);
     }
-    state.clusters = catalogue.clusters(state.all, state.supportedMarkets);
-    for (const [key, group] of Object.entries(state.clusters)) group.label = data.clusters?.[key]?.label;
     const fileAt = data.generated_at ? new Date(data.generated_at) : null;
     const rawAt = live.length ? updatedAt : null;
     const liveAt = rawAt && !isNaN(new Date(rawAt)) ? new Date(rawAt) : null;
     const when = liveAt && (!fileAt || liveAt > fileAt) ? liveAt : fileAt;
     $('#generatedAt').textContent = when ? 'Обновлено ' + when.toLocaleString('ru-RU') + (when === liveAt ? ' · в браузере: ' + live.length : '') : '';
-    fillSelects(); render();
+    refreshActiveCatalogue();
   }
+
+  let catalogueExpiry;
+  function refreshActiveCatalogue() {
+    clearTimeout(catalogueExpiry);
+    const now = Date.now();
+    state.all = state.pool.filter(channel => catalogue.discoveryIsFresh(channel, now) &&
+      ((!channel.graduated && (channel.videos_count || 0) <= MAX_VIDEOS) || channel.labeled_role));
+    state.clusters = catalogue.clusters(state.all, state.supportedMarkets, now);
+    for (const [key, group] of Object.entries(state.clusters)) group.label = state.baseData.clusters?.[key]?.label;
+    const nextExpiry = state.all.reduce((earliest, channel) =>
+      Math.min(earliest, catalogue.discoveryExpiresAt(channel)), Infinity);
+    if (Number.isFinite(nextExpiry)) {
+      catalogueExpiry = setTimeout(refreshActiveCatalogue, Math.max(0, nextExpiry + 1 - Date.now()));
+    }
+    fillSelects();
+    render();
+  }
+
   window.addEventListener('scroll', () => { $('#toTop').hidden = window.scrollY < 600; }, { passive: true });
   $('#topicLang').addEventListener('change', () => {
     fillTopicCountries();

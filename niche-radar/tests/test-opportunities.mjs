@@ -33,7 +33,7 @@ const videos = channels.flatMap((channel, i) => releases.map((age, j) => ({
 })));
 const known = channels.map((channel, index) => ({
   id: channel.id, title: channel.snippet.title, country: 'CA', language: 'en',
-  niche: 'aviation', niche_ai: 'aviation', production_style: 'stock_footage', verified: true, is_faceless: true,
+  added_at: date(3), niche: 'aviation', niche_ai: 'aviation', production_style: 'stock_footage', verified: true, is_faceless: true,
   rpm: [5, 4.2, 18, 30, null, null][index], rpm_source: ['nexlev', 'nexlev', 'baseline', 'ai', null, null][index],
   videos: videos.filter(video => video.snippet.channelId === channel.id).map(video => ({
     id: video.id, title: video.snippet.title, published_at: video.snippet.publishedAt,
@@ -97,6 +97,8 @@ assert.equal(engine.inMarket(item, 'DE', { en: ['CA'] }), null);
 const discovered = engine.hypotheses(known, markets, now);
 assert.ok(discovered.some(item => item.source === 'catalogue' && item.query.includes('aviation')));
 assert.ok(discovered.every(item => item.country === 'CA'));
+const expired = known.map(channel => ({ ...channel, added_at: date(22), updated_at: date(0) }));
+assert.ok(engine.hypotheses(expired, markets, now).every(item => item.source !== 'catalogue'));
 const providerCalls = [];
 const estimates = await estimateVideoRpm([
   { id: 'UC' + 'a'.repeat(22), videoId: 'v'.repeat(11) },

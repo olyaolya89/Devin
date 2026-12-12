@@ -1,5 +1,11 @@
 (() => {
   const DAY = 86400000;
+  const DISCOVERY_WINDOW = 21 * DAY;
+  const discoveryExpiresAt = ({ added_at }) => Date.parse(added_at) + DISCOVERY_WINDOW;
+  const discoveryIsFresh = (record, now = Date.now()) => {
+    const expires = discoveryExpiresAt(record);
+    return expires >= now && expires - DISCOVERY_WINDOW <= now;
+  };
   const normalize = value => String(value ?? '').normalize('NFD')
     .replace(/(\p{Script=Latin})\p{M}+/gu, '$1').normalize('NFC').toLowerCase().replace(/ё/g, 'е');
   const words = value => normalize(value).match(/[\p{L}\p{N}]+/gu) || [];
@@ -226,7 +232,7 @@
   }
 
   window.NR_CATALOGUE_TOOLS = {
-    words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange,
+    words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange, discoveryIsFresh, discoveryExpiresAt,
     languageCode, channelLanguage, videoLanguage, competitionFor, competitionEvidence, competitionCoverage,
     marketKey, allowedMarket, clusterKey, clusters, checkTopic, topicConfirmed, topicSignals, isPropertyTopic, nicheFor, COMPETITION_METHOD,
   };

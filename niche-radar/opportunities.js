@@ -1,7 +1,7 @@
 /* Hypotheses from public catalogue videos and the December case-study method.
    A hypothesis only becomes a recommendation after a fresh, scoped measurement. */
 (() => {
-  const { allowedMarket, channelLanguage, nicheFor, topicConfirmed, words } = window.NR_CATALOGUE_TOOLS;
+  const { allowedMarket, channelLanguage, discoveryIsFresh, nicheFor, topicConfirmed, words } = window.NR_CATALOGUE_TOOLS;
   const analysis = window.NR_NICHE_ANALYSIS;
   const DAY = 86400000;
   const MIN_RPM = 4;
@@ -47,7 +47,7 @@
     return channels.flatMap(channel => {
       const language = channelLanguage(channel);
       const format = channel.production_style;
-      if (!channel.id || !format || format === 'talking_head' || channel.is_faceless === false ||
+      if (!channel.id || !discoveryIsFresh(channel, now) || !format || format === 'talking_head' || channel.is_faceless === false ||
           channel.made_for_kids === true || channel.stale || channel.graduated || channel.verified === false || !topicConfirmed(channel) ||
           !allowedMarket(markets, language, channel.country)) return [];
       const niche = nicheFor(channel);
