@@ -24,6 +24,7 @@ function build(channels){
 const ageText=r=>r.age<1?'сегодня':Math.floor(r.age)+' дн. назад';
 function opts(id,values,names){const select=$(id),prev=select.value;select.replaceChildren(new Option(select.options[0].text,''),...[...new Set(values.filter(Boolean))].sort().map(v=>new Option(names(v),v)));select.value=prev}
 const val=id=>$(id).value;const nval=id=>Number(val(id))||0;
+function plural(n,a,b,c){return n%10===1&&n%100!==11?a:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?b:c}
 function filtered(){
  const q=val('#q').toLowerCase().trim().split(/\s+/).filter(Boolean);
  let list=rows.filter(r=>{
@@ -43,7 +44,7 @@ function filtered(){
 }
 function render(){
  const list=filtered();$('#savedCount').textContent=saved.size;
- $('#count').textContent=num(list.length)+' роликов · '+new Set(list.map(r=>r.c.id)).size+' каналов';
+ $('#count').textContent=list.length.toLocaleString('ru-RU')+' '+plural(list.length,'ролик','ролика','роликов')+' · '+new Set(list.map(r=>r.c.id)).size+' '+plural(new Set(list.map(r=>r.c.id)).size,'канал','канала','каналов');
  $('#grid').innerHTML=list.slice(0,limit).map(r=>{
   const {c,v}=r,score=r.ratio!=null?'×'+r.ratio.toFixed(1):r.young&&v.views>=100000?'Первый сигнал':'Без множителя';
   return '<article class="card"><button class="preview" data-detail="'+v.id+'" aria-label="Разобрать '+esc(v.title)+'"><img loading="lazy" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt="'+esc(v.title)+'"><span class="score">'+score+'</span><span class="duration">'+Math.floor(v.duration_sec/60)+':'+String(v.duration_sec%60).padStart(2,'0')+'</span></button><div class="content"><h2 title="'+esc(v.title)+'">'+esc(v.title)+'</h2><div class="channel"><b>'+esc(c.title)+'</b><span>'+num(c.subs)+' подписчиков</span></div><div class="views"><strong>'+num(v.views)+'</strong> просмотров · '+ageText(r)+'</div><div class="tags"><span class="tag">'+esc(languages[c.language]||c.language||'Язык неизвестен')+'</span><span class="tag">'+esc(styles[c.style]||'Формат неизвестен')+'</span>'+(r.young?'<span class="tag">Молодой канал</span>':'')+'</div><div class="actions"><button class="inspect" data-detail="'+v.id+'">Разобрать сигнал ↗</button><button data-save="'+v.id+'" aria-label="Сохранить ролик" aria-pressed="'+saved.has(v.id)+'" class="'+(saved.has(v.id)?'on':'')+'">'+(saved.has(v.id)?'★':'☆')+'</button><button data-like="'+v.id+'" aria-label="Нравится" aria-pressed="'+liked.has(v.id)+'" class="'+(liked.has(v.id)?'on':'')+'">♡</button></div></div></article>'
@@ -54,10 +55,11 @@ function render(){
 function detail(id){
  const r=rows.find(r=>r.v.id===id);if(!r)return;
  const {v,c}=r;
- const params=new URLSearchParams({niche:c.niche||'custom',language:c.language||'en',country:c.country||'',anchorId:c.id,minSeconds:180,format:c.style||''});
+ const supported={en:['US','GB','CA','AU','NZ','IE'],es:['ES'],pt:['PT'],fr:['FR','CA','BE','CH','LU'],de:['DE','AT','CH'],it:['IT','CH'],nl:['NL','BE'],da:['DK'],fi:['FI'],no:['NO'],sv:['SE'],ja:['JP'],ko:['KR']};
+ const params=new URLSearchParams({niche:'custom',query:v.title.split(/\s+/).slice(0,8).join(' '),language:c.language||'',country:supported[c.language]?.includes(c.country)?c.country:'',minSeconds:180,format:c.style||''});
  if(!c.niche)params.set('query',v.title.split(/\s+/).slice(0,8).join(' '));
  const knownRpm=['nexlev','youtube_analytics'].includes(c.rpm_source);
- $('#detailBody').innerHTML='<img src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt=""><h2>'+esc(v.title)+'</h2><a href="https://youtube.com/channel/'+c.id+'" target="_blank" rel="noopener">'+esc(c.title)+' ↗</a><div class="detail-grid"><div><strong>'+num(v.views)+'</strong><small>просмотров</small></div><div><strong>'+num(c.subs)+'</strong><small>подписчиков</small></div><div><strong>'+(r.ratio==null?'—':'×'+r.ratio.toFixed(1))+'</strong><small>к медиане других роликов</small></div></div><p>'+(r.baseline>0?'Медиана '+r.peers+' других роликов — '+num(r.baseline)+' просмотров.':'Недостаточно других роликов для устойчивого множителя.')+' Публикация '+date(v.published_at)+'. Данные '+date(c.updated_at)+'.</p><p>Подниша — '+esc(c.subniche_ru||c.niche_ru||'требуется определение')+'. Формат — '+esc(styles[c.style]||'не определён')+'.</p><p>RPM канала — '+(Number.isFinite(c.rpm)?'$'+c.rpm.toFixed(2)+(knownRpm?' · оценка '+esc(c.rpm_source):' · справочный ориентир, не замер'):'неизвестен')+'.</p><p>Высокие просмотры одного ролика показывают интерес к теме. Проверьте свежие результаты нескольких сопоставимых новичков перед запуском.</p><a class="primary" href="https://youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener">Смотреть на YouTube ↗</a><a class="primary" href="./#report?'+esc(params.toString())+'">Проверить поднишу ↗</a>';
+ $('#detailBody').innerHTML='<img src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt=""><h2>'+esc(v.title)+'</h2><a href="https://youtube.com/channel/'+c.id+'" target="_blank" rel="noopener">'+esc(c.title)+' ↗</a><div class="detail-grid"><div><strong>'+num(v.views)+'</strong><small>просмотров</small></div><div><strong>'+num(c.subs)+'</strong><small>подписчиков</small></div><div><strong>'+(r.ratio==null?'—':'×'+r.ratio.toFixed(1))+'</strong><small>к медиане других роликов</small></div></div><p>'+(r.baseline>0?'Медиана '+r.peers+' других роликов — '+num(r.baseline)+' просмотров.':'Недостаточно других роликов для устойчивого множителя.')+' Публикация '+date(v.published_at)+'. Данные '+date(c.updated_at)+'.</p><p>Подниша — '+esc(c.subniche_ru||c.niche_ru||'требуется определение')+'. Формат — '+esc(styles[c.style]||'не определён')+'.</p><p>RPM канала — '+(Number.isFinite(c.rpm)?'$'+c.rpm.toFixed(2)+(knownRpm?' · оценка '+esc(c.rpm_source):' · справочный ориентир, не замер'):'неизвестен')+'.</p><p>Высокие просмотры одного ролика показывают интерес к теме. Проверьте свежие результаты нескольких сопоставимых новичков перед запуском.</p><a class="primary" href="https://youtube.com/watch?v='+v.id+'" target="_blank" rel="noopener">Смотреть на YouTube ↗</a><a class="primary" href="./'+(supported[c.language]?'#report?'+esc(params.toString()):'#topic')+'">Проверить поднишу ↗</a>';
  $('#detail').showModal()
 }
 async function load(){
@@ -65,7 +67,7 @@ async function load(){
  try{
  const res=await fetch('data/tube.json',{cache:'no-store'});if(!res.ok)throw Error();
  loaded=await res.json();rows=build(loaded.channels);
- $('#coverage').textContent=loaded.channels.length+' / '+loaded.source.ids.length+' каналов · '+num(rows.length)+' длинных видео';
+ $('#coverage').textContent=loaded.channels.length+' / '+loaded.source.ids.length+' каналов · '+rows.length.toLocaleString('ru-RU')+' длинных видео';
  const dates=loaded.channels.map(c=>Date.parse(c.updated_at)).filter(Number.isFinite);
  $('#date').textContent='Последний замер '+date(Math.max(...dates))+' · база «Разгона» от '+date(loaded.source.observed);
  $('#notice').textContent=loaded.missing.length||loaded.failures.length?'Данные части каналов ещё не обновились. Недоступных каналов — '+loaded.missing.length+', ошибок обновления — '+loaded.failures.length+'.':'';
