@@ -1,0 +1,64 @@
+name: Gemini API key check
+
+on:
+  push:
+    branches:
+      - codex/check-gemini-api-20261212
+    paths:
+      - .github/workflows/check-gemini-api.yml
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check a single Gemini request
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import sys
+          import urllib.error
+          import urllib.request
+
+          key = os.environ.get("GEMINI_API_KEY", "").strip()
+          if not key:
+              sys.exit("GEMINI_API_KEY is missing or not available to this run.")
+
+          endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+          request = urllib.request.Request(
+              endpoint,
+              data=json.dumps({
+                  "contents": [{"parts": [{"text": "Reply with OK only."}]}],
+                  "generationConfig": {"maxOutputTokens": 32, "temperature": 0}
+              }).encode("utf-8"),
+              headers={"Content-Type": "application/json", "x-goog-api-key": key},
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=25) as response:
+                  data = json.load(response)
+                  if not data.get("candidates"):
+                      sys.exit("Gemini responded with no completion.")
+                  print("Gemini returned a successful generation. The repository secret works.")
+          except urllib.error.HTTPError as error:
+              status = ""
+              try:
+                  info = json.load(error).get("error", {})
+                  status = info.get("status", "")
+                  for detail in info.get("details", []):
+                      for violation in detail.get("violations", []):
+                          quota = violation.get("quotaId", "")
+                          if re.fullmatch(r"[A-Za-z0-9_]{1,150}", quota):
+                              print("Reported quota ID:", quota)
+              except (ValueError, AttributeError, TypeError):
+                  pass
+              safe_status = status if re.fullmatch(r"[A-Z_]{1,60}", status) else "unknown"
+              sys.exit(f"Gemini failed: HTTP {error.code}, {safe_status}.")
+          except (OSError, ValueError):
+              sys.exit("Could not complete the Gemini connectivity check.")
+          PY
