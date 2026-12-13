@@ -3,11 +3,11 @@
   "attempts": {
     "UCmKjefsbN1_nOS0rIUdlo9Q": "2026-12-09T18:35:32.905Z",
     "UCjw4TogAifphMJ8HfZpk22w": "2026-12-08T16:27:21.727Z",
-    "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-06T17:06:45.264Z",
+    "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-12T00:11:13.466Z",
-    "UC9DltgGxltZs45koX1sDpdA": "2026-12-08T16:27:21.727Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z"
+    "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z",
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z"
   },
   "opportunities": {
     "pt|PT|stock_footage|tecnologia chinesa": {
@@ -231,6 +231,268 @@
         }
       ],
       "partial": false
+    },
+    "en|US|photos_stock|costco jewelry": {
+      "version": 4,
+      "item": {
+        "niche": "fashion",
+        "label": "Бюджетный шопинг и аксессуары для женщин · costco jewelry",
+        "language": "en",
+        "country": "US",
+        "format": "photos_stock",
+        "query": "costco jewelry",
+        "queries": [
+          "costco jewelry",
+          "9 NEW Affordable Costco Jewelry Pieces to Gift This Christmas — Before",
+          "8 JUST IN Costco Jewelry Pieces That Look AMAZING for Less —",
+          "8 TRENDING Costco Jewelry Finds Worth the Hype This Black Friday for"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCCK-NbZ4jTG0YwK8RnIQCKA",
+          "title": "LookWorthy ",
+          "videoId": "NCOpBeUpMs8",
+          "views": 88713,
+          "creators": 1
+        },
+        "id": "en|US|photos_stock|costco jewelry"
+      },
+      "date": "2026-12-13T19:02:00.197Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-13T19:02:00.197Z",
+        "entrants": [],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 1,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 7,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 1,
+      "uncertain": [
+        {
+          "id": "UCGySvJSQ0l8rwtHxmRpoWLg",
+          "title": "Price Tag IQ",
+          "video": "Kp8C3CplgGg"
+        }
+      ],
+      "checked": 13,
+      "eligible": 13,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCs4sP83zWl-dMlxxMV3tswg",
+          "title": "Jewelry Audit"
+        }
+      ],
+      "partial": false
+    },
+    "fr|FR|stock_footage|technologie chinoise": {
+      "version": 4,
+      "item": {
+        "niche": "tech",
+        "label": "Китайские технологии",
+        "language": "fr",
+        "country": "FR",
+        "format": "stock_footage",
+        "query": "technologie chinoise",
+        "queries": [
+          "technologie chinoise",
+          "innovations chinoises",
+          "inventions chinoises"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "fr|FR|stock_footage|technologie chinoise"
+      },
+      "date": "2026-12-13T19:03:25.653Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-13T19:03:25.653Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 5.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 3,
+      "eligible": 3,
+      "hops": 0,
+      "searches": 4,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|stock_footage|seniors small apartments": {
+      "version": 4,
+      "item": {
+        "niche": "finance",
+        "label": "Быт и психология одиноких пенсионеров · seniors small",
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "query": "seniors small apartments",
+        "queries": [
+          "seniors small apartments",
+          "Seniors in Small Apartments — 10 Things That Make Grocery Shopping EASIER",
+          "9 Things Happy Seniors in SMALL APARTMENTS Quietly Stop Doing",
+          "6 Places Happy Seniors in SMALL APARTMENTS Never Go in Winter"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UC4sJoLs6jdsghZJZBfK4VeA",
+          "title": "Apartment Life After 60",
+          "videoId": "7uSGtvWuYH0",
+          "views": 15836,
+          "creators": 1
+        },
+        "id": "en|US|stock_footage|seniors small apartments"
+      },
+      "date": "2026-12-13T19:03:40.860Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-13T19:03:40.860Z",
+        "entrants": [
+          {
+            "id": "UC4sJoLs6jdsghZJZBfK4VeA",
+            "title": "Apartment Life After 60",
+            "state": "growing",
+            "ordinary": 4814,
+            "firstInNiche": "2026-10-23T17:00:12.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 1,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 14,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 6,
+      "eligible": 6,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 5,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UC4sJoLs6jdsghZJZBfK4VeA",
+          "title": "Apartment Life After 60"
+        }
+      ],
+      "partial": false
+    },
+    "pt|PT|3d_animation|acidente aereo": {
+      "version": 4,
+      "item": {
+        "niche": "aviation",
+        "label": "Авиакатастрофы · 3D-реконструкция",
+        "language": "pt",
+        "country": "PT",
+        "format": "3d_animation",
+        "query": "acidente aéreo",
+        "queries": [
+          "acidente aéreo",
+          "reconstituição 3d voo",
+          "desastre aéreo animação"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "pt|PT|3d_animation|acidente aereo"
+      },
+      "date": "2026-12-13T19:03:45.891Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-13T19:03:45.891Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 5.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 1,
+      "eligible": 1,
+      "hops": 1,
+      "searches": 5,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
     }
   },
   "opportunity_attempts": {
@@ -239,6 +501,10 @@
     "en|US|maps_graphics|farmhouses acreage": "2026-12-12T14:54:27.859Z",
     "pt|PT|stock_footage|tecnologia chinesa": "2026-12-12T14:57:16.547Z",
     "en|US|2d_animation|greek villain": "2026-12-12T14:57:16.547Z",
-    "en|US|photos_stock|farmhouses acreage": "2026-12-12T14:57:16.547Z"
+    "en|US|photos_stock|farmhouses acreage": "2026-12-12T14:57:16.547Z",
+    "en|US|photos_stock|costco jewelry": "2026-12-13T19:02:00.152Z",
+    "fr|FR|stock_footage|technologie chinoise": "2026-12-13T19:02:00.152Z",
+    "en|US|stock_footage|seniors small apartments": "2026-12-13T19:02:00.152Z",
+    "pt|PT|3d_animation|acidente aereo": "2026-12-13T19:02:00.152Z"
   }
 }

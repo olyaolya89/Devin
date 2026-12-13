@@ -121,22 +121,37 @@
     "checked_at": "2026-12-12"
   },
   "animals|es": {
-    "channels": 27,
-    "videos": 30,
+    "channels": 4,
+    "videos": 4,
     "query": "razas de perro más tiernas",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "es",
+    "region_code": "ES",
+    "raw_videos": 36,
+    "checked_at": "2026-12-13"
   },
   "pov_stories|en": {
-    "channels": 29,
-    "videos": 50,
+    "channels": 21,
+    "videos": 28,
     "query": "your life as every level of",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "GB",
+    "raw_videos": 50,
+    "checked_at": "2026-12-13"
   },
   "auto|en": {
-    "channels": 47,
-    "videos": 50,
+    "channels": 14,
+    "videos": 14,
     "query": "why this car failed explained",
-    "checked_at": "2026-11-26"
+    "language_verified": true,
+    "market_verified": true,
+    "language": "en",
+    "region_code": "GB",
+    "raw_videos": 50,
+    "checked_at": "2026-12-13"
   },
   "collectibles|en": {
     "channels": 2,
@@ -982,15 +997,15 @@
     "checked_at": "2026-12-12"
   },
   "history|nl": {
-    "channels": 2,
-    "videos": 5,
+    "channels": 1,
+    "videos": 3,
     "query": "verborgen geschiedenis Nederlandse steden",
     "language_verified": true,
     "market_verified": true,
     "language": "nl",
-    "region_code": "NL",
-    "raw_videos": 7,
-    "checked_at": "2026-11-26"
+    "region_code": "BE",
+    "raw_videos": 5,
+    "checked_at": "2026-12-13"
   },
   "engineering|nl": {
     "channels": 0,
@@ -999,9 +1014,9 @@
     "language_verified": true,
     "market_verified": true,
     "language": "nl",
-    "region_code": "NL",
+    "region_code": "BE",
     "raw_videos": 0,
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-13"
   },
   "history|da": {
     "channels": 0,
@@ -1012,7 +1027,7 @@
     "language": "da",
     "region_code": "DK",
     "raw_videos": 1,
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-13"
   },
   "engineering|da": {
     "channels": 0,
@@ -1023,18 +1038,18 @@
     "language": "da",
     "region_code": "DK",
     "raw_videos": 0,
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-13"
   },
   "history|fi": {
-    "channels": 0,
-    "videos": 0,
+    "channels": 1,
+    "videos": 1,
     "query": "unohdettu Suomen historia dokumentti",
     "language_verified": true,
     "market_verified": true,
     "language": "fi",
     "region_code": "FI",
-    "raw_videos": 0,
-    "checked_at": "2026-11-26"
+    "raw_videos": 1,
+    "checked_at": "2026-12-13"
   },
   "engineering|fi": {
     "channels": 0,
