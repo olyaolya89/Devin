@@ -219,7 +219,7 @@
     for (const query of phrases.slice(1)) plan.push({ query, order: 'relevance', region: scope.country, days: 180 });
     const data = await window.NR_LIVE.researchNiche({
       key, ...scope, markets, plan, catalogue: channels, topic: scope.query,
-      marketResearch: true, expectedNiche: item.niche, relatedQueries: item.source === 'case_study' ? item.queries.slice(1) : [],
+      marketResearch: true, expectedNiche: item.niche, relatedQueries: ['case_study', 'tube'].includes(item.source) ? item.queries.slice(1) : [],
     }, progress);
     if (inspectFormats && !data.stop && !data.truncated && !data.playlistFailures) {
       await inspectFormats(data.channels.filter(row => row.direct_match && !row.production_style));

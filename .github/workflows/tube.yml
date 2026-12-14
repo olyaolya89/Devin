@@ -1,4 +1,4 @@
-name: Refresh Tube reference videos
+name: Discover Radar Tube niches
 on:
   workflow_dispatch:
   schedule:
@@ -19,12 +19,22 @@ jobs:
       - run: python niche-radar/collector/tube.py
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Discover and measure new subniches
+        working-directory: niche-radar
+        run: node collector/discover.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
+          NEXLEV_API_KEY: ${{ secrets.NEXLEV_API_KEY }}
       - name: Save videos
         run: |
           git config user.name "niche-radar-bot"
           git config user.email "niche-radar-bot@users.noreply.github.com"
-          git add niche-radar/data/tube.json
+          git add niche-radar/data/tube.json niche-radar/data/discovery.json
           git diff --cached --quiet && exit 0
-          git commit -m "Refresh Tube reference videos"
+          git commit -m "Update Radar Tube discoveries and reference videos"
           git pull --rebase
           git push

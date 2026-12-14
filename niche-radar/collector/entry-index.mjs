@@ -1,6 +1,6 @@
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
-import { execFileSync } from 'node:child_process';
+import { inspectFormats } from './inspect-formats.mjs';
 import { estimateVideoRpm } from './nexlev-rpm.mjs';
 
 const directory = new URL('../', import.meta.url);
@@ -64,30 +64,8 @@ const eligibleNiches = hypotheses.filter(item => today - (Date.parse(attemptsFor
 
 const priorSearches = [process.env.YOUTUBE_DISCOVERY_SEARCHES, process.env.YOUTUBE_COMPETITION_SEARCHES];
 const hasSearchCounts = priorSearches.every(value => /^\d+$/.test(value || ''));
-const searchBudget = quick ? 18 : hasSearchCounts ? Math.max(0, 100 - priorSearches.reduce((sum, value) => sum + Number(value), 0)) : 18;
+const searchBudget = quick ? 18 : hasSearchCounts ? Math.max(0, 82 - priorSearches.reduce((sum, value) => sum + Number(value), 0)) : 18;
 let remaining = searchBudget;
-
-// The existing video reviewer can resolve an unknown style. Cap the extra work per run.
-let reviewsLeft = process.env.GEMINI_API_KEY ? 6 : 0;
-function inspectFormats(rows) {
-  const batch = rows.slice().sort((a, b) => (b.first_public_at || '').localeCompare(a.first_public_at || ''))
-    .slice(0, reviewsLeft);
-  if (!batch.length) return;
-  reviewsLeft -= batch.length;
-  try {
-    const styles = JSON.parse(execFileSync('python', ['collector/review_formats.py'], {
-      cwd: directory, input: JSON.stringify(batch), encoding: 'utf8', timeout: 125000,
-      env: { PATH: process.env.PATH, GEMINI_API_KEY: process.env.GEMINI_API_KEY, PYTHONUTF8: '1' },
-    }));
-    for (const channel of batch) {
-      if (!Object.hasOwn(styles, channel.id)) continue;
-      channel.production_style = styles[channel.id];
-      channel.formatFromVideo = true;
-    }
-  } catch {
-    console.log('Video review unavailable. Unclassified channels remain outside the entry score.');
-  }
-}
 
 async function measureOpportunity(item) {
   // Two searches for the main phrase, up to two alternative phrases and two follow-up searches.

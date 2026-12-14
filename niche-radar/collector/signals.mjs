@@ -1,0 +1,72 @@
+// An outlier is evidence for a search, never sufficient for an entry recommendation.
+const DAY = 86400000;
+function middle(values) {
+  values.sort((a,b)=>a-b);
+  return (values[Math.floor(values.length/2)]+values[Math.floor((values.length-1)/2)])/2;
+}
+const noise = new Set(('the this that there here have has how why what who when where will can did are was were your with you they his her about into for from and but all just never before after these those every most part full explained story stories finally getting deserve episode documentary video one our their without only not more its now like out than und die das ein eine der für mit von aus wie auf den sich por los las una que con del para como les des une pour dans').split(' '));
+function phrases(titles) {
+  const counts = new Map();
+  for (const title of titles) {
+    const words = (title.toLowerCase().match(/[\p{L}\d]+/gu) || []).filter(w => w.length >= 3 && !noise.has(w));
+    const pairs = new Set(words.slice(1).map((w,i) => words[i]+' '+w));
+    for (const pair of pairs) counts.set(pair,(counts.get(pair)||0)+1);
+  }
+  return [...counts].sort((a,b)=>b[1]-a[1]).slice(0,3).map(([pair])=>pair);
+}
+
+export function identify(channels, excluded, markets, tools, analysis, now) {
+  const signals = [];
+  let scanned = 0;
+  for (const c of channels) {
+    const measured = Date.parse(c.updated_at);
+    // "stale" only means absent from the last rotating search. Use actual observation time.
+    if (!c.id || excluded.has(c.id) || c.labeled_role || !(measured <= now && now-measured < 7*DAY)) continue;
+    scanned++;
+    const language = tools.channelLanguage(c);
+    const format = c.production_style;
+    if (!tools.allowedMarket(markets,language,c.country) || !c.verified || !tools.topicConfirmed(c) ||
+        c.notes_source !== 'gemini+video' || !format || format === 'talking_head' || c.is_faceless === false ||
+        c.made_for_kids || c.graduated || !Number.isFinite(c.subs) || c.subs < 0 || c.subs > 25000 ||
+        !(Date.parse(c.first_video_at) >= now-180*DAY && Date.parse(c.first_video_at) <= now)) continue;
+    const videos = analysis.analyseChannel({...c,videos:(c.videos||[]).filter(v=>!v.kids&&!v.made_for_kids)}, measured+DAY-1,181)
+      .videos.filter(v=>v.time<=now && v.views!=null);
+    const ageKnown = Boolean(c.videos_count && !c.history_limited && c.videos_count <= new Set(c.videos.map(v=>v.id)).size);
+    const recent = videos.filter(v=>v.time>=now-30*DAY).sort((a,b)=>b.views-a.views);
+    if (!recent.length) continue;
+    const best = recent[0];
+    const mature = videos.filter(v=>v.time<=measured-7*DAY);
+    const others = mature.filter(v=>v.id!==best.id);
+    const baseline = others.length>=3 ? middle(others.map(v=>v.views)) : null;
+    const ordinary = mature.filter(v=>v.time>=now-45*DAY).slice(0,10);
+    const median = ordinary.length>=3 ? middle(ordinary.map(v=>v.views)) : null;
+    const steady = median!=null && median>=Math.max(1000,2*c.subs);
+    const jump = baseline>0 && best.views>=Math.max(10000,baseline*3,2*c.subs);
+    const breakout = best.views>=Math.max(100000,c.subs*10);
+    if (!steady && !jump && !breakout) continue;
+    const titles = [...new Set([best.title,...videos.map(v=>v.title)])].slice(0,9);
+    const queries = phrases(titles);
+    const anchor = {id:c.id,title:c.title,subs:c.subs,videoId:best.id,videoTitle:best.title,views:best.views,
+      published:best.publishedAt,first:c.first_video_at,ageKnown,measured:c.updated_at,found:c.added_at,
+      via:c.found_by_queries?.[0],baseline,median,sample:ordinary.length,steady,jump,breakout};
+    const rank = 3*Number(steady)+Number(jump)+Number(breakout)+2*Number(ageKnown)+
+      Math.log10(1+best.views/Math.max(100,c.subs))+Number(c.subs<=10000);
+    signals.push({anchor,rank,language,country:c.country,format,niche:tools.nicheFor(c),
+      label:c.subniche_ru || queries[0],titles,queries,source:'tube'});
+  }
+  return {scanned,signals:signals.sort((a,b)=>b.rank-a.rank)};
+}
+
+export function groupSignals(signals, model, rates) {
+  const groups = new Map();
+  for(const {titles,rank,...s} of signals) {
+    if(!s.queries.length) continue;
+    const item = model.custom(s.queries[0],s);
+    if (!item) continue;
+    const id = item.id;
+    if(groups.has(id)) { groups.get(id).examples.push(s.anchor); continue; }
+    const baseline = model.rpmEvidence(s,[],[],rates).baseline;
+    groups.set(id,{...s,id,query:s.queries[0],baseline,examples:[],rank:rank+2*Number(baseline>=4)});
+  }
+  return [...groups.values()].sort((a,b)=>b.rank-a.rank || a.id.localeCompare(b.id));
+}
