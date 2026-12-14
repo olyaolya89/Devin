@@ -7,6 +7,7 @@ import argparse
 import datetime as dt
 import json
 import math
+import statistics as stats
 import os
 import re
 import sys
@@ -194,6 +195,33 @@ def snowball_queries(
     return (pool[offset:] + pool[:offset])[:limit]
 
 
+def tube_queries(feed, now, limit=6):
+    """Rotate through recent hits of benchmark channels, keeping room for open discovery."""
+    pool = {}
+    for c in feed.get("channels", []):
+        lang = language_code(c.get("language"))
+        if lang not in MARKETS:
+            continue
+        videos = [v for v in c.get("videos", []) if not v.get("kids")
+                  and _number(v.get("duration_sec")) > 180 and _parse_time(v.get("published_at"))]
+        for v in sorted(videos, key=lambda x: -_number(x.get("views"))):
+            if not 0 <= (now - _parse_time(v["published_at"])).days < 30:
+                continue
+            peers = [_number(o.get("views")) for o in videos if o["id"] != v["id"]
+                     and (now - _parse_time(o["published_at"])).days >= 7]
+            views = _number(v.get("views"))
+            if not ((len(peers) >= 3 and views >= max(10000, 3 * stats.median(peers)))
+                    or (views >= max(100000, 10 * _number(c.get("subs"))))):
+                continue
+            text = title_query(v.get("title", ""), 8)
+            if len(text.split()) < 3:
+                continue
+            pool[text] = dict(text=text, lang=lang, niche=c.get("niche") or "other",
+                              order="relevance", tube_seed=v["id"])
+            break
+    return rotate_queries(list(pool.values()), now)[:limit]
+
+
 def cluster_key(channel: dict[str, Any]) -> str:
     return f"{channel.get('niche', '')}|{channel.get('style_group', '')}|{channel.get('language', '')}"
 
@@ -334,6 +362,7 @@ def _api_item_video(item: dict[str, Any]) -> dict[str, Any]:
         "published_at": snippet.get("publishedAt"),
         "views": _number(statistics.get("viewCount")),
         "views_available": statistics.get("viewCount") is not None,
+        "made_for_kids": bool(item.get("status", {}).get("madeForKids")),
         "duration_sec": _duration_seconds(details.get("duration")),
         "default_language": snippet.get("defaultLanguage") or snippet.get("defaultAudioLanguage"),
         "audio_language": snippet.get("defaultAudioLanguage"),
@@ -558,12 +587,12 @@ def run_lang_checks(
 
 
 def eligible(statistics: dict[str, Any]) -> bool:
-    """Small-but-proven channel: 1..MAX_VIDEOS uploads, 200..MAX_SUBS public subscribers."""
+    """Include first uploads even when a channel has only a handful of subscribers."""
     videos = _number(statistics.get("videoCount"))
     subs = _number(statistics.get("subscriberCount"))
     return (
         1 <= videos <= MAX_VIDEOS
-        and 200 <= subs <= MAX_SUBS
+        and (200 <= subs <= MAX_SUBS or (videos <= 5 and "subscriberCount" in statistics and 0 <= subs < 200))
         and not statistics.get("hiddenSubscriberCount")
     )
 
@@ -607,7 +636,7 @@ def fetch_videos(channel: dict[str, Any], state: dict[str, Any]) -> list[dict[st
         details = yt_get(
             "videos",
             {
-                "part": "snippet,statistics,contentDetails",
+                "part": "snippet,statistics,contentDetails,status",
                 "id": ",".join(ids[start : start + 50]),
                 "hl": "en",
             },
@@ -926,6 +955,7 @@ def _channel_output(
         "region": region,
         "region_ru": region_ru,
         "found_by_queries": [found_query.get("text")],
+        **({"tube_seed": found_query["tube_seed"]} if found_query.get("tube_seed") else {}),
         "updated_at": _iso_date(now),
         "videos": [
             {
@@ -934,6 +964,7 @@ def _channel_output(
                 **({"title_original": video["title_original"]} if video.get("title_original") and video["title_original"] != video.get("title") else {}),
                 "thumbnail": video.get("thumbnail", ""),
                 "views": _number(video.get("views")),
+                **({"made_for_kids": True} if video.get("made_for_kids") else {}),
                 **({"views_available": False} if video.get("views_available") is False else {}),
                 **{key: video[key] for key in ("audio_language", "text_language") if video.get(key)},
                 "published_at": video.get("published_at"),
@@ -1057,7 +1088,8 @@ def main(argv: list[str] | None = None) -> int:
         if index < len(related):
             queries.append(related[index])
     limit = DEFAULT_DISCOVERY_QUERIES if args.max_queries is None else max(0, args.max_queries)
-    queries = queries[:limit]
+    feed = _load_json(os.path.join(BASE_DIR, "..", "data", "tube.json"), {})
+    queries = (tube_queries(feed, now, min(6, limit // 3)) + queries)[:limit]
     discovery_quota_exhausted = False
     candidates: dict[str, tuple[dict[str, Any], dict[str, Any]]] = {}
     forced_ids: set[str] = set()

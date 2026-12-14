@@ -88,5 +88,5 @@ $('#grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.data
  const kind=b.dataset.save?'saved':'liked',set=kind==='saved'?saved:liked,id=b.dataset.save||b.dataset.like;
  if(!id)return;set.has(id)?set.delete(id):set.add(id);
  try{localStorage.setItem('tube:'+kind,JSON.stringify([...set]))}catch{$('#toast').textContent='Браузер не разрешил сохранить выбор.';$('#toast').className='show';setTimeout(()=>$('#toast').className='',3500)}render()};
-window.TUBE={build,filtered};load();
+window.TUBE={build,filtered,styles,languages,esc,num,date};load();
 })();

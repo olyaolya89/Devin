@@ -48,7 +48,7 @@ export function identify(channels, excluded, markets, tools, analysis, now) {
     const queries = phrases(titles);
     const anchor = {id:c.id,title:c.title,subs:c.subs,videoId:best.id,videoTitle:best.title,views:best.views,
       published:best.publishedAt,first:c.first_video_at,ageKnown,measured:c.updated_at,found:c.added_at,
-      via:c.found_by_queries?.[0],baseline,median,sample:ordinary.length,steady,jump,breakout};
+      seed:c.tube_seed,via:c.found_by_queries?.[0],baseline,median,sample:ordinary.length,steady,jump,breakout};
     const rank = 3*Number(steady)+Number(jump)+Number(breakout)+2*Number(ageKnown)+
       Math.log10(1+best.views/Math.max(100,c.subs))+Number(c.subs<=10000);
     signals.push({anchor,rank,language,country:c.country,format,niche:tools.nicheFor(c),

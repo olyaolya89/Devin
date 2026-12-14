@@ -21,6 +21,18 @@ seed_spec.loader.exec_module(seed)
 
 
 class CollectTests(unittest.TestCase):
+    def test_tube_discovery(self):
+        now = dt.datetime.now(dt.timezone.utc)
+        self.assertTrue(collect.eligible({"videoCount": 1, "subscriberCount": 18}))
+        self.assertFalse(collect.eligible({"videoCount": 1, "hiddenSubscriberCount": True}))
+        video = dict(id="seed", title="A remote island in winter", views=500000,
+                     published_at=now.isoformat(), duration_sec=540)
+        channel = dict(language="en", subs=18, videos=[video])
+        feed = {"channels": [channel, channel]}
+        self.assertEqual([x["tube_seed"] for x in collect.tube_queries(feed, now)], ["seed"])
+        video["kids"] = True
+        self.assertFalse(collect.tube_queries(feed, now))
+
     def test_classify_keyword_mapping_and_default(self):
         cases = [
             ("stickman psychology", "stickman"),
