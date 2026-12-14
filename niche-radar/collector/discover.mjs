@@ -1,6 +1,6 @@
 import { readFile,writeFile,rename } from 'node:fs/promises';
 import vm from 'node:vm';
-import { identify,groupSignals } from './signals.mjs';
+import { identify,groupSignals,findPeers } from './signals.mjs';
 import { inspectFormats } from './inspect-formats.mjs';
 import { estimateVideoRpm } from './nexlev-rpm.mjs';
 
@@ -23,6 +23,11 @@ const {scanned,signals} = identify(channels,excluded,markets,tools,window.NR_NIC
 const google = process.env.GEMINI_API_KEY?.trim();
 const key = process.env.YOUTUBE_API_KEY?.split(',')[0].trim();
 const measureOnly = process.env.MEASURE_ONLY==='true';
+if(process.argv.includes('--refresh-peers')){
+  findPeers(previous.items,channels,excluded,tools,Date.parse(previous.date));
+  await writeFile(new URL('data/discovery.json',root),JSON.stringify(previous,null,2)+'\n');
+  process.exit();
+}
 const preview = process.argv.includes('--preview');
 if(!key && !preview) throw new Error('YouTube is required for discovery');
 
@@ -56,6 +61,7 @@ for(let offset=0;google && !preview && !measureOnly && offset<Math.min(48,refine
   } catch {console.log('Using title phrases for unclassified topics');}
 }
 const items = groupSignals(signals,model,rates);
+findPeers(items,channels,excluded,tools,now);
 console.log({scanned,signals:signals.length,items:items.length,refined:items.filter(i=>i.refined).length});
 if(preview) {
   for(const i of items.slice(0,12)) console.log(i.anchor.title,i.anchor.views,i.anchor.subs,i.label,i.baseline,i.query);
@@ -69,7 +75,8 @@ for(const r of Object.values(previous.results||{})){
 }
 let attempts=0,unavailable=false;
 // Use only topic-specific query sets. Raw adjacent words can drift to unrelated videos.
-const queue=items.filter(i=>!results[i.id] && i.refined && i.queries.length===3);
+const queue=items.filter(i=>!results[i.id] && i.refined && i.queries.length===3)
+  .sort((a,b)=>(b.rank+Math.min(3,b.peers.length))-(a.rank+Math.min(3,a.peers.length)));
 for(const item of queue.slice(0,3)){
   attempts++;
   try{

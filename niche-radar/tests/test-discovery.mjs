@@ -33,3 +33,10 @@ const groups=groupSignals([single,candidate,{...candidate,country:'GB'}],window.
 assert.equal(groups.length,2);
 assert.equal(groups[0].examples.length,1);
 console.log('Discovery checks passed');
+const { findPeers } = await import('../collector/signals.mjs');
+const parent={...groups[0],label:'Жизнь на островах',refined:true,queries:['remote islands']};
+findPeers([parent],['example','independent','candidate','wrong','old'].map(id=>({
+  ...repeat,id,country:id==='wrong'?'GB':'US',subniche_ru:'Жизнь на островах',updated_at:date(id==='old'?35:4)
+})),new Set(['example']),window.NR_CATALOGUE_TOOLS,now);
+assert.deepEqual(parent.peers.map(c=>c.id),['candidate']);
+assert.equal(parent.peers[0].matching,4);

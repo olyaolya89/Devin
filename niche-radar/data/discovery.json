@@ -45,7 +45,19 @@
       "query": "five guys",
       "baseline": 12,
       "examples": [],
-      "rank": 12.626098723478474
+      "rank": 12.626098723478474,
+      "peers": [
+        {
+          "id": "UCrD4W9VJ43iUzgvtO7APnJA",
+          "title": "Fallen Tickers",
+          "topic": "Истории краха корпораций и брендов",
+          "videoId": "j5VjkBmCH6g",
+          "videoTitle": "Pepsi Actually Wins the Taste Test. So Why Does Coke Win?",
+          "measured": "2026-12-08",
+          "subs": 2390,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -83,7 +95,8 @@
       "query": "everyone wrong",
       "baseline": 4,
       "examples": [],
-      "rank": 12.543320769832222
+      "rank": 12.543320769832222,
+      "peers": []
     },
     {
       "anchor": {
@@ -121,7 +134,8 @@
       "query": "old suvs",
       "baseline": 8,
       "examples": [],
-      "rank": 12.231931805846106
+      "rank": 12.231931805846106,
+      "peers": []
     },
     {
       "anchor": {
@@ -159,7 +173,8 @@
       "query": "found labels",
       "baseline": 6,
       "examples": [],
-      "rank": 11.813886771872255
+      "rank": 11.813886771872255,
+      "peers": []
     },
     {
       "anchor": {
@@ -197,7 +212,8 @@
       "query": "nikola tesla",
       "baseline": 6,
       "examples": [],
-      "rank": 11.694616041590264
+      "rank": 11.694616041590264,
+      "peers": []
     },
     {
       "anchor": {
@@ -235,7 +251,8 @@
       "query": "mia khalifa",
       "baseline": 10,
       "examples": [],
-      "rank": 11.558869037006533
+      "rank": 11.558869037006533,
+      "peers": []
     },
     {
       "anchor": {
@@ -273,7 +290,8 @@
       "query": "gta feels",
       "baseline": 4,
       "examples": [],
-      "rank": 11.543672879239319
+      "rank": 11.543672879239319,
+      "peers": []
     },
     {
       "anchor": {
@@ -311,7 +329,8 @@
       "query": "greek villain",
       "baseline": 6,
       "examples": [],
-      "rank": 11.117778976838022
+      "rank": 11.117778976838022,
+      "peers": []
     },
     {
       "anchor": {
@@ -349,7 +368,39 @@
       "query": "dragon ball",
       "baseline": 4.5,
       "examples": [],
-      "rank": 10.87820278622168
+      "rank": 10.87820278622168,
+      "peers": [
+        {
+          "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
+          "title": "Unwritten Timelinez",
+          "topic": "Альтернативные истории и теории по аниме",
+          "videoId": "xhsHHNUcQpw",
+          "videoTitle": "What If Sukuna Fought for Yuji at Shibuya?",
+          "measured": "2026-12-10",
+          "subs": 7370,
+          "matching": 0
+        },
+        {
+          "id": "UCawTS_e9A_9IHJ7gFP3nxqw",
+          "title": "ANIFIC",
+          "topic": "Альтернативные истории аниме What If",
+          "videoId": "C5CPoczSUYQ",
+          "videoTitle": "Naruto Was The Son Of Lucifer? He Inherited Heaven & Hell Powers!",
+          "measured": "2026-12-10",
+          "subs": 23700,
+          "matching": 0
+        },
+        {
+          "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
+          "title": "Violetmoon",
+          "topic": "Альтернативные сюжеты и фанфики по аниме",
+          "videoId": "EPBYca_mplE",
+          "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
+          "measured": "2026-12-10",
+          "subs": 1800,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -387,7 +438,39 @@
       "query": "knowing she",
       "baseline": 6.5,
       "examples": [],
-      "rank": 10.425033487850062
+      "rank": 10.425033487850062,
+      "peers": [
+        {
+          "id": "UCKRhy8U6EhyyexBKvo1dr6Q",
+          "title": "Gold Story Cinema",
+          "topic": "ИИ-драмы и поучительные фильмы",
+          "videoId": "qBjh7pBtgy4",
+          "videoTitle": "She Lost Her Job Feeding a Homeless Old Man—But Her Kindness Saved His Life | Full Movie",
+          "measured": "2026-12-10",
+          "subs": 6560,
+          "matching": 0
+        },
+        {
+          "id": "UCT4s0hBVDq-RL0XksBfVk7Q",
+          "title": "Whitmore Black CEO",
+          "topic": "Поучительные ИИ-кинофильмы и социальные драмы",
+          "videoId": "7Gxzc-9lpCc",
+          "videoTitle": "Top 10 Christmas Movies 2027 | Full Holiday Drama Movies & Heartwarming Stories",
+          "measured": "2026-12-10",
+          "subs": 6240,
+          "matching": 0
+        },
+        {
+          "id": "UC0FlZo9pmBJg17kMn9Id7qg",
+          "title": "Joshua Booth",
+          "topic": "Поучительные ИИ-драмы и социальные истории",
+          "videoId": "d6HU1CQlN8k",
+          "videoTitle": "Billionaire Mom Hid 14 Cameras to Test Her Son's Fiancée — Grandma Heard Everything | Full Movie",
+          "measured": "2026-11-28",
+          "subs": 4640,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -425,7 +508,8 @@
       "query": "president son",
       "baseline": 6,
       "examples": [],
-      "rank": 10.29042085380225
+      "rank": 10.29042085380225,
+      "peers": []
     },
     {
       "anchor": {
@@ -463,7 +547,8 @@
       "query": "immer ersetzen",
       "baseline": 5.5,
       "examples": [],
-      "rank": 10.280737541982017
+      "rank": 10.280737541982017,
+      "peers": []
     },
     {
       "anchor": {
@@ -501,7 +586,8 @@
       "query": "ranked worst",
       "baseline": 9,
       "examples": [],
-      "rank": 10.18100760215843
+      "rank": 10.18100760215843,
+      "peers": []
     },
     {
       "anchor": {
@@ -539,7 +625,8 @@
       "query": "canada built",
       "baseline": 7,
       "examples": [],
-      "rank": 10.048525036274697
+      "rank": 10.048525036274697,
+      "peers": []
     },
     {
       "anchor": {
@@ -577,7 +664,8 @@
       "query": "antiques roadshow",
       "baseline": 9,
       "examples": [],
-      "rank": 9.832973745430174
+      "rank": 9.832973745430174,
+      "peers": []
     },
     {
       "anchor": {
@@ -615,7 +703,29 @@
       "query": "nobody buying",
       "baseline": 14,
       "examples": [],
-      "rank": 9.83157495245853
+      "rank": 9.83157495245853,
+      "peers": [
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "topic": "Дешевые дома и земля в США",
+          "videoId": "EHdt34akbyI",
+          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+          "measured": "2026-12-11",
+          "subs": 1410,
+          "matching": 0
+        },
+        {
+          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+          "title": "Cheap Acres Australia",
+          "topic": "Дешёвые дома и земля в Австралии",
+          "videoId": "0m-PB4jVSnM",
+          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
+          "measured": "2026-12-07",
+          "subs": 668,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -653,7 +763,8 @@
       "query": "mother threw",
       "baseline": 6.5,
       "examples": [],
-      "rank": 9.759682276833608
+      "rank": 9.759682276833608,
+      "peers": []
     },
     {
       "anchor": {
@@ -691,7 +802,8 @@
       "query": "survive depression",
       "baseline": 6,
       "examples": [],
-      "rank": 9.725949308030529
+      "rank": 9.725949308030529,
+      "peers": []
     },
     {
       "anchor": {
@@ -729,7 +841,8 @@
       "query": "ever sold",
       "baseline": 6,
       "examples": [],
-      "rank": 9.63819583271155
+      "rank": 9.63819583271155,
+      "peers": []
     },
     {
       "anchor": {
@@ -767,7 +880,49 @@
       "query": "became little",
       "baseline": 4.5,
       "examples": [],
-      "rank": 9.60863922898114
+      "rank": 9.60863922898114,
+      "peers": [
+        {
+          "id": "UC0fLNa2l7AnV_0gD__WD9EQ",
+          "title": "Mugenkai",
+          "topic": "Альтернативные сюжеты и фанатские истории по аниме",
+          "videoId": "ak-kmiWgL6c",
+          "videoTitle": "Gojo Fights Goku in Dragon Ball and Loses for the First Time",
+          "measured": "2026-12-10",
+          "subs": 753,
+          "matching": 0
+        },
+        {
+          "id": "UCawTS_e9A_9IHJ7gFP3nxqw",
+          "title": "ANIFIC",
+          "topic": "Альтернативные истории аниме What If",
+          "videoId": "C5CPoczSUYQ",
+          "videoTitle": "Naruto Was The Son Of Lucifer? He Inherited Heaven & Hell Powers!",
+          "measured": "2026-12-10",
+          "subs": 23700,
+          "matching": 0
+        },
+        {
+          "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
+          "title": "Violetmoon",
+          "topic": "Альтернативные сюжеты и фанфики по аниме",
+          "videoId": "EPBYca_mplE",
+          "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
+          "measured": "2026-12-10",
+          "subs": 1800,
+          "matching": 0
+        },
+        {
+          "id": "UCq4JLv25hCY6TrXu9SPptuw",
+          "title": "Grimdark Theorist",
+          "topic": "Альтернативные истории и кроссоверы вселенных",
+          "videoId": "Bi_kYRIse20",
+          "videoTitle": "What If Gabriel (Archangel) Entered Dragon Ball Z | & Beerus Showed Up",
+          "measured": "2026-11-16",
+          "subs": 1160,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -805,7 +960,8 @@
       "query": "habits color",
       "baseline": 6,
       "examples": [],
-      "rank": 9.411279127342794
+      "rank": 9.411279127342794,
+      "peers": []
     },
     {
       "anchor": {
@@ -843,7 +999,39 @@
       "query": "modulo yuji",
       "baseline": 4.5,
       "examples": [],
-      "rank": 9.092857046765907
+      "rank": 9.092857046765907,
+      "peers": [
+        {
+          "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
+          "title": "Unwritten Timelinez",
+          "topic": "Альтернативные истории и теории по аниме",
+          "videoId": "xhsHHNUcQpw",
+          "videoTitle": "What If Sukuna Fought for Yuji at Shibuya?",
+          "measured": "2026-12-10",
+          "subs": 7370,
+          "matching": 0
+        },
+        {
+          "id": "UC0fLNa2l7AnV_0gD__WD9EQ",
+          "title": "Mugenkai",
+          "topic": "Альтернативные сюжеты и фанатские истории по аниме",
+          "videoId": "ak-kmiWgL6c",
+          "videoTitle": "Gojo Fights Goku in Dragon Ball and Loses for the First Time",
+          "measured": "2026-12-10",
+          "subs": 753,
+          "matching": 0
+        },
+        {
+          "id": "UCawTS_e9A_9IHJ7gFP3nxqw",
+          "title": "ANIFIC",
+          "topic": "Альтернативные истории аниме What If",
+          "videoId": "C5CPoczSUYQ",
+          "videoTitle": "Naruto Was The Son Of Lucifer? He Inherited Heaven & Hell Powers!",
+          "measured": "2026-12-10",
+          "subs": 23700,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -881,7 +1069,8 @@
       "query": "replaced pullups",
       "baseline": 10,
       "examples": [],
-      "rank": 8.978875637306066
+      "rank": 8.978875637306066,
+      "peers": []
     },
     {
       "anchor": {
@@ -919,7 +1108,8 @@
       "query": "small apartment",
       "baseline": 14,
       "examples": [],
-      "rank": 8.891934754557324
+      "rank": 8.891934754557324,
+      "peers": []
     },
     {
       "anchor": {
@@ -957,7 +1147,8 @@
       "query": "wisconsin towns",
       "baseline": 9,
       "examples": [],
-      "rank": 8.83240910930883
+      "rank": 8.83240910930883,
+      "peers": []
     },
     {
       "anchor": {
@@ -995,7 +1186,8 @@
       "query": "tattoo style",
       "baseline": 7,
       "examples": [],
-      "rank": 8.81632102593422
+      "rank": 8.81632102593422,
+      "peers": []
     },
     {
       "anchor": {
@@ -1033,7 +1225,8 @@
       "query": "black friday",
       "baseline": 9,
       "examples": [],
-      "rank": 8.7956889959489
+      "rank": 8.7956889959489,
+      "peers": []
     },
     {
       "anchor": {
@@ -1071,7 +1264,8 @@
       "query": "came back",
       "baseline": 7,
       "examples": [],
-      "rank": 8.684829619207369
+      "rank": 8.684829619207369,
+      "peers": []
     },
     {
       "anchor": {
@@ -1109,7 +1303,8 @@
       "query": "elderly person",
       "baseline": 10,
       "examples": [],
-      "rank": 8.673177035902029
+      "rank": 8.673177035902029,
+      "peers": []
     },
     {
       "anchor": {
@@ -1147,7 +1342,8 @@
       "query": "shaking america",
       "baseline": 8,
       "examples": [],
-      "rank": 8.662565547809923
+      "rank": 8.662565547809923,
+      "peers": []
     },
     {
       "anchor": {
@@ -1186,7 +1382,8 @@
       "query": "cruise ship life",
       "baseline": 9,
       "examples": [],
-      "rank": 8.448718496652877
+      "rank": 8.448718496652877,
+      "peers": []
     },
     {
       "anchor": {
@@ -1225,7 +1422,8 @@
       "query": "reliable used cars",
       "baseline": 8,
       "examples": [],
-      "rank": 8.447923188691103
+      "rank": 8.447923188691103,
+      "peers": []
     },
     {
       "anchor": {
@@ -1264,7 +1462,8 @@
       "query": "what happened descendants",
       "baseline": 6,
       "examples": [],
-      "rank": 8.405375013655014
+      "rank": 8.405375013655014,
+      "peers": []
     },
     {
       "anchor": {
@@ -1303,7 +1502,8 @@
       "query": "best luxury car deals",
       "baseline": 8,
       "examples": [],
-      "rank": 8.085865133637657
+      "rank": 8.085865133637657,
+      "peers": []
     },
     {
       "anchor": {
@@ -1342,7 +1542,8 @@
       "query": "japanese habits transform",
       "baseline": 8,
       "examples": [],
-      "rank": 7.7671391454060315
+      "rank": 7.7671391454060315,
+      "peers": []
     },
     {
       "anchor": {
@@ -1381,7 +1582,19 @@
       "query": "avengers doomsday theories",
       "baseline": 4.5,
       "examples": [],
-      "rank": 7.365266384595898
+      "rank": 7.365266384595898,
+      "peers": [
+        {
+          "id": "UC1U3wFejIHh0F-BUJxPUmBA",
+          "title": "Specular Comics",
+          "topic": "Фанатские гипотезы и кроссоверы комиксов",
+          "videoId": "Fvofb2JYGXg",
+          "videoTitle": "What If Doctor Doom Got The Infinity Gauntlet?",
+          "measured": "2026-11-28",
+          "subs": 14800,
+          "matching": 3
+        }
+      ]
     },
     {
       "anchor": {
@@ -1420,7 +1633,19 @@
       "query": "business failures explained",
       "baseline": 12,
       "examples": [],
-      "rank": 7.321985600648155
+      "rank": 7.321985600648155,
+      "peers": [
+        {
+          "id": "UCOwywQzlbTTWdZA0Oxwhf9w",
+          "title": "Mr. Company",
+          "topic": "История корпораций и брендов",
+          "videoId": "sahGLsCJSm4",
+          "videoTitle": "The Rise and Fall of Chipotle $50B Empire",
+          "measured": "2026-12-08",
+          "subs": 1700,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1459,7 +1684,19 @@
       "query": "female psychology dating",
       "baseline": 8,
       "examples": [],
-      "rank": 7.292975490185135
+      "rank": 7.292975490185135,
+      "peers": [
+        {
+          "id": "UCAOxnnXI5KRJR_0D7uU-1Ew",
+          "title": "Blessed Stoic",
+          "topic": "Мужская психология и стоицизм",
+          "videoId": "hB9clTDSMSU",
+          "videoTitle": "Want her back? Don't beg… just disappear and watch what happens! | STOIC",
+          "measured": "2026-12-08",
+          "subs": 1750,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1498,7 +1735,8 @@
       "query": "seniors declutter home",
       "baseline": 8,
       "examples": [],
-      "rank": 7.1619710148841955
+      "rank": 7.1619710148841955,
+      "peers": []
     },
     {
       "anchor": {
@@ -1537,7 +1775,8 @@
       "query": "entire history doctor doom",
       "baseline": 4.5,
       "examples": [],
-      "rank": 7.111703343335078
+      "rank": 7.111703343335078,
+      "peers": []
     },
     {
       "anchor": {
@@ -1576,7 +1815,8 @@
       "query": "business failure stories",
       "baseline": 12,
       "examples": [],
-      "rank": 7.076522275687244
+      "rank": 7.076522275687244,
+      "peers": []
     },
     {
       "anchor": {
@@ -1615,7 +1855,8 @@
       "query": "fallen angels explained",
       "baseline": 6,
       "examples": [],
-      "rank": 7.062239366358966
+      "rank": 7.062239366358966,
+      "peers": []
     },
     {
       "anchor": {
@@ -1654,7 +1895,8 @@
       "query": "China Technik Trends",
       "baseline": 5.5,
       "examples": [],
-      "rank": 6.975353267143301
+      "rank": 6.975353267143301,
+      "peers": []
     },
     {
       "anchor": {
@@ -1693,7 +1935,8 @@
       "query": "chicago television history",
       "baseline": 9,
       "examples": [],
-      "rank": 6.917242153534016
+      "rank": 6.917242153534016,
+      "peers": []
     },
     {
       "anchor": {
@@ -1732,7 +1975,29 @@
       "query": "cheap farmhouses acreage",
       "baseline": 14,
       "examples": [],
-      "rank": 6.815771633726985
+      "rank": 6.815771633726985,
+      "peers": [
+        {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "topic": "Дешёвые дома и земля в США",
+          "videoId": "EHOtHFYXJ9c",
+          "videoTitle": "Nobody Is Buying These Government Homes With Land — Some Just $100 Down",
+          "measured": "2026-12-11",
+          "subs": 2040,
+          "matching": 12
+        },
+        {
+          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+          "title": "Cheap Acres Australia",
+          "topic": "Дешёвые дома и земля в Австралии",
+          "videoId": "0m-PB4jVSnM",
+          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
+          "measured": "2026-12-07",
+          "subs": 668,
+          "matching": 6
+        }
+      ]
     },
     {
       "anchor": {
@@ -1770,7 +2035,8 @@
       "query": "pope john",
       "baseline": 6,
       "examples": [],
-      "rank": 6.7505838134345035
+      "rank": 6.7505838134345035,
+      "peers": []
     },
     {
       "anchor": {
@@ -1808,7 +2074,19 @@
       "query": "life inside",
       "baseline": 6,
       "examples": [],
-      "rank": 6.659681773127975
+      "rank": 6.659681773127975,
+      "peers": [
+        {
+          "id": "UCtbgA3dnDutKRDjeMiNP_xg",
+          "title": "Inside the History",
+          "topic": "Древние цивилизации и тайны истории",
+          "videoId": "l9gvqoSjie0",
+          "videoTitle": "Göbekli Tepe Explained: Did Hunter-Gatherers Build the World's First Temple?",
+          "measured": "2026-12-10",
+          "subs": 258,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1846,7 +2124,8 @@
       "query": "tool brands",
       "baseline": 9,
       "examples": [],
-      "rank": 6.561546228495191
+      "rank": 6.561546228495191,
+      "peers": []
     },
     {
       "anchor": {
@@ -1884,7 +2163,49 @@
       "query": "women over",
       "baseline": 7,
       "examples": [],
-      "rank": 6.372429407603663
+      "rank": 6.372429407603663,
+      "peers": [
+        {
+          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+          "title": "Ever Chic At 50",
+          "topic": "Стиль и мода для женщин 50+",
+          "videoId": "UnMg2kgUyww",
+          "videoTitle": "DON'T Get the “Granny” Cut! 5 Haircuts That Make Women Over 60 Look Younger Instantly ",
+          "measured": "2026-12-09",
+          "subs": 7880,
+          "matching": 0
+        },
+        {
+          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+          "title": "Ageless style guide",
+          "topic": "Стиль и гардероб для женщин 50+",
+          "videoId": "ff6TTPeeahA",
+          "videoTitle": "5 Pants white Women Should Stop Wearing After 50+ (And What to Wear Instead)",
+          "measured": "2026-11-26",
+          "subs": 361,
+          "matching": 0
+        },
+        {
+          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+          "title": "Classy Over 60",
+          "topic": "Стиль и мода для женщин 60+",
+          "videoId": "3g7aqGZqNrg",
+          "videoTitle": "Women Over 60: These Colors Make You Look Poor, Never Wear Them! (Wear This Instead)",
+          "measured": "2026-11-26",
+          "subs": 713,
+          "matching": 0
+        },
+        {
+          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+          "title": "EverGrace Style",
+          "topic": "Стиль и гардероб для женщин за 60",
+          "videoId": "ZsHXoURiAaY",
+          "videoTitle": "The Best Clothing Shapes for Petite Women Over 60 — Look Taller, Elegant & Beautifully Proportioned!",
+          "measured": "2026-11-26",
+          "subs": 2810,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1922,7 +2243,8 @@
       "query": "medieval england",
       "baseline": 6,
       "examples": [],
-      "rank": 6.278810669873003
+      "rank": 6.278810669873003,
+      "peers": []
     },
     {
       "anchor": {
@@ -1960,7 +2282,8 @@
       "query": "female psychology",
       "baseline": 8,
       "examples": [],
-      "rank": 5.929031681389123
+      "rank": 5.929031681389123,
+      "peers": []
     },
     {
       "anchor": {
@@ -1998,7 +2321,8 @@
       "query": "simon sinek",
       "baseline": 8,
       "examples": [],
-      "rank": 5.699590851201489
+      "rank": 5.699590851201489,
+      "peers": []
     },
     {
       "anchor": {
@@ -2036,7 +2360,8 @@
       "query": "child deadpool",
       "baseline": 4.5,
       "examples": [],
-      "rank": 5.665018609727564
+      "rank": 5.665018609727564,
+      "peers": []
     },
     {
       "anchor": {
@@ -2074,7 +2399,8 @@
       "query": "1896 invention",
       "baseline": 7,
       "examples": [],
-      "rank": 5.353667745935618
+      "rank": 5.353667745935618,
+      "peers": []
     },
     {
       "anchor": {
@@ -2112,7 +2438,8 @@
       "query": "jim blount",
       "baseline": 6,
       "examples": [],
-      "rank": 5.248931016981376
+      "rank": 5.248931016981376,
+      "peers": []
     },
     {
       "anchor": {
@@ -2150,7 +2477,8 @@
       "query": "georgia towns",
       "baseline": 11,
       "examples": [],
-      "rank": 5.23790661557921
+      "rank": 5.23790661557921,
+      "peers": []
     },
     {
       "anchor": {
@@ -2188,7 +2516,8 @@
       "query": "gaur gopal",
       "baseline": 8,
       "examples": [],
-      "rank": 5.207742418837636
+      "rank": 5.207742418837636,
+      "peers": []
     },
     {
       "anchor": {
@@ -2226,7 +2555,8 @@
       "query": "dueños diésel",
       "baseline": 6,
       "examples": [],
-      "rank": 5.183109585740947
+      "rank": 5.183109585740947,
+      "peers": []
     },
     {
       "anchor": {
@@ -2264,7 +2594,8 @@
       "query": "american trick",
       "baseline": 7,
       "examples": [],
-      "rank": 5.175943028454343
+      "rank": 5.175943028454343,
+      "peers": []
     },
     {
       "anchor": {
@@ -2302,7 +2633,8 @@
       "query": "ford fathom",
       "baseline": 8,
       "examples": [],
-      "rank": 5.150232110480766
+      "rank": 5.150232110480766,
+      "peers": []
     },
     {
       "anchor": {
@@ -2340,7 +2672,8 @@
       "query": "cheap suvs",
       "baseline": 8,
       "examples": [],
-      "rank": 5.147567667813344
+      "rank": 5.147567667813344,
+      "peers": []
     },
     {
       "anchor": {
@@ -2378,7 +2711,39 @@
       "query": "black ceo",
       "baseline": 6.5,
       "examples": [],
-      "rank": 5.129487451833826
+      "rank": 5.129487451833826,
+      "peers": [
+        {
+          "id": "UCKRhy8U6EhyyexBKvo1dr6Q",
+          "title": "Gold Story Cinema",
+          "topic": "ИИ-драмы и поучительные фильмы",
+          "videoId": "qBjh7pBtgy4",
+          "videoTitle": "She Lost Her Job Feeding a Homeless Old Man—But Her Kindness Saved His Life | Full Movie",
+          "measured": "2026-12-10",
+          "subs": 6560,
+          "matching": 0
+        },
+        {
+          "id": "UCCi1WY2YYyDitpbjewgQuGw",
+          "title": "Velora Pictures",
+          "topic": "ИИ-драмы и поучительные мыльные оперы",
+          "videoId": "ens5b65Emiw",
+          "videoTitle": "Her Fiancé Abandoned Her at the Altar… Then the Florist Changed Everything",
+          "measured": "2026-12-10",
+          "subs": 1720,
+          "matching": 0
+        },
+        {
+          "id": "UC0FlZo9pmBJg17kMn9Id7qg",
+          "title": "Joshua Booth",
+          "topic": "Поучительные ИИ-драмы и социальные истории",
+          "videoId": "d6HU1CQlN8k",
+          "videoTitle": "Billionaire Mom Hid 14 Cameras to Test Her Son's Fiancée — Grandma Heard Everything | Full Movie",
+          "measured": "2026-11-28",
+          "subs": 4640,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -2416,7 +2781,8 @@
       "query": "stop buying",
       "baseline": 8,
       "examples": [],
-      "rank": 5.068591176271057
+      "rank": 5.068591176271057,
+      "peers": []
     },
     {
       "anchor": {
@@ -2454,7 +2820,8 @@
       "query": "deutschland hat",
       "baseline": 5.5,
       "examples": [],
-      "rank": 5.044308233351265
+      "rank": 5.044308233351265,
+      "peers": []
     },
     {
       "anchor": {
@@ -2492,7 +2859,8 @@
       "query": "neville goddard",
       "baseline": 8,
       "examples": [],
-      "rank": 4.981019405377154
+      "rank": 4.981019405377154,
+      "peers": []
     },
     {
       "anchor": {
@@ -2530,7 +2898,8 @@
       "query": "sent away",
       "baseline": 6.5,
       "examples": [],
-      "rank": 4.757152011546086
+      "rank": 4.757152011546086,
+      "peers": []
     },
     {
       "anchor": {
@@ -2568,7 +2937,8 @@
       "query": "invention could",
       "baseline": 8,
       "examples": [],
-      "rank": 4.6537857083085985
+      "rank": 4.6537857083085985,
+      "peers": []
     },
     {
       "anchor": {
@@ -2606,7 +2976,8 @@
       "query": "frugal habits",
       "baseline": 14,
       "examples": [],
-      "rank": 3.9793542966250417
+      "rank": 3.9793542966250417,
+      "peers": []
     },
     {
       "anchor": {
@@ -2644,7 +3015,8 @@
       "query": "shaking entire",
       "baseline": 8,
       "examples": [],
-      "rank": 3.94690846588278
+      "rank": 3.94690846588278,
+      "peers": []
     }
   ],
   "results": {

@@ -131,3 +131,6 @@ assert.equal(new Set(variants.map(i => i.id)).size, 7);
 assert.equal(variants.filter(i => i.format === '3d_animation').length, 4);
 console.log('Opportunity ranking, expansion, freshness and RPM checks passed.');
 
+const tubeItem={...item,source:'tube',anchor:{id:result.reading.entrants[0].id}};
+assert.equal(engine.status({...result,item:tubeItem},now),'insufficient','Require five independent entrants beyond the channel which triggered discovery');
+assert.equal(engine.status({...result,item:{...tubeItem,anchor:{id:'another'}}},now),'recommended');

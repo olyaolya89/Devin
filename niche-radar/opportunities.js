@@ -286,6 +286,12 @@
         hops < 1 || recentTitles < 5) return 'insufficient';
     if (weeklyPressure > 5 || cloneChannels > 4) return 'crowded';
     if (result.recent?.comparable >= 3 && result.recent.growing * 2 < result.recent.comparable) return 'cooling';
+    if (result.item?.source === 'tube') {
+      // The hit which triggered discovery cannot by itself demonstrate repeatability.
+      const independent = (reading.entrants || []).filter(c => c.id !== result.item.anchor?.id);
+      if (independent.length < 5) return 'insufficient';
+      if (independent.filter(c => c.state === 'growing').length / independent.length < 0.6) return 'weak';
+    }
     if (reading.score < 65 || reading.growing / reading.comparable < 0.6) return 'weak';
     if (!(rpm.count >= 2) || !Number.isFinite(rpm.observed)) return 'rpm_unknown';
     if (rpm.evidence && rpm.evidence.filter(row => row.value >= MIN_RPM).length < 2) return 'rpm_low';
