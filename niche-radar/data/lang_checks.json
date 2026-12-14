@@ -154,15 +154,15 @@
     "checked_at": "2026-12-13"
   },
   "collectibles|en": {
-    "channels": 2,
-    "videos": 2,
+    "channels": 4,
+    "videos": 4,
     "query": "most valuable antiques ranked",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "NZ",
-    "raw_videos": 5,
-    "checked_at": "2026-11-28"
+    "region_code": "CA",
+    "raw_videos": 9,
+    "checked_at": "2026-12-14"
   },
   "true_crime|en": {
     "channels": 1,
@@ -1060,7 +1060,7 @@
     "language": "fi",
     "region_code": "FI",
     "raw_videos": 0,
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-14"
   },
   "history|no": {
     "channels": 0,
@@ -1070,8 +1070,8 @@
     "market_verified": true,
     "language": "no",
     "region_code": "NO",
-    "raw_videos": 0,
-    "checked_at": "2026-11-27"
+    "raw_videos": 1,
+    "checked_at": "2026-12-14"
   },
   "engineering|no": {
     "channels": 0,
@@ -1082,7 +1082,7 @@
     "language": "no",
     "region_code": "NO",
     "raw_videos": 0,
-    "checked_at": "2026-11-27"
+    "checked_at": "2026-12-14"
   },
   "history|sv": {
     "channels": 0,
@@ -1093,7 +1093,7 @@
     "language": "sv",
     "region_code": "SE",
     "raw_videos": 0,
-    "checked_at": "2026-11-27"
+    "checked_at": "2026-12-14"
   },
   "engineering|sv": {
     "channels": 0,
@@ -1104,29 +1104,29 @@
     "language": "sv",
     "region_code": "SE",
     "raw_videos": 0,
-    "checked_at": "2026-11-27"
+    "checked_at": "2026-12-14"
   },
   "history|ja": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 6,
+    "videos": 23,
     "query": "日本の知られざる歴史 解説",
     "language_verified": true,
     "market_verified": true,
     "language": "ja",
     "region_code": "JP",
-    "raw_videos": 9,
-    "checked_at": "2026-11-27"
+    "raw_videos": 25,
+    "checked_at": "2026-12-14"
   },
   "engineering|ja": {
-    "channels": 0,
-    "videos": 0,
+    "channels": 1,
+    "videos": 1,
     "query": "日本の巨大インフラ メガプロジェクト 解説",
     "language_verified": true,
     "market_verified": true,
     "language": "ja",
     "region_code": "JP",
-    "raw_videos": 0,
-    "checked_at": "2026-11-27"
+    "raw_videos": 1,
+    "checked_at": "2026-12-14"
   },
   "history|ko": {
     "channels": 3,

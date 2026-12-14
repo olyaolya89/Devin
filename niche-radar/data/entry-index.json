@@ -6,8 +6,8 @@
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-12T00:11:13.466Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z"
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z",
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z"
   },
   "opportunities": {
     "pt|PT|stock_footage|tecnologia chinesa": {
@@ -493,6 +493,117 @@
       "priorEntrants": 0,
       "rivals": [],
       "partial": false
+    },
+    "es|ES|highlights|como duermen": {
+      "version": 4,
+      "item": {
+        "niche": "engineering",
+        "label": "Жизнь и работа на экстремальных объектах · como duermen",
+        "language": "es",
+        "country": "ES",
+        "format": "highlights",
+        "query": "como duermen",
+        "queries": [
+          "como duermen",
+          "Cómo Duermen los Fareros en Medio del Océano con Tormenta",
+          "Cómo Duermen los Técnicos de Aerogeneradores en Medio del Océano",
+          "Cómo Duermen los Presos en una Cárcel de Rusia a -50ºC"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCec6FiGAHqzjTUgj7biUYMA",
+          "title": "Analisis Facil",
+          "videoId": "6xYuTep9nRk",
+          "views": 4123153,
+          "creators": 1
+        },
+        "id": "es|ES|highlights|como duermen"
+      },
+      "date": "2026-12-14T20:36:45.398Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-14T20:36:45.398Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 2,
+      "eligible": 2,
+      "hops": 0,
+      "searches": 1,
+      "cloneChannels": 0,
+      "recentTitles": 1,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": true
+    },
+    "es|ES|3d_animation|accidente aereo": {
+      "version": 4,
+      "item": {
+        "niche": "aviation",
+        "label": "Авиакатастрофы · 3D-реконструкция",
+        "language": "es",
+        "country": "ES",
+        "format": "3d_animation",
+        "query": "accidente aéreo",
+        "queries": [
+          "accidente aéreo",
+          "reconstrucción 3d vuelo",
+          "desastre aéreo animación"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "es|ES|3d_animation|accidente aereo"
+      },
+      "date": "2026-12-14T20:36:46.673Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-14T20:36:46.673Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 5.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCljvC1zvcTCtVKiguPq9JxQ",
+          "title": "Víctor Vic: Reconstrucción de Accidentes Aéreos",
+          "video": "_n5RL7YQad4"
+        }
+      ],
+      "checked": 3,
+      "eligible": 3,
+      "hops": 0,
+      "searches": 1,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": true
     }
   },
   "opportunity_attempts": {
