@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14T08:58:19.972Z",
+  "date": "2026-12-14T09:04:02.223Z",
   "collected": "2026-12-13T18:53:43.198615Z",
   "searches": 36,
   "excluded": 83,
@@ -2648,216 +2648,24 @@
     }
   ],
   "results": {
-    "en|US|stock_footage|five guys": {
+    "en|GB|stock_footage|cruise ship life": {
       "version": 4,
       "item": {
         "anchor": {
-          "id": "UCOwywQzlbTTWdZA0Oxwhf9w",
-          "title": "Mr. Company",
-          "subs": 1700,
-          "videoId": "2kHyyIuY7MY",
-          "videoTitle": "Five Guys Is (Finally) Getting What They Deserve…",
-          "views": 717000,
-          "published": "2026-11-22T14:45:01Z",
-          "first": "2026-10-31T17:16:04Z",
-          "ageKnown": true,
-          "measured": "2026-12-08",
-          "found": "2026-11-25",
-          "via": "the history of the fast food chain",
-          "baseline": 91429,
-          "median": 310798.5,
-          "sample": 6,
-          "steady": true,
-          "jump": true,
-          "breakout": true
-        },
-        "language": "en",
-        "country": "US",
-        "format": "stock_footage",
-        "niche": "business",
-        "label": "История корпораций и брендов",
-        "queries": [
-          "five guys",
-          "rise fall",
-          "fall chipotle"
-        ],
-        "source": "tube",
-        "id": "en|US|stock_footage|five guys",
-        "query": "five guys",
-        "baseline": 12,
-        "examples": [],
-        "rank": 12.626098723478474
-      },
-      "date": "2026-12-14T08:55:57.660Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-14T08:55:57.660Z",
-        "entrants": [],
-        "rivals": 1,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 6,
-        "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 12,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 1,
-      "uncertain": [
-        {
-          "id": "UCp1h7EH_fXhcozp2iq0OI8w",
-          "title": "Brink & Back",
-          "video": "qy4eaBKQZ44"
-        },
-        {
-          "id": "UCv_fJkSAAXAiUQi8BlB_hgw",
-          "title": "Parke Jones",
-          "video": "UkH-xgDX_zA"
-        },
-        {
-          "id": "UC-mfn4ibOC5ewLcpmgl0C4g",
-          "title": "Michael Girdley",
-          "video": "fOu65bR7rjU"
-        },
-        {
-          "id": "UCWZF_uk1dIBR9b322G4ZINA",
-          "title": "Pink Book Lessons",
-          "video": "WyV-BYbaovA"
-        },
-        {
-          "id": "UCoH6fiOS8BJSGDgFYSdxIuQ",
-          "title": "Business Unlocked",
-          "video": "CR3BLAMbto4"
-        },
-        {
-          "id": "UCEhkqjDQSaVysGToKr3ofHw",
-          "title": "Business Takeover",
-          "video": "8q8FvO-gptU"
-        }
-      ],
-      "checked": 22,
-      "eligible": 22,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 1,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UC-SGmJr_HDTRDa7qSohBIqw",
-          "title": "Chain of Empires"
-        }
-      ],
-      "partial": false
-    },
-    "en|US|highlights|everyone wrong": {
-      "version": 4,
-      "item": {
-        "anchor": {
-          "id": "UCHg04YCCO9wuIWWxSEIKnuA",
-          "title": "Jason Pixel",
-          "subs": 1750,
-          "videoId": "fw0r8qTmzIs",
-          "videoTitle": "Everyone Was WRONG About Raul In GTA 6",
-          "views": 609697,
-          "published": "2026-11-27T02:07:48Z",
-          "first": "2026-11-27T02:07:48Z",
-          "ageKnown": true,
-          "measured": "2026-12-09",
-          "found": "2026-12-09",
-          "via": "gta lore mysteries explained",
-          "baseline": 29465,
-          "median": 142908,
-          "sample": 4,
-          "steady": true,
-          "jump": true,
-          "breakout": true
-        },
-        "language": "en",
-        "country": "US",
-        "format": "highlights",
-        "niche": "gaming",
-        "label": "Разбор сюжетного лора и деталей GTA",
-        "queries": [
-          "everyone wrong",
-          "wrong raul",
-          "raul gta"
-        ],
-        "source": "tube",
-        "id": "en|US|highlights|everyone wrong",
-        "query": "everyone wrong",
-        "baseline": 4,
-        "examples": [],
-        "rank": 12.543320769832222
-      },
-      "date": "2026-12-14T08:57:56.292Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-14T08:57:56.292Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 4,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 26,
-      "eligible": 26,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 1,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
-    "en|GB|stock_footage|old suvs": {
-      "version": 4,
-      "item": {
-        "anchor": {
-          "id": "UCuyyfaDcGWk9R9-wII8W1bw",
-          "title": "The Rig Geek",
-          "subs": 1240,
-          "videoId": "8_FLWNoOXVg",
-          "videoTitle": "10 Old SUVs Nobody Wants Anymore — But They’re From the Last Era Before SUVs Became Luxury Cars",
-          "views": 210281,
-          "published": "2026-11-16T20:00:25Z",
-          "first": "2026-10-16T19:06:52Z",
-          "ageKnown": true,
-          "measured": "2026-12-09",
-          "found": "2026-12-09",
-          "via": "dirt cheap suvs nobody buys",
-          "baseline": 1720,
-          "median": 6264,
+          "id": "UC4hSUooV6lgML6PjNA1rsgA",
+          "title": "Cruise Ship Uncovered",
+          "subs": 16500,
+          "videoId": "_jYbz5H2HgE",
+          "videoTitle": "Anthem of the Seas: 12 Hours Trapped in a Bomb Cyclone Storm",
+          "views": 447163,
+          "published": "2026-12-05T15:54:19Z",
+          "first": "2026-10-19T08:38:41Z",
+          "ageKnown": false,
+          "measured": "2026-12-10",
+          "found": "2026-11-26",
+          "via": "the world's largest ship graveyard",
+          "baseline": 8403,
+          "median": 49548.5,
           "sample": 10,
           "steady": true,
           "jump": true,
@@ -2866,25 +2674,124 @@
         "language": "en",
         "country": "GB",
         "format": "stock_footage",
-        "niche": "auto",
-        "label": "Выбор и надежность б/у внедорожников",
+        "niche": "travel",
+        "label": "Устройство и экономика круизных лайнеров",
         "queries": [
-          "old suvs",
-          "suvs nobody",
-          "nobody wants"
+          "cruise ship life",
+          "inside cruise ships",
+          "cruise ship secrets"
         ],
         "source": "tube",
-        "id": "en|GB|stock_footage|old suvs",
-        "query": "old suvs",
-        "baseline": 8,
+        "refined": true,
+        "id": "en|GB|stock_footage|cruise ship life",
+        "query": "cruise ship life",
+        "baseline": 9,
         "examples": [],
-        "rank": 12.231931805846106
+        "rank": 8.448718496652877
       },
-      "date": "2026-12-14T08:58:09.901Z",
+      "date": "2026-12-14T09:00:06.778Z",
       "reading": {
         "version": 1,
         "score": null,
-        "date": "2026-12-14T08:58:09.901Z",
+        "date": "2026-12-14T09:00:06.778Z",
+        "entrants": [
+          {
+            "id": "UC4hSUooV6lgML6PjNA1rsgA",
+            "title": "Cruise Ship Uncovered",
+            "state": "growing",
+            "ordinary": 76774.5,
+            "firstInNiche": "2026-10-06T22:08:18.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 1,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 1,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 9,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCNUnyo9_JYN1lI3c7-75Gog",
+          "title": "The Travel Munchers",
+          "video": "IkM2m8eCCvQ"
+        }
+      ],
+      "checked": 9,
+      "eligible": 9,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 5,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UC4hSUooV6lgML6PjNA1rsgA",
+          "title": "Cruise Ship Uncovered"
+        }
+      ],
+      "partial": false
+    },
+    "en|NZ|stock_footage|reliable used cars": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCTbPWfk_949xyqinn4GMBUg",
+          "title": "The Car Lab NZ",
+          "subs": 1600,
+          "videoId": "G_k8Kr8UAqo",
+          "videoTitle": "5 Dirt-Cheap Cars Nobody Buys (But They'll Outlast Every New Car)",
+          "views": 43279,
+          "published": "2026-11-21T21:00:28Z",
+          "first": "2026-11-01T21:00:11Z",
+          "ageKnown": false,
+          "measured": "2026-12-09",
+          "found": "2026-11-22",
+          "via": "dirt cheap suvs nobody buys",
+          "baseline": 7318,
+          "median": 6986,
+          "sample": 10,
+          "steady": true,
+          "jump": true,
+          "breakout": false
+        },
+        "language": "en",
+        "country": "NZ",
+        "format": "stock_footage",
+        "niche": "auto",
+        "label": "Обзоры и выбор автомобилей",
+        "queries": [
+          "reliable used cars",
+          "cars to avoid",
+          "best cheap cars"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|NZ|stock_footage|reliable used cars",
+        "query": "reliable used cars",
+        "baseline": 8,
+        "examples": [],
+        "rank": 8.447923188691103
+      },
+      "date": "2026-12-14T09:02:02.848Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-14T09:02:02.848Z",
         "entrants": [],
         "rivals": 0,
         "growing": 0,
@@ -2907,15 +2814,123 @@
       },
       "inspected": 0,
       "uncertain": [],
-      "checked": 11,
-      "eligible": 11,
+      "checked": 1,
+      "eligible": 1,
+      "hops": 1,
+      "searches": 5,
+      "cloneChannels": 0,
+      "recentTitles": 2,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|photos_stock|what happened descendants": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCNhHkXnPWIV3fI7UmhmEZqQ",
+          "title": "Uncommon Families",
+          "subs": 7450,
+          "videoId": "lfwzfvqJCI8",
+          "videoTitle": "What Happened to the Hatfields and McCoys? Their Descendants Today",
+          "views": 182016,
+          "published": "2026-11-29T16:29:34Z",
+          "first": "2026-09-01T20:00:19Z",
+          "ageKnown": true,
+          "measured": "2026-12-12",
+          "found": "2026-12-11",
+          "via": "the real story of the von",
+          "baseline": 8094,
+          "median": 4581,
+          "sample": 9,
+          "steady": false,
+          "jump": true,
+          "breakout": true
+        },
+        "language": "en",
+        "country": "US",
+        "format": "photos_stock",
+        "niche": "history",
+        "label": "Истории необычных семей и династий",
+        "queries": [
+          "what happened descendants",
+          "historical family mysteries",
+          "famous families history"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|photos_stock|what happened descendants",
+        "query": "what happened descendants",
+        "baseline": 6,
+        "examples": [],
+        "rank": 8.405375013655014
+      },
+      "date": "2026-12-14T09:02:05.748Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-14T09:02:05.748Z",
+        "entrants": [
+          {
+            "id": "UCNhHkXnPWIV3fI7UmhmEZqQ",
+            "title": "Uncommon Families",
+            "state": "low",
+            "ordinary": 4100,
+            "firstInNiche": "2026-09-01T20:00:19.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 3,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCsc0AQkAh_2cQmxqwD6VWRw",
+          "title": "Ancestry",
+          "video": "_ntfDZ26ThA"
+        },
+        {
+          "id": "UCngl0-vnMKQJ_YxZRWmtPWg",
+          "title": "Royal Memories",
+          "video": "JFCrFDbCtJs"
+        },
+        {
+          "id": "UCZ7h7CQZ0IjOLGXTJbF1Ljg",
+          "title": "Banijay Mystery",
+          "video": "1iKunpKHjtI"
+        }
+      ],
+      "checked": 14,
+      "eligible": 14,
       "hops": 2,
       "searches": 6,
       "cloneChannels": 0,
       "recentTitles": 1,
       "weeklyPressure": 0,
       "priorEntrants": 0,
-      "rivals": [],
+      "rivals": [
+        {
+          "id": "UCNhHkXnPWIV3fI7UmhmEZqQ",
+          "title": "Uncommon Families"
+        }
+      ],
       "partial": false
     }
   }
