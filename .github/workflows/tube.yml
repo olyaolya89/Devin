@@ -1,6 +1,11 @@
 name: Discover Radar Tube niches
 on:
   workflow_dispatch:
+    inputs:
+      measure_only:
+        description: Check the next three classified topics without repeating the video collection
+        type: boolean
+        default: false
   schedule:
     - cron: '30 5 * * *'
 permissions:
@@ -17,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python niche-radar/collector/tube.py
+        if: ${{ !inputs.measure_only }}
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - uses: actions/setup-node@v4
@@ -28,6 +34,7 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GOOGLE }}
+          MEASURE_ONLY: ${{ inputs.measure_only }}
           NEXLEV_API_KEY: ${{ secrets.NEXLEV_API_KEY }}
       - name: Save videos
         run: |

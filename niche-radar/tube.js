@@ -77,12 +77,12 @@ async function load(){
 $('#reload').onclick=load;
 $('#filtersBtn').onclick=()=>{$('#filters').hidden=!$('#filters').hidden;$('#filtersBtn').setAttribute('aria-expanded',!$('#filters').hidden)};
 $('#filters').onsubmit=e=>e.preventDefault();
-for(const el of document.querySelectorAll('input,select'))el.addEventListener('input',()=>{limit=24;render()});
+for(const el of document.querySelectorAll('#referenceFeed input,#referenceFeed select'))el.addEventListener('input',()=>{limit=24;render()});
 $('#more').onclick=()=>{limit+=24;render()};
 $('#close').onclick=()=>$('#detail').close();
 $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;limit=24;render()}};
 $('#reset').onclick=()=>{$('#filters').reset();$('#q').value='';tab='all';limit=24;render()};
-document.querySelector('.quick').onclick=e=>{const p=e.target.dataset.preset;if(!p)return;$('#filters').reset();tab='all';
+document.querySelector('#referenceFeed .quick').onclick=e=>{const p=e.target.dataset.preset;if(!p)return;$('#filters').reset();tab='all';
  if(p==='week')$('#days').value='7';if(p==='small')$('#maxSubs').value='10000';if(p==='hits')$('#minRatio').value='3';if(p==='rpm')$('#rpm').value='4';limit=24;render()};
 $('#grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.detail)return detail(b.dataset.detail);
  const kind=b.dataset.save?'saved':'liked',set=kind==='saved'?saved:liked,id=b.dataset.save||b.dataset.like;
