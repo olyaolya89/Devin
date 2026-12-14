@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14T09:04:02.223Z",
-  "collected": "2026-12-13T18:53:43.198615Z",
+  "date": "2026-12-14T23:11:54.685Z",
+  "collected": "2026-12-14T20:30:12.352970Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 349,
-  "signals": 69,
-  "attempts": 3,
-  "unavailable": false,
+  "scanned": 429,
+  "signals": 70,
+  "attempts": 2,
+  "unavailable": true,
   "provider": false,
   "items": [
     {
@@ -34,30 +34,20 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "business",
-      "label": "История корпораций и брендов",
+      "label": "Кризис и падение брендов фастфуда",
       "queries": [
-        "five guys",
-        "rise fall",
-        "fall chipotle"
+        "fast food downfall",
+        "rise fall fast food",
+        "fast food business collapse"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|five guys",
-      "query": "five guys",
+      "refined": true,
+      "id": "en|US|stock_footage|fast food downfall",
+      "query": "fast food downfall",
       "baseline": 12,
       "examples": [],
       "rank": 12.626098723478474,
-      "peers": [
-        {
-          "id": "UCrD4W9VJ43iUzgvtO7APnJA",
-          "title": "Fallen Tickers",
-          "topic": "Истории краха корпораций и брендов",
-          "videoId": "j5VjkBmCH6g",
-          "videoTitle": "Pepsi Actually Wins the Taste Test. So Why Does Coke Win?",
-          "measured": "2026-12-08",
-          "subs": 2390,
-          "matching": 0
-        }
-      ]
+      "peers": []
     },
     {
       "anchor": {
@@ -84,15 +74,16 @@
       "country": "US",
       "format": "highlights",
       "niche": "gaming",
-      "label": "Разбор сюжетного лора и деталей GTA",
+      "label": "Теории и скрытые детали сюжета GTA 6",
       "queries": [
-        "everyone wrong",
-        "wrong raul",
-        "raul gta"
+        "GTA 6 lore secrets",
+        "GTA 6 story theories",
+        "GTA 6 hidden details"
       ],
       "source": "tube",
-      "id": "en|US|highlights|everyone wrong",
-      "query": "everyone wrong",
+      "refined": true,
+      "id": "en|US|highlights|gta 6 lore secrets",
+      "query": "GTA 6 lore secrets",
       "baseline": 4,
       "examples": [],
       "rank": 12.543320769832222,
@@ -123,15 +114,16 @@
       "country": "GB",
       "format": "stock_footage",
       "niche": "auto",
-      "label": "Выбор и надежность б/у внедорожников",
+      "label": "Надежные и долговечные б/у внедорожники",
       "queries": [
-        "old suvs",
-        "suvs nobody",
-        "nobody wants"
+        "reliable used SUVs",
+        "cheap old SUVs",
+        "best used SUVs reliability"
       ],
       "source": "tube",
-      "id": "en|GB|stock_footage|old suvs",
-      "query": "old suvs",
+      "refined": true,
+      "id": "en|GB|stock_footage|reliable used suvs",
+      "query": "reliable used SUVs",
       "baseline": 8,
       "examples": [],
       "rank": 12.231931805846106,
@@ -162,15 +154,16 @@
       "country": "GB",
       "format": "screencast_slides",
       "niche": "food",
-      "label": "Разбор состава продуктов и экономия",
+      "label": "Экспертиза состава продуктов из супермаркетов",
       "queries": [
-        "found labels",
-        "cheap coffee",
-        "coffee better"
+        "supermarket food investigation",
+        "supermarket food quality test",
+        "UK supermarket brands tested"
       ],
       "source": "tube",
-      "id": "en|GB|screencast_slides|found labels",
-      "query": "found labels",
+      "refined": true,
+      "id": "en|GB|screencast_slides|supermarket food investigation",
+      "query": "supermarket food investigation",
       "baseline": 6,
       "examples": [],
       "rank": 11.813886771872255,
@@ -201,15 +194,16 @@
       "country": "GB",
       "format": "stock_footage",
       "niche": "religion",
-      "label": "Духовная война и демонология",
+      "label": "Эзотерические теории об одержимости и духах",
       "queries": [
-        "nikola tesla",
-        "tesla said",
-        "signs demon"
+        "demon signs spiritual warfare",
+        "Nikola Tesla demon spirits",
+        "evil spirits warning signs"
       ],
       "source": "tube",
-      "id": "en|GB|stock_footage|nikola tesla",
-      "query": "nikola tesla",
+      "refined": true,
+      "id": "en|GB|stock_footage|demon signs spiritual warfare",
+      "query": "demon signs spiritual warfare",
       "baseline": 6,
       "examples": [],
       "rank": 11.694616041590264,
@@ -240,15 +234,16 @@
       "country": "US",
       "format": "ai_video",
       "niche": "health",
-      "label": "Мужское здоровье и натуральные рецепты",
+      "label": "Натуральные средства для мужского кровообращения",
       "queries": [
-        "mia khalifa",
-        "olive oil",
-        "senior men"
+        "male circulation natural remedies",
+        "men stamina olive oil",
+        "boost blood flow naturally"
       ],
       "source": "tube",
-      "id": "en|US|ai_video|mia khalifa",
-      "query": "mia khalifa",
+      "refined": true,
+      "id": "en|US|ai_video|male circulation natural remedies",
+      "query": "male circulation natural remedies",
       "baseline": 10,
       "examples": [],
       "rank": 11.558869037006533,
@@ -279,15 +274,16 @@
       "country": "GB",
       "format": "stock_footage",
       "niche": "gaming",
-      "label": "Анализ видеоигр и геймдизайна",
+      "label": "Критика и проблемы геймплея GTA 6",
       "queries": [
-        "gta feels",
-        "feels something",
-        "something off"
+        "GTA 6 critique",
+        "GTA 6 gameplay issues",
+        "is GTA 6 disappointing"
       ],
       "source": "tube",
-      "id": "en|GB|stock_footage|gta feels",
-      "query": "gta feels",
+      "refined": true,
+      "id": "en|GB|stock_footage|gta 6 critique",
+      "query": "GTA 6 critique",
       "baseline": 4,
       "examples": [],
       "rank": 11.543672879239319,
@@ -318,15 +314,16 @@
       "country": "US",
       "format": "2d_animation",
       "niche": "history",
-      "label": "Мифы, легенды и древняя история",
+      "label": "Смерти богов и героев в мифологии",
       "queries": [
-        "greek villain",
-        "son zeus",
-        "zeus died"
+        "Greek mythology deaths explained",
+        "how mythological gods died",
+        "Greek mythology lore"
       ],
       "source": "tube",
-      "id": "en|US|2d_animation|greek villain",
-      "query": "greek villain",
+      "refined": true,
+      "id": "en|US|2d_animation|greek mythology deaths explained",
+      "query": "Greek mythology deaths explained",
       "baseline": 6,
       "examples": [],
       "rank": 11.117778976838022,
@@ -357,120 +354,20 @@
       "country": "US",
       "format": "ai_illustrations",
       "niche": "comics",
-      "label": "Альтернативные сюжеты и фанатские истории по аниме",
+      "label": "Альтернативные сюжеты и кроссоверы по Jujutsu Kaisen",
       "queries": [
-        "dragon ball",
-        "satoru gojo",
-        "yuji raised"
+        "Jujutsu Kaisen What If",
+        "Gojo anime crossover",
+        "Sukuna What If story"
       ],
       "source": "tube",
-      "id": "en|US|ai_illustrations|dragon ball",
-      "query": "dragon ball",
+      "refined": true,
+      "id": "en|US|ai_illustrations|jujutsu kaisen what if",
+      "query": "Jujutsu Kaisen What If",
       "baseline": 4.5,
       "examples": [],
       "rank": 10.87820278622168,
-      "peers": [
-        {
-          "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
-          "title": "Unwritten Timelinez",
-          "topic": "Альтернативные истории и теории по аниме",
-          "videoId": "xhsHHNUcQpw",
-          "videoTitle": "What If Sukuna Fought for Yuji at Shibuya?",
-          "measured": "2026-12-10",
-          "subs": 7370,
-          "matching": 0
-        },
-        {
-          "id": "UCawTS_e9A_9IHJ7gFP3nxqw",
-          "title": "ANIFIC",
-          "topic": "Альтернативные истории аниме What If",
-          "videoId": "C5CPoczSUYQ",
-          "videoTitle": "Naruto Was The Son Of Lucifer? He Inherited Heaven & Hell Powers!",
-          "measured": "2026-12-10",
-          "subs": 23700,
-          "matching": 0
-        },
-        {
-          "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
-          "title": "Violetmoon",
-          "topic": "Альтернативные сюжеты и фанфики по аниме",
-          "videoId": "EPBYca_mplE",
-          "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
-          "measured": "2026-12-10",
-          "subs": 1800,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "anchor": {
-        "id": "UCCi1WY2YYyDitpbjewgQuGw",
-        "title": "Velora Pictures",
-        "subs": 1720,
-        "videoId": "pnqOuYFSKsg",
-        "videoTitle": "Poor Waitress Begged a Ruthless Lawyer to Find Her Stolen Daughter… Then She Saw the Adoption Papers",
-        "views": 44048,
-        "published": "2026-11-14T21:00:07Z",
-        "first": "2026-10-17T21:05:40Z",
-        "ageKnown": true,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "she humiliated a poor man at",
-        "baseline": 13855,
-        "median": 32949.5,
-        "sample": 6,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "niche": "pov_stories",
-      "label": "ИИ-драмы и поучительные мыльные оперы",
-      "queries": [
-        "knowing she",
-        "poor waitress",
-        "waitress begged"
-      ],
-      "source": "tube",
-      "id": "en|US|ai_video|knowing she",
-      "query": "knowing she",
-      "baseline": 6.5,
-      "examples": [],
-      "rank": 10.425033487850062,
-      "peers": [
-        {
-          "id": "UCKRhy8U6EhyyexBKvo1dr6Q",
-          "title": "Gold Story Cinema",
-          "topic": "ИИ-драмы и поучительные фильмы",
-          "videoId": "qBjh7pBtgy4",
-          "videoTitle": "She Lost Her Job Feeding a Homeless Old Man—But Her Kindness Saved His Life | Full Movie",
-          "measured": "2026-12-10",
-          "subs": 6560,
-          "matching": 0
-        },
-        {
-          "id": "UCT4s0hBVDq-RL0XksBfVk7Q",
-          "title": "Whitmore Black CEO",
-          "topic": "Поучительные ИИ-кинофильмы и социальные драмы",
-          "videoId": "7Gxzc-9lpCc",
-          "videoTitle": "Top 10 Christmas Movies 2027 | Full Holiday Drama Movies & Heartwarming Stories",
-          "measured": "2026-12-10",
-          "subs": 6240,
-          "matching": 0
-        },
-        {
-          "id": "UC0FlZo9pmBJg17kMn9Id7qg",
-          "title": "Joshua Booth",
-          "topic": "Поучительные ИИ-драмы и социальные истории",
-          "videoId": "d6HU1CQlN8k",
-          "videoTitle": "Billionaire Mom Hid 14 Cameras to Test Her Son's Fiancée — Grandma Heard Everything | Full Movie",
-          "measured": "2026-11-28",
-          "subs": 4640,
-          "matching": 0
-        }
-      ]
+      "peers": []
     },
     {
       "anchor": {
@@ -497,15 +394,16 @@
       "country": "US",
       "format": "photos_stock",
       "niche": "history",
-      "label": "Трагические биографии первых леди и детей президентов США",
+      "label": "Трагические судьбы детей президентов США",
       "queries": [
-        "president son",
-        "tragic robert",
-        "robert lincoln"
+        "tragic presidential children",
+        "presidents sons tragic stories",
+        "presidential family tragedies"
       ],
       "source": "tube",
-      "id": "en|US|photos_stock|president son",
-      "query": "president son",
+      "refined": true,
+      "id": "en|US|photos_stock|tragic presidential children",
+      "query": "tragic presidential children",
       "baseline": 6,
       "examples": [],
       "rank": 10.29042085380225,
@@ -536,15 +434,16 @@
       "country": "AT",
       "format": "stock_footage",
       "niche": "tech",
-      "label": "Японские инновации и промышленная инженерия",
+      "label": "Технологические инновации и изобретения Японии",
       "queries": [
-        "immer ersetzen",
-        "erfindung könnte",
-        "japans neue"
+        "Japan neue Erfindung",
+        "Japan Technologie Innovation",
+        "Japan Durchbruch Technik"
       ],
       "source": "tube",
-      "id": "de|AT|stock_footage|immer ersetzen",
-      "query": "immer ersetzen",
+      "refined": true,
+      "id": "de|AT|stock_footage|japan neue erfindung",
+      "query": "Japan neue Erfindung",
       "baseline": 5.5,
       "examples": [],
       "rank": 10.280737541982017,
@@ -575,15 +474,16 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "gear",
-      "label": "Туристические ножи и топоры",
+      "label": "Сравнение и тесты топоров и ножей для бушкрафта",
       "queries": [
-        "ranked worst",
-        "worst best",
-        "fiskars estwing"
+        "best bushcraft axes",
+        "bushcraft axe comparison",
+        "bushcraft knives review"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|ranked worst",
-      "query": "ranked worst",
+      "refined": true,
+      "id": "en|US|stock_footage|best bushcraft axes",
+      "query": "best bushcraft axes",
       "baseline": 9,
       "examples": [],
       "rank": 10.18100760215843,
@@ -614,15 +514,16 @@
       "country": "CA",
       "format": "stock_footage",
       "niche": "engineering",
-      "label": "Канадские мегапроекты и инновации",
+      "label": "Канадские мегапроекты и геополитическая индустрия",
       "queries": [
-        "canada built",
-        "built aircraft",
-        "aircraft takes"
+        "Canada megaprojects documentary",
+        "Canada industry innovation",
+        "Canada engineering projects"
       ],
       "source": "tube",
-      "id": "en|CA|stock_footage|canada built",
-      "query": "canada built",
+      "refined": true,
+      "id": "en|CA|stock_footage|canada megaprojects documentary",
+      "query": "Canada megaprojects documentary",
       "baseline": 7,
       "examples": [],
       "rank": 10.048525036274697,
@@ -653,15 +554,16 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "collectibles",
-      "label": "Антиквариат и ценные находки",
+      "label": "Лучшие оценки и находки в Antiques Roadshow",
       "queries": [
-        "antiques roadshow",
-        "happened antiques",
-        "until happened"
+        "Antiques Roadshow most expensive",
+        "Antiques Roadshow best appraisal",
+        "Antiques Roadshow rare finds"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|antiques roadshow",
-      "query": "antiques roadshow",
+      "refined": true,
+      "id": "en|US|stock_footage|antiques roadshow most expensive",
+      "query": "Antiques Roadshow most expensive",
       "baseline": 9,
       "examples": [],
       "rank": 9.832973745430174,
@@ -692,29 +594,20 @@
       "country": "US",
       "format": "photos_stock",
       "niche": "real_estate",
-      "label": "Дешёвые дома и земля в США",
+      "label": "Дешевая недвижимость и земля в США",
       "queries": [
-        "nobody buying",
-        "homes land",
-        "buying cheap"
+        "cheap homes with land",
+        "cheap rural land USA",
+        "cheap houses with land"
       ],
       "source": "tube",
-      "id": "en|US|photos_stock|nobody buying",
-      "query": "nobody buying",
+      "refined": true,
+      "id": "en|US|photos_stock|cheap homes with land",
+      "query": "cheap homes with land",
       "baseline": 14,
       "examples": [],
       "rank": 9.83157495245853,
       "peers": [
-        {
-          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
-          "title": "Dirt Cheap America",
-          "topic": "Дешевые дома и земля в США",
-          "videoId": "EHdt34akbyI",
-          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
-          "measured": "2026-12-11",
-          "subs": 1410,
-          "matching": 0
-        },
         {
           "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
           "title": "Cheap Acres Australia",
@@ -723,7 +616,27 @@
           "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
           "measured": "2026-12-07",
           "subs": 668,
-          "matching": 0
+          "matching": 6
+        },
+        {
+          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+          "title": "Property Room",
+          "topic": "Дешёвая земля и фермы",
+          "videoId": "Zsy1JzQz_u8",
+          "videoTitle": "Cheap American Homes With a Famous Past — And Nobody Wants Them",
+          "measured": "2026-12-11",
+          "subs": 2260,
+          "matching": 5
+        },
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "topic": "Дешевые дома и земля в США",
+          "videoId": "EHdt34akbyI",
+          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+          "measured": "2026-12-11",
+          "subs": 1410,
+          "matching": 4
         }
       ]
     },
@@ -752,19 +665,31 @@
       "country": "US",
       "format": "ai_video",
       "niche": "pov_stories",
-      "label": "ИИ-мелодрамы о мести и семье",
+      "label": "Истории мести и предательства в семье",
       "queries": [
-        "mother threw",
-        "bride mother",
-        "threw apron"
+        "cheating husband revenge story",
+        "mother in law drama",
+        "betrayal karma stories"
       ],
       "source": "tube",
-      "id": "en|US|ai_video|mother threw",
-      "query": "mother threw",
+      "refined": true,
+      "id": "en|US|ai_video|cheating husband revenge story",
+      "query": "cheating husband revenge story",
       "baseline": 6.5,
       "examples": [],
       "rank": 9.759682276833608,
-      "peers": []
+      "peers": [
+        {
+          "id": "UC7Upp0hHBvb23_MIkPYDTLw",
+          "title": "Vein Drama",
+          "topic": "Кинематографичные AI-драмы и истории о мести",
+          "videoId": "LnB1F5zD6u0",
+          "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
+          "measured": "2026-11-28",
+          "subs": 3320,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -791,15 +716,16 @@
       "country": "US",
       "format": "photos_stock",
       "niche": "history",
-      "label": "История быта и выживания в США XIX-XX веков",
+      "label": "История выживания в суровые зимы и Великую депрессию",
       "queries": [
-        "survive depression",
-        "great depression",
-        "survive winter"
+        "survive great depression winter",
+        "great depression survival history",
+        "how people survived winter"
       ],
       "source": "tube",
-      "id": "en|US|photos_stock|survive depression",
-      "query": "survive depression",
+      "refined": true,
+      "id": "en|US|photos_stock|survive great depression winter",
+      "query": "survive great depression winter",
       "baseline": 6,
       "examples": [],
       "rank": 9.725949308030529,
@@ -830,15 +756,16 @@
       "country": "US",
       "format": "maps_graphics",
       "niche": "food",
-      "label": "Опасные продукты и скандалы с едой",
+      "label": "Опасные продукты питания и скандалы с едой",
       "queries": [
-        "ever sold",
-        "candy ever",
-        "controversial happy"
+        "deadliest snacks ever sold",
+        "dangerous fast food items",
+        "deadliest foods ever sold"
       ],
       "source": "tube",
-      "id": "en|US|maps_graphics|ever sold",
-      "query": "ever sold",
+      "refined": true,
+      "id": "en|US|maps_graphics|deadliest snacks ever sold",
+      "query": "deadliest snacks ever sold",
       "baseline": 6,
       "examples": [],
       "rank": 9.63819583271155,
@@ -869,39 +796,20 @@
       "country": "US",
       "format": "ai_illustrations",
       "niche": "comics",
-      "label": "Альтернативные истории и теории по аниме",
+      "label": "Альтернативные сюжеты по Jujutsu Kaisen",
       "queries": [
-        "became little",
-        "little sukuna",
-        "sukuna first"
+        "what if jujutsu kaisen",
+        "what if sukuna yuji",
+        "jujutsu kaisen what if"
       ],
       "source": "tube",
-      "id": "en|US|ai_illustrations|became little",
-      "query": "became little",
+      "refined": true,
+      "id": "en|US|ai_illustrations|what if jujutsu kaisen",
+      "query": "what if jujutsu kaisen",
       "baseline": 4.5,
       "examples": [],
       "rank": 9.60863922898114,
       "peers": [
-        {
-          "id": "UC0fLNa2l7AnV_0gD__WD9EQ",
-          "title": "Mugenkai",
-          "topic": "Альтернативные сюжеты и фанатские истории по аниме",
-          "videoId": "ak-kmiWgL6c",
-          "videoTitle": "Gojo Fights Goku in Dragon Ball and Loses for the First Time",
-          "measured": "2026-12-10",
-          "subs": 753,
-          "matching": 0
-        },
-        {
-          "id": "UCawTS_e9A_9IHJ7gFP3nxqw",
-          "title": "ANIFIC",
-          "topic": "Альтернативные истории аниме What If",
-          "videoId": "C5CPoczSUYQ",
-          "videoTitle": "Naruto Was The Son Of Lucifer? He Inherited Heaven & Hell Powers!",
-          "measured": "2026-12-10",
-          "subs": 23700,
-          "matching": 0
-        },
         {
           "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
           "title": "Violetmoon",
@@ -910,16 +818,6 @@
           "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
           "measured": "2026-12-10",
           "subs": 1800,
-          "matching": 0
-        },
-        {
-          "id": "UCq4JLv25hCY6TrXu9SPptuw",
-          "title": "Grimdark Theorist",
-          "topic": "Альтернативные истории и кроссоверы вселенных",
-          "videoId": "Bi_kYRIse20",
-          "videoTitle": "What If Gabriel (Archangel) Entered Dragon Ball Z | & Beerus Showed Up",
-          "measured": "2026-11-16",
-          "subs": 1160,
           "matching": 0
         }
       ]
@@ -949,19 +847,71 @@
       "country": "US",
       "format": "2d_animation",
       "niche": "religion",
-      "label": "Католические традиции и история монашества",
+      "label": "Одеяния и обычаи католических монахов и монахинь",
       "queries": [
-        "habits color",
-        "color means",
-        "nun headwear"
+        "nun habits explained",
+        "catholic monk habits meaning",
+        "nun headwear explained"
       ],
       "source": "tube",
-      "id": "en|US|2d_animation|habits color",
-      "query": "habits color",
+      "refined": true,
+      "id": "en|US|2d_animation|nun habits explained",
+      "query": "nun habits explained",
       "baseline": 6,
       "examples": [],
       "rank": 9.411279127342794,
       "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCCi1WY2YYyDitpbjewgQuGw",
+        "title": "Velora Pictures",
+        "subs": 1720,
+        "videoId": "hAZyg2wWTtE",
+        "videoTitle": "They Expelled Her Daughter in Front of Everyone… Then Her Mother Revealed Who Funded the School",
+        "views": 21851,
+        "published": "2026-11-25T21:16:13Z",
+        "first": "2026-10-17T21:05:40Z",
+        "ageKnown": true,
+        "measured": "2026-12-10",
+        "found": "2026-12-10",
+        "via": "she humiliated a poor man at",
+        "baseline": 13855,
+        "median": 32949.5,
+        "sample": 6,
+        "steady": true,
+        "jump": false,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "pov_stories",
+      "label": "Поучительные истории о карме и скрытом богатстве",
+      "queries": [
+        "humiliated poor mother billionaire",
+        "moral stories rich poor",
+        "humiliated waitress billionaire secret"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|ai_video|humiliated poor mother billionaire",
+      "query": "humiliated poor mother billionaire",
+      "baseline": 6.5,
+      "examples": [],
+      "rank": 9.136849560957009,
+      "peers": [
+        {
+          "id": "UCTs3h5WiF5WdA_scNUrcjqw",
+          "title": "Seven Clover",
+          "topic": "Драматические истории о мести и скрытом богатстве",
+          "videoId": "qO--ZOj_86E",
+          "videoTitle": "2 Elite Assassins Hide Identities & Marriage for 5 Years—Unaware They're Hunting Each Other! Twist!",
+          "measured": "2026-11-28",
+          "subs": 14800,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -988,50 +938,20 @@
       "country": "US",
       "format": "ai_illustrations",
       "niche": "comics",
-      "label": "Альтернативные сюжеты и фанфики по аниме",
+      "label": "Аниме-фанфики и путешествия во времени",
       "queries": [
-        "modulo yuji",
-        "yuji traveled",
-        "naruto ino"
+        "anime time travel what if",
+        "what if anime story",
+        "naruto time travel fanfiction"
       ],
       "source": "tube",
-      "id": "en|US|ai_illustrations|modulo yuji",
-      "query": "modulo yuji",
+      "refined": true,
+      "id": "en|US|ai_illustrations|anime time travel what if",
+      "query": "anime time travel what if",
       "baseline": 4.5,
       "examples": [],
       "rank": 9.092857046765907,
-      "peers": [
-        {
-          "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
-          "title": "Unwritten Timelinez",
-          "topic": "Альтернативные истории и теории по аниме",
-          "videoId": "xhsHHNUcQpw",
-          "videoTitle": "What If Sukuna Fought for Yuji at Shibuya?",
-          "measured": "2026-12-10",
-          "subs": 7370,
-          "matching": 0
-        },
-        {
-          "id": "UC0fLNa2l7AnV_0gD__WD9EQ",
-          "title": "Mugenkai",
-          "topic": "Альтернативные сюжеты и фанатские истории по аниме",
-          "videoId": "ak-kmiWgL6c",
-          "videoTitle": "Gojo Fights Goku in Dragon Ball and Loses for the First Time",
-          "measured": "2026-12-10",
-          "subs": 753,
-          "matching": 0
-        },
-        {
-          "id": "UCawTS_e9A_9IHJ7gFP3nxqw",
-          "title": "ANIFIC",
-          "topic": "Альтернативные истории аниме What If",
-          "videoId": "C5CPoczSUYQ",
-          "videoTitle": "Naruto Was The Son Of Lucifer? He Inherited Heaven & Hell Powers!",
-          "measured": "2026-12-10",
-          "subs": 23700,
-          "matching": 0
-        }
-      ]
+      "peers": []
     },
     {
       "anchor": {
@@ -1058,15 +978,16 @@
       "country": "US",
       "format": "2d_animation",
       "niche": "health",
-      "label": "Фитнес, тренировки и спортивное питание",
+      "label": "Упражнения и методики для роста мышц",
       "queries": [
-        "replaced pullups",
-        "pullups navy",
-        "navy seal"
+        "building muscle fast exercises",
+        "daily body workout results",
+        "best muscle building methods"
       ],
       "source": "tube",
-      "id": "en|US|2d_animation|replaced pullups",
-      "query": "replaced pullups",
+      "refined": true,
+      "id": "en|US|2d_animation|building muscle fast exercises",
+      "query": "building muscle fast exercises",
       "baseline": 10,
       "examples": [],
       "rank": 8.978875637306066,
@@ -1097,15 +1018,16 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "finance",
-      "label": "Быт и психология одиноких пенсионеров",
+      "label": "Жизнь и быт пожилых людей в маленьких квартирах",
       "queries": [
-        "small apartment",
-        "smart seniors",
-        "seniors want"
+        "seniors small apartment living",
+        "living alone after 60",
+        "smart seniors small apartments"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|small apartment",
-      "query": "small apartment",
+      "refined": true,
+      "id": "en|US|stock_footage|seniors small apartment living",
+      "query": "seniors small apartment living",
       "baseline": 14,
       "examples": [],
       "rank": 8.891934754557324,
@@ -1504,6 +1426,56 @@
       "examples": [],
       "rank": 8.085865133637657,
       "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCq8rVKhgERlnS9WrRH5Djhw",
+        "title": "youSeeWhy",
+        "subs": 2360,
+        "videoId": "BESdSFDHPUU",
+        "videoTitle": "The CRAZIEST Tornado Records of the 21st Century Explained",
+        "views": 179626,
+        "published": "2026-11-18T22:00:15Z",
+        "first": "2026-10-23T01:33:47Z",
+        "ageKnown": true,
+        "measured": "2026-12-14",
+        "found": "2026-11-19",
+        "via": "natural disasters explained",
+        "baseline": null,
+        "median": null,
+        "sample": 2,
+        "steady": false,
+        "jump": false,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "niche": "disasters",
+      "label": "Торнадо и экстремальная погода",
+      "queries": [
+        "craziest tornado",
+        "tornado records",
+        "records 21st"
+      ],
+      "source": "tube",
+      "id": "en|US|2d_animation|craziest tornado",
+      "query": "craziest tornado",
+      "baseline": 7,
+      "examples": [],
+      "rank": 7.887125976462169,
+      "peers": [
+        {
+          "id": "UCUq1B_mpEgWiNujdZkY0x5w",
+          "title": "Disasters Explained",
+          "topic": "Торнадо и экстремальная погода",
+          "videoId": "N44fCgTokNU",
+          "videoTitle": "Every Type Of Tornado Explained, From Thin Ropes To Giant Wedges",
+          "measured": "2026-12-14",
+          "subs": 31200,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -2131,18 +2103,19 @@
       "anchor": {
         "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
         "title": "ELEGANCE AFTER 60.",
-        "subs": 8470,
+        "subs": 9030,
         "videoId": "CLOOB0Pyid0",
         "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-        "views": 191200,
+        "views": 217638,
         "published": "2026-11-26T19:50:36Z",
-        "first": "2026-11-07T20:00:04Z",
+        "first": "2026-11-10T23:30:29Z",
         "ageKnown": false,
-        "measured": "2026-12-09",
+        "measured": "2026-12-14",
         "found": "2026-12-09",
-        "via": "moda para mujeres de 60 años",
-        "baseline": 479,
-        "median": 728,
+        "seed": "8Le6QGLvmUI",
+        "via": "french women over never wear these shirts and",
+        "baseline": 698,
+        "median": 817.5,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -2155,15 +2128,15 @@
       "label": "Стиль и мода для женщин за 60",
       "queries": [
         "women over",
-        "christmas outfits",
-        "outfits make"
+        "thin hair",
+        "christmas outfits"
       ],
       "source": "tube",
       "id": "en|US|ai_illustrations|women over",
       "query": "women over",
       "baseline": 7,
       "examples": [],
-      "rank": 6.372429407603663,
+      "rank": 6.399702462338977,
       "peers": [
         {
           "id": "UCBCCodrcrSRDgF0GrEuAMbg",
@@ -2478,45 +2451,6 @@
       "baseline": 11,
       "examples": [],
       "rank": 5.23790661557921,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC9nqL2ivzxPxyS_3n5x9lTw",
-        "title": "Guru Gopal Inspiration",
-        "subs": 1470,
-        "videoId": "qeDaoOscrog",
-        "videoTitle": "LEARN HOW TO PUNISH PEOPLE 🔥 | Powerful Life Lessons by Gaur Gopal Das",
-        "views": 22247,
-        "published": "2026-11-14T12:08:17Z",
-        "first": "2026-11-07T12:00:37Z",
-        "ageKnown": false,
-        "measured": "2026-12-08",
-        "found": "2026-12-08",
-        "via": "women talk about habits that made",
-        "baseline": 1948,
-        "median": 981,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "photos_stock",
-      "niche": "psychology",
-      "label": "Мотивация и душевный покой",
-      "queries": [
-        "gaur gopal",
-        "powerful life",
-        "life rules"
-      ],
-      "source": "tube",
-      "id": "en|US|photos_stock|gaur gopal",
-      "query": "gaur gopal",
-      "baseline": 8,
-      "examples": [],
-      "rank": 5.207742418837636,
       "peers": []
     },
     {
@@ -2860,6 +2794,45 @@
       "baseline": 8,
       "examples": [],
       "rank": 4.981019405377154,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCIGSc6SyfujZ5oTXbZ4lZug",
+        "title": "The Way to Self-Thoughts",
+        "subs": 3330,
+        "videoId": "qCpUHmlBcEY",
+        "videoTitle": "5 Feminine Traits Men Find Irresistible in Women",
+        "views": 18588,
+        "published": "2026-11-27T01:00:19Z",
+        "first": "2026-11-01T01:00:13Z",
+        "ageKnown": false,
+        "measured": "2026-12-14",
+        "found": "2026-12-14",
+        "via": "what if you never missed",
+        "baseline": 2670,
+        "median": 2670,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "psychology",
+      "label": "Психология отношений и влечения",
+      "queries": [
+        "shi heng",
+        "become woman",
+        "woman man"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|shi heng",
+      "query": "shi heng",
+      "baseline": 8,
+      "examples": [],
+      "rank": 4.81835668908924,
       "peers": []
     },
     {
@@ -3304,6 +3277,160 @@
         }
       ],
       "partial": false
+    },
+    "en|US|photos_stock|cheap homes with land": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "subs": 2040,
+          "videoId": "eIR5-DBde4Q",
+          "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
+          "views": 136382,
+          "published": "2026-12-01T17:02:09Z",
+          "first": "2026-11-10T18:45:18Z",
+          "ageKnown": false,
+          "measured": "2026-12-11",
+          "found": "2026-12-07",
+          "via": "nobody wants these cheap florida farmhouses",
+          "baseline": 1262.5,
+          "median": 5605,
+          "sample": 10,
+          "steady": true,
+          "jump": true,
+          "breakout": true
+        },
+        "language": "en",
+        "country": "US",
+        "format": "photos_stock",
+        "niche": "real_estate",
+        "label": "Дешевая недвижимость и земля в США",
+        "queries": [
+          "cheap homes with land",
+          "cheap rural land USA",
+          "cheap houses with land"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|photos_stock|cheap homes with land",
+        "query": "cheap homes with land",
+        "baseline": 14,
+        "examples": [],
+        "rank": 9.83157495245853,
+        "peers": [
+          {
+            "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+            "title": "Cheap Acres Australia",
+            "topic": "Дешёвые дома и земля в Австралии",
+            "videoId": "0m-PB4jVSnM",
+            "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
+            "measured": "2026-12-07",
+            "subs": 668,
+            "matching": 6
+          },
+          {
+            "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+            "title": "Property Room",
+            "topic": "Дешёвая земля и фермы",
+            "videoId": "Zsy1JzQz_u8",
+            "videoTitle": "Cheap American Homes With a Famous Past — And Nobody Wants Them",
+            "measured": "2026-12-11",
+            "subs": 2260,
+            "matching": 5
+          },
+          {
+            "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+            "title": "Dirt Cheap America",
+            "topic": "Дешевые дома и земля в США",
+            "videoId": "EHdt34akbyI",
+            "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+            "measured": "2026-12-11",
+            "subs": 1410,
+            "matching": 4
+          }
+        ]
+      },
+      "date": "2026-12-14T23:11:42.605Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-14T23:11:42.605Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 14,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCFjyWzC6AHnHRgjuLn3WW0w",
+          "title": "AFFORDABLE HOME HUNT",
+          "video": "zd6hZmeASZM"
+        },
+        {
+          "id": "UCiBVRfC2cHOnlOzzxcrHOmA",
+          "title": "Nestviewx",
+          "video": "MnskmnnleaI"
+        },
+        {
+          "id": "UCV7BhjUEIYe-G6SFdUTxQTA",
+          "title": "Open Door America",
+          "video": "pyhod28JWnk"
+        },
+        {
+          "id": "UCgpY2sEMC28GeG7qqAghhqw",
+          "title": "Cheap Land homes USA",
+          "video": "6PdyzVEOU6M"
+        },
+        {
+          "id": "UCTIOZdVl2BmlncAzy5xMquA",
+          "title": "Rental Theory",
+          "video": "BpJ0QmGWHKw"
+        },
+        {
+          "id": "UCaA8V9ZUG8hpcbcPrVz1Ekw",
+          "title": "Penny Acre Houses",
+          "video": "ZquZtIp_EvQ"
+        },
+        {
+          "id": "UCtjbjC0IqN07kAr_2ICfWqw",
+          "title": "AtlasAcre",
+          "video": "HyJ0vwKkJx0"
+        },
+        {
+          "id": "UC8Lg1s-qt-sSOK_oP4QbAtA",
+          "title": "Prime Property America",
+          "video": "8FS10cheT8k"
+        }
+      ],
+      "checked": 44,
+      "eligible": 44,
+      "hops": 0,
+      "searches": 4,
+      "cloneChannels": 0,
+      "recentTitles": 8,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter"
+        },
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America"
+        }
+      ],
+      "partial": true
     }
   }
 }
