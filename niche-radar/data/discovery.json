@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16T01:32:16.791Z",
-  "collected": "2026-12-16T00:04:47.813153Z",
+  "date": "2026-12-16T16:18:01.034Z",
+  "collected": "2026-12-16T15:08:26.541948Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 405,
-  "signals": 52,
+  "scanned": 470,
+  "signals": 50,
   "attempts": 3,
   "unavailable": false,
   "provider": false,
@@ -47,46 +47,6 @@
       "baseline": 6,
       "examples": [],
       "rank": 11.694616041590264,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCJyk4TZMHmc2K8RBivbUF9w",
-        "title": "Mr. Discovery",
-        "subs": 8680,
-        "videoId": "Vbp-70ctOoI",
-        "videoTitle": "How Every SON of ZEUS Died (Explained)",
-        "views": 105161,
-        "published": "2026-11-29T19:31:57Z",
-        "first": "2026-09-13T16:47:05Z",
-        "ageKnown": true,
-        "measured": "2026-12-11",
-        "found": "2026-11-29",
-        "via": "historia bíblica explicada",
-        "baseline": 22308.5,
-        "median": 17520,
-        "sample": 9,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "niche": "history",
-      "label": "Смерти богов и героев в мифологии",
-      "queries": [
-        "Greek mythology deaths explained",
-        "how mythological gods died",
-        "Greek mythology lore"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|2d_animation|greek mythology deaths explained",
-      "query": "Greek mythology deaths explained",
-      "baseline": 6,
-      "examples": [],
-      "rank": 11.117778976838022,
       "peers": []
     },
     {
@@ -173,18 +133,18 @@
       "anchor": {
         "id": "UCPdCImAFSXeK8whsnh_5Iag",
         "title": "Weltneuheit",
-        "subs": 7020,
+        "subs": 7030,
         "videoId": "oYK_iVVWtoM",
         "videoTitle": "Japans neueste Erfindung könnte RAM für immer ersetzen",
-        "views": 136803,
+        "views": 137582,
         "published": "2026-11-29T16:37:18Z",
         "first": "2026-09-10T15:48:30Z",
         "ageKnown": true,
         "measured": "2026-12-16",
         "found": "2026-11-09",
         "via": "japan new invention could replace",
-        "baseline": 57843.5,
-        "median": 23015.5,
+        "baseline": 57881,
+        "median": 23148,
         "sample": 10,
         "steady": true,
         "jump": false,
@@ -206,7 +166,7 @@
       "query": "Japan neue Erfindung",
       "baseline": 5.5,
       "examples": [],
-      "rank": 10.311491231318623,
+      "rank": 10.313249007479135,
       "peers": []
     },
     {
@@ -406,6 +366,56 @@
           "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
           "measured": "2026-11-28",
           "subs": 3320,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UCNahngdAM3VT6cKBvaK5Ncw",
+        "title": "BROKE AMERICA",
+        "subs": 4660,
+        "videoId": "d25OytOoDtQ",
+        "videoTitle": "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
+        "views": 186225,
+        "published": "2026-11-16T17:29:55Z",
+        "first": "2026-11-05T17:37:57Z",
+        "ageKnown": false,
+        "measured": "2026-12-16",
+        "found": "2026-12-05",
+        "via": "social security at vs the math",
+        "baseline": 19810.5,
+        "median": 15871.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "highlights",
+      "niche": "finance",
+      "label": "Кризис стоимости жизни в США",
+      "queries": [
+        "millions americans",
+        "americans find",
+        "find job"
+      ],
+      "source": "tube",
+      "id": "en|US|highlights|millions americans",
+      "query": "millions americans",
+      "baseline": 14,
+      "examples": [],
+      "rank": 9.612385885600064,
+      "peers": [
+        {
+          "id": "UC2w4yBhB-BVzZL3P6cmmppg",
+          "title": "Qlupy",
+          "topic": "Истории о деньгах и стоимости жизни",
+          "videoId": "mGADJwWwjjo",
+          "videoTitle": "Grandparents REFUSE Free Babysitting — Then It BACKFIRED",
+          "measured": "2026-12-07",
+          "subs": 6690,
           "matching": 0
         }
       ]
@@ -634,45 +644,6 @@
     },
     {
       "anchor": {
-        "id": "UCWdCiLxQk3ngHLWiiwBFnxw",
-        "title": "Wisconsin Storyline",
-        "subs": 1280,
-        "videoId": "H2JPb0xWWFY",
-        "videoTitle": "12 Wisconsin Towns You’ll Wish You Had Found Sooner",
-        "views": 85740,
-        "published": "2026-11-16T16:04:29Z",
-        "first": "2026-10-27T15:54:17Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-11-10",
-        "via": "wisconsin towns you ll wish you",
-        "baseline": 3821,
-        "median": 3822,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "travel",
-      "label": "Скрытые городки и история штатов",
-      "queries": [
-        "wisconsin towns",
-        "towns wish",
-        "wish had"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|wisconsin towns",
-      "query": "wisconsin towns",
-      "baseline": 9,
-      "examples": [],
-      "rank": 8.83240910930883,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UClywxLX1MNuQ6PdaLlmJaxg",
         "title": "Mind-Blowing Canada",
         "subs": 1140,
@@ -753,18 +724,18 @@
       "anchor": {
         "id": "UCZQ3QtwjACrHINaS_wWMM4A",
         "title": "The Comic Canon",
-        "subs": 13100,
+        "subs": 13200,
         "videoId": "N7x_mGc3TTs",
         "videoTitle": "What Avengers: The Kang Dynasty Should Have Been",
-        "views": 590033,
+        "views": 601098,
         "published": "2026-11-25T17:01:25Z",
         "first": "2026-09-24T16:00:21Z",
         "ageKnown": false,
         "measured": "2026-12-16",
         "found": "2026-11-04",
         "via": "what if marvel and dc",
-        "baseline": 91496,
-        "median": 137029,
+        "baseline": 92340,
+        "median": 137067,
         "sample": 5,
         "steady": true,
         "jump": true,
@@ -785,7 +756,7 @@
       "query": "would fix",
       "baseline": 4.5,
       "examples": [],
-      "rank": 8.663141795583918,
+      "rank": 8.66780517016226,
       "peers": []
     },
     {
@@ -948,6 +919,85 @@
     },
     {
       "anchor": {
+        "id": "UCJyk4TZMHmc2K8RBivbUF9w",
+        "title": "Mr. Discovery",
+        "subs": 8680,
+        "videoId": "Vbp-70ctOoI",
+        "videoTitle": "How Every SON of ZEUS Died (Explained)",
+        "views": 105161,
+        "published": "2026-11-29T19:31:57Z",
+        "first": "2026-09-13T16:47:05Z",
+        "ageKnown": true,
+        "measured": "2026-12-11",
+        "found": "2026-11-29",
+        "via": "historia bíblica explicada",
+        "baseline": 22308.5,
+        "median": 14453.5,
+        "sample": 8,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "niche": "history",
+      "label": "Смерти богов и героев в мифологии",
+      "queries": [
+        "Greek mythology deaths explained",
+        "how mythological gods died",
+        "Greek mythology lore"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|2d_animation|greek mythology deaths explained",
+      "query": "Greek mythology deaths explained",
+      "baseline": 6,
+      "examples": [],
+      "rank": 8.117778976838022,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCWdCiLxQk3ngHLWiiwBFnxw",
+        "title": "Wisconsin Storyline",
+        "subs": 1280,
+        "videoId": "w1IWzwpR84U",
+        "videoTitle": "10 Tiny Wisconsin Villages With Secrets Most Locals Have Never Heard Of",
+        "views": 14759,
+        "published": "2026-11-22T16:05:26Z",
+        "first": "2026-10-27T15:54:17Z",
+        "ageKnown": false,
+        "measured": "2026-12-11",
+        "found": "2026-11-10",
+        "via": "wisconsin towns you ll wish you",
+        "baseline": 3821,
+        "median": 3822,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "travel",
+      "label": "Скрытые городки и история штатов",
+      "queries": [
+        "wisconsin towns",
+        "tiny wisconsin",
+        "wisconsin villages"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|wisconsin towns",
+      "query": "wisconsin towns",
+      "baseline": 9,
+      "examples": [],
+      "rank": 8.097967317740405,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCq8rVKhgERlnS9WrRH5Djhw",
         "title": "youSeeWhy",
         "subs": 2360,
@@ -1089,92 +1139,12 @@
     },
     {
       "anchor": {
-        "id": "UCGkq4FXex_Rmvdj4dJK1oaA",
-        "title": "Rover Explains",
-        "subs": 22300,
-        "videoId": "ZfffqOOlLAY",
-        "videoTitle": "The ENTIRE History Of DOCTOR DOOM",
-        "views": 2861786,
-        "published": "2026-11-16T07:45:59Z",
-        "first": "2026-11-16T07:45:59Z",
-        "ageKnown": true,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "every avengers origin explained full mcu",
-        "baseline": null,
-        "median": null,
-        "sample": 2,
-        "steady": false,
-        "jump": false,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "AU",
-      "format": "2d_animation",
-      "niche": "comics",
-      "label": "История и лор персонажей Marvel",
-      "queries": [
-        "entire history doctor doom",
-        "marvel comics lore",
-        "magneto character history"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|AU|2d_animation|entire history doctor doom",
-      "query": "entire history doctor doom",
-      "baseline": 4.5,
-      "examples": [],
-      "rank": 7.111703343335078,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCiYZNZinA9RDNNOEfRbmo2w",
-        "title": "Gloam",
-        "subs": 1570,
-        "videoId": "MSTTXNML1e8",
-        "videoTitle": "Every Fallen Angel Explained in 16 Minutes",
-        "views": 179622,
-        "published": "2026-11-16T03:00:30Z",
-        "first": "2026-11-13T03:00:22Z",
-        "ageKnown": false,
-        "measured": "2026-12-12",
-        "found": "2026-12-01",
-        "via": "every archangel explained",
-        "baseline": 3805,
-        "median": 2780,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "niche": "religion",
-      "label": "Библейская мифология, демонология и демоны",
-      "queries": [
-        "fallen angels explained",
-        "biblical demons explained",
-        "bible mythology lore"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|2d_animation|fallen angels explained",
-      "query": "fallen angels explained",
-      "baseline": 6,
-      "examples": [],
-      "rank": 7.062239366358966,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCBPScyNOC9MUXSvRIg6Rs1Q",
         "title": "Ship Tales",
         "subs": 1350,
         "videoId": "Gzr9T7VuNqE",
         "videoTitle": "USS North Carolina Faces a $175M Makeover. Could She Sail Again?",
-        "views": 151404,
+        "views": 152095,
         "published": "2026-11-26T21:21:16Z",
         "first": "2026-11-03T20:45:57Z",
         "ageKnown": false,
@@ -1203,47 +1173,7 @@
       "query": "could she",
       "baseline": 7,
       "examples": [],
-      "rank": 7.0536588229576065,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC1gKDiGfqub0QzjhGieO_pw",
-        "title": "Technik Schock",
-        "subs": 1580,
-        "videoId": "E5d4domSFow",
-        "videoTitle": "China baut den Porsche 911 neu – für 15.500 Euro. Dann kommt der Haken.",
-        "views": 147703,
-        "published": "2026-11-16T15:00:32Z",
-        "first": "2026-08-21T15:00:03Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "china's laptops are destroying a billion",
-        "baseline": 517,
-        "median": 448.5,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "de",
-      "country": "DE",
-      "format": "highlights",
-      "niche": "tech",
-      "label": "Китайский автопром и технологический рынок",
-      "queries": [
-        "China Technik Trends",
-        "chinesische autos markt",
-        "China Innovationen industrie"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "de|DE|highlights|china technik trends",
-      "query": "China Technik Trends",
-      "baseline": 5.5,
-      "examples": [],
-      "rank": 6.975353267143301,
+      "rank": 7.055618973032772,
       "peers": []
     },
     {
@@ -1354,56 +1284,6 @@
           "measured": "2026-12-07",
           "subs": 668,
           "matching": 6
-        }
-      ]
-    },
-    {
-      "anchor": {
-        "id": "UCkchcgRmw3ocdCSAkKxDBZA",
-        "title": "EarthUnveiled",
-        "subs": 4560,
-        "videoId": "rJrSRMeX5II",
-        "videoTitle": "What If Ultron Was in The Boys?",
-        "views": 21862,
-        "published": "2026-11-18T18:49:54Z",
-        "first": "2026-10-05T18:43:54Z",
-        "ageKnown": false,
-        "measured": "2026-12-16",
-        "found": "2026-11-21",
-        "via": "what if marvel and dc",
-        "baseline": 10778,
-        "median": 12416,
-        "sample": 10,
-        "steady": true,
-        "jump": false,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "comics",
-      "label": "Альтернативные вселенные и кроссоверы супергероев",
-      "queries": [
-        "ultron boys",
-        "kratos entered",
-        "entered boys"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|ultron boys",
-      "query": "ultron boys",
-      "baseline": 4.5,
-      "examples": [],
-      "rank": 6.763000845560677,
-      "peers": [
-        {
-          "id": "UCYz_cKfCNjqrnC9I57NVYtA",
-          "title": "Cursed Domain",
-          "topic": "Гипотетические сценарии и кроссоверы супергероев",
-          "videoId": "o5zwtZavy4k",
-          "videoTitle": "Ranking All 47 Avengers Doomsday Characters",
-          "measured": "2026-12-16",
-          "subs": 20600,
-          "matching": 0
         }
       ]
     },
@@ -1529,6 +1409,45 @@
     },
     {
       "anchor": {
+        "id": "UCiYZNZinA9RDNNOEfRbmo2w",
+        "title": "Gloam",
+        "subs": 1570,
+        "videoId": "K2xy9xVaCj8",
+        "videoTitle": "Every Real Demon Behind Horror Movies Explained in 16 Minutes",
+        "views": 44135,
+        "published": "2026-11-23T03:00:18Z",
+        "first": "2026-11-13T03:00:22Z",
+        "ageKnown": false,
+        "measured": "2026-12-12",
+        "found": "2026-12-01",
+        "via": "every archangel explained",
+        "baseline": 3805,
+        "median": 2780,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "niche": "religion",
+      "label": "Библейская мифология, демонология и демоны",
+      "queries": [
+        "horror movies",
+        "bible minutes",
+        "real demon"
+      ],
+      "source": "tube",
+      "id": "en|US|2d_animation|horror movies",
+      "query": "horror movies",
+      "baseline": 6,
+      "examples": [],
+      "rank": 5.464064060869121,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCkQ2Kn4ACqEbR1oIK5flO8Q",
         "title": "Mechistory",
         "subs": 4450,
@@ -1642,45 +1561,6 @@
       "baseline": 11,
       "examples": [],
       "rank": 5.23790661557921,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC0MSgR3-H0Mb0pBS5jHwJhQ",
-        "title": "EL TALLER DE MANOLO",
-        "subs": 4710,
-        "videoId": "53lKJOLeiSo",
-        "videoTitle": "DUEÑOS DE DIÉSEL: Haz ESTO y tu Diésel Volverá a Ir como NUEVO (Aunque Tenga 300.000 km)",
-        "views": 67091,
-        "published": "2026-11-16T14:15:28Z",
-        "first": "2026-11-05T13:00:38Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-11-25",
-        "via": "echas gasolina en tu diésel qué",
-        "baseline": 4566,
-        "median": 2543.5,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "es",
-      "country": "ES",
-      "format": "ai_illustrations",
-      "niche": "auto",
-      "label": "Ремонт и эксплуатация дизельных автомобилей",
-      "queries": [
-        "dueños diésel",
-        "puede costarte",
-        "diésel haz"
-      ],
-      "source": "tube",
-      "id": "es|ES|ai_illustrations|duenos diesel",
-      "query": "dueños diésel",
-      "baseline": 6,
-      "examples": [],
-      "rank": 5.183109585740947,
       "peers": []
     },
     {
@@ -1916,15 +1796,15 @@
         "subs": 4560,
         "videoId": "rr0Y0rvmPrI",
         "videoTitle": "Golf Clubs Are Not Selling And Tayormade Is PANICKING",
-        "views": 36529,
+        "views": 36866,
         "published": "2026-11-28T01:34:14Z",
         "first": "2026-10-18T11:34:06Z",
         "ageKnown": false,
         "measured": "2026-12-16",
         "found": "2026-11-21",
         "via": "japan new invention could replace",
-        "baseline": 5411.5,
-        "median": 5170.5,
+        "baseline": 5432,
+        "median": 5206.5,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -1945,7 +1825,46 @@
       "query": "golf clubs",
       "baseline": 9,
       "examples": [],
-      "rank": 4.954760729121489,
+      "rank": 4.958308158174436,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC0MSgR3-H0Mb0pBS5jHwJhQ",
+        "title": "EL TALLER DE MANOLO",
+        "subs": 4710,
+        "videoId": "jYmNd0NKEDk",
+        "videoTitle": "DUEÑOS DE DIÉSEL: ¿Cuánto Aguanta tu Coche PARADO? A los 3 Meses, la Avería Puede Pasar de 600 €",
+        "views": 26903,
+        "published": "2026-11-20T14:44:51Z",
+        "first": "2026-11-05T13:00:38Z",
+        "ageKnown": false,
+        "measured": "2026-12-11",
+        "found": "2026-11-25",
+        "via": "echas gasolina en tu diésel qué",
+        "baseline": 4566,
+        "median": 2543.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "es",
+      "country": "ES",
+      "format": "ai_illustrations",
+      "niche": "auto",
+      "label": "Ремонт и эксплуатация дизельных автомобилей",
+      "queries": [
+        "dueños diésel",
+        "puede costarte",
+        "diésel cuánto"
+      ],
+      "source": "tube",
+      "id": "es|ES|ai_illustrations|duenos diesel",
+      "query": "dueños diésel",
+      "baseline": 6,
+      "examples": [],
+      "rank": 4.826844804200195,
       "peers": []
     },
     {
@@ -2072,15 +1991,15 @@
         "subs": 20600,
         "videoId": "1TEVi6hulr8",
         "videoTitle": "The 7 Characters Way Too POWERFUL for Avengers: Doomsday",
-        "views": 186947,
+        "views": 197210,
         "published": "2026-11-29T09:21:53Z",
         "first": "2026-07-11T00:44:58Z",
         "ageKnown": false,
         "measured": "2026-12-16",
         "found": "2026-11-04",
         "via": "every marvel villain ranked",
-        "baseline": 39635,
-        "median": 6112,
+        "baseline": 39795,
+        "median": 6154,
         "sample": 5,
         "steady": false,
         "jump": true,
@@ -2101,7 +2020,7 @@
       "query": "avengers doomsday",
       "baseline": 4.5,
       "examples": [],
-      "rank": 4.003249239856288,
+      "rank": 4.024210594651713,
       "peers": [
         {
           "id": "UCkchcgRmw3ocdCSAkKxDBZA",
@@ -2110,7 +2029,7 @@
           "videoId": "DRNLZumzSno",
           "videoTitle": "What If Kratos Entered The Boys Universe? | Kratos vs Homelander",
           "measured": "2026-12-16",
-          "subs": 4560,
+          "subs": 4570,
           "matching": 0
         }
       ]
@@ -2197,18 +2116,18 @@
       "anchor": {
         "id": "UCgqj1jiyAqlh8k1lAzfhnpg",
         "title": "Thomas Ashford",
-        "subs": 11100,
+        "subs": 11200,
         "videoId": "0hsXYxxfgxk",
         "videoTitle": "15 Cruise Habits That Instantly Separate Upper Class from Middle Class Passengers",
-        "views": 54751,
+        "views": 55596,
         "published": "2026-11-28T01:00:15Z",
-        "first": "2026-10-31T01:00:32Z",
+        "first": "2026-11-01T01:00:30Z",
         "ageKnown": false,
         "measured": "2026-12-16",
         "found": "2026-11-10",
         "via": "cruise hacks cruise lines hope you never discover",
-        "baseline": 4557,
-        "median": 4250,
+        "baseline": 4583,
+        "median": 4359,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -2222,14 +2141,14 @@
       "queries": [
         "former cruise",
         "cruise director",
-        "leave ship"
+        "working cruise"
       ],
       "source": "tube",
       "id": "en|US|stock_footage|former cruise",
       "query": "former cruise",
       "baseline": 9,
       "examples": [],
-      "rank": 3.7732393956696013,
+      "rank": 3.7755324333691216,
       "peers": []
     },
     {
@@ -3065,6 +2984,348 @@
         }
       ],
       "partial": false
+    },
+    "en|US|ai_video|cheating husband revenge story": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCget5qZuzYkFjNNPlUaHhDw",
+          "title": "GEPA Drama",
+          "subs": 1570,
+          "videoId": "Nj-dtqFg2tg",
+          "videoTitle": "His Bride's Mother Threw an Apron at His Mom and Ordered Her to Serve at His Own Wedding",
+          "views": 88708,
+          "published": "2026-12-01T15:00:20Z",
+          "first": "2026-11-22T17:07:11Z",
+          "ageKnown": true,
+          "measured": "2026-12-12",
+          "found": "2026-12-12",
+          "via": "she opened a restaurant in the",
+          "baseline": 56860,
+          "median": 60552.5,
+          "sample": 4,
+          "steady": true,
+          "jump": false,
+          "breakout": false
+        },
+        "language": "en",
+        "country": "US",
+        "format": "ai_video",
+        "niche": "pov_stories",
+        "label": "Истории мести и предательства в семье",
+        "queries": [
+          "cheating husband revenge story",
+          "mother in law drama",
+          "betrayal karma stories"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|ai_video|cheating husband revenge story",
+        "query": "cheating husband revenge story",
+        "baseline": 6.5,
+        "examples": [],
+        "rank": 9.759682276833608,
+        "peers": [
+          {
+            "id": "UC7Upp0hHBvb23_MIkPYDTLw",
+            "title": "Vein Drama",
+            "topic": "Кинематографичные AI-драмы и истории о мести",
+            "videoId": "LnB1F5zD6u0",
+            "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
+            "measured": "2026-11-28",
+            "subs": 3320,
+            "matching": 0
+          }
+        ]
+      },
+      "date": "2026-12-16T16:15:54.137Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-16T16:15:54.137Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UC7BA8nt9Mz6_pvRisinsSig",
+          "title": "Romantic Story Lab",
+          "video": "XCChTkdOr0o"
+        },
+        {
+          "id": "UCZT1PZ9WDTy4cd_LDul6Saw",
+          "title": "Perdita's Truths",
+          "video": "FE02Jb9rpak"
+        },
+        {
+          "id": "UCVA8vJkpLrVC2g5TW9vDoEA",
+          "title": "Betrayal Story Vault",
+          "video": "VnzI89RVtfM"
+        },
+        {
+          "id": "UCQq5zjqq2oSSxX7JVQHmqAg",
+          "title": "Her Billionaire Revenge",
+          "video": "Qh0m0gkYsyU"
+        },
+        {
+          "id": "UCfb0f3De0sgIgh75UM7cjeA",
+          "title": "After Trust Shatters",
+          "video": "vsNepFDq9yQ"
+        },
+        {
+          "id": "UCothOrt9lgvhTMwJ8sTlx5w",
+          "title": "Betrayal & Karma Logs",
+          "video": "EZVFtxyaGL8"
+        },
+        {
+          "id": "UCkWhBrazMnJIMTL49daPzFg",
+          "title": "Betrayal Stories",
+          "video": "B9ICHEis1Q4"
+        },
+        {
+          "id": "UCn1qRqZXgdOtdU7uX2_7yUg",
+          "title": "Silent Verdict Drama",
+          "video": "AZ0vfYrsOGE"
+        },
+        {
+          "id": "UCJf1Z9GQaUadjYtI4WzqQLw",
+          "title": "Motivational Hub",
+          "video": "Vs7qcv8M8ZY"
+        },
+        {
+          "id": "UC65qu2LupcgNS-q0wyTky1g",
+          "title": "Axis Studio",
+          "video": "XfGA7hrXSzo"
+        },
+        {
+          "id": "UC93-EDrn-q9WasSfCKcFhuQ",
+          "title": "Drama & Karma",
+          "video": "72lJRVV6phM"
+        },
+        {
+          "id": "UCtmtL9b9uOhcketXQNpdjNA",
+          "title": "DestinyBite Romance",
+          "video": "5RqM2vkoZf8"
+        },
+        {
+          "id": "UC4UXd1uF4H1gcoe8Ne3TWGg",
+          "title": "Love Chapter Drama",
+          "video": "P8HD09ABObI"
+        },
+        {
+          "id": "UCYLR1ghzYNyvfjw78raCuxA",
+          "title": "Dr. Phil Classic",
+          "video": "FHNwz3SGRvM"
+        },
+        {
+          "id": "UCxY4LpyRkC7Wvk8Qk7Rtpfg",
+          "title": "MoonlitCrush Drama",
+          "video": "9jpN9Fl6pc0"
+        }
+      ],
+      "checked": 48,
+      "eligible": 50,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 1,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": true
+    },
+    "en|US|ai_illustrations|what if jujutsu kaisen": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
+          "title": "Unwritten Timelinez",
+          "subs": 7370,
+          "videoId": "6AYFT_lAy0o",
+          "videoTitle": "What If Yuji Became Little Sukuna's First Friend?",
+          "views": 291930,
+          "published": "2026-11-25T12:04:27Z",
+          "first": "2026-11-09T12:24:58Z",
+          "ageKnown": false,
+          "measured": "2026-12-10",
+          "found": "2026-12-06",
+          "via": "what if yuji was reborn with",
+          "baseline": 13809.5,
+          "median": 23502.5,
+          "sample": 10,
+          "steady": true,
+          "jump": true,
+          "breakout": true
+        },
+        "language": "en",
+        "country": "US",
+        "format": "ai_illustrations",
+        "niche": "comics",
+        "label": "Альтернативные сюжеты по Jujutsu Kaisen",
+        "queries": [
+          "what if jujutsu kaisen",
+          "what if sukuna yuji",
+          "jujutsu kaisen what if"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|ai_illustrations|what if jujutsu kaisen",
+        "query": "what if jujutsu kaisen",
+        "baseline": 4.5,
+        "examples": [],
+        "rank": 9.60863922898114,
+        "peers": [
+          {
+            "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
+            "title": "Violetmoon",
+            "topic": "Альтернативные сюжеты и фанфики по аниме",
+            "videoId": "EPBYca_mplE",
+            "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
+            "measured": "2026-12-10",
+            "subs": 1800,
+            "matching": 0
+          }
+        ]
+      },
+      "date": "2026-12-16T16:16:08.269Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-16T16:16:08.269Z",
+        "entrants": [
+          {
+            "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
+            "title": "Unwritten Timelinez",
+            "state": "low",
+            "ordinary": 8665,
+            "firstInNiche": "2026-08-04T10:00:37.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 4.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 1,
+      "uncertain": [],
+      "checked": 9,
+      "eligible": 9,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 4,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
+          "title": "Unwritten Timelinez"
+        }
+      ],
+      "partial": false
+    },
+    "de|AT|stock_footage|japan neue erfindung": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCPdCImAFSXeK8whsnh_5Iag",
+          "title": "Weltneuheit",
+          "subs": 7030,
+          "videoId": "oYK_iVVWtoM",
+          "videoTitle": "Japans neueste Erfindung könnte RAM für immer ersetzen",
+          "views": 137582,
+          "published": "2026-11-29T16:37:18Z",
+          "first": "2026-09-10T15:48:30Z",
+          "ageKnown": true,
+          "measured": "2026-12-16",
+          "found": "2026-11-09",
+          "via": "japan new invention could replace",
+          "baseline": 57881,
+          "median": 23148,
+          "sample": 10,
+          "steady": true,
+          "jump": false,
+          "breakout": true
+        },
+        "language": "de",
+        "country": "AT",
+        "format": "stock_footage",
+        "niche": "tech",
+        "label": "Технологические инновации и изобретения Японии",
+        "queries": [
+          "Japan neue Erfindung",
+          "Japan Technologie Innovation",
+          "Japan Durchbruch Technik"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "de|AT|stock_footage|japan neue erfindung",
+        "query": "Japan neue Erfindung",
+        "baseline": 5.5,
+        "examples": [],
+        "rank": 10.313249007479135,
+        "peers": []
+      },
+      "date": "2026-12-16T16:18:00.356Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-16T16:18:00.356Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 5.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 1,
+      "eligible": 1,
+      "hops": 0,
+      "searches": 1,
+      "cloneChannels": 0,
+      "recentTitles": 2,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCPdCImAFSXeK8whsnh_5Iag",
+          "title": "Weltneuheit"
+        }
+      ],
+      "partial": true
     }
   }
 }
