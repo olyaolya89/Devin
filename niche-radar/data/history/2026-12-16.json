@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T00:04:47.813153Z",
+  "generated_at": "2026-12-16T15:08:26.541948Z",
   "channels": [
     {
       "id": "UCAQ3ijMJflppSdHdsB75n9g",
       "subs": 11200,
-      "total_views": 2004050,
+      "total_views": 2004661,
       "videos_count": 84,
       "score": 79,
       "cluster": "jewelry|live|en",
@@ -13,8 +13,8 @@
     },
     {
       "id": "UCzZqLcrq92NWT52GqSMLesw",
-      "subs": 6100,
-      "total_views": 2695996,
+      "subs": 6120,
+      "total_views": 2712293,
       "videos_count": 79,
       "score": 88,
       "cluster": "jewelry|live|en",
@@ -24,7 +24,7 @@
     {
       "id": "UCbaeKRGzo2JEkJ5orygbUwA",
       "subs": 2990,
-      "total_views": 371723,
+      "total_views": 371841,
       "videos_count": 32,
       "score": 74,
       "cluster": "jewelry|live|en",
@@ -34,7 +34,7 @@
     {
       "id": "UCf0VgA4RUAOP1wCXYSLhhyw",
       "subs": 2850,
-      "total_views": 290413,
+      "total_views": 290510,
       "videos_count": 35,
       "score": 76,
       "cluster": "collectibles|live|en",
@@ -43,10 +43,10 @@
     },
     {
       "id": "UCv7mY6CXR9MY912cRKR_y7Q",
-      "subs": 7260,
-      "total_views": 972747,
+      "subs": 7270,
+      "total_views": 973622,
       "videos_count": 17,
-      "score": 62,
+      "score": 59,
       "cluster": "jewelry|live|en",
       "is_monetized": false,
       "monetization_forecast": "≤30 дн."
@@ -54,7 +54,7 @@
     {
       "id": "UCmKjefsbN1_nOS0rIUdlo9Q",
       "subs": 114000,
-      "total_views": 16802292,
+      "total_views": 16806120,
       "videos_count": 71,
       "score": 70,
       "cluster": "animals|live|en",
@@ -64,7 +64,7 @@
     {
       "id": "UCfpr2PTfO5v3w1-emJ-5x7Q",
       "subs": 48200,
-      "total_views": 8718611,
+      "total_views": 8721301,
       "videos_count": 92,
       "score": 64,
       "cluster": "animals|live|en",
@@ -74,8 +74,8 @@
     {
       "id": "UC10ZrtXRUv9zmgrlzw19Uww",
       "subs": 92000,
-      "total_views": 683534,
-      "videos_count": 89,
+      "total_views": 684096,
+      "videos_count": 90,
       "score": 53,
       "cluster": "animals|live|en",
       "is_monetized": null,
@@ -83,8 +83,8 @@
     },
     {
       "id": "UCobGrgRznm2kcxJfAwjoiPQ",
-      "subs": 15700,
-      "total_views": 4534067,
+      "subs": 15800,
+      "total_views": 4551705,
       "videos_count": 56,
       "score": 77,
       "cluster": "psychology|live|en",
@@ -94,7 +94,7 @@
     {
       "id": "UCjw4TogAifphMJ8HfZpk22w",
       "subs": 16500,
-      "total_views": 4989461,
+      "total_views": 4989608,
       "videos_count": 25,
       "score": 74,
       "cluster": "disasters|live|en",
@@ -104,9 +104,9 @@
     {
       "id": "UCyIYCV-JGBJrfeaezM1ST5w",
       "subs": 1900,
-      "total_views": 333292,
-      "videos_count": 24,
-      "score": 54,
+      "total_views": 333303,
+      "videos_count": 18,
+      "score": 65,
       "cluster": "disasters|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
@@ -114,7 +114,7 @@
     {
       "id": "UCYARYdLq9-UwcTzzMDF_v2Q",
       "subs": 21100,
-      "total_views": 5067389,
+      "total_views": 5080570,
       "videos_count": 36,
       "score": 73,
       "cluster": "history|live|es",
@@ -124,7 +124,7 @@
     {
       "id": "UCFpXsCPbQtzpLNFiJlxHYHQ",
       "subs": 45800,
-      "total_views": 2388502,
+      "total_views": 2392657,
       "videos_count": 37,
       "score": 61,
       "cluster": "history|live|es",
@@ -134,7 +134,7 @@
     {
       "id": "UC9DltgGxltZs45koX1sDpdA",
       "subs": 6190,
-      "total_views": 1348889,
+      "total_views": 1350207,
       "videos_count": 24,
       "score": 73,
       "cluster": "nostalgia|live|de",
@@ -144,7 +144,7 @@
     {
       "id": "UCjQmQuGyQtNpjeROVExuAYw",
       "subs": 8820,
-      "total_views": 1354668,
+      "total_views": 1355246,
       "videos_count": 50,
       "score": 72,
       "cluster": "nostalgia|live|de",
@@ -154,10 +154,1140 @@
     {
       "id": "UCVAadbBHRm49FvDvEh0Ke5w",
       "subs": 15000,
-      "total_views": 2239290,
+      "total_views": 2240655,
       "videos_count": 44,
       "score": 75,
       "cluster": "nostalgia_finance|live|de",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCwhQrYR6uLPKUAnuDH-tKaw",
+      "subs": 479,
+      "total_views": 73602,
+      "videos_count": 20,
+      "score": 61,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCgpxXiknxCI4cku3CBsKpmw",
+      "subs": 370,
+      "total_views": 135976,
+      "videos_count": 16,
+      "score": 61,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCGjKwjEvPA0ms2wOyBwdMPQ",
+      "subs": 122000,
+      "total_views": 7427468,
+      "videos_count": 65,
+      "score": 67,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCs7Ila3HCbR9v8QauKHK6Zg",
+      "subs": 528,
+      "total_views": 31517,
+      "videos_count": 49,
+      "score": 45,
+      "cluster": "other|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCHHecWlBulktXAvrxy6jfBQ",
+      "subs": 914,
+      "total_views": 34749,
+      "videos_count": 37,
+      "score": 42,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UC9CBjoCD5M6oHYhOBqxLxjQ",
+      "subs": 5150,
+      "total_views": 1038507,
+      "videos_count": 36,
+      "score": 59,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC7_g41kn0begcr6UfUxbxVA",
+      "subs": 1450,
+      "total_views": 657921,
+      "videos_count": 41,
+      "score": 72,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCERbkloLb8RIUw01iaXDjcw",
+      "subs": 33700,
+      "total_views": 7279361,
+      "videos_count": 42,
+      "score": 72,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCQEBpWz2QJspOSr6ualWmpg",
+      "subs": 384,
+      "total_views": 108480,
+      "videos_count": 29,
+      "score": 50,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCAmbC-64rUIXEy0NCbehcfg",
+      "subs": 3060,
+      "total_views": 660053,
+      "videos_count": 51,
+      "score": 65,
+      "cluster": "other|ai|es",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCvgL0j-P1M2n8QJRoEkmC1A",
+      "subs": 864,
+      "total_views": 236542,
+      "videos_count": 29,
+      "score": 34,
+      "cluster": "other|ai|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCWSrCmq4j7SLcxi4f4I7O-Q",
+      "subs": 2260,
+      "total_views": 871283,
+      "videos_count": 19,
+      "score": 67,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCHaS0FJL-q2CO_NafdXkunA",
+      "subs": 353,
+      "total_views": 105115,
+      "videos_count": 17,
+      "score": 60,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCM6SQz_WRm6mL9Db-S3-KOA",
+      "subs": 1910,
+      "total_views": 201854,
+      "videos_count": 45,
+      "score": 50,
+      "cluster": "other|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCImAi5AHwkwaojyh2MEgyhA",
+      "subs": 10600,
+      "total_views": 3858064,
+      "videos_count": 38,
+      "score": 69,
+      "cluster": "other|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCQwfMtImYXkPeWqBUqGaUbQ",
+      "subs": 20800,
+      "total_views": 3929400,
+      "videos_count": 52,
+      "score": 63,
+      "cluster": "other|live|es",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC2bgE8fdo8eB_iIrBAuoK5g",
+      "subs": 4350,
+      "total_views": 1063926,
+      "videos_count": 34,
+      "score": 63,
+      "cluster": "other|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCj0uhARVVmROWv9TBpVIr9Q",
+      "subs": 52900,
+      "total_views": 4243904,
+      "videos_count": 100,
+      "score": 78,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCeQk2YIHee7aczwQoo8rzWw",
+      "subs": 422,
+      "total_views": 67815,
+      "videos_count": 14,
+      "score": 56,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCXiMeThxbiaTwK-75JwLlzg",
+      "subs": 364,
+      "total_views": 44872,
+      "videos_count": 47,
+      "score": 56,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCNSAA5UgbyMOZkzz5cCvNjw",
+      "subs": 2,
+      "total_views": 104,
+      "videos_count": 4,
+      "score": 53,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCDLuTAZg63-tsXfdgwlWdHA",
+      "subs": 2060,
+      "total_views": 323740,
+      "videos_count": 45,
+      "score": 68,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UC2CUyeXdNa8T0dTSIjLByfg",
+      "subs": 546,
+      "total_views": 53572,
+      "videos_count": 20,
+      "score": 62,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCjZDb3kIxT1sO8EfL9xJ3sQ",
+      "subs": 7120,
+      "total_views": 285294,
+      "videos_count": 64,
+      "score": 60,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCAMdwEJE7SXj6-3uy_yVfjQ",
+      "subs": 1660,
+      "total_views": 143369,
+      "videos_count": 90,
+      "score": 57,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCX_vULmX_g0VVSR4wuqhiiQ",
+      "subs": 749,
+      "total_views": 221680,
+      "videos_count": 63,
+      "score": 62,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCeMr1_Sdvo94QFC3miGE9_g",
+      "subs": 5200,
+      "total_views": 567728,
+      "videos_count": 73,
+      "score": 58,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCAKNb816v_JSFrjrM8PqFnQ",
+      "subs": 0,
+      "total_views": 0,
+      "videos_count": 2,
+      "score": 39,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UC-UgR340jMq1mDMoyXovHog",
+      "subs": 1910,
+      "total_views": 83568,
+      "videos_count": 10,
+      "score": 79,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCdjP_PL8-w3mPWVw4F9cGgA",
+      "subs": 0,
+      "total_views": 32,
+      "videos_count": 3,
+      "score": 57,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCVqz4nYXo7y2V7EvO1zjiug",
+      "subs": 1930,
+      "total_views": 170472,
+      "videos_count": 25,
+      "score": 86,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCUs6JRqGqA178nAdNpX86qg",
+      "subs": 87,
+      "total_views": 1864,
+      "videos_count": 5,
+      "score": 56,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCK6INZqx3ah_fYRBCEdFL8Q",
+      "subs": 5,
+      "total_views": 190,
+      "videos_count": 5,
+      "score": 60,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UC2i2jSkGVg1VxfrdQTcj5jQ",
+      "subs": 1930,
+      "total_views": 579061,
+      "videos_count": 37,
+      "score": 75,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCgRCQlp_xt6r6z9gcAbYJbw",
+      "subs": 488,
+      "total_views": 60140,
+      "videos_count": 78,
+      "score": 63,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCtNVBlLTz01-7r7q3mEwzmA",
+      "subs": 1070,
+      "total_views": 239015,
+      "videos_count": 78,
+      "score": 75,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UClqQ-0f0Ke57xa_ytUw43tA",
+      "subs": 4510,
+      "total_views": 754172,
+      "videos_count": 31,
+      "score": 80,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCWbKq1Hs0S5OvxcJWC_z5eQ",
+      "subs": 2610,
+      "total_views": 344,
+      "videos_count": 56,
+      "score": 34,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCD4o5uaS-w902ndgK2r7CGg",
+      "subs": 230,
+      "total_views": 36187,
+      "videos_count": 16,
+      "score": 63,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCUlBTV38B2a_l7Xhoi7lUwA",
+      "subs": 0,
+      "total_views": 5,
+      "videos_count": 3,
+      "score": 53,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCvbJaHyYNXt6Hn0Np_Ro6lA",
+      "subs": 37200,
+      "total_views": 2180366,
+      "videos_count": 25,
+      "score": 74,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCXSD4B6_pRRoKoDcd2y8f7A",
+      "subs": 710,
+      "total_views": 118773,
+      "videos_count": 85,
+      "score": 52,
+      "cluster": "religion|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCNuzDEvpFB24CRS2xFU9aPg",
+      "subs": 6760,
+      "total_views": 452195,
+      "videos_count": 90,
+      "score": 65,
+      "cluster": "religion|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCLZqEdF_rS5CYtbs0i0Qh_A",
+      "subs": 3050,
+      "total_views": 343808,
+      "videos_count": 69,
+      "score": 63,
+      "cluster": "religion|live|fr",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC5zH9at0QYeq8vZ9PWuu0AA",
+      "subs": 251,
+      "total_views": 24493,
+      "videos_count": 41,
+      "score": 37,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCj25_ZO3KBVTYhvvo-gvv-w",
+      "subs": 2550,
+      "total_views": 327395,
+      "videos_count": 54,
+      "score": 57,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCab7i8Sc1lJefCFxQTfP1KA",
+      "subs": 1040,
+      "total_views": 69438,
+      "videos_count": 11,
+      "score": 85,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCjd1ezzZvgK4UvFumj2zWYQ",
+      "subs": 5290,
+      "total_views": 1599697,
+      "videos_count": 29,
+      "score": 74,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC9NxC13JMOc9J-haN_wPirQ",
+      "subs": 1720,
+      "total_views": 253158,
+      "videos_count": 15,
+      "score": 82,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCibFIgna7_nkspy7WSQQ3yA",
+      "subs": 196000,
+      "total_views": 17457799,
+      "videos_count": 49,
+      "score": 74,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCMdtt4V5LvFQGXj_iAH8Qkg",
+      "subs": 19700,
+      "total_views": 2467655,
+      "videos_count": 20,
+      "score": 72,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC0_s2IXSYg8fGPrlyfleXDA",
+      "subs": 15600,
+      "total_views": 233451,
+      "videos_count": 68,
+      "score": 80,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCJ91bqd2wWx3QRvduDifBoQ",
+      "subs": 13000,
+      "total_views": 1715750,
+      "videos_count": 45,
+      "score": 65,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCGDI8vUHbhG76kkVQDlEkBg",
+      "subs": 12200,
+      "total_views": 7666304,
+      "videos_count": 94,
+      "score": 78,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCtLg97DibanN6uyby_YE8wQ",
+      "subs": 747,
+      "total_views": 141322,
+      "videos_count": 9,
+      "score": 75,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCWwD5OaDYxDl8Lq_NJ6ZMYw",
+      "subs": 314,
+      "total_views": 76358,
+      "videos_count": 54,
+      "score": 66,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCp342QVbDqlLdeQBqvM7AMw",
+      "subs": 530,
+      "total_views": 71945,
+      "videos_count": 29,
+      "score": 70,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCtMFpjO8dFF1SDJDfRDan3g",
+      "subs": 13,
+      "total_views": 1379,
+      "videos_count": 3,
+      "score": 49,
+      "cluster": "science|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCxF02RRRYAMWzS41GeSHMbw",
+      "subs": 3240,
+      "total_views": 62720,
+      "videos_count": 18,
+      "score": 84,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCaP8P53NgAW6xWIUutLbfZw",
+      "subs": 10700,
+      "total_views": 1912461,
+      "videos_count": 44,
+      "score": 75,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCAZF0aki3M4R3ebB-1hfo2Q",
+      "subs": 56000,
+      "total_views": 1785984,
+      "videos_count": 46,
+      "score": 74,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCCGAHxDwK5MpiADhWwojhfw",
+      "subs": 2,
+      "total_views": 7,
+      "videos_count": 3,
+      "score": 43,
+      "cluster": "engineering|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCdKI_iEkzN8xUTo_1MEenKg",
+      "subs": 2730,
+      "total_views": 954594,
+      "videos_count": 75,
+      "score": 58,
+      "cluster": "science|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC-YPKb0jAT3qZxCep7x8paw",
+      "subs": 1740,
+      "total_views": 5244,
+      "videos_count": 13,
+      "score": 39,
+      "cluster": "science|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UC5nm2StA4MO4CV1CwGH5Rsg",
+      "subs": 1880,
+      "total_views": 641392,
+      "videos_count": 57,
+      "score": 70,
+      "cluster": "tech|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC7TMvUaB4khgunZC5siV_lA",
+      "subs": 6850,
+      "total_views": 1908272,
+      "videos_count": 59,
+      "score": 67,
+      "cluster": "tech|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCnxyC_amZNP0MGyJ5GN_2Gw",
+      "subs": 264,
+      "total_views": 28777,
+      "videos_count": 16,
+      "score": 50,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCIAWUWkjyJT0hP4LBMPMELg",
+      "subs": 200,
+      "total_views": 59630,
+      "videos_count": 24,
+      "score": 54,
+      "cluster": "engineering|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCPdCImAFSXeK8whsnh_5Iag",
+      "subs": 7030,
+      "total_views": 2344173,
+      "videos_count": 29,
+      "score": 66,
+      "cluster": "tech|live|de",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCpz7_I-tawtHqINfTLaCqHw",
+      "subs": 10300,
+      "total_views": 752531,
+      "videos_count": 13,
+      "score": 73,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCa5C84-W0gnwntub2QS10rw",
+      "subs": 86500,
+      "total_views": 6904835,
+      "videos_count": 71,
+      "score": 60,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCQwjYn1L73kfxYmaH0KhIRg",
+      "subs": 4,
+      "total_views": 100,
+      "videos_count": 3,
+      "score": 49,
+      "cluster": "engineering|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCy_qjvUe2sy14ofAJtufGAw",
+      "subs": 1220,
+      "total_views": 267831,
+      "videos_count": 44,
+      "score": 82,
+      "cluster": "jewelry|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCeHXdrZKVYFUZLwmbJbSytQ",
+      "subs": 0,
+      "total_views": 36,
+      "videos_count": 4,
+      "score": 37,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCBPScyNOC9MUXSvRIg6Rs1Q",
+      "subs": 1350,
+      "total_views": 2047335,
+      "videos_count": 52,
+      "score": 61,
+      "cluster": "military|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCLXZHaFkWqLl3H67Cxe6X8A",
+      "subs": 486,
+      "total_views": 88935,
+      "videos_count": 14,
+      "score": 66,
+      "cluster": "science|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤90 дн."
+    },
+    {
+      "id": "UCJa8PxIN3UqPEKTywMIhwcw",
+      "subs": 0,
+      "total_views": 17,
+      "videos_count": 1,
+      "score": 44,
+      "cluster": "engineering|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UC49ZiQ4V_D0EkHFsFqO-FDQ",
+      "subs": 302,
+      "total_views": 77271,
+      "videos_count": 6,
+      "score": 61,
+      "cluster": "health|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCqNRnApCUJox_NsFCsB-PCg",
+      "subs": 4500,
+      "total_views": 748253,
+      "videos_count": 28,
+      "score": 61,
+      "cluster": "tech|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCED7b_ooh_7gKbUu17hXtzA",
+      "subs": 4560,
+      "total_views": 1951841,
+      "videos_count": 60,
+      "score": 79,
+      "cluster": "gear|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCN0iRvdS2KnxJ_SHAOu7lNg",
+      "subs": 460,
+      "total_views": 167698,
+      "videos_count": 38,
+      "score": 46,
+      "cluster": "engineering|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCA8yIs6VfjVXxrM24HmTb9Q",
+      "subs": 4570,
+      "total_views": 1403584,
+      "videos_count": 2,
+      "score": 67,
+      "cluster": "true_crime|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCvzFcaxmz7h_II9r00j5pEA",
+      "subs": 1150,
+      "total_views": 126978,
+      "videos_count": 62,
+      "score": 41,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCkJwYlqvzUG6s0IZ37g41nA",
+      "subs": 1720,
+      "total_views": 162278,
+      "videos_count": 12,
+      "score": 60,
+      "cluster": "other|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCM62666nWBg-wFssd6_edMA",
+      "subs": 14700,
+      "total_views": 3756917,
+      "videos_count": 26,
+      "score": 84,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCzCRw2Gta0ecAfLk1x7y0OA",
+      "subs": 347,
+      "total_views": 37472,
+      "videos_count": 84,
+      "score": 46,
+      "cluster": "relocation|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCgqj1jiyAqlh8k1lAzfhnpg",
+      "subs": 11200,
+      "total_views": 2045893,
+      "videos_count": 92,
+      "score": 76,
+      "cluster": "travel|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCG1FhX9QEcUEqNQEnP1EaiQ",
+      "subs": 163000,
+      "total_views": 23330693,
+      "videos_count": 164,
+      "score": 60,
+      "cluster": "lifehacks|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC08KJf1pEBkaajqq9VOCcLA",
+      "subs": 117000,
+      "total_views": 11088600,
+      "videos_count": 66,
+      "score": 63,
+      "cluster": "auto|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCkchcgRmw3ocdCSAkKxDBZA",
+      "subs": 4570,
+      "total_views": 1676318,
+      "videos_count": 77,
+      "score": 58,
+      "cluster": "comics|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCqX_HO1AR-1uNx9T41ID9IQ",
+      "subs": 56400,
+      "total_views": 8175029,
+      "videos_count": 125,
+      "score": 59,
+      "cluster": "food|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCfUzmjlpnFgUvniKv6aeJYQ",
+      "subs": 33600,
+      "total_views": 0,
+      "videos_count": 1,
+      "score": 66,
+      "cluster": "religion|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UC5GwKDEsbO_kle7baRKxT9w",
+      "subs": 292,
+      "total_views": 145731,
+      "videos_count": 13,
+      "score": 44,
+      "cluster": "other|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCZQ3QtwjACrHINaS_wWMM4A",
+      "subs": 13200,
+      "total_views": 4093944,
+      "videos_count": 92,
+      "score": 62,
+      "cluster": "comics|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCWU3XCKBGBNQnULnjK3j92w",
+      "subs": 1400,
+      "total_views": 409060,
+      "videos_count": 49,
+      "score": 75,
+      "cluster": "travel|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCKc_0725JJKq07IaSVY4fhA",
+      "subs": 0,
+      "total_views": 1,
+      "videos_count": 3,
+      "score": 31,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCYz_cKfCNjqrnC9I57NVYtA",
+      "subs": 20600,
+      "total_views": 8996818,
+      "videos_count": 77,
+      "score": 61,
+      "cluster": "comics|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCtUFR9VC8nBw2Al45gp0wkA",
+      "subs": 9500,
+      "total_views": 405110,
+      "videos_count": 25,
+      "score": 66,
+      "cluster": "true_crime|live|pt",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCSV2jLcIxdtqLGx75qNbyTA",
+      "subs": 3240,
+      "total_views": 765121,
+      "videos_count": 43,
+      "score": 48,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UChNuPG3Or2OfcP0sJMBtzLg",
+      "subs": 991,
+      "total_views": 284035,
+      "videos_count": 5,
+      "score": 58,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCNahngdAM3VT6cKBvaK5Ncw",
+      "subs": 4660,
+      "total_views": 1515324,
+      "videos_count": 31,
+      "score": 90,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCeKuXUZwUWs73Rjk69ffWgg",
+      "subs": 1680,
+      "total_views": 484242,
+      "videos_count": 49,
+      "score": 68,
+      "cluster": "other|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCJ2aQFI8BbOYgL00Qdix9Uw",
+      "subs": 969,
+      "total_views": 298146,
+      "videos_count": 13,
+      "score": 70,
+      "cluster": "other|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCywCTTyUWYsLo2-87I6XgkQ",
+      "subs": 23200,
+      "total_views": 6694117,
+      "videos_count": 27,
+      "score": 64,
+      "cluster": "nostalgia|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UClSfL9HMsQdgMF4sAoeYPrA",
+      "subs": 2130,
+      "total_views": 237611,
+      "videos_count": 94,
+      "score": 70,
+      "cluster": "travel|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCtrNrW5RTVzL7Tj07EExLKg",
+      "subs": 13700,
+      "total_views": 5959976,
+      "videos_count": 15,
+      "score": 70,
+      "cluster": "engineering|live|en",
+      "is_monetized": false,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCkmMgYQqShA4khYZd-wqR7Q",
+      "subs": 3130,
+      "total_views": 1196476,
+      "videos_count": 20,
+      "score": 59,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCyHzRJtvLnz4PR4Nna3raHw",
+      "subs": 209,
+      "total_views": 27802,
+      "videos_count": 62,
+      "score": 43,
+      "cluster": "true_crime|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCQOdW584VYY1LBJkC8DDlow",
+      "subs": 1520,
+      "total_views": 155134,
+      "videos_count": 32,
+      "score": 81,
+      "cluster": "finance|live|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCKjyus3GbtFQLk9HcWtE3QQ",
+      "subs": 4,
+      "total_views": 541,
+      "videos_count": 3,
+      "score": 37,
+      "cluster": "other|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCwjG8a75MJcyGy1jolgse2w",
+      "subs": 2,
+      "total_views": 3,
+      "videos_count": 5,
+      "score": 25,
+      "cluster": "true_crime|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "неясно"
+    },
+    {
+      "id": "UCgmca6EWSFkIg2U_tzSPRgw",
+      "subs": 2940,
+      "total_views": 437137,
+      "videos_count": 15,
+      "score": 55,
+      "cluster": "true_crime|ai|en",
+      "is_monetized": null,
+      "monetization_forecast": "≤30 дн."
+    },
+    {
+      "id": "UCvrF2W0G0uudcpTinhGeBCQ",
+      "subs": 758,
+      "total_views": 656358,
+      "videos_count": 16,
+      "score": 59,
+      "cluster": "other|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -197,7 +1327,7 @@
       "total_views": 733866,
       "videos_count": 16,
       "score": 72,
-      "cluster": "other|live|es",
+      "cluster": "animals|live|es",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -237,7 +1367,7 @@
       "total_views": 1234989,
       "videos_count": 32,
       "score": 74,
-      "cluster": "other|live|es",
+      "cluster": "animals|live|es",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -277,7 +1407,7 @@
       "total_views": 193925,
       "videos_count": 16,
       "score": 71,
-      "cluster": "other|ai|en",
+      "cluster": "animals|ai|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -350,26 +1480,6 @@
       "cluster": "history|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤90 дн."
-    },
-    {
-      "id": "UCCGAHxDwK5MpiADhWwojhfw",
-      "subs": 2,
-      "total_views": 7,
-      "videos_count": 3,
-      "score": 43,
-      "cluster": "engineering|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCQwjYn1L73kfxYmaH0KhIRg",
-      "subs": 4,
-      "total_views": 94,
-      "videos_count": 3,
-      "score": 48,
-      "cluster": "engineering|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
     },
     {
       "id": "UCWsycsdvz00vp7wm6tY3FWA",
@@ -462,16 +1572,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCtMFpjO8dFF1SDJDfRDan3g",
-      "subs": 13,
-      "total_views": 1379,
-      "videos_count": 3,
-      "score": 49,
-      "cluster": "science|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
       "id": "UCmbxLd0G7Hb_FHKVEP3Tt1A",
       "subs": 613,
       "total_views": 61384,
@@ -502,16 +1602,6 @@
       "monetization_forecast": "неясно"
     },
     {
-      "id": "UCJa8PxIN3UqPEKTywMIhwcw",
-      "subs": 0,
-      "total_views": 17,
-      "videos_count": 1,
-      "score": 44,
-      "cluster": "engineering|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
       "id": "UCL5Ml8V9sHwDR5nBIlnaLgw",
       "subs": 1230,
       "total_views": 67820,
@@ -527,7 +1617,7 @@
       "total_views": 4245565,
       "videos_count": 39,
       "score": 80,
-      "cluster": "psychology|live|en",
+      "cluster": "food|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -547,7 +1637,7 @@
       "total_views": 3701749,
       "videos_count": 34,
       "score": 74,
-      "cluster": "psychology|live|en",
+      "cluster": "reviews|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -562,16 +1652,6 @@
       "monetization_forecast": "неясно"
     },
     {
-      "id": "UCA8yIs6VfjVXxrM24HmTb9Q",
-      "subs": 4550,
-      "total_views": 1400013,
-      "videos_count": 2,
-      "score": 67,
-      "cluster": "true_crime|ai|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCBGFjyYU0KPwZr_gkWPMdTw",
       "subs": 9,
       "total_views": 1241,
@@ -580,56 +1660,6 @@
       "cluster": "health|live|en",
       "is_monetized": null,
       "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCgmca6EWSFkIg2U_tzSPRgw",
-      "subs": 2940,
-      "total_views": 437055,
-      "videos_count": 14,
-      "score": 55,
-      "cluster": "true_crime|ai|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCwjG8a75MJcyGy1jolgse2w",
-      "subs": 2,
-      "total_views": 3,
-      "videos_count": 5,
-      "score": 25,
-      "cluster": "true_crime|ai|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCeHXdrZKVYFUZLwmbJbSytQ",
-      "subs": 0,
-      "total_views": 35,
-      "videos_count": 3,
-      "score": 37,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCkmMgYQqShA4khYZd-wqR7Q",
-      "subs": 3120,
-      "total_views": 1194664,
-      "videos_count": 20,
-      "score": 59,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCnxyC_amZNP0MGyJ5GN_2Gw",
-      "subs": 264,
-      "total_views": 28768,
-      "videos_count": 16,
-      "score": 56,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤90 дн."
     },
     {
       "id": "UCk8hcZXlxoZ6u6qqLdN14Dw",
@@ -662,16 +1692,6 @@
       "monetization_forecast": "≤90 дн."
     },
     {
-      "id": "UCyHzRJtvLnz4PR4Nna3raHw",
-      "subs": 209,
-      "total_views": 27799,
-      "videos_count": 62,
-      "score": 43,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
       "id": "UC_PaD4ThgUR4zrGH9odECzg",
       "subs": 355,
       "total_views": 26795,
@@ -690,26 +1710,6 @@
       "cluster": "health|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤90 дн."
-    },
-    {
-      "id": "UCKc_0725JJKq07IaSVY4fhA",
-      "subs": 0,
-      "total_views": 1,
-      "videos_count": 3,
-      "score": 31,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCvrF2W0G0uudcpTinhGeBCQ",
-      "subs": 756,
-      "total_views": 645269,
-      "videos_count": 16,
-      "score": 59,
-      "cluster": "other|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
     },
     {
       "id": "UCsOXJjVo8dV3QF0MTbaBC_w",
@@ -762,16 +1762,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCkJwYlqvzUG6s0IZ37g41nA",
-      "subs": 1720,
-      "total_views": 162093,
-      "videos_count": 11,
-      "score": 60,
-      "cluster": "other|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCcU-11Q0ZU2wz1qY2MbKGuA",
       "subs": 4640,
       "total_views": 413541,
@@ -782,32 +1772,12 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCKjyus3GbtFQLk9HcWtE3QQ",
-      "subs": 4,
-      "total_views": 541,
-      "videos_count": 3,
-      "score": 37,
-      "cluster": "other|ai|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
       "id": "UC86k2P3NSaHcQq8avjNU4wQ",
       "subs": 7690,
       "total_views": 689300,
       "videos_count": 45,
       "score": 75,
       "cluster": "health|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCtUFR9VC8nBw2Al45gp0wkA",
-      "subs": 9490,
-      "total_views": 404103,
-      "videos_count": 25,
-      "score": 66,
-      "cluster": "true_crime|live|pt",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -838,16 +1808,6 @@
       "videos_count": 49,
       "score": 56,
       "cluster": "food|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCeKuXUZwUWs73Rjk69ffWgg",
-      "subs": 1670,
-      "total_views": 482467,
-      "videos_count": 49,
-      "score": 68,
-      "cluster": "other|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -887,7 +1847,7 @@
       "total_views": 754475,
       "videos_count": 24,
       "score": 82,
-      "cluster": "health|live|en",
+      "cluster": "psychology|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -927,7 +1887,7 @@
       "total_views": 86738,
       "videos_count": 41,
       "score": 76,
-      "cluster": "health|live|en",
+      "cluster": "psychology|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -950,16 +1910,6 @@
       "cluster": "health|live|en",
       "is_monetized": null,
       "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCJ2aQFI8BbOYgL00Qdix9Uw",
-      "subs": 953,
-      "total_views": 287481,
-      "videos_count": 13,
-      "score": 70,
-      "cluster": "other|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
     },
     {
       "id": "UC81uefhW8x3jkJi0pHHk_oA",
@@ -1012,26 +1962,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCN0iRvdS2KnxJ_SHAOu7lNg",
-      "subs": 460,
-      "total_views": 167691,
-      "videos_count": 37,
-      "score": 44,
-      "cluster": "engineering|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCy_qjvUe2sy14ofAJtufGAw",
-      "subs": 1220,
-      "total_views": 266096,
-      "videos_count": 43,
-      "score": 82,
-      "cluster": "jewelry|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCrHmHSMB6i7fUhkZrIuKg9Q",
       "subs": 276,
       "total_views": 27253,
@@ -1062,42 +1992,12 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCBPScyNOC9MUXSvRIg6Rs1Q",
-      "subs": 1350,
-      "total_views": 2046097,
-      "videos_count": 52,
-      "score": 61,
-      "cluster": "military|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCPdCImAFSXeK8whsnh_5Iag",
-      "subs": 7020,
-      "total_views": 2340895,
-      "videos_count": 29,
-      "score": 66,
-      "cluster": "tech|live|de",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCZTAYgIOaELgYDiCG9HRuhw",
       "subs": 5230,
       "total_views": 415934,
       "videos_count": 22,
       "score": 73,
       "cluster": "food|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UC7TMvUaB4khgunZC5siV_lA",
-      "subs": 6850,
-      "total_views": 1908229,
-      "videos_count": 59,
-      "score": 67,
-      "cluster": "tech|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -1112,42 +2012,12 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCqX_HO1AR-1uNx9T41ID9IQ",
-      "subs": 56300,
-      "total_views": 8168267,
-      "videos_count": 124,
-      "score": 59,
-      "cluster": "food|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCdKI_iEkzN8xUTo_1MEenKg",
-      "subs": 2720,
-      "total_views": 949255,
-      "videos_count": 75,
-      "score": 58,
-      "cluster": "science|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCbBCGftWDojrfDX7LgCWb4w",
       "subs": 40900,
       "total_views": 2288671,
       "videos_count": 29,
       "score": 81,
       "cluster": "health|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UC5nm2StA4MO4CV1CwGH5Rsg",
-      "subs": 1880,
-      "total_views": 641215,
-      "videos_count": 57,
-      "score": 70,
-      "cluster": "tech|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -1162,52 +2032,12 @@
       "monetization_forecast": "≤90 дн."
     },
     {
-      "id": "UCqNRnApCUJox_NsFCsB-PCg",
-      "subs": 4500,
-      "total_views": 748241,
-      "videos_count": 28,
-      "score": 61,
-      "cluster": "tech|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCIAWUWkjyJT0hP4LBMPMELg",
-      "subs": 200,
-      "total_views": 59630,
-      "videos_count": 24,
-      "score": 54,
-      "cluster": "engineering|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCED7b_ooh_7gKbUu17hXtzA",
-      "subs": 4560,
-      "total_views": 1948795,
-      "videos_count": 60,
-      "score": 79,
-      "cluster": "gear|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCelOIhQUaG1j4JBco99v-Wg",
       "subs": 24300,
       "total_views": 348745,
       "videos_count": 44,
       "score": 73,
       "cluster": "health|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCWU3XCKBGBNQnULnjK3j92w",
-      "subs": 1400,
-      "total_views": 409007,
-      "videos_count": 49,
-      "score": 75,
-      "cluster": "travel|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -1222,36 +2052,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCZQ3QtwjACrHINaS_wWMM4A",
-      "subs": 13100,
-      "total_views": 4080912,
-      "videos_count": 92,
-      "score": 62,
-      "cluster": "comics|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCG1FhX9QEcUEqNQEnP1EaiQ",
-      "subs": 163000,
-      "total_views": 23320724,
-      "videos_count": 163,
-      "score": 60,
-      "cluster": "lifehacks|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCYz_cKfCNjqrnC9I57NVYtA",
-      "subs": 20600,
-      "total_views": 8956660,
-      "videos_count": 77,
-      "score": 61,
-      "cluster": "comics|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCGrkYlKqpaIVzVs5TD__E0g",
       "subs": 3730,
       "total_views": 358963,
@@ -1260,26 +2060,6 @@
       "cluster": "health|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤90 дн."
-    },
-    {
-      "id": "UClSfL9HMsQdgMF4sAoeYPrA",
-      "subs": 2130,
-      "total_views": 237569,
-      "videos_count": 94,
-      "score": 70,
-      "cluster": "travel|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCgqj1jiyAqlh8k1lAzfhnpg",
-      "subs": 11100,
-      "total_views": 2042919,
-      "videos_count": 91,
-      "score": 78,
-      "cluster": "travel|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
     },
     {
       "id": "UC1_fvh8HGKPFfS8ZCzrxVHw",
@@ -1292,26 +2072,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UC5GwKDEsbO_kle7baRKxT9w",
-      "subs": 292,
-      "total_views": 145729,
-      "videos_count": 13,
-      "score": 44,
-      "cluster": "other|ai|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCzCRw2Gta0ecAfLk1x7y0OA",
-      "subs": 345,
-      "total_views": 37457,
-      "videos_count": 84,
-      "score": 46,
-      "cluster": "relocation|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
       "id": "UCN4gclmGnL4b3gWNAW8PzPg",
       "subs": 2860,
       "total_views": 265571,
@@ -1320,26 +2080,6 @@
       "cluster": "health|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UC49ZiQ4V_D0EkHFsFqO-FDQ",
-      "subs": 302,
-      "total_views": 77234,
-      "videos_count": 6,
-      "score": 61,
-      "cluster": "health|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UC-YPKb0jAT3qZxCep7x8paw",
-      "subs": 1740,
-      "total_views": 5237,
-      "videos_count": 13,
-      "score": 39,
-      "cluster": "science|ai|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
     },
     {
       "id": "UCscXTZQx1qaLcM2jpdaMARw",
@@ -1382,26 +2122,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCtrNrW5RTVzL7Tj07EExLKg",
-      "subs": 13700,
-      "total_views": 5958206,
-      "videos_count": 15,
-      "score": 70,
-      "cluster": "engineering|live|en",
-      "is_monetized": false,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UChNuPG3Or2OfcP0sJMBtzLg",
-      "subs": 989,
-      "total_views": 282638,
-      "videos_count": 5,
-      "score": 58,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCS7UGc9LGKAc6HfbiCHip3w",
       "subs": 3620,
       "total_views": 400905,
@@ -1418,16 +2138,6 @@
       "videos_count": 26,
       "score": 80,
       "cluster": "health|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCywCTTyUWYsLo2-87I6XgkQ",
-      "subs": 23200,
-      "total_views": 6702287,
-      "videos_count": 27,
-      "score": 64,
-      "cluster": "nostalgia|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -1462,16 +2172,6 @@
       "monetization_forecast": "неясно"
     },
     {
-      "id": "UCSV2jLcIxdtqLGx75qNbyTA",
-      "subs": 3240,
-      "total_views": 765056,
-      "videos_count": 43,
-      "score": 48,
-      "cluster": "true_crime|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UC3r3TkvjWfq0uAUM0L8JWtQ",
       "subs": 11800,
       "total_views": 1715170,
@@ -1498,16 +2198,6 @@
       "videos_count": 53,
       "score": 80,
       "cluster": "health|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCkchcgRmw3ocdCSAkKxDBZA",
-      "subs": 4560,
-      "total_views": 1675042,
-      "videos_count": 77,
-      "score": 58,
-      "cluster": "comics|ai|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -1790,16 +2480,6 @@
       "cluster": "science|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCLXZHaFkWqLl3H67Cxe6X8A",
-      "subs": 473,
-      "total_views": 87491,
-      "videos_count": 13,
-      "score": 79,
-      "cluster": "jewelry|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤90 дн."
     },
     {
       "id": "UCorzNya2kxC5KmmPXczt4VQ",
@@ -2992,16 +3672,6 @@
       "monetization_forecast": "неясно"
     },
     {
-      "id": "UCWwD5OaDYxDl8Lq_NJ6ZMYw",
-      "subs": 314,
-      "total_views": 76305,
-      "videos_count": 54,
-      "score": 66,
-      "cluster": "finance|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "неясно"
-    },
-    {
       "id": "UCMqezKrzG1ky_YHiZwpAPhw",
       "subs": 18400,
       "total_views": 7347349,
@@ -3408,16 +4078,6 @@
       "videos_count": 37,
       "score": 77,
       "cluster": "business|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCQOdW584VYY1LBJkC8DDlow",
-      "subs": 1520,
-      "total_views": 154959,
-      "videos_count": 31,
-      "score": 82,
-      "cluster": "finance|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -4798,16 +5458,6 @@
       "videos_count": 32,
       "score": 65,
       "cluster": "gear|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UC08KJf1pEBkaajqq9VOCcLA",
-      "subs": 116000,
-      "total_views": 10756169,
-      "videos_count": 65,
-      "score": 60,
-      "cluster": "auto|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -7348,16 +7998,6 @@
       "videos_count": 82,
       "score": 76,
       "cluster": "real_estate|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCNahngdAM3VT6cKBvaK5Ncw",
-      "subs": 4230,
-      "total_views": 1900435,
-      "videos_count": 41,
-      "score": 89,
-      "cluster": "finance|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
     },
@@ -32152,16 +32792,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCvzFcaxmz7h_II9r00j5pEA",
-      "subs": 983,
-      "total_views": 94194,
-      "videos_count": 45,
-      "score": 52,
-      "cluster": "religion|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCKn9uZxgs9fo-aLvNeyAung",
       "subs": 24900,
       "total_views": 6715593,
@@ -37392,16 +38022,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCAZF0aki3M4R3ebB-1hfo2Q",
-      "subs": 48500,
-      "total_views": 331547,
-      "videos_count": 32,
-      "score": 71,
-      "cluster": "finance|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCW_JmbBR0gsRGIUGRY3WA-Q",
       "subs": 7440,
       "total_views": 176,
@@ -37452,16 +38072,6 @@
       "monetization_forecast": "≤30 дн."
     },
     {
-      "id": "UCa5C84-W0gnwntub2QS10rw",
-      "subs": 83000,
-      "total_views": 6044314,
-      "videos_count": 57,
-      "score": 59,
-      "cluster": "religion|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
       "id": "UCX4EfewvsyVO_jlYRIXU54A",
       "subs": 5530,
       "total_views": 5613037,
@@ -37470,26 +38080,6 @@
       "cluster": "finance|live|en",
       "is_monetized": null,
       "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCp342QVbDqlLdeQBqvM7AMw",
-      "subs": 494,
-      "total_views": 58428,
-      "videos_count": 15,
-      "score": 76,
-      "cluster": "finance|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCxF02RRRYAMWzS41GeSHMbw",
-      "subs": 660,
-      "total_views": 60184,
-      "videos_count": 12,
-      "score": 84,
-      "cluster": "finance|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
     },
     {
       "id": "UC3Tzh0Wu1C9s3AI2Oqc8kIA",
@@ -37517,26 +38107,6 @@
       "total_views": 410555,
       "videos_count": 12,
       "score": 80,
-      "cluster": "finance|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCfUzmjlpnFgUvniKv6aeJYQ",
-      "subs": 33100,
-      "total_views": 2494782,
-      "videos_count": 56,
-      "score": 67,
-      "cluster": "religion|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
-    },
-    {
-      "id": "UCaP8P53NgAW6xWIUutLbfZw",
-      "subs": 10200,
-      "total_views": 1729767,
-      "videos_count": 41,
-      "score": 76,
       "cluster": "finance|live|en",
       "is_monetized": null,
       "monetization_forecast": "≤30 дн."
@@ -37570,16 +38140,6 @@
       "cluster": "religion|ai|en",
       "is_monetized": null,
       "monetization_forecast": "неясно"
-    },
-    {
-      "id": "UCM62666nWBg-wFssd6_edMA",
-      "subs": 13100,
-      "total_views": 3134114,
-      "videos_count": 20,
-      "score": 84,
-      "cluster": "finance|live|en",
-      "is_monetized": null,
-      "monetization_forecast": "≤30 дн."
     },
     {
       "id": "UCOg_wd3rtA6HVeR1IaeJGWw",
@@ -40916,247 +41476,247 @@
     "jewelry|live|en": {
       "n": 5,
       "share_growing": 0.2,
-      "median_vpv": 12332.43,
+      "median_vpv": 12338.07,
       "entry_score": 63,
       "verdict": "unproven"
     },
     "collectibles|live|en": {
       "n": 1,
       "share_growing": 1.0,
-      "median_vpv": 8901.6,
+      "median_vpv": 8908.2,
       "entry_score": 83,
       "verdict": "unproven"
     },
     "animals|live|en": {
       "n": 3,
       "share_growing": 0.667,
-      "median_vpv": 19950.8,
+      "median_vpv": 19971.17,
       "entry_score": 78,
       "verdict": "open"
     },
     "psychology|live|en": {
-      "n": 12,
-      "share_growing": 0.25,
-      "median_vpv": 1582.44,
-      "entry_score": 33,
-      "verdict": "crowded"
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 89172.1,
+      "entry_score": 98,
+      "verdict": "open"
     },
     "disasters|live|en": {
       "n": 2,
-      "share_growing": 0.5,
-      "median_vpv": 230594.84,
-      "entry_score": 82,
+      "share_growing": 1.0,
+      "median_vpv": 232244.95,
+      "entry_score": 99,
       "verdict": "open"
     },
     "history|live|es": {
       "n": 2,
       "share_growing": 0.5,
-      "median_vpv": 119754.57,
+      "median_vpv": 120206.87,
       "entry_score": 75,
       "verdict": "open"
     },
     "nostalgia|live|de": {
       "n": 2,
       "share_growing": 1.0,
-      "median_vpv": 38961.79,
+      "median_vpv": 38980.71,
       "entry_score": 94,
       "verdict": "open"
     },
     "nostalgia_finance|live|de": {
       "n": 1,
       "share_growing": 1.0,
-      "median_vpv": 22967.77,
+      "median_vpv": 22988.57,
       "entry_score": 90,
       "verdict": "open"
     },
-    "other|live|en": {
-      "n": 9,
-      "share_growing": 0.222,
-      "median_vpv": 14125.8,
-      "entry_score": 47,
+    "other|live|fr": {
+      "n": 11,
+      "share_growing": 0.364,
+      "median_vpv": 20897.0,
+      "entry_score": 52,
       "verdict": "crowded"
     },
-    "other|live|es": {
+    "other|live|en": {
       "n": 7,
-      "share_growing": 0.857,
-      "median_vpv": 46282.0,
-      "entry_score": 81,
-      "verdict": "filling"
-    },
-    "other|ai|en": {
-      "n": 7,
-      "share_growing": 0.143,
-      "median_vpv": 12946.57,
-      "entry_score": 54,
+      "share_growing": 0.286,
+      "median_vpv": 23625.77,
+      "entry_score": 60,
       "verdict": "unproven"
     },
-    "history|live|en": {
-      "n": 7,
-      "share_growing": 0.143,
-      "median_vpv": 8557.0,
-      "entry_score": 53,
+    "other|ai|es": {
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 21188.59,
+      "entry_score": 95,
+      "verdict": "open"
+    },
+    "other|ai|fr": {
+      "n": 1,
+      "share_growing": 0.0,
+      "median_vpv": 8707.23,
+      "entry_score": 58,
+      "verdict": "unproven"
+    },
+    "other|live|es": {
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 89951.66,
+      "entry_score": 96,
+      "verdict": "open"
+    },
+    "finance|live|en": {
+      "n": 34,
+      "share_growing": 0.294,
+      "median_vpv": 6203.98,
+      "entry_score": 40,
+      "verdict": "crowded"
+    },
+    "religion|live|en": {
+      "n": 12,
+      "share_growing": 0.083,
+      "median_vpv": 4873.02,
+      "entry_score": 29,
+      "verdict": "crowded"
+    },
+    "true_crime|live|en": {
+      "n": 8,
+      "share_growing": 0.25,
+      "median_vpv": 993.43,
+      "entry_score": 44,
+      "verdict": "unproven"
+    },
+    "religion|ai|en": {
+      "n": 1,
+      "share_growing": 0.0,
+      "median_vpv": 684.1,
+      "entry_score": 50,
+      "verdict": "unproven"
+    },
+    "religion|live|fr": {
+      "n": 2,
+      "share_growing": 0.0,
+      "median_vpv": 4274.77,
+      "entry_score": 45,
+      "verdict": "unproven"
+    },
+    "science|live|en": {
+      "n": 3,
+      "share_growing": 0.0,
+      "median_vpv": 7600.18,
+      "entry_score": 56,
       "verdict": "unproven"
     },
     "engineering|live|en": {
       "n": 6,
       "share_growing": 0.167,
-      "median_vpv": 1258.62,
+      "median_vpv": 1261.64,
       "entry_score": 46,
-      "verdict": "unproven"
-    },
-    "food|live|en": {
-      "n": 6,
-      "share_growing": 0.5,
-      "median_vpv": 7304.19,
-      "entry_score": 53,
-      "verdict": "unproven"
-    },
-    "food|ai|en": {
-      "n": 1,
-      "share_growing": 0.0,
-      "median_vpv": 1144.31,
-      "entry_score": 46,
-      "verdict": "unproven"
-    },
-    "history|live|fr": {
-      "n": 1,
-      "share_growing": 0.0,
-      "median_vpv": 437.77,
-      "entry_score": 51,
-      "verdict": "unproven"
-    },
-    "science|live|en": {
-      "n": 2,
-      "share_growing": 0.0,
-      "median_vpv": 7681.14,
-      "entry_score": 58,
-      "verdict": "unproven"
-    },
-    "true_crime|ai|en": {
-      "n": 3,
-      "share_growing": 0.667,
-      "median_vpv": 29098.13,
-      "entry_score": 78,
-      "verdict": "filling"
-    },
-    "health|live|en": {
-      "n": 44,
-      "share_growing": 0.182,
-      "median_vpv": 2558.05,
-      "entry_score": 31,
-      "verdict": "crowded"
-    },
-    "true_crime|live|en": {
-      "n": 7,
-      "share_growing": 0.286,
-      "median_vpv": 1798.56,
-      "entry_score": 48,
-      "verdict": "unproven"
-    },
-    "health|live|ko": {
-      "n": 1,
-      "share_growing": 0.0,
-      "median_vpv": 27431.33,
-      "entry_score": 43,
-      "verdict": "unproven"
-    },
-    "true_crime|live|pt": {
-      "n": 1,
-      "share_growing": 1.0,
-      "median_vpv": 96260.67,
-      "entry_score": 82,
-      "verdict": "open"
-    },
-    "other|live|it": {
-      "n": 1,
-      "share_growing": 0.0,
-      "median_vpv": 227.7,
-      "entry_score": 33,
-      "verdict": "unproven"
-    },
-    "geography|live|en": {
-      "n": 2,
-      "share_growing": 0.5,
-      "median_vpv": 45162.28,
-      "entry_score": 79,
-      "verdict": "open"
-    },
-    "psychology|ai|es": {
-      "n": 1,
-      "share_growing": 1.0,
-      "median_vpv": 171814.37,
-      "entry_score": 99,
-      "verdict": "open"
-    },
-    "military|live|en": {
-      "n": 1,
-      "share_growing": 0.0,
-      "median_vpv": 14447.3,
-      "entry_score": 59,
-      "verdict": "unproven"
-    },
-    "tech|live|de": {
-      "n": 1,
-      "share_growing": 1.0,
-      "median_vpv": 80840.66,
-      "entry_score": 97,
-      "verdict": "open"
-    },
-    "tech|live|en": {
-      "n": 3,
-      "share_growing": 0.333,
-      "median_vpv": 23252.44,
-      "entry_score": 72,
-      "verdict": "unproven"
-    },
-    "travel|live|en": {
-      "n": 4,
-      "share_growing": 0.25,
-      "median_vpv": 7080.0,
-      "entry_score": 66,
-      "verdict": "unproven"
-    },
-    "gear|live|en": {
-      "n": 1,
-      "share_growing": 1.0,
-      "median_vpv": 21339.1,
-      "entry_score": 95,
-      "verdict": "open"
-    },
-    "comics|live|en": {
-      "n": 2,
-      "share_growing": 1.0,
-      "median_vpv": 167712.32,
-      "entry_score": 99,
-      "verdict": "open"
-    },
-    "relocation|live|en": {
-      "n": 1,
-      "share_growing": 0.0,
-      "median_vpv": 335.5,
-      "entry_score": 42,
       "verdict": "unproven"
     },
     "science|ai|en": {
       "n": 1,
       "share_growing": 0.0,
-      "median_vpv": 424.83,
+      "median_vpv": 425.0,
       "entry_score": 32,
       "verdict": "unproven"
     },
-    "nostalgia|live|en": {
+    "tech|live|en": {
+      "n": 3,
+      "share_growing": 0.333,
+      "median_vpv": 23252.63,
+      "entry_score": 72,
+      "verdict": "unproven"
+    },
+    "tech|live|de": {
       "n": 1,
       "share_growing": 1.0,
-      "median_vpv": 247959.93,
-      "entry_score": 100,
+      "median_vpv": 80953.34,
+      "entry_score": 97,
+      "verdict": "open"
+    },
+    "military|live|en": {
+      "n": 1,
+      "share_growing": 0.0,
+      "median_vpv": 14530.27,
+      "entry_score": 59,
+      "verdict": "unproven"
+    },
+    "health|live|en": {
+      "n": 1,
+      "share_growing": 0.0,
+      "median_vpv": 12878.67,
+      "entry_score": 59,
+      "verdict": "unproven"
+    },
+    "gear|live|en": {
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 21476.4,
+      "entry_score": 95,
+      "verdict": "open"
+    },
+    "true_crime|ai|en": {
+      "n": 3,
+      "share_growing": 0.667,
+      "median_vpv": 29113.47,
+      "entry_score": 78,
+      "verdict": "filling"
+    },
+    "relocation|live|en": {
+      "n": 1,
+      "share_growing": 0.0,
+      "median_vpv": 335.77,
+      "entry_score": 42,
+      "verdict": "unproven"
+    },
+    "travel|live|en": {
+      "n": 3,
+      "share_growing": 0.0,
+      "median_vpv": 8188.28,
+      "entry_score": 56,
+      "verdict": "unproven"
+    },
+    "auto|live|en": {
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 304496.69,
+      "entry_score": 89,
       "verdict": "open"
     },
     "comics|ai|en": {
       "n": 1,
       "share_growing": 0.0,
-      "median_vpv": 15234.1,
+      "median_vpv": 15252.8,
       "entry_score": 59,
       "verdict": "unproven"
+    },
+    "other|ai|en": {
+      "n": 2,
+      "share_growing": 0.0,
+      "median_vpv": 5695.2,
+      "entry_score": 57,
+      "verdict": "unproven"
+    },
+    "comics|live|en": {
+      "n": 2,
+      "share_growing": 1.0,
+      "median_vpv": 169432.86,
+      "entry_score": 99,
+      "verdict": "open"
+    },
+    "true_crime|live|pt": {
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 96419.0,
+      "entry_score": 82,
+      "verdict": "open"
+    },
+    "nostalgia|live|en": {
+      "n": 1,
+      "share_growing": 1.0,
+      "median_vpv": 249085.93,
+      "entry_score": 100,
+      "verdict": "open"
     }
   }
 }
