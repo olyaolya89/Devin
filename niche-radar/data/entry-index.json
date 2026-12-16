@@ -2,12 +2,12 @@
   "channels": {},
   "attempts": {
     "UCmKjefsbN1_nOS0rIUdlo9Q": "2026-12-09T18:35:32.905Z",
-    "UCjw4TogAifphMJ8HfZpk22w": "2026-12-08T16:27:21.727Z",
+    "UCjw4TogAifphMJ8HfZpk22w": "2026-12-16T00:15:25.576Z",
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-12T00:11:13.466Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z"
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z",
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z"
   },
   "opportunities": {
     "pt|PT|stock_footage|tecnologia chinesa": {
@@ -568,12 +568,27 @@
         "anchor": null,
         "id": "es|ES|3d_animation|accidente aereo"
       },
-      "date": "2026-12-14T20:36:46.673Z",
+      "date": "2026-12-16T00:15:36.893Z",
       "reading": {
         "version": 1,
         "score": null,
-        "date": "2026-12-14T20:36:46.673Z",
-        "reason": "Сбор завершился частично. Нужен полный замер."
+        "date": "2026-12-16T00:15:36.893Z",
+        "entrants": [
+          {
+            "id": "UCAevO0483TuBLrKdQYo6aYQ",
+            "title": "Últimos Minutos",
+            "state": "low",
+            "ordinary": 4448,
+            "firstInNiche": "2026-11-05T12:23:55.000Z"
+          }
+        ],
+        "rivals": 3,
+        "growing": 0,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 2,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
       },
       "rpm": {
         "observed": null,
@@ -584,20 +599,94 @@
       "references": [],
       "recent": {
         "growing": 0,
-        "comparable": 0
+        "comparable": 1
       },
       "inspected": 0,
       "uncertain": [
+        {
+          "id": "UCTCFyfa8iaAmhSi7COTjTcw",
+          "title": "Radar Aéreo",
+          "video": "eWbWEr5G5kA"
+        },
         {
           "id": "UCljvC1zvcTCtVKiguPq9JxQ",
           "title": "Víctor Vic: Reconstrucción de Accidentes Aéreos",
           "video": "_n5RL7YQad4"
         }
       ],
-      "checked": 3,
-      "eligible": 3,
-      "hops": 0,
-      "searches": 1,
+      "checked": 9,
+      "eligible": 9,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 4,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCX_V2wn00BB1Q1jydntlmhQ",
+          "title": "Batallas en Relieve"
+        },
+        {
+          "id": "UCAevO0483TuBLrKdQYo6aYQ",
+          "title": "Últimos Minutos"
+        },
+        {
+          "id": "UCxigwDxvBGI7Qw9ELP7yTvQ",
+          "title": "Vyn"
+        }
+      ],
+      "partial": false
+    },
+    "en|US|ai_illustrations|kidneys take day": {
+      "version": 4,
+      "item": {
+        "niche": "health",
+        "label": "Питание и здоровье почек · kidneys take",
+        "language": "en",
+        "country": "US",
+        "format": "ai_illustrations",
+        "query": "kidneys take day",
+        "queries": [
+          "kidneys take day",
+          "This Is What MAGNESIUM Does to Your KIDNEYS If You Take It",
+          "What Happens to Your Kidneys When You Take Magnesium Every Day?",
+          "This Is What BAKING SODA Does to Your KIDNEYS If You Take"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UC3r3TkvjWfq0uAUM0L8JWtQ",
+          "title": "Food Facts",
+          "videoId": "HrJxSpMYjBs",
+          "views": 1289928,
+          "creators": 1
+        },
+        "id": "en|US|ai_illustrations|kidneys take day"
+      },
+      "date": "2026-12-16T00:15:25.863Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-16T00:15:25.863Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 10,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 48,
+      "eligible": 58,
+      "hops": 2,
+      "searches": 6,
       "cloneChannels": 0,
       "recentTitles": 0,
       "weeklyPressure": null,
@@ -616,6 +705,7 @@
     "en|US|photos_stock|costco jewelry": "2026-12-13T19:02:00.152Z",
     "fr|FR|stock_footage|technologie chinoise": "2026-12-13T19:02:00.152Z",
     "en|US|stock_footage|seniors small apartments": "2026-12-13T19:02:00.152Z",
-    "pt|PT|3d_animation|acidente aereo": "2026-12-13T19:02:00.152Z"
+    "pt|PT|3d_animation|acidente aereo": "2026-12-13T19:02:00.152Z",
+    "es|ES|3d_animation|accidente aereo": "2026-12-16T00:15:25.576Z"
   }
 }
