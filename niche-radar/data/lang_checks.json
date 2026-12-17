@@ -338,91 +338,91 @@
   },
   "history|de": {
     "channels": 12,
-    "videos": 37,
+    "videos": 38,
     "query": "zweiter weltkrieg geschichte doku",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
-    "region_code": "DE",
+    "region_code": "CH",
     "raw_videos": 50,
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-17"
   },
   "history|fr": {
-    "channels": 6,
-    "videos": 6,
+    "channels": 3,
+    "videos": 3,
     "query": "histoire de france que personne ne raconte",
     "language_verified": true,
     "market_verified": true,
     "language": "fr",
-    "region_code": "FR",
-    "raw_videos": 13,
-    "checked_at": "2026-11-30"
+    "region_code": "BE",
+    "raw_videos": 9,
+    "checked_at": "2026-12-17"
   },
   "engineering|fr": {
-    "channels": 5,
-    "videos": 6,
+    "channels": 4,
+    "videos": 4,
     "query": "les plus grandes machines du monde",
     "language_verified": true,
     "market_verified": true,
     "language": "fr",
-    "region_code": "FR",
-    "raw_videos": 18,
-    "checked_at": "2026-11-30"
+    "region_code": "BE",
+    "raw_videos": 23,
+    "checked_at": "2026-12-17"
   },
   "history|it": {
-    "channels": 10,
-    "videos": 10,
+    "channels": 11,
+    "videos": 11,
     "query": "storia d'italia che nessuno racconta",
     "language_verified": true,
     "market_verified": true,
     "language": "it",
-    "region_code": "IT",
-    "raw_videos": 20,
-    "checked_at": "2026-11-30"
+    "region_code": "CH",
+    "raw_videos": 18,
+    "checked_at": "2026-12-17"
   },
   "engineering|it": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 9,
+    "videos": 9,
     "query": "le macchine più grandi del mondo",
     "language_verified": true,
     "market_verified": true,
     "language": "it",
-    "region_code": "IT",
-    "raw_videos": 39,
-    "checked_at": "2026-11-30"
+    "region_code": "CH",
+    "raw_videos": 47,
+    "checked_at": "2026-12-17"
   },
   "relocation|es": {
-    "channels": 0,
-    "videos": 0,
+    "channels": 1,
+    "videos": 1,
     "query": "jubilarse en españa documental",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 7,
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-17"
   },
   "other|en": {
-    "channels": 17,
-    "videos": 27,
+    "channels": 16,
+    "videos": 21,
     "query": "every marvel villain ranked",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
+    "region_code": "IE",
     "raw_videos": 50,
-    "checked_at": "2026-11-30"
+    "checked_at": "2026-12-17"
   },
   "science|es": {
-    "channels": 7,
-    "videos": 7,
+    "channels": 10,
+    "videos": 12,
     "query": "lo que pasa en tu cuerpo al consumir",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-17"
   },
   "lifehacks|es": {
     "channels": 3,

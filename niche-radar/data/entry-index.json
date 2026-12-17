@@ -6,8 +6,8 @@
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-12T00:11:13.466Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-09T18:35:32.905Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z"
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-10T23:13:10.306Z",
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z"
   },
   "opportunities": {
     "pt|PT|stock_footage|tecnologia chinesa": {
@@ -829,6 +829,135 @@
         }
       ],
       "partial": false
+    },
+    "en|US|stock_footage|doing make run": {
+      "version": 4,
+      "item": {
+        "niche": "auto",
+        "label": "Ремонт и обслуживание автомобилей Chevrolet · doing make",
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "query": "doing make run",
+        "queries": [
+          "doing make run",
+          "Doing This Will Make Your 5.3L Vortec V8 Run Like NEW Again",
+          "Doing This Will Make Your 5.3L EcoTec3 V8 Run Like NEW Again"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCqPvIRlCW4YMK-247PRm90A",
+          "title": "Chevy Mechanic",
+          "videoId": "RTufqPEJ0wY",
+          "views": 600029,
+          "creators": 1
+        },
+        "id": "en|US|stock_footage|doing make run"
+      },
+      "date": "2026-12-17T10:59:06.298Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-17T10:59:06.298Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 8,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 22,
+      "eligible": 22,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|3d_animation|plane crash": {
+      "version": 4,
+      "item": {
+        "niche": "aviation",
+        "label": "Авиакатастрофы · 3D-реконструкция",
+        "language": "en",
+        "country": "US",
+        "format": "3d_animation",
+        "query": "plane crash",
+        "queries": [
+          "plane crash",
+          "air crash reconstruction",
+          "aviation accident animation"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "en|US|3d_animation|plane crash"
+      },
+      "date": "2026-12-17T10:59:13.463Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-17T10:59:13.463Z",
+        "entrants": [],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 1,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 8,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCBeZYVlqOeSSlrBSXl4aTig",
+          "title": "Pilot Debrief",
+          "video": "vQSz3PO-zA0"
+        }
+      ],
+      "checked": 13,
+      "eligible": 13,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 2,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCOoq5MBZWfogVCVoM7wFrQg",
+          "title": "FlyWithPenguin–Cinematic Air Crash Reconstructions"
+        }
+      ],
+      "partial": false
     }
   },
   "opportunity_attempts": {
@@ -844,6 +973,8 @@
     "pt|PT|3d_animation|acidente aereo": "2026-12-13T19:02:00.152Z",
     "es|ES|3d_animation|accidente aereo": "2026-12-16T00:15:25.576Z",
     "en|US|highlights|watch americans": "2026-12-16T15:17:24.509Z",
-    "de|DE|3d_animation|flugzeugabsturz rekonstruktion": "2026-12-16T15:17:24.509Z"
+    "de|DE|3d_animation|flugzeugabsturz rekonstruktion": "2026-12-16T15:17:24.509Z",
+    "en|US|stock_footage|doing make run": "2026-12-17T10:59:05.733Z",
+    "en|US|3d_animation|plane crash": "2026-12-17T10:59:05.733Z"
   }
 }
