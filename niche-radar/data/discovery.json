@@ -1,14 +1,54 @@
 {
-  "date": "2026-12-16T16:18:01.034Z",
-  "collected": "2026-12-16T15:08:26.541948Z",
+  "date": "2026-12-17T11:54:42.693Z",
+  "collected": "2026-12-17T10:48:49.822828Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 470,
-  "signals": 50,
+  "scanned": 479,
+  "signals": 48,
   "attempts": 3,
-  "unavailable": false,
+  "unavailable": true,
   "provider": false,
   "items": [
+    {
+      "anchor": {
+        "id": "UC9_dgyR5I5oNzJiExuX1oNw",
+        "title": "Indiana Uncovered",
+        "subs": 2210,
+        "videoId": "tb8I47JVscY",
+        "videoTitle": "The Mafia’s Favorite Indiana Hangouts (And What Happened to Them)",
+        "views": 109454,
+        "published": "2026-11-18T04:59:19Z",
+        "first": "2026-10-16T17:00:04Z",
+        "ageKnown": true,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "places in indiana the mob used",
+        "baseline": 9697,
+        "median": 8777,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "history",
+      "label": "История и малоизвестные факты о штате Индиана",
+      "queries": [
+        "Indiana history facts",
+        "Indiana abandoned places",
+        "hidden Indiana history"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|photos_stock|indiana history facts",
+      "query": "Indiana history facts",
+      "baseline": 6,
+      "examples": [],
+      "rank": 11.703520907296726,
+      "peers": []
+    },
     {
       "anchor": {
         "id": "UCDr87nnBoHk5x0It0J0FOCA",
@@ -51,46 +91,6 @@
     },
     {
       "anchor": {
-        "id": "UC0fLNa2l7AnV_0gD__WD9EQ",
-        "title": "Mugenkai",
-        "subs": 753,
-        "videoId": "S8gNp6YC8Wg",
-        "videoTitle": "What If Yuji Raised Baby Sukuna?",
-        "views": 56132,
-        "published": "2026-12-01T12:35:01Z",
-        "first": "2026-11-20T10:00:13Z",
-        "ageKnown": true,
-        "measured": "2026-12-10",
-        "found": "2026-12-06",
-        "via": "what if yuji was reborn with",
-        "baseline": 4825,
-        "median": 4827,
-        "sample": 4,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_illustrations",
-      "niche": "comics",
-      "label": "Альтернативные сюжеты и кроссоверы по Jujutsu Kaisen",
-      "queries": [
-        "Jujutsu Kaisen What If",
-        "Gojo anime crossover",
-        "Sukuna What If story"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|ai_illustrations|jujutsu kaisen what if",
-      "query": "Jujutsu Kaisen What If",
-      "baseline": 4.5,
-      "examples": [],
-      "rank": 10.87820278622168,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCZC0C1_0MBTc6fAP72m5aWQ",
         "title": "Wild Instinct Arena",
         "subs": 1260,
@@ -105,8 +105,8 @@
         "seed": "yUb1ROJ9J5k",
         "via": "dos águilas reales defienden su nido en el",
         "baseline": 6122,
-        "median": 3706,
-        "sample": 9,
+        "median": 4507.5,
+        "sample": 8,
         "steady": true,
         "jump": true,
         "breakout": false
@@ -115,15 +115,16 @@
       "country": "US",
       "format": "ai_video",
       "niche": "animals",
-      "label": "ИИ-документалки о диких животных",
+      "label": "Драматические истории о диких животных",
       "queries": [
-        "golden eagle",
-        "baboon charges",
-        "charges porcupine"
+        "wildlife documentary battles",
+        "wild animals fight",
+        "predator vs prey"
       ],
       "source": "tube",
-      "id": "en|US|ai_video|golden eagle",
-      "query": "golden eagle",
+      "refined": true,
+      "id": "en|US|ai_video|wildlife documentary battles",
+      "query": "wildlife documentary battles",
       "baseline": 4.5,
       "examples": [],
       "rank": 10.418551176860493,
@@ -194,58 +195,19 @@
       "country": "US",
       "format": "photos_stock",
       "niche": "food",
-      "label": "Исторические и бюджетные рецепты",
+      "label": "Бюджетные рецепты и выживание для пожилых",
       "queries": [
-        "meals seniors",
-        "seniors living",
-        "living alone"
-      ],
-      "source": "tube",
-      "id": "en|US|photos_stock|meals seniors",
-      "query": "meals seniors",
-      "baseline": 6,
-      "examples": [],
-      "rank": 10.281986268764024,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC2nPRTEP2bsyyA8M5PVDs0A",
-        "title": "Talking About Future Canada",
-        "subs": 1540,
-        "videoId": "TC6Uf43KI0U",
-        "videoTitle": "Canada Just Built an Aircraft That Takes Off Vertically — America Is Shocked!",
-        "views": 170665,
-        "published": "2026-11-18T17:00:26Z",
-        "first": "2026-11-10T17:00:14Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-11-16",
-        "via": "el nuevo invento que está sorprendiendo a todos",
-        "baseline": 5490.5,
-        "median": 3488.5,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "CA",
-      "format": "stock_footage",
-      "niche": "engineering",
-      "label": "Канадские мегапроекты и геополитическая индустрия",
-      "queries": [
-        "Canada megaprojects documentary",
-        "Canada industry innovation",
-        "Canada engineering projects"
+        "cheap meals seniors",
+        "emergency food prep",
+        "budget cooking seniors"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|CA|stock_footage|canada megaprojects documentary",
-      "query": "Canada megaprojects documentary",
-      "baseline": 7,
+      "id": "en|US|photos_stock|cheap meals seniors",
+      "query": "cheap meals seniors",
+      "baseline": 6,
       "examples": [],
-      "rank": 10.048525036274697,
+      "rank": 10.281986268764024,
       "peers": []
     },
     {
@@ -375,10 +337,10 @@
         "id": "UCNahngdAM3VT6cKBvaK5Ncw",
         "title": "BROKE AMERICA",
         "subs": 4660,
-        "videoId": "d25OytOoDtQ",
-        "videoTitle": "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
-        "views": 186225,
-        "published": "2026-11-16T17:29:55Z",
+        "videoId": "vvTF90ZPut8",
+        "videoTitle": "Watch Americans Over 50 Get LAID OFF… Right Before Christmas",
+        "views": 143876,
+        "published": "2026-11-28T17:33:57Z",
         "first": "2026-11-05T17:37:57Z",
         "ageKnown": false,
         "measured": "2026-12-16",
@@ -395,81 +357,20 @@
       "country": "US",
       "format": "highlights",
       "niche": "finance",
-      "label": "Кризис стоимости жизни в США",
+      "label": "Кризис занятости и выхода на пенсию старшего поколения",
       "queries": [
-        "millions americans",
-        "americans find",
-        "find job"
-      ],
-      "source": "tube",
-      "id": "en|US|highlights|millions americans",
-      "query": "millions americans",
-      "baseline": 14,
-      "examples": [],
-      "rank": 9.612385885600064,
-      "peers": [
-        {
-          "id": "UC2w4yBhB-BVzZL3P6cmmppg",
-          "title": "Qlupy",
-          "topic": "Истории о деньгах и стоимости жизни",
-          "videoId": "mGADJwWwjjo",
-          "videoTitle": "Grandparents REFUSE Free Babysitting — Then It BACKFIRED",
-          "measured": "2026-12-07",
-          "subs": 6690,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "anchor": {
-        "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
-        "title": "Unwritten Timelinez",
-        "subs": 7370,
-        "videoId": "6AYFT_lAy0o",
-        "videoTitle": "What If Yuji Became Little Sukuna's First Friend?",
-        "views": 291930,
-        "published": "2026-11-25T12:04:27Z",
-        "first": "2026-11-09T12:24:58Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-06",
-        "via": "what if yuji was reborn with",
-        "baseline": 13809.5,
-        "median": 23502.5,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_illustrations",
-      "niche": "comics",
-      "label": "Альтернативные сюжеты по Jujutsu Kaisen",
-      "queries": [
-        "what if jujutsu kaisen",
-        "what if sukuna yuji",
-        "jujutsu kaisen what if"
+        "older workers layoffs",
+        "retirement crisis America",
+        "baby boomers broke"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|US|ai_illustrations|what if jujutsu kaisen",
-      "query": "what if jujutsu kaisen",
-      "baseline": 4.5,
+      "id": "en|US|highlights|older workers layoffs",
+      "query": "older workers layoffs",
+      "baseline": 14,
       "examples": [],
-      "rank": 9.60863922898114,
-      "peers": [
-        {
-          "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
-          "title": "Violetmoon",
-          "topic": "Альтернативные сюжеты и фанфики по аниме",
-          "videoId": "EPBYca_mplE",
-          "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
-          "measured": "2026-12-10",
-          "subs": 1800,
-          "matching": 0
-        }
-      ]
+      "rank": 9.50344580771442,
+      "peers": []
     },
     {
       "anchor": {
@@ -513,94 +414,104 @@
     },
     {
       "anchor": {
-        "id": "UCCi1WY2YYyDitpbjewgQuGw",
-        "title": "Velora Pictures",
-        "subs": 1720,
-        "videoId": "hAZyg2wWTtE",
-        "videoTitle": "They Expelled Her Daughter in Front of Everyone… Then Her Mother Revealed Who Funded the School",
-        "views": 21851,
-        "published": "2026-11-25T21:16:13Z",
-        "first": "2026-10-17T21:05:40Z",
+        "id": "UCOrF7kclIryO6vG9E0WRQIg",
+        "title": "Incredible Moments - ATTV",
+        "subs": 1450,
+        "videoId": "YmdfmvI-umE",
+        "videoTitle": "Moments Filmed Seconds Before Disasters | Incredible Moments Caught On Camera #4",
+        "views": 117096,
+        "published": "2026-11-22T16:30:00Z",
+        "first": "2026-11-16T12:00:33Z",
         "ageKnown": true,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "she humiliated a poor man at",
-        "baseline": 13855,
-        "median": 21851,
-        "sample": 5,
-        "steady": true,
-        "jump": false,
-        "breakout": false
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "via": "moments filmed seconds before disaster aviation",
+        "baseline": 99,
+        "median": 31.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
       },
       "language": "en",
       "country": "US",
-      "format": "ai_video",
-      "niche": "pov_stories",
-      "label": "Поучительные истории о карме и скрытом богатстве",
+      "format": "stock_footage",
+      "niche": "disasters",
+      "label": "Невероятные кадры за секунды до катастрофы",
       "queries": [
-        "humiliated poor mother billionaire",
-        "moral stories rich poor",
-        "humiliated waitress billionaire secret"
+        "seconds before disaster",
+        "moments caught camera",
+        "unbelievable moments filmed"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|US|ai_video|humiliated poor mother billionaire",
-      "query": "humiliated poor mother billionaire",
-      "baseline": 6.5,
+      "id": "en|US|stock_footage|seconds before disaster",
+      "query": "seconds before disaster",
+      "baseline": 7,
       "examples": [],
-      "rank": 9.136849560957009,
+      "rank": 8.912518902285598,
       "peers": [
         {
-          "id": "UCTs3h5WiF5WdA_scNUrcjqw",
-          "title": "Seven Clover",
-          "topic": "Драматические истории о мести и скрытом богатстве",
-          "videoId": "qO--ZOj_86E",
-          "videoTitle": "2 Elite Assassins Hide Identities & Marriage for 5 Years—Unaware They're Hunting Each Other! Twist!",
-          "measured": "2026-11-28",
-          "subs": 14800,
-          "matching": 0
+          "id": "UCQzCw69UityYbuFwsgE1W_Q",
+          "title": "TOP - Incredible Moments",
+          "topic": "Моменты перед катастрофами и нападения животных",
+          "videoId": "mY2v6rEn3qU",
+          "videoTitle": "Moments Filmed Second Before Disaster - Incredible Moments #149",
+          "measured": "2026-12-17",
+          "subs": 28900,
+          "matching": 12
+        },
+        {
+          "id": "UCVdBLp4IEnLkoaufU48aWHg",
+          "title": "WOW Nature ",
+          "topic": "Природные катаклизмы и катастрофы",
+          "videoId": "1Ec99fsvktk",
+          "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #6",
+          "measured": "2026-12-17",
+          "subs": 700,
+          "matching": 12
+        },
+        {
+          "id": "UC964Zldv2MHxSfiaxyRvamw",
+          "title": "Incredible HUBB",
+          "topic": "Опасные моменты и катастрофы на камеру",
+          "videoId": "sosLPv24J5g",
+          "videoTitle": "Moments Filmed Seconds Before Disasters | Incredible Moments #98",
+          "measured": "2026-12-05",
+          "subs": 3700,
+          "matching": 12
+        },
+        {
+          "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
+          "title": "NOW INCREDIBLE MOMENTS",
+          "topic": "Опасные моменты и аварии на видео",
+          "videoId": "oiEoGoNCzAg",
+          "videoTitle": "Incredible Moments Caught On Camera | Moments Filmed Seconds Before Disasters #N96",
+          "measured": "2026-11-23",
+          "subs": 1030,
+          "matching": 12
+        },
+        {
+          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
+          "title": "FAST - Incredible Moments",
+          "topic": "Катастрофы и невероятные моменты на видео",
+          "videoId": "hhfwdITozB4",
+          "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #2",
+          "measured": "2026-12-17",
+          "subs": 560,
+          "matching": 11
+        },
+        {
+          "id": "UC6aTRcVR6d-H80WNzY058Sg",
+          "title": "WLS Zone",
+          "topic": "Моменты перед катастрофами и кадры с камер",
+          "videoId": "QvtgUxpJdK8",
+          "videoTitle": "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | 2026 New Update #4",
+          "measured": "2026-11-22",
+          "subs": 4730,
+          "matching": 11
         }
       ]
-    },
-    {
-      "anchor": {
-        "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
-        "title": "Violetmoon",
-        "subs": 1800,
-        "videoId": "EPBYca_mplE",
-        "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
-        "views": 20491,
-        "published": "2026-12-06T12:17:37Z",
-        "first": "2026-11-02T03:06:05Z",
-        "ageKnown": true,
-        "measured": "2026-12-10",
-        "found": "2026-12-06",
-        "via": "what if yuji was reborn with",
-        "baseline": 40708,
-        "median": 40708,
-        "sample": 4,
-        "steady": true,
-        "jump": false,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_illustrations",
-      "niche": "comics",
-      "label": "Аниме-фанфики и путешествия во времени",
-      "queries": [
-        "anime time travel what if",
-        "what if anime story",
-        "naruto time travel fanfiction"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|ai_illustrations|anime time travel what if",
-      "query": "anime time travel what if",
-      "baseline": 4.5,
-      "examples": [],
-      "rank": 9.092857046765907,
-      "peers": []
     },
     {
       "anchor": {
@@ -644,45 +555,6 @@
     },
     {
       "anchor": {
-        "id": "UClywxLX1MNuQ6PdaLlmJaxg",
-        "title": "Mind-Blowing Canada",
-        "subs": 1140,
-        "videoId": "-FHecDAc7ec",
-        "videoTitle": "Boeing Killed Canada's Twin Otter. It Came Back to Hit 1,000",
-        "views": 54034,
-        "published": "2026-11-29T18:00:00Z",
-        "first": "2026-10-13T20:00:15Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-11-28",
-        "via": "this new jet is shaking the aviation industry",
-        "baseline": 702,
-        "median": 2448.5,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "engineering",
-      "label": "Канадские технологии и машиностроение",
-      "queries": [
-        "came back",
-        "shaking entire",
-        "canada built"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|came back",
-      "query": "came back",
-      "baseline": 7,
-      "examples": [],
-      "rank": 8.684829619207369,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UC0f18JAAoGbO-OtYFNIUuZA",
         "title": "Mildly Curious",
         "subs": 1240,
@@ -706,15 +578,16 @@
       "country": "US",
       "format": "stickman",
       "niche": "health",
-      "label": "Привычки тела, сон и биология",
+      "label": "Скрытые привычки организма и влияние сна на здоровье",
       "queries": [
-        "elderly person",
-        "person final",
-        "final year"
+        "sleeping positions habits",
+        "things brain sleep",
+        "habits slow aging"
       ],
       "source": "tube",
-      "id": "en|US|stickman|elderly person",
-      "query": "elderly person",
+      "refined": true,
+      "id": "en|US|stickman|sleeping positions habits",
+      "query": "sleeping positions habits",
       "baseline": 10,
       "examples": [],
       "rank": 8.673177035902029,
@@ -745,15 +618,16 @@
       "country": "CA",
       "format": "illustrations",
       "niche": "comics",
-      "label": "Теории, концепции и разборы киновселенных DC и Marvel",
+      "label": "Фанатские разборы и альтернативные сценарии MCU и DCU",
       "queries": [
-        "would fix",
-        "dcu structured",
-        "structured mcu"
+        "how fix MCU",
+        "what if DCU",
+        "MCU recap theories"
       ],
       "source": "tube",
-      "id": "en|CA|illustrations|would fix",
-      "query": "would fix",
+      "refined": true,
+      "id": "en|CA|illustrations|how fix mcu",
+      "query": "how fix MCU",
       "baseline": 4.5,
       "examples": [],
       "rank": 8.66780517016226,
@@ -761,81 +635,93 @@
     },
     {
       "anchor": {
-        "id": "UCUqvsgZ_BRMoxbEl1Kf73UA",
-        "title": "Nuvixe",
-        "subs": 442,
-        "videoId": "-Lm1ysR3x2I",
-        "videoTitle": "Britain's F-35B Fleet Is Shaking America's Fighter Jet Dominance",
-        "views": 19881,
-        "published": "2026-11-21T14:52:37Z",
-        "first": "2026-11-09T14:05:17Z",
+        "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
+        "title": "Moto Care Harley",
+        "subs": 501,
+        "videoId": "orlbmBE9J4E",
+        "videoTitle": "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)",
+        "views": 17260,
+        "published": "2026-11-18T15:00:13Z",
+        "first": "2026-10-26T15:00:08Z",
         "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-11-28",
-        "via": "this new jet is shaking the aviation industry",
-        "baseline": 4651,
-        "median": 5266,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "via": "we tested after 50000 miles",
+        "baseline": 2991,
+        "median": 3286,
         "sample": 10,
         "steady": true,
         "jump": true,
         "breakout": false
       },
       "language": "en",
-      "country": "GB",
-      "format": "ai_illustrations",
-      "niche": "aviation",
-      "label": "Британская военная авиация и истребители",
-      "queries": [
-        "shaking america",
-        "britain new",
-        "britain 35b"
-      ],
-      "source": "tube",
-      "id": "en|GB|ai_illustrations|shaking america",
-      "query": "shaking america",
-      "baseline": 8,
-      "examples": [],
-      "rank": 8.662565547809923,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC4hSUooV6lgML6PjNA1rsgA",
-        "title": "Cruise Ship Uncovered",
-        "subs": 16500,
-        "videoId": "_jYbz5H2HgE",
-        "videoTitle": "Anthem of the Seas: 12 Hours Trapped in a Bomb Cyclone Storm",
-        "views": 447163,
-        "published": "2026-12-05T15:54:19Z",
-        "first": "2026-10-19T08:38:41Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-11-26",
-        "via": "the world's largest ship graveyard",
-        "baseline": 8403,
-        "median": 49548.5,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "GB",
+      "country": "US",
       "format": "stock_footage",
-      "niche": "travel",
-      "label": "Устройство и экономика круизных лайнеров",
+      "niche": "auto",
+      "label": "Выбор и обслуживание мотоциклов Harley-Davidson",
       "queries": [
-        "cruise ship life",
-        "inside cruise ships",
-        "cruise ship secrets"
+        "harley davidson models",
+        "best used harley",
+        "harley buying guide"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|GB|stock_footage|cruise ship life",
-      "query": "cruise ship life",
-      "baseline": 9,
+      "id": "en|US|stock_footage|harley davidson models",
+      "query": "harley davidson models",
+      "baseline": 8,
       "examples": [],
-      "rank": 8.448718496652877,
+      "rank": 8.549629688405044,
+      "peers": [
+        {
+          "id": "UCowd7mWbzrOFA9BMjUYVTiA",
+          "title": "TheHarleyGuide",
+          "topic": "Обзоры и обслуживание мотоциклов Harley-Davidson",
+          "videoId": "wsxxIDX1dic",
+          "videoTitle": "12 SECRETS Will DOUBLE Your Harley Davidson's Mileage (USE THEM NOW)",
+          "measured": "2026-11-22",
+          "subs": 5650,
+          "matching": 2
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UCTbPWfk_949xyqinn4GMBUg",
+        "title": "The Car Lab NZ",
+        "subs": 1740,
+        "videoId": "G_k8Kr8UAqo",
+        "videoTitle": "5 Dirt-Cheap Cars Nobody Buys (But They'll Outlast Every New Car)",
+        "views": 44131,
+        "published": "2026-11-21T21:00:28Z",
+        "first": "2026-11-16T21:00:23Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-11-22",
+        "via": "suvs nobody buys but outlast",
+        "baseline": 5970,
+        "median": 4425,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "NZ",
+      "format": "stock_footage",
+      "niche": "auto",
+      "label": "Обзоры и выбор автомобилей",
+      "queries": [
+        "reliable used cars",
+        "cars to avoid",
+        "best cheap cars"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|NZ|stock_footage|reliable used cars",
+      "query": "reliable used cars",
+      "baseline": 8,
+      "examples": [],
+      "rank": 8.420988959687795,
       "peers": []
     },
     {
@@ -853,8 +739,8 @@
         "found": "2026-12-11",
         "via": "the real story of the von",
         "baseline": 8094,
-        "median": 4581,
-        "sample": 9,
+        "median": 4053,
+        "sample": 8,
         "steady": false,
         "jump": true,
         "breakout": true
@@ -876,6 +762,46 @@
       "baseline": 6,
       "examples": [],
       "rank": 8.405375013655014,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCxJcUYnc2VHpyPQPeApJLgA",
+        "title": "Fortune Row",
+        "subs": 2580,
+        "videoId": "kIrXzaz7T6c",
+        "videoTitle": "14 Dinners That Are Normal in Pennsylvania But Nowhere Else",
+        "views": 58987,
+        "published": "2026-11-30T22:43:55Z",
+        "first": "2026-09-26T16:07:32Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "best amish buffets in indiana isn't",
+        "baseline": 13404,
+        "median": 8185,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "travel",
+      "label": "Интересные факты и культура Пенсильвании",
+      "queries": [
+        "pennsylvania culture facts",
+        "pennsylvania food history",
+        "living in pennsylvania"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|stock_footage|pennsylvania culture facts",
+      "query": "pennsylvania culture facts",
+      "baseline": 9,
+      "examples": [],
+      "rank": 8.377728286101725,
       "peers": []
     },
     {
@@ -903,15 +829,16 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "collectibles",
-      "label": "Антиквариат и ценные находки",
+      "label": "Ценные находки на Antiques Roadshow",
       "queries": [
-        "antiques roadshow",
-        "happened antiques",
-        "until happened"
+        "antiques roadshow appraisal",
+        "valuable antique finds",
+        "antiques roadshow watches"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|antiques roadshow",
-      "query": "antiques roadshow",
+      "refined": true,
+      "id": "en|US|stock_footage|antiques roadshow appraisal",
+      "query": "antiques roadshow appraisal",
       "baseline": 9,
       "examples": [],
       "rank": 8.172752579563191,
@@ -982,18 +909,59 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "travel",
-      "label": "Скрытые городки и история штатов",
+      "label": "Необычные малые города и деревни Висконсина",
       "queries": [
-        "wisconsin towns",
-        "tiny wisconsin",
-        "wisconsin villages"
+        "wisconsin small towns",
+        "hidden wisconsin places",
+        "wisconsin towns secrets"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|wisconsin towns",
-      "query": "wisconsin towns",
+      "refined": true,
+      "id": "en|US|stock_footage|wisconsin small towns",
+      "query": "wisconsin small towns",
       "baseline": 9,
       "examples": [],
       "rank": 8.097967317740405,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCPYUFxTXp6XrgwJ-LL6N1tg",
+        "title": "America’s Dark Corners",
+        "subs": 7560,
+        "videoId": "t7ufhKYJ5ko",
+        "videoTitle": "13 Creepiest Places in Illinois with Disturbing True Stories",
+        "views": 78452,
+        "published": "2026-12-03T19:30:22Z",
+        "first": "2026-10-30T18:00:09Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "california where famous murders happened and",
+        "baseline": 19172,
+        "median": 22685.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "true_crime",
+      "label": "Криминальные места и дома с историей в США",
+      "queries": [
+        "houses horrific crimes",
+        "creepy places true stories",
+        "famous murder houses"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|photos_stock|houses horrific crimes",
+      "query": "houses horrific crimes",
+      "baseline": 5,
+      "examples": [],
+      "rank": 8.056037250744934,
       "peers": []
     },
     {
@@ -1021,81 +989,20 @@
       "country": "US",
       "format": "2d_animation",
       "niche": "disasters",
-      "label": "Торнадо и экстремальная погода",
+      "label": "Метеорология и рекорды торнадо",
       "queries": [
-        "craziest tornado",
-        "tornado records",
-        "records 21st"
-      ],
-      "source": "tube",
-      "id": "en|US|2d_animation|craziest tornado",
-      "query": "craziest tornado",
-      "baseline": 7,
-      "examples": [],
-      "rank": 7.887125976462169,
-      "peers": [
-        {
-          "id": "UCUq1B_mpEgWiNujdZkY0x5w",
-          "title": "Disasters Explained",
-          "topic": "Торнадо и экстремальная погода",
-          "videoId": "N44fCgTokNU",
-          "videoTitle": "Every Type Of Tornado Explained, From Thin Ropes To Giant Wedges",
-          "measured": "2026-12-14",
-          "subs": 31200,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "anchor": {
-        "id": "UCClnfDtdGq8T7Rtcziio53Q",
-        "title": "DypsyYaps",
-        "subs": 10900,
-        "videoId": "DJbk8_qOVvM",
-        "videoTitle": "I Figured Out The DOOMSDAY Plot (99%)",
-        "views": 241851,
-        "published": "2026-11-19T06:27:31Z",
-        "first": "2026-09-19T02:53:07Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "what if doctor doom was in",
-        "baseline": 93388.5,
-        "median": 78746,
-        "sample": 10,
-        "steady": true,
-        "jump": false,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "highlights",
-      "niche": "comics",
-      "label": "Теории и разборы фильмов Marvel",
-      "queries": [
-        "avengers doomsday theories",
-        "doctor doom marvel",
-        "avengers doomsday breakdown"
+        "tornado records explained",
+        "tornado intensity levels",
+        "tornado shapes explained"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|US|highlights|avengers doomsday theories",
-      "query": "avengers doomsday theories",
-      "baseline": 4.5,
+      "id": "en|US|2d_animation|tornado records explained",
+      "query": "tornado records explained",
+      "baseline": 7,
       "examples": [],
-      "rank": 7.365266384595898,
-      "peers": [
-        {
-          "id": "UC1U3wFejIHh0F-BUJxPUmBA",
-          "title": "Specular Comics",
-          "topic": "Фанатские гипотезы и кроссоверы комиксов",
-          "videoId": "Fvofb2JYGXg",
-          "videoTitle": "What If Doctor Doom Got The Infinity Gauntlet?",
-          "measured": "2026-11-28",
-          "subs": 14800,
-          "matching": 3
-        }
-      ]
+      "rank": 7.887125976462169,
+      "peers": []
     },
     {
       "anchor": {
@@ -1123,15 +1030,16 @@
       "country": "ES",
       "format": "ai_video",
       "niche": "animals",
-      "label": "ИИ-истории и битвы диких животных",
+      "label": "Драматические схватки диких животных",
       "queries": [
-        "risco salvaje",
-        "todo cuando",
-        "madre oso"
+        "batallas de animales",
+        "depredadores atacando crias",
+        "animales salvajes peleas"
       ],
       "source": "tube",
-      "id": "es|ES|ai_video|risco salvaje",
-      "query": "risco salvaje",
+      "refined": true,
+      "id": "es|ES|ai_video|batallas de animales",
+      "query": "batallas de animales",
       "baseline": 3.5,
       "examples": [],
       "rank": 7.242968956051623,
@@ -1162,19 +1070,31 @@
       "country": "US",
       "format": "stock_footage",
       "niche": "military",
-      "label": "История военных кораблей и флота",
+      "label": "История и судьба линкоров Второй мировой",
       "queries": [
-        "could she",
-        "would cost",
-        "engines could"
+        "wwii battleships today",
+        "uss battleship history",
+        "historic naval warships"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|could she",
-      "query": "could she",
+      "refined": true,
+      "id": "en|US|stock_footage|wwii battleships today",
+      "query": "wwii battleships today",
       "baseline": 7,
       "examples": [],
       "rank": 7.055618973032772,
-      "peers": []
+      "peers": [
+        {
+          "id": "UCU4PAPf_koMMRjDVpLB1qPA",
+          "title": "WWII Desk",
+          "topic": "История Второй мировой войны и допросы лидеров",
+          "videoId": "WJRIinTjv8c",
+          "videoTitle": "They Asked Ribbentrop Why Germany Invaded Russia. His Answer Was Terrifying.",
+          "measured": "2026-11-24",
+          "subs": 6730,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1201,27 +1121,28 @@
       "country": "US",
       "format": "ai_images",
       "niche": "health",
-      "label": "Долголетие и здоровье пожилых",
+      "label": "Советы по здоровью и питанию для пожилых людей",
       "queries": [
-        "ages still",
-        "still things",
-        "things truly"
+        "healthy aging tips",
+        "senior muscle strength",
+        "foods for longevity"
       ],
       "source": "tube",
-      "id": "en|US|ai_images|ages still",
-      "query": "ages still",
+      "refined": true,
+      "id": "en|US|ai_images|healthy aging tips",
+      "query": "healthy aging tips",
       "baseline": 10,
       "examples": [],
       "rank": 6.889252163329469,
       "peers": [
         {
-          "id": "UCGrkYlKqpaIVzVs5TD__E0g",
-          "title": "Health Science Lab",
-          "topic": "Здоровье и долголетие для пожилых",
-          "videoId": "bkW_7UJeWKU",
-          "videoTitle": "Doctor Reveals: The #1 Best Fruit to Eat for Healthy Eyesight!",
-          "measured": "2026-12-16",
-          "subs": 3730,
+          "id": "UCTm1C8xloAwnX5ahY1Glxhg",
+          "title": "Golden Health",
+          "topic": "Здоровье и привычки для пожилых людей",
+          "videoId": "mB14UHwkX1I",
+          "videoTitle": "Ages 75–85: If You Still Do These 6 Things, You're Truly ONE OF A KIND! | Dr. William Li",
+          "measured": "2026-11-29",
+          "subs": 523,
           "matching": 0
         }
       ]
@@ -1289,21 +1210,59 @@
     },
     {
       "anchor": {
+        "id": "UCCKxgW8Q_DU3bcFQCMuHMLw",
+        "title": "Wacky Windows",
+        "subs": 4910,
+        "videoId": "qMUuyz_2E3w",
+        "videoTitle": "12 Indiana Towns on I 65 and I 70 That Truckers Refuse to Stop In",
+        "views": 14532,
+        "published": "2026-12-06T17:12:12Z",
+        "first": "2026-11-12T14:15:38Z",
+        "ageKnown": true,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "empty south illinois its houses cost",
+        "baseline": 63.5,
+        "median": 91.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "geography",
+      "label": "Опасные и депрессивные города США",
+      "queries": [
+        "indiana towns",
+        "towns truckers",
+        "truckers refuse"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|indiana towns",
+      "query": "indiana towns",
+      "baseline": 8,
+      "examples": [],
+      "rank": 6.597659446671319,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
         "title": "ELEGANCE AFTER 60.",
-        "subs": 9030,
+        "subs": 9530,
         "videoId": "CLOOB0Pyid0",
         "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-        "views": 217638,
+        "views": 231686,
         "published": "2026-11-26T19:50:36Z",
         "first": "2026-11-10T23:30:29Z",
         "ageKnown": false,
-        "measured": "2026-12-14",
+        "measured": "2026-12-17",
         "found": "2026-12-09",
-        "seed": "8Le6QGLvmUI",
-        "via": "french women over never wear these shirts and",
-        "baseline": 698,
-        "median": 817.5,
+        "via": "peinados para cabello fino después de los 60",
+        "baseline": 704,
+        "median": 785.5,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -1324,7 +1283,7 @@
       "query": "women over",
       "baseline": 7,
       "examples": [],
-      "rank": 6.399702462338977,
+      "rank": 6.403313210795166,
       "peers": [
         {
           "id": "UCBCCodrcrSRDgF0GrEuAMbg",
@@ -1370,59 +1329,70 @@
     },
     {
       "anchor": {
-        "id": "UCfXUsRD58MtVi8D1LyN5xQQ",
-        "title": "Deadpool Explains",
-        "subs": 958,
-        "videoId": "nS5K80z1ATA",
-        "videoTitle": "Every Child of Deadpool Explained",
-        "views": 43340,
-        "published": "2026-11-18T15:00:03Z",
-        "first": "2026-10-31T13:40:06Z",
+        "id": "UCHGBAUEReisYj0N-AmsQLVQ",
+        "title": "MinadeOro Motores ",
+        "subs": 4770,
+        "videoId": "vYUJUbWKBH8",
+        "videoTitle": "SENIORS Are SECRETLY Buying These 10 FORGOTTEN CARS: More COMFORTABLE Than Any New One and CHEAP",
+        "views": 100031,
+        "published": "2026-12-05T00:22:14Z",
+        "first": "2026-08-25T21:00:06Z",
         "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "what if deadpool was in the",
-        "baseline": 1174,
-        "median": 1079,
-        "sample": 10,
+        "measured": "2026-12-17",
+        "found": "2026-11-04",
+        "via": "suvs nobody buys but outlast",
+        "baseline": 4808,
+        "median": 4808,
+        "sample": 9,
         "steady": false,
         "jump": true,
-        "breakout": false
+        "breakout": true
       },
       "language": "en",
       "country": "US",
-      "format": "illustrations",
-      "niche": "comics",
-      "label": "Разбор истории и лора персонажей Marvel",
+      "format": "stock_footage",
+      "niche": "auto",
+      "label": "Надежные и недорогие подержанные автомобили",
       "queries": [
-        "child deadpool",
-        "child hulk",
-        "powerful children"
+        "luxury cars",
+        "sell indestructible",
+        "seniors secretly"
       ],
       "source": "tube",
-      "id": "en|US|illustrations|child deadpool",
-      "query": "child deadpool",
-      "baseline": 4.5,
+      "id": "en|US|stock_footage|luxury cars",
+      "query": "luxury cars",
+      "baseline": 8,
       "examples": [],
-      "rank": 5.665018609727564,
-      "peers": []
+      "rank": 6.341847047619138,
+      "peers": [
+        {
+          "id": "UCrcOa3jiRLHiEqp__8_SOdg",
+          "title": "cars inivation",
+          "topic": "Подержанные автомобили и авторынок ЮАР",
+          "videoId": "zzhO42DdJQw",
+          "videoTitle": "The 2026 South African CAR MARKET JUST HIT a \"Breaking Point\"... And Brands Are Feeling the Pressure",
+          "measured": "2026-12-09",
+          "subs": 771,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
         "id": "UCiYZNZinA9RDNNOEfRbmo2w",
         "title": "Gloam",
-        "subs": 1570,
+        "subs": 1610,
         "videoId": "K2xy9xVaCj8",
         "videoTitle": "Every Real Demon Behind Horror Movies Explained in 16 Minutes",
-        "views": 44135,
+        "views": 48546,
         "published": "2026-11-23T03:00:18Z",
-        "first": "2026-11-13T03:00:22Z",
+        "first": "2026-11-15T03:00:26Z",
         "ageKnown": false,
-        "measured": "2026-12-12",
+        "measured": "2026-12-17",
         "found": "2026-12-01",
-        "via": "every archangel explained",
-        "baseline": 3805,
-        "median": 2780,
+        "via": "cada arcángel de la biblia explicado",
+        "baseline": 1781,
+        "median": 1258.5,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -1435,16 +1405,96 @@
       "label": "Библейская мифология, демонология и демоны",
       "queries": [
         "horror movies",
-        "bible minutes",
-        "real demon"
+        "real demon",
+        "demon behind"
       ],
       "source": "tube",
       "id": "en|US|2d_animation|horror movies",
       "query": "horror movies",
       "baseline": 6,
       "examples": [],
-      "rank": 5.464064060869121,
+      "rank": 5.4934970176760425,
       "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCqPvIRlCW4YMK-247PRm90A",
+        "title": "Chevy Mechanic",
+        "subs": 12800,
+        "videoId": "8oifQ0IelfQ",
+        "videoTitle": "This SECRET Silverado Function is NOT KNOWN to 99% of Drivers (USE IT NOW!)",
+        "views": 362922,
+        "published": "2026-11-18T12:15:31Z",
+        "first": "2026-10-16T12:52:29Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "via": "we tested after 50000 miles",
+        "baseline": 11871,
+        "median": 4954,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "auto",
+      "label": "Ремонт и обслуживание автомобилей Chevrolet",
+      "queries": [
+        "000 miles",
+        "engines last",
+        "secret silverado"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|000 miles",
+      "query": "000 miles",
+      "baseline": 8,
+      "examples": [],
+      "rank": 5.467656655809102,
+      "peers": [
+        {
+          "id": "UC27kTlvxc69BnT5ck_DNEDw",
+          "title": "Car TalkX",
+          "topic": "Обзоры авто, ремонт и обслуживание",
+          "videoId": "R7TTtztKkRo",
+          "videoTitle": "10 Engines That Should NEVER Use 0W-20 Oil?",
+          "measured": "2026-12-17",
+          "subs": 223,
+          "matching": 0
+        },
+        {
+          "id": "UCySaYF89z2a_7ySOQk5Xd4Q",
+          "title": "Honda Decoded",
+          "topic": "Ремонт и выбор автомобилей Honda",
+          "videoId": "_xFJQ3JU71Y",
+          "videoTitle": "Is Your Steering About To Fail? The 635,000 Honda Recall You Can't Ignore",
+          "measured": "2026-12-07",
+          "subs": 3500,
+          "matching": 0
+        },
+        {
+          "id": "UCrOQFTPJw7r05F1UtVe2--g",
+          "title": "Modern Car Nightmares",
+          "topic": "Проблемы современных автомобилей и ремонт",
+          "videoId": "3qYvlgB1Nak",
+          "videoTitle": "Millions of Americans Are REJECTING New Cars — And Everyone Knows Why",
+          "measured": "2026-12-05",
+          "subs": 2490,
+          "matching": 0
+        },
+        {
+          "id": "UCckfOtf5_AnU7sh_apVaGMA",
+          "title": "Frank Knows Cars",
+          "topic": "Ремонт и выбор классических автомобилей",
+          "videoId": "CD7uodYS8Rc",
+          "videoTitle": "Old Mechanic TRICKS 99% of Drivers Don’t Know (Use Them Now)",
+          "measured": "2026-11-26",
+          "subs": 1680,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1483,6 +1533,45 @@
       "baseline": 7,
       "examples": [],
       "rank": 5.353667745935618,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCVdBLp4IEnLkoaufU48aWHg",
+        "title": "WOW Nature ",
+        "subs": 700,
+        "videoId": "svKo5O7uEnA",
+        "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #1",
+        "views": 14563,
+        "published": "2026-12-05T12:30:27Z",
+        "first": "2026-09-02T11:11:48Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "via": "moments filmed seconds before disaster aviation",
+        "baseline": 441,
+        "median": 362.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "disasters",
+      "label": "Природные катаклизмы и катастрофы",
+      "queries": [
+        "incredible moments",
+        "seconds disaster",
+        "disaster idiots"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|incredible moments",
+      "query": "incredible moments",
+      "baseline": 7,
+      "examples": [],
+      "rank": 5.338541864207095,
       "peers": []
     },
     {
@@ -1526,41 +1615,41 @@
     },
     {
       "anchor": {
-        "id": "UCdW2SRartOCHRuwcZe6ZRgg",
-        "title": "Inside Georgia",
-        "subs": 1980,
-        "videoId": "2bBLIpdOuAo",
-        "videoTitle": "12 Georgia Towns So Dangerous Locals Won't Drive Through After Dark",
-        "views": 32263,
-        "published": "2026-12-04T21:06:30Z",
-        "first": "2026-11-05T19:23:12Z",
+        "id": "UCS8aAkqGeCrPxb6aaamkQ5g",
+        "title": "Megaobras Fallidas",
+        "subs": 3900,
+        "videoId": "MwRPOU3WgC8",
+        "videoTitle": "Progreso: el mar se llevó 20 metros de playa bajo las casas — y México no las salva",
+        "views": 72239,
+        "published": "2026-11-18T13:15:17Z",
+        "first": "2026-11-17T00:01:00Z",
         "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "small towns hidden history america",
-        "baseline": 299.5,
-        "median": 254.5,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "el último invento de china",
+        "baseline": 967.5,
+        "median": 346,
         "sample": 10,
         "steady": false,
         "jump": true,
         "breakout": false
       },
-      "language": "en",
-      "country": "US",
+      "language": "es",
+      "country": "ES",
       "format": "stock_footage",
-      "niche": "relocation",
-      "label": "Обзор городов и стоимости жизни в штате Джорджия",
+      "niche": "engineering",
+      "label": "Ошибки гидротехники и эрозия берегов",
       "queries": [
-        "georgia towns",
-        "locals say",
-        "georgia ghost"
+        "bajo casas",
+        "perú salva",
+        "playa bajo"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|georgia towns",
-      "query": "georgia towns",
-      "baseline": 11,
+      "id": "es|ES|stock_footage|bajo casas",
+      "query": "bajo casas",
+      "baseline": 5,
       "examples": [],
-      "rank": 5.23790661557921,
+      "rank": 5.290542561520487,
       "peers": []
     },
     {
@@ -1643,20 +1732,20 @@
     },
     {
       "anchor": {
-        "id": "UCT4s0hBVDq-RL0XksBfVk7Q",
-        "title": "Whitmore Black CEO",
-        "subs": 6240,
-        "videoId": "IXc1ibqbuC8",
-        "videoTitle": "A Security Guard Was Fired for Saving a Golden Retriever Then the Dog Revealed a Secret Black Movies",
-        "views": 77836,
-        "published": "2026-11-21T15:00:23Z",
-        "first": "2026-10-16T14:00:36Z",
+        "id": "UCHnphEBp4q2GGfpQRaT5Byw",
+        "title": "Refined After 60",
+        "subs": 3860,
+        "videoId": "8OOZu-t_NJw",
+        "videoTitle": "DON'T Get a \"Granny\" Cut! 5 Haircuts That Make You Look YOUNGER at 60+(Plus the Salon Script)",
+        "views": 41415,
+        "published": "2026-11-20T19:42:50Z",
+        "first": "2026-09-28T20:38:30Z",
         "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "she humiliated a poor man at",
-        "baseline": 2337,
-        "median": 3173,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "peinados para cabello fino después de los 60",
+        "baseline": 411,
+        "median": 379,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -1664,129 +1753,20 @@
       },
       "language": "en",
       "country": "US",
-      "format": "ai_video",
-      "niche": "pov_stories",
-      "label": "Поучительные ИИ-кинофильмы и социальные драмы",
-      "queries": [
-        "black ceo",
-        "homeless man",
-        "golden retriever"
-      ],
-      "source": "tube",
-      "id": "en|US|ai_video|black ceo",
-      "query": "black ceo",
-      "baseline": 6.5,
-      "examples": [],
-      "rank": 5.129487451833826,
-      "peers": [
-        {
-          "id": "UCKRhy8U6EhyyexBKvo1dr6Q",
-          "title": "Gold Story Cinema",
-          "topic": "ИИ-драмы и поучительные фильмы",
-          "videoId": "qBjh7pBtgy4",
-          "videoTitle": "She Lost Her Job Feeding a Homeless Old Man—But Her Kindness Saved His Life | Full Movie",
-          "measured": "2026-12-10",
-          "subs": 6560,
-          "matching": 0
-        },
-        {
-          "id": "UCCi1WY2YYyDitpbjewgQuGw",
-          "title": "Velora Pictures",
-          "topic": "ИИ-драмы и поучительные мыльные оперы",
-          "videoId": "ens5b65Emiw",
-          "videoTitle": "Her Fiancé Abandoned Her at the Altar… Then the Florist Changed Everything",
-          "measured": "2026-12-10",
-          "subs": 1720,
-          "matching": 0
-        },
-        {
-          "id": "UC0FlZo9pmBJg17kMn9Id7qg",
-          "title": "Joshua Booth",
-          "topic": "Поучительные ИИ-драмы и социальные истории",
-          "videoId": "d6HU1CQlN8k",
-          "videoTitle": "Billionaire Mom Hid 14 Cameras to Test Her Son's Fiancée — Grandma Heard Everything | Full Movie",
-          "measured": "2026-11-28",
-          "subs": 4640,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "anchor": {
-        "id": "UC8ZaxzTHBxdyfReXCaZki7Q",
-        "title": "Homestead Uncovered",
-        "subs": 1190,
-        "videoId": "-tfxqymRGz4",
-        "videoTitle": "This 1970s GERMAN TUBE STOVE Heats an ENTIRE Barn With HALF the Wood (No Fan NEEDED!!)",
-        "views": 12746,
-        "published": "2026-11-23T12:00:31Z",
-        "first": "2026-10-26T13:39:47Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "new battery without lithium",
-        "baseline": 259.5,
-        "median": 291,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_images",
-      "niche": "gardening",
-      "label": "Автономное хозяйство и альтернативное отопление",
-      "queries": [
-        "stop buying",
-        "buying 000",
-        "harbor freight"
-      ],
-      "source": "tube",
-      "id": "en|US|ai_images|stop buying",
-      "query": "stop buying",
-      "baseline": 8,
-      "examples": [],
-      "rank": 5.068591176271057,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCfK23AH2aUyRf48W306_WZQ",
-        "title": "Zukunft Deutschland",
-        "subs": 3590,
-        "videoId": "W9WJVgLkB5w",
-        "videoTitle": "Deutschland hat gerade den Treibstoff für die nächste Energierevolution entdeckt!",
-        "views": 36166,
-        "published": "2026-11-21T06:00:16Z",
-        "first": "2026-10-11T11:09:29Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-11-05",
-        "via": "neue erfindung schockiert alle",
-        "baseline": 5556,
-        "median": 4228.5,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "de",
-      "country": "DE",
       "format": "stock_footage",
-      "niche": "tech",
-      "label": "Немецкие инженерные и энергетические инновации",
+      "niche": "fashion",
+      "label": "Стиль и причёски для женщин 60+",
       "queries": [
-        "deutschland hat",
-        "hat gerade",
-        "immer ersetzen"
+        "women over",
+        "french women",
+        "make look"
       ],
       "source": "tube",
-      "id": "de|DE|stock_footage|deutschland hat",
-      "query": "deutschland hat",
-      "baseline": 5.5,
+      "id": "en|US|stock_footage|women over",
+      "query": "women over",
+      "baseline": 7,
       "examples": [],
-      "rank": 5.044308233351265,
+      "rank": 5.069271154314341,
       "peers": []
     },
     {
@@ -1908,59 +1888,20 @@
     },
     {
       "anchor": {
-        "id": "UCsnB3o60ucoFINKbp8CLFdw",
-        "title": "Sophie Lane Drama",
-        "subs": 5540,
-        "videoId": "dbrc7Vlal78",
-        "videoTitle": "【FULL】I Was Sent Away to Marry the Ruthless Duke of the North!",
-        "views": 26131,
-        "published": "2026-12-07T13:00:09Z",
-        "first": "2026-11-29T12:00:16Z",
+        "id": "UC9QkQzH29Zorr1JN6ftG9uw",
+        "title": "Pitbull Dog Dad",
+        "subs": 6080,
+        "videoId": "SFOhnROcqqg",
+        "videoTitle": "90% of Owners Make THESE Winter Mistakes, And Their Pitbulls Suffer Silently",
+        "views": 32058,
+        "published": "2026-11-17T15:29:58Z",
+        "first": "2026-11-16T16:04:28Z",
         "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "she humiliated a poor man at",
-        "baseline": 1120,
-        "median": 1120,
-        "sample": 7,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "GB",
-      "format": "ai_video",
-      "niche": "pov_stories",
-      "label": "ИИ-драмы и романтические истории",
-      "queries": [
-        "sent away",
-        "away marry",
-        "marry ruthless"
-      ],
-      "source": "tube",
-      "id": "en|GB|ai_video|sent away",
-      "query": "sent away",
-      "baseline": 6.5,
-      "examples": [],
-      "rank": 4.757152011546086,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCnbeFgQUUZEFRgFuEuVEHxQ",
-        "title": "Chronex",
-        "subs": 3870,
-        "videoId": "2u-SIvI245I",
-        "videoTitle": "Japan's New Invention Could Replace SSD Forever",
-        "views": 13568,
-        "published": "2026-12-05T16:48:19Z",
-        "first": "2026-10-24T16:48:15Z",
-        "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-12-10",
-        "via": "china's laptops are destroying a billion",
-        "baseline": 421,
-        "median": 220.5,
+        "measured": "2026-12-17",
+        "found": "2026-11-11",
+        "via": "the dog that started every pit bull",
+        "baseline": 5447.5,
+        "median": 4668.5,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -1969,19 +1910,19 @@
       "language": "en",
       "country": "US",
       "format": "stock_footage",
-      "niche": "tech",
-      "label": "Компьютерное железо и IT-инновации",
+      "niche": "animals",
+      "label": "Породы и воспитание питбулей",
       "queries": [
-        "invention could",
-        "could replace",
-        "actually works"
+        "owners make",
+        "make winter",
+        "winter mistakes"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|invention could",
-      "query": "invention could",
-      "baseline": 8,
+      "id": "en|US|stock_footage|owners make",
+      "query": "owners make",
+      "baseline": 4.5,
       "examples": [],
-      "rank": 4.6537857083085985,
+      "rank": 4.797454335138922,
       "peers": []
     },
     {
@@ -2075,20 +2016,20 @@
     },
     {
       "anchor": {
-        "id": "UC9m6460HrlW7269a1pnmgOA",
-        "title": "Aviation Explained",
-        "subs": 14100,
-        "videoId": "gjGs9YelYA0",
-        "videoTitle": "The Windowless Jet That Is Shaking The Entire Industry",
-        "views": 110675,
-        "published": "2026-12-03T20:00:39Z",
-        "first": "2026-10-09T19:00:27Z",
+        "id": "UCXShA54fVZQ1DGUULFFZBmg",
+        "title": "Cold Case Solved",
+        "subs": 11200,
+        "videoId": "cJ1QymYQ4tI",
+        "videoTitle": "8 Suburban Houses That Were Secret Drug Cartel Stash Houses — Hidden in Plain Sight",
+        "views": 93235,
+        "published": "2026-11-19T18:00:39Z",
+        "first": "2026-10-23T18:00:18Z",
         "ageKnown": false,
-        "measured": "2026-12-10",
-        "found": "2026-11-04",
-        "via": "this new jet is shaking the aviation industry",
-        "baseline": 6752,
-        "median": 4674,
+        "measured": "2026-12-17",
+        "found": "2026-11-05",
+        "via": "california where famous murders happened and",
+        "baseline": 12753,
+        "median": 9284,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -2096,20 +2037,59 @@
       },
       "language": "en",
       "country": "US",
-      "format": "highlights",
-      "niche": "aviation",
-      "label": "Гражданская авиация и бизнес-джеты",
+      "format": "stock_footage",
+      "niche": "true_crime",
+      "label": "Расследования нераскрытых преступлений и домов с убийствами",
       "queries": [
-        "shaking entire",
-        "entire industry",
-        "coming big"
+        "then sold",
+        "murders happened",
+        "happened then"
       ],
       "source": "tube",
-      "id": "en|US|highlights|shaking entire",
-      "query": "shaking entire",
-      "baseline": 8,
+      "id": "en|US|stock_footage|then sold",
+      "query": "then sold",
+      "baseline": 5,
       "examples": [],
-      "rank": 3.94690846588278,
+      "rank": 3.969628048404987,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCR1p6wj-IYFiZ77D5zPy0jA",
+        "title": "Captain Factory",
+        "subs": 23400,
+        "videoId": "b8kPuRS4V5c",
+        "videoTitle": "How It’s Made: Macy’s Thanksgiving Day Parade Floats & Giant Balloons",
+        "views": 155780,
+        "published": "2026-11-18T16:00:41Z",
+        "first": "2026-10-21T16:00:21Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-11-05",
+        "via": "how it made aircraft engines titanium",
+        "baseline": 30396.5,
+        "median": 27550.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "engineering",
+      "label": "Производство и заводские процессы",
+      "queries": [
+        "inside amazing",
+        "amazing factory",
+        "factory making"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|inside amazing",
+      "query": "inside amazing",
+      "baseline": 7,
+      "examples": [],
+      "rank": 3.884073674844659,
       "peers": []
     },
     {
@@ -2192,42 +2172,133 @@
     },
     {
       "anchor": {
-        "id": "UCTbPWfk_949xyqinn4GMBUg",
-        "title": "The Car Lab NZ",
-        "subs": 1600,
-        "videoId": "G_k8Kr8UAqo",
-        "videoTitle": "5 Dirt-Cheap Cars Nobody Buys (But They'll Outlast Every New Car)",
-        "views": 43279,
-        "published": "2026-11-21T21:00:28Z",
-        "first": "2026-11-01T21:00:11Z",
+        "id": "UC4hSUooV6lgML6PjNA1rsgA",
+        "title": "Cruise Ship Uncovered",
+        "subs": 16500,
+        "videoId": "_jYbz5H2HgE",
+        "videoTitle": "Anthem of the Seas: 12 Hours Trapped in a Bomb Cyclone Storm",
+        "views": 447163,
+        "published": "2026-12-05T15:54:19Z",
+        "first": "2026-10-19T08:38:41Z",
         "ageKnown": false,
-        "measured": "2026-12-09",
-        "found": "2026-11-22",
-        "via": "dirt cheap suvs nobody buys",
-        "baseline": 7318,
-        "median": 6986,
+        "measured": "2026-12-10",
+        "found": "2026-11-26",
+        "via": "the world's largest ship graveyard",
+        "baseline": 8403,
+        "median": 49548.5,
         "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "GB",
+      "format": "stock_footage",
+      "niche": "travel",
+      "label": "Устройство и экономика круизных лайнеров",
+      "queries": [
+        "cruise ship life",
+        "inside cruise ships",
+        "cruise ship secrets"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|GB|stock_footage|cruise ship life",
+      "query": "cruise ship life",
+      "baseline": 9,
+      "examples": [],
+      "rank": 8.448718496652877
+    },
+    {
+      "anchor": {
+        "id": "UC0fLNa2l7AnV_0gD__WD9EQ",
+        "title": "Mugenkai",
+        "subs": 753,
+        "videoId": "S8gNp6YC8Wg",
+        "videoTitle": "What If Yuji Raised Baby Sukuna?",
+        "views": 56132,
+        "published": "2026-12-01T12:35:01Z",
+        "first": "2026-11-20T10:00:13Z",
+        "ageKnown": true,
+        "measured": "2026-12-10",
+        "found": "2026-12-06",
+        "via": "what if yuji was reborn with",
+        "baseline": 4825,
+        "median": 4827,
+        "sample": 4,
         "steady": true,
         "jump": true,
         "breakout": false
       },
       "language": "en",
-      "country": "NZ",
-      "format": "stock_footage",
-      "niche": "auto",
-      "label": "Обзоры и выбор автомобилей",
+      "country": "US",
+      "format": "ai_illustrations",
+      "niche": "comics",
+      "label": "Альтернативные сюжеты и кроссоверы по Jujutsu Kaisen",
       "queries": [
-        "reliable used cars",
-        "cars to avoid",
-        "best cheap cars"
+        "Jujutsu Kaisen What If",
+        "Gojo anime crossover",
+        "Sukuna What If story"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|NZ|stock_footage|reliable used cars",
-      "query": "reliable used cars",
-      "baseline": 8,
+      "id": "en|US|ai_illustrations|jujutsu kaisen what if",
+      "query": "Jujutsu Kaisen What If",
+      "baseline": 4.5,
       "examples": [],
-      "rank": 8.447923188691103
+      "rank": 10.87820278622168,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCXOBX5PEFeX9o5y8BWR6Mvg",
+        "title": "Unwritten Timelinez",
+        "subs": 7370,
+        "videoId": "6AYFT_lAy0o",
+        "videoTitle": "What If Yuji Became Little Sukuna's First Friend?",
+        "views": 291930,
+        "published": "2026-11-25T12:04:27Z",
+        "first": "2026-11-09T12:24:58Z",
+        "ageKnown": false,
+        "measured": "2026-12-10",
+        "found": "2026-12-06",
+        "via": "what if yuji was reborn with",
+        "baseline": 13809.5,
+        "median": 23502.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "niche": "comics",
+      "label": "Альтернативные сюжеты по Jujutsu Kaisen",
+      "queries": [
+        "what if jujutsu kaisen",
+        "what if sukuna yuji",
+        "jujutsu kaisen what if"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|ai_illustrations|what if jujutsu kaisen",
+      "query": "what if jujutsu kaisen",
+      "baseline": 4.5,
+      "examples": [],
+      "rank": 9.60863922898114,
+      "peers": [
+        {
+          "id": "UCs6ZCDIzsnNUUW_APpYK_2g",
+          "title": "Violetmoon",
+          "topic": "Альтернативные сюжеты и фанфики по аниме",
+          "videoId": "EPBYca_mplE",
+          "videoTitle": "The Day Modulo Yuji Traveled 68 Years into the Past | Episode 1",
+          "measured": "2026-12-10",
+          "subs": 1800,
+          "matching": 0
+        }
+      ]
     }
   ],
   "results": {
@@ -3325,6 +3396,387 @@
           "title": "Weltneuheit"
         }
       ],
+      "partial": true
+    },
+    "en|US|stock_footage|seconds before disaster": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCOrF7kclIryO6vG9E0WRQIg",
+          "title": "Incredible Moments - ATTV",
+          "subs": 1450,
+          "videoId": "YmdfmvI-umE",
+          "videoTitle": "Moments Filmed Seconds Before Disasters | Incredible Moments Caught On Camera #4",
+          "views": 117096,
+          "published": "2026-11-22T16:30:00Z",
+          "first": "2026-11-16T12:00:33Z",
+          "ageKnown": true,
+          "measured": "2026-12-17",
+          "found": "2026-12-05",
+          "via": "moments filmed seconds before disaster aviation",
+          "baseline": 99,
+          "median": 31.5,
+          "sample": 10,
+          "steady": false,
+          "jump": true,
+          "breakout": true
+        },
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "niche": "disasters",
+        "label": "Невероятные кадры за секунды до катастрофы",
+        "queries": [
+          "seconds before disaster",
+          "moments caught camera",
+          "unbelievable moments filmed"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|stock_footage|seconds before disaster",
+        "query": "seconds before disaster",
+        "baseline": 7,
+        "examples": [],
+        "rank": 8.912518902285598,
+        "peers": [
+          {
+            "id": "UCQzCw69UityYbuFwsgE1W_Q",
+            "title": "TOP - Incredible Moments",
+            "topic": "Моменты перед катастрофами и нападения животных",
+            "videoId": "mY2v6rEn3qU",
+            "videoTitle": "Moments Filmed Second Before Disaster - Incredible Moments #149",
+            "measured": "2026-12-17",
+            "subs": 28900,
+            "matching": 12
+          },
+          {
+            "id": "UCVdBLp4IEnLkoaufU48aWHg",
+            "title": "WOW Nature ",
+            "topic": "Природные катаклизмы и катастрофы",
+            "videoId": "1Ec99fsvktk",
+            "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #6",
+            "measured": "2026-12-17",
+            "subs": 700,
+            "matching": 12
+          },
+          {
+            "id": "UC964Zldv2MHxSfiaxyRvamw",
+            "title": "Incredible HUBB",
+            "topic": "Опасные моменты и катастрофы на камеру",
+            "videoId": "sosLPv24J5g",
+            "videoTitle": "Moments Filmed Seconds Before Disasters | Incredible Moments #98",
+            "measured": "2026-12-05",
+            "subs": 3700,
+            "matching": 12
+          },
+          {
+            "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
+            "title": "NOW INCREDIBLE MOMENTS",
+            "topic": "Опасные моменты и аварии на видео",
+            "videoId": "oiEoGoNCzAg",
+            "videoTitle": "Incredible Moments Caught On Camera | Moments Filmed Seconds Before Disasters #N96",
+            "measured": "2026-11-23",
+            "subs": 1030,
+            "matching": 12
+          },
+          {
+            "id": "UC8qkaVdjEiOAmvn_smgMsEw",
+            "title": "FAST - Incredible Moments",
+            "topic": "Катастрофы и невероятные моменты на видео",
+            "videoId": "hhfwdITozB4",
+            "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #2",
+            "measured": "2026-12-17",
+            "subs": 560,
+            "matching": 11
+          },
+          {
+            "id": "UC6aTRcVR6d-H80WNzY058Sg",
+            "title": "WLS Zone",
+            "topic": "Моменты перед катастрофами и кадры с камер",
+            "videoId": "QvtgUxpJdK8",
+            "videoTitle": "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | 2026 New Update #4",
+            "measured": "2026-11-22",
+            "subs": 4730,
+            "matching": 11
+          }
+        ]
+      },
+      "date": "2026-12-17T11:54:27.750Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-17T11:54:27.750Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 7,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCohdtptheC7nDrc729b9V3g",
+          "title": "The X Century",
+          "video": "CneecC9xWQU"
+        },
+        {
+          "id": "UChGAJtZxlNlPMPa63IKWHwQ",
+          "title": "Incredible Max",
+          "video": "CAEzus6T9Y8"
+        },
+        {
+          "id": "UCADFQFp-AspAnZDxIgtUyCA",
+          "title": "Weird or Wild",
+          "video": "O_dy-5QB3sE"
+        },
+        {
+          "id": "UCsUYPZNBTblua2nSe7NjHGQ",
+          "title": "SCRAPMIND",
+          "video": "LM9xxYPMzLs"
+        },
+        {
+          "id": "UCLZvXmo-DwKNYjSyMc18bog",
+          "title": "Disaster Eye",
+          "video": "XC_met5aL1Q"
+        },
+        {
+          "id": "UCSfljtD1BNCFaXJMB7pgtCw",
+          "title": "GOGI TV",
+          "video": "-cIhfVXZFZg"
+        },
+        {
+          "id": "UC6xlmDzp6rqSGSV9fieBeVg",
+          "title": "OHIO - Incredible Moments ",
+          "video": "uQAY_hGXIQ4"
+        },
+        {
+          "id": "UCSNpKEljp_Yqlo-1lUpnJNg",
+          "title": "Novella",
+          "video": "a6ELrtbziqU"
+        },
+        {
+          "id": "UCQsmqN3k_IMW81M5bwtiGoA",
+          "title": "MEO - Incredible Moments",
+          "video": "-q5c3DzVRG8"
+        },
+        {
+          "id": "UCu6H0owNo5Cm_J2znpYBjGA",
+          "title": "Underworld",
+          "video": "W2iBfSdzhUs"
+        },
+        {
+          "id": "UCO8fQqYM_EeHxiGYONWt-fg",
+          "title": "Peachy",
+          "video": "lrBsdXQT4HA"
+        },
+        {
+          "id": "UCue3d_Iuvee9vcuE99GlrkQ",
+          "title": "Look Twice",
+          "video": "g5THvEkJBrw"
+        },
+        {
+          "id": "UCDibwgZExKfBGjmdMHDgqgA",
+          "title": "BEN Moment ",
+          "video": "Zn8GmLv5LTU"
+        },
+        {
+          "id": "UCyQE1-W7Ftx7aXYSJkSEXiA",
+          "title": "EPIC FOOTAGE",
+          "video": "dOLSTMB_f2g"
+        },
+        {
+          "id": "UCYenDLnIHsoqQ6smwKXQ7Hg",
+          "title": "#Mind Warehouse",
+          "video": "coCC-T9nKxI"
+        },
+        {
+          "id": "UC_zEzzq54Rm0iy7lmmZbCIg",
+          "title": "America's Funniest Home Videos",
+          "video": "oqkzXS_iHBw"
+        },
+        {
+          "id": "UCmm8s8swLiF8RjrexmHuriw",
+          "title": "REALITY WATCH",
+          "video": "-vERT611xVA"
+        },
+        {
+          "id": "UCfC6JBx-VEcQYuWX4wCtMwQ",
+          "title": "INCREDIBLE LIFE HUB",
+          "video": "g3SB0knKRQA"
+        },
+        {
+          "id": "UCkd9kG12gyNYwZLzfTs8GPA",
+          "title": "Cube Moments",
+          "video": "uFLjiZJ7mV8"
+        },
+        {
+          "id": "UC2C3D_dv4QXgUQo9co9crPQ",
+          "title": "50M Videos",
+          "video": "ppZcKK5CMVY"
+        },
+        {
+          "id": "UCBeGaHdFz2hQG2-FVSEfjYg",
+          "title": "TMT - Moments",
+          "video": "Q3UnSu4NnG0"
+        },
+        {
+          "id": "UCPDis9pjXuqyI7RYLJ-TTSA",
+          "title": "FailArmy",
+          "video": "o-TBKV5KO9I"
+        },
+        {
+          "id": "UCbuPx9hJLLWjqYyI7uDcvbg",
+          "title": "SOHA Moments",
+          "video": "NoYsEqwfhJ0"
+        },
+        {
+          "id": "UCBoD9qWJVIwuqFMpImiqqDw",
+          "title": "WOW TV",
+          "video": "3jsfOq2R82g"
+        },
+        {
+          "id": "UCx0l3_Gy3Vfovo9SuHprIJA",
+          "title": "HTP _ Incredible Moments",
+          "video": "JZYZh2BwPlA"
+        },
+        {
+          "id": "UCENZEWJzY3dSwc87owmwdMg",
+          "title": "LUMI Moments",
+          "video": "ESdHkEMZo08"
+        }
+      ],
+      "checked": 48,
+      "eligible": 49,
+      "hops": 0,
+      "searches": 3,
+      "cloneChannels": 4,
+      "recentTitles": 34,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCQzCw69UityYbuFwsgE1W_Q",
+          "title": "TOP - Incredible Moments"
+        },
+        {
+          "id": "UCVdBLp4IEnLkoaufU48aWHg",
+          "title": "WOW Nature "
+        },
+        {
+          "id": "UC57VTiAxdIERG-Ao0tpUMRQ",
+          "title": "NOVE - Incredible Moment"
+        },
+        {
+          "id": "UCl4GbFls9v3XHDl_upFGmlw",
+          "title": "Moments Worldwide"
+        },
+        {
+          "id": "UCbC566Q-SvlHIc8LTjcsRlg",
+          "title": "GOHA - Moments"
+        },
+        {
+          "id": "UCoLObTa7gizufTe4qZ7XzZw",
+          "title": "MadZone - NEW"
+        },
+        {
+          "id": "UCkP5qmPoUayIv00WJ23Tr0Q",
+          "title": "MTH Incredible Moments"
+        },
+        {
+          "id": "UC6aTRcVR6d-H80WNzY058Sg",
+          "title": "WLS Zone"
+        },
+        {
+          "id": "UC-Zd4T2GTZUAzvbW0X2MlwA",
+          "title": "LK-Incredible Moments HUB"
+        }
+      ],
+      "partial": true
+    },
+    "en|US|photos_stock|indiana history facts": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UC9_dgyR5I5oNzJiExuX1oNw",
+          "title": "Indiana Uncovered",
+          "subs": 2210,
+          "videoId": "tb8I47JVscY",
+          "videoTitle": "The Mafia’s Favorite Indiana Hangouts (And What Happened to Them)",
+          "views": 109454,
+          "published": "2026-11-18T04:59:19Z",
+          "first": "2026-10-16T17:00:04Z",
+          "ageKnown": true,
+          "measured": "2026-12-17",
+          "found": "2026-12-17",
+          "via": "places in indiana the mob used",
+          "baseline": 9697,
+          "median": 8777,
+          "sample": 10,
+          "steady": true,
+          "jump": true,
+          "breakout": true
+        },
+        "language": "en",
+        "country": "US",
+        "format": "photos_stock",
+        "niche": "history",
+        "label": "История и малоизвестные факты о штате Индиана",
+        "queries": [
+          "Indiana history facts",
+          "Indiana abandoned places",
+          "hidden Indiana history"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|photos_stock|indiana history facts",
+        "query": "Indiana history facts",
+        "baseline": 6,
+        "examples": [],
+        "rank": 11.703520907296726,
+        "peers": []
+      },
+      "date": "2026-12-17T11:54:38.593Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-17T11:54:38.593Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCUo7Nypm9JAJLQOKW57BSKg",
+          "title": "obsoleteVoids",
+          "video": "W-HcwnXrN1s"
+        }
+      ],
+      "checked": 9,
+      "eligible": 9,
+      "hops": 0,
+      "searches": 3,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
       "partial": true
     }
   }
