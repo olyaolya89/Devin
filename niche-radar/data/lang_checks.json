@@ -433,18 +433,18 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-18"
   },
   "geography|es": {
-    "channels": 8,
-    "videos": 19,
+    "channels": 6,
+    "videos": 17,
     "query": "lugares prohibidos que no puedes visitar",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-18"
   },
   "finance|es": {
     "channels": 5,
@@ -454,19 +454,19 @@
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 44,
-    "checked_at": "2026-12-03"
+    "raw_videos": 41,
+    "checked_at": "2026-12-18"
   },
   "lifehacks|de": {
-    "channels": 6,
-    "videos": 8,
+    "channels": 5,
+    "videos": 7,
     "query": "pflanzen die deinen boden vergiften",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
     "region_code": "DE",
-    "raw_videos": 19,
-    "checked_at": "2026-12-03"
+    "raw_videos": 15,
+    "checked_at": "2026-12-18"
   },
   "science|pt": {
     "channels": 0,
@@ -477,7 +477,7 @@
     "language": "pt",
     "region_code": "PT",
     "raw_videos": 50,
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-18"
   },
   "disasters|pt": {
     "channels": 0,
@@ -487,19 +487,19 @@
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 7,
-    "checked_at": "2026-12-03"
+    "raw_videos": 11,
+    "checked_at": "2026-12-18"
   },
   "military|en": {
-    "channels": 25,
-    "videos": 43,
+    "channels": 23,
+    "videos": 44,
     "query": "what boot camp does to a recruit",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "AU",
+    "region_code": "US",
     "raw_videos": 50,
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-18"
   },
   "military|es": {
     "channels": 3,
@@ -509,8 +509,8 @@
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 46,
-    "checked_at": "2026-12-04"
+    "raw_videos": 47,
+    "checked_at": "2026-12-18"
   },
   "military|de": {
     "channels": 16,
