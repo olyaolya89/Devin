@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-17T11:54:42.693Z",
-  "collected": "2026-12-17T10:48:49.822828Z",
+  "date": "2026-12-18T11:34:50.900Z",
+  "collected": "2026-12-18T10:22:52.879531Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 479,
-  "signals": 48,
+  "scanned": 547,
+  "signals": 55,
   "attempts": 3,
-  "unavailable": true,
+  "unavailable": false,
   "provider": false,
   "items": [
     {
       "anchor": {
-        "id": "UC9_dgyR5I5oNzJiExuX1oNw",
-        "title": "Indiana Uncovered",
-        "subs": 2210,
-        "videoId": "tb8I47JVscY",
-        "videoTitle": "The Mafia’s Favorite Indiana Hangouts (And What Happened to Them)",
-        "views": 109454,
-        "published": "2026-11-18T04:59:19Z",
-        "first": "2026-10-16T17:00:04Z",
+        "id": "UCk7IjRuYStx9w-7od80q8IQ",
+        "title": "Reverse Slope",
+        "subs": 3140,
+        "videoId": "goijxFuXvx0",
+        "videoTitle": "Why 10,000 Couldn't Overrun 240 Marines at Fox Hill (Chosin Reservoir)",
+        "views": 212751,
+        "published": "2026-11-28T16:00:08Z",
+        "first": "2026-10-29T17:54:15Z",
         "ageKnown": true,
-        "measured": "2026-12-17",
-        "found": "2026-12-17",
-        "via": "places in indiana the mob used",
-        "baseline": 9697,
-        "median": 8777,
+        "measured": "2026-12-18",
+        "found": "2026-12-06",
+        "via": "the last battle of the korean war",
+        "baseline": 13344,
+        "median": 7897.5,
         "sample": 10,
         "steady": true,
         "jump": true,
@@ -32,21 +32,20 @@
       },
       "language": "en",
       "country": "US",
-      "format": "photos_stock",
-      "niche": "history",
-      "label": "История и малоизвестные факты о штате Индиана",
+      "format": "3d_animation",
+      "niche": "military",
+      "label": "Тактический разбор сражений в меньшинстве",
       "queries": [
-        "Indiana history facts",
-        "Indiana abandoned places",
-        "hidden Indiana history"
+        "couldn overrun",
+        "000 couldn",
+        "overrun marine"
       ],
       "source": "tube",
-      "refined": true,
-      "id": "en|US|photos_stock|indiana history facts",
-      "query": "Indiana history facts",
-      "baseline": 6,
+      "id": "en|US|3d_animation|couldn overrun",
+      "query": "couldn overrun",
+      "baseline": 7,
       "examples": [],
-      "rank": 11.703520907296726,
+      "rank": 11.837304889898776,
       "peers": []
     },
     {
@@ -87,6 +86,184 @@
       "baseline": 6,
       "examples": [],
       "rank": 11.694616041590264,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCyIK0JjN1aKEE-3lvro4LvQ",
+        "title": "Luma Frame Al",
+        "subs": 3860,
+        "videoId": "shNz0CR6prY",
+        "videoTitle": "Her Uncle Stole Her Inheritance and Left Her in the Woods — 3 Years Later, He Came Begging",
+        "views": 1257777,
+        "published": "2026-12-04T18:32:17Z",
+        "first": "2026-11-20T14:18:25Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "via": "your life after spending on a",
+        "baseline": null,
+        "median": 727353,
+        "sample": 3,
+        "steady": true,
+        "jump": false,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "pov_stories",
+      "label": "Кинематографичные ИИ-драмы о предательстве и мести",
+      "queries": [
+        "daughter law",
+        "uncle stole",
+        "stole inheritance"
+      ],
+      "source": "tube",
+      "id": "en|US|ai_video|daughter law",
+      "query": "daughter law",
+      "baseline": 6.5,
+      "examples": [],
+      "rank": 11.514347112380387,
+      "peers": [
+        {
+          "id": "UC7Upp0hHBvb23_MIkPYDTLw",
+          "title": "Vein Drama",
+          "topic": "Кинематографичные AI-драмы и истории о мести",
+          "videoId": "LnB1F5zD6u0",
+          "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
+          "measured": "2026-11-28",
+          "subs": 3320,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UC-ckAAXfT7BVmX7ikp2i2bw",
+        "title": "WWII Untold",
+        "subs": 1250,
+        "videoId": "g965aZ84bUI",
+        "videoTitle": "German Boy POWs Expected Execution. Then America Shipped Them Across The Sea.",
+        "views": 57878,
+        "published": "2026-12-15T18:15:28Z",
+        "first": "2026-10-10T17:15:31Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "via": "ww2 pow camps in america story",
+        "baseline": 6180.5,
+        "median": 5675,
+        "sample": 9,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "military",
+      "label": "Судьбы военнопленных Второй мировой",
+      "queries": [
+        "german women",
+        "women pows",
+        "german boy"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|german women",
+      "query": "german women",
+      "baseline": 7,
+      "examples": [],
+      "rank": 10.674883176262423,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCEOz69jmkiQIYitdp_NRszQ",
+        "title": "The Flightside Insider",
+        "subs": 1720,
+        "videoId": "PiaxeMJJzdQ",
+        "videoTitle": "Inside The Airport America Has Never Seen Before | Dallas’ $9 Billion Bet",
+        "views": 72254,
+        "published": "2026-11-25T19:45:17Z",
+        "first": "2026-10-07T17:45:23Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-11-12",
+        "via": "les secrets de l'aviation",
+        "baseline": 7028,
+        "median": 7215,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "aviation",
+      "label": "Гражданская авиация и устройство самолетов",
+      "queries": [
+        "could change",
+        "change flying",
+        "flying forever"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|could change",
+      "query": "could change",
+      "baseline": 8,
+      "examples": [],
+      "rank": 10.633550656057702,
+      "peers": [
+        {
+          "id": "UC0I701V7Z-sqv3Hsaxza9Jg",
+          "title": "Everyday Decoded",
+          "topic": "Авиация и устройство самолетов",
+          "videoId": "wnPeyWZ-MkA",
+          "videoTitle": "The Airbus A380 Is Dying… But Its Replacement Could Be Even Bigger!",
+          "measured": "2026-11-28",
+          "subs": 4680,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UC9_dgyR5I5oNzJiExuX1oNw",
+        "title": "Indiana Uncovered",
+        "subs": 2210,
+        "videoId": "VzmPzI7zKqA",
+        "videoTitle": "Indiana Megaprojects That Are Going to Transform The State",
+        "views": 71136,
+        "published": "2026-11-22T17:45:25Z",
+        "first": "2026-10-16T17:00:04Z",
+        "ageKnown": true,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "places in indiana the mob used",
+        "baseline": 9697,
+        "median": 8777,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "history",
+      "label": "Локальная история и краеведение США",
+      "queries": [
+        "indiana megaprojects",
+        "megaprojects going",
+        "going transform"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|indiana megaprojects",
+      "query": "indiana megaprojects",
+      "baseline": 6,
+      "examples": [],
+      "rank": 10.520984160441074,
       "peers": []
     },
     {
@@ -212,77 +389,6 @@
     },
     {
       "anchor": {
-        "id": "UCGRddBPKRrpAHGcEaDF9adw",
-        "title": "USA Property Hunter",
-        "subs": 2040,
-        "videoId": "eIR5-DBde4Q",
-        "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
-        "views": 136382,
-        "published": "2026-12-01T17:02:09Z",
-        "first": "2026-11-10T18:45:18Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-12-07",
-        "via": "nobody wants these cheap florida farmhouses",
-        "baseline": 1262.5,
-        "median": 5605,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "photos_stock",
-      "niche": "real_estate",
-      "label": "Дешевая недвижимость и земля в США",
-      "queries": [
-        "cheap homes with land",
-        "cheap rural land USA",
-        "cheap houses with land"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|photos_stock|cheap homes with land",
-      "query": "cheap homes with land",
-      "baseline": 14,
-      "examples": [],
-      "rank": 9.83157495245853,
-      "peers": [
-        {
-          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-          "title": "Cheap Acres Australia",
-          "topic": "Дешёвые дома и земля в Австралии",
-          "videoId": "0m-PB4jVSnM",
-          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
-          "measured": "2026-12-07",
-          "subs": 668,
-          "matching": 6
-        },
-        {
-          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
-          "title": "Property Room",
-          "topic": "Дешёвая земля и фермы",
-          "videoId": "Zsy1JzQz_u8",
-          "videoTitle": "Cheap American Homes With a Famous Past — And Nobody Wants Them",
-          "measured": "2026-12-11",
-          "subs": 2260,
-          "matching": 5
-        },
-        {
-          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
-          "title": "Dirt Cheap America",
-          "topic": "Дешевые дома и земля в США",
-          "videoId": "EHdt34akbyI",
-          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
-          "measured": "2026-12-11",
-          "subs": 1410,
-          "matching": 4
-        }
-      ]
-    },
-    {
-      "anchor": {
         "id": "UCget5qZuzYkFjNNPlUaHhDw",
         "title": "GEPA Drama",
         "subs": 1570,
@@ -334,6 +440,45 @@
     },
     {
       "anchor": {
+        "id": "UC8Q4Qguo4g0_ys0ZQVmHrOw",
+        "title": "Ruinierte Geschichte ",
+        "subs": 2390,
+        "videoId": "VyUm9D2V-2c",
+        "videoTitle": "Die 10 schlimmsten Zeiten, um in Deutschland geboren zu werden",
+        "views": 100223,
+        "published": "2026-11-21T11:52:22Z",
+        "first": "2026-10-28T14:48:47Z",
+        "ageKnown": false,
+        "measured": "2026-12-18",
+        "found": "2026-11-23",
+        "via": "zweiter weltkrieg dokumentation geschichte",
+        "baseline": 22958,
+        "median": 28824,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "de",
+      "country": "DE",
+      "format": "2d_animation",
+      "niche": "history",
+      "label": "Анимированные исторические разборы",
+      "queries": [
+        "wäre wenn",
+        "wenn als",
+        "geboren wärst"
+      ],
+      "source": "tube",
+      "id": "de|DE|2d_animation|ware wenn",
+      "query": "wäre wenn",
+      "baseline": 4.5,
+      "examples": [],
+      "rank": 9.632804483907735,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCNahngdAM3VT6cKBvaK5Ncw",
         "title": "BROKE AMERICA",
         "subs": 4660,
@@ -377,16 +522,16 @@
         "id": "UCH-UN25tpiolpK1mtUtJleA",
         "title": "Catholix",
         "subs": 1780,
-        "videoId": "hhoaWquW3Z0",
-        "videoTitle": "These Nun Headwear Disappeared, Here's Why",
-        "views": 44108,
-        "published": "2026-11-17T17:00:13Z",
+        "videoId": "b0i4-8pLwTg",
+        "videoTitle": "The 7 Strangest Robes in Catholic History (And the Weird Stories Behind Them)",
+        "views": 23016,
+        "published": "2026-11-22T20:30:00Z",
         "first": "2026-09-05T18:00:29Z",
         "ageKnown": true,
         "measured": "2026-12-12",
         "found": "2026-10-29",
         "via": "catholic orders explained",
-        "baseline": 19509,
+        "baseline": 30055,
         "median": 44108,
         "sample": 3,
         "steady": true,
@@ -397,19 +542,18 @@
       "country": "US",
       "format": "2d_animation",
       "niche": "religion",
-      "label": "Одеяния и обычаи католических монахов и монахинь",
+      "label": "Католические традиции и история монашества",
       "queries": [
-        "nun habits explained",
-        "catholic monk habits meaning",
-        "nun headwear explained"
+        "habits color",
+        "color means",
+        "nun headwear"
       ],
       "source": "tube",
-      "refined": true,
-      "id": "en|US|2d_animation|nun habits explained",
-      "query": "nun habits explained",
+      "id": "en|US|2d_animation|habits color",
+      "query": "habits color",
       "baseline": 6,
       "examples": [],
-      "rank": 9.411279127342794,
+      "rank": 9.143961625370641,
       "peers": []
     },
     {
@@ -808,18 +952,18 @@
       "anchor": {
         "id": "UCcA6K5dyBGmQbVeUe6ZIkMQ",
         "title": "Antique Treasure Finds",
-        "subs": 1950,
+        "subs": 1970,
         "videoId": "oRxQCPqkomU",
         "videoTitle": "She Bought This Rolex for Just $20 … Until This Happened on Antiques Roadshow!",
-        "views": 27076,
+        "views": 27497,
         "published": "2026-12-05T17:00:23Z",
-        "first": "2026-10-16T20:00:23Z",
+        "first": "2026-10-23T19:00:21Z",
         "ageKnown": false,
-        "measured": "2026-12-13",
+        "measured": "2026-12-18",
         "found": "2026-11-07",
-        "via": "antiques roadshow most expensive finds",
-        "baseline": 7485.5,
-        "median": 4230.5,
+        "via": "the most expensive antique roadshow finds",
+        "baseline": 6114,
+        "median": 4307,
         "sample": 10,
         "steady": true,
         "jump": true,
@@ -841,87 +985,7 @@
       "query": "antiques roadshow appraisal",
       "baseline": 9,
       "examples": [],
-      "rank": 8.172752579563191,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCJyk4TZMHmc2K8RBivbUF9w",
-        "title": "Mr. Discovery",
-        "subs": 8680,
-        "videoId": "Vbp-70ctOoI",
-        "videoTitle": "How Every SON of ZEUS Died (Explained)",
-        "views": 105161,
-        "published": "2026-11-29T19:31:57Z",
-        "first": "2026-09-13T16:47:05Z",
-        "ageKnown": true,
-        "measured": "2026-12-11",
-        "found": "2026-11-29",
-        "via": "historia bíblica explicada",
-        "baseline": 22308.5,
-        "median": 14453.5,
-        "sample": 8,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "niche": "history",
-      "label": "Смерти богов и героев в мифологии",
-      "queries": [
-        "Greek mythology deaths explained",
-        "how mythological gods died",
-        "Greek mythology lore"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|2d_animation|greek mythology deaths explained",
-      "query": "Greek mythology deaths explained",
-      "baseline": 6,
-      "examples": [],
-      "rank": 8.117778976838022,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCWdCiLxQk3ngHLWiiwBFnxw",
-        "title": "Wisconsin Storyline",
-        "subs": 1280,
-        "videoId": "w1IWzwpR84U",
-        "videoTitle": "10 Tiny Wisconsin Villages With Secrets Most Locals Have Never Heard Of",
-        "views": 14759,
-        "published": "2026-11-22T16:05:26Z",
-        "first": "2026-10-27T15:54:17Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-11-10",
-        "via": "wisconsin towns you ll wish you",
-        "baseline": 3821,
-        "median": 3822,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "travel",
-      "label": "Необычные малые города и деревни Висконсина",
-      "queries": [
-        "wisconsin small towns",
-        "hidden wisconsin places",
-        "wisconsin towns secrets"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|stock_footage|wisconsin small towns",
-      "query": "wisconsin small towns",
-      "baseline": 9,
-      "examples": [],
-      "rank": 8.097967317740405,
+      "rank": 8.174869696937536,
       "peers": []
     },
     {
@@ -1006,6 +1070,125 @@
     },
     {
       "anchor": {
+        "id": "UCggu5KX1ZqFa2Ya4rAl6Inw",
+        "title": "Goretska AI",
+        "subs": 19700,
+        "videoId": "JmR5zS42Bt8",
+        "videoTitle": "How I Make ANY Style of Viral 3D Shorts with Antigravity for Free (Like Zelva Studios, Rick Clips)",
+        "views": 1159818,
+        "published": "2026-11-30T23:58:15Z",
+        "first": "2026-11-25T00:36:35Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "via": "create professional stickman animation videos using",
+        "baseline": 6099.5,
+        "median": 8451,
+        "sample": 5,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "fr",
+      "country": "FR",
+      "format": "screencast_slides",
+      "niche": "tech",
+      "label": "Генерация 3D-видео нейросетями",
+      "queries": [
+        "make any",
+        "any style",
+        "style viral"
+      ],
+      "source": "tube",
+      "id": "fr|FR|screencast_slides|make any",
+      "query": "make any",
+      "baseline": 5.5,
+      "examples": [],
+      "rank": 7.777238346648852,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC4DZol-t_U8GjevbB3zIeRw",
+        "title": "Everett Pruitt",
+        "subs": 775,
+        "videoId": "L-Ehm-DyuQ8",
+        "videoTitle": "Lake Mead Is Rising Again — And This Time the Water Came Through the Grand Canyon",
+        "views": 43018,
+        "published": "2026-11-18T16:06:31Z",
+        "first": "2026-11-14T12:30:18Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "seed": "HWSgrproBgY",
+        "via": "europe's weather next weeks an atlantic storm is",
+        "baseline": 1235,
+        "median": 1426.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "maps_graphics",
+      "niche": "earth_science",
+      "label": "Метеорология и климатические аномалии",
+      "queries": [
+        "nobody stop",
+        "grand canyon",
+        "very strange"
+      ],
+      "source": "tube",
+      "id": "en|US|maps_graphics|nobody stop",
+      "query": "nobody stop",
+      "baseline": 7,
+      "examples": [],
+      "rank": 7.752102994657002,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCm57asLU_vJHXVtAbwDmkDg",
+        "title": "Everyday Survival Knowledge",
+        "subs": 3960,
+        "videoId": "zic1Jrv5BGs",
+        "videoTitle": "15 Tractor Supply Items Every Family Should Own Before a Winter Blackout",
+        "views": 69458,
+        "published": "2026-11-20T18:00:07Z",
+        "first": "2026-10-23T18:00:16Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "seed": "tDwISMY6NIo",
+        "via": "always buy these things at tractor supply before",
+        "baseline": 8252,
+        "median": 5247,
+        "sample": 8,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "gear",
+      "label": "Бюджетный преппинг и подготовка к блэкаутам",
+      "queries": [
+        "power goes",
+        "items family",
+        "family should"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|power goes",
+      "query": "power goes",
+      "baseline": 9,
+      "examples": [],
+      "rank": 7.268107363667756,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCCJkXUsGKeyRAgVI4CoND5A",
         "title": "Risco Salvaje",
         "subs": 2730,
@@ -1043,6 +1226,46 @@
       "baseline": 3.5,
       "examples": [],
       "rank": 7.242968956051623,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCukEK_FJR9KqMsAiJUiLcsw",
+        "title": "Rosalind's English Home",
+        "subs": 12900,
+        "videoId": "VpX0owsSZE4",
+        "videoTitle": "21 GENIUS Christmas Decorating Hacks That Look Expensive (A London Window Dresser's Tricks)",
+        "views": 162487,
+        "published": "2026-11-25T22:54:38Z",
+        "first": "2026-11-14T04:53:37Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "seed": "tDwISMY6NIo",
+        "via": "always buy these things at tractor supply before",
+        "baseline": 11895,
+        "median": 6983,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "lifehacks",
+      "label": "Бюджетный декор дома и секонд-хенд",
+      "queries": [
+        "look expensive",
+        "expensive london",
+        "london window"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|look expensive",
+      "query": "look expensive",
+      "baseline": 6,
+      "examples": [],
+      "rank": 7.133407689235339,
       "peers": []
     },
     {
@@ -1149,64 +1372,81 @@
     },
     {
       "anchor": {
-        "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
-        "title": "Property Room",
-        "subs": 2260,
-        "videoId": "GavbwCiE1Iw",
-        "videoTitle": "Government Is Selling These Farmhouses With Acreage — Some for $100 Down",
-        "views": 12527,
-        "published": "2026-12-05T18:48:08Z",
-        "first": "2026-08-28T14:47:19Z",
-        "ageKnown": true,
-        "measured": "2026-12-11",
-        "found": "2026-11-24",
-        "via": "nobody wants these cheap florida farmhouses",
-        "baseline": 2819,
-        "median": 1138,
-        "sample": 9,
+        "id": "UCsQNmbTrWaAiVqOPtFv-EoA",
+        "title": "Air Stories",
+        "subs": 3090,
+        "videoId": "-LWfXoe88Vs",
+        "videoTitle": "PANAM RETURNS IN 2027! The Epic Rise and Tragic Fall of the Airline That Built Modern Aviation",
+        "views": 206431,
+        "published": "2026-12-06T20:48:27Z",
+        "first": "2026-06-21T22:27:39Z",
+        "ageKnown": false,
+        "measured": "2026-12-18",
+        "found": "2026-12-07",
+        "via": "les secrets de l'aviation",
+        "baseline": 809,
+        "median": 2220,
+        "sample": 3,
         "steady": false,
         "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "aviation",
+      "label": "История гражданской авиации и авиакатастрофы",
+      "queries": [
+        "panam returns",
+        "returns 2027",
+        "2027 epic"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|panam returns",
+      "query": "panam returns",
+      "baseline": 8,
+      "examples": [],
+      "rank": 6.8312690787942,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+        "title": "reci",
+        "subs": 9140,
+        "videoId": "UuMTjmkM1GI",
+        "videoTitle": "MH370 Search Update: Why Can’t Modern Technology Find It?",
+        "views": 41490,
+        "published": "2026-12-08T13:55:17Z",
+        "first": "2026-10-08T18:18:17Z",
+        "ageKnown": false,
+        "measured": "2026-12-18",
+        "found": "2026-11-12",
+        "via": "plane crash investigation explained",
+        "baseline": 30139,
+        "median": 48794,
+        "sample": 7,
+        "steady": true,
+        "jump": false,
         "breakout": false
       },
       "language": "en",
       "country": "US",
-      "format": "photos_stock",
-      "niche": "real_estate",
-      "label": "Дешёвая земля и фермы",
+      "format": "3d_animation",
+      "niche": "aviation",
+      "label": "Расследования авиакатастроф",
       "queries": [
-        "cheap farmhouses acreage",
-        "cheap homes land",
-        "cheap rural properties"
+        "florida learjet",
+        "learjet crash",
+        "mh370 search"
       ],
       "source": "tube",
-      "refined": true,
-      "id": "en|US|photos_stock|cheap farmhouses acreage",
-      "query": "cheap farmhouses acreage",
-      "baseline": 14,
+      "id": "en|US|3d_animation|florida learjet",
+      "query": "florida learjet",
+      "baseline": 8,
       "examples": [],
-      "rank": 6.815771633726985,
-      "peers": [
-        {
-          "id": "UCGRddBPKRrpAHGcEaDF9adw",
-          "title": "USA Property Hunter",
-          "topic": "Дешёвые дома и земля в США",
-          "videoId": "EHOtHFYXJ9c",
-          "videoTitle": "Nobody Is Buying These Government Homes With Land — Some Just $100 Down",
-          "measured": "2026-12-11",
-          "subs": 2040,
-          "matching": 12
-        },
-        {
-          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-          "title": "Cheap Acres Australia",
-          "topic": "Дешёвые дома и земля в Австралии",
-          "videoId": "0m-PB4jVSnM",
-          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
-          "measured": "2026-12-07",
-          "subs": 668,
-          "matching": 6
-        }
-      ]
+      "rank": 6.74346173165301,
+      "peers": []
     },
     {
       "anchor": {
@@ -1342,8 +1582,8 @@
         "found": "2026-11-04",
         "via": "suvs nobody buys but outlast",
         "baseline": 4808,
-        "median": 4808,
-        "sample": 9,
+        "median": 3019.5,
+        "sample": 8,
         "steady": false,
         "jump": true,
         "breakout": true
@@ -1376,6 +1616,45 @@
           "matching": 0
         }
       ]
+    },
+    {
+      "anchor": {
+        "id": "UCegbjpAmyFR6ZwFkTK7dL5Q",
+        "title": "Camp USA Files",
+        "subs": 354,
+        "videoId": "nhZEYISiOik",
+        "videoTitle": "7 Things American Soldiers Found Shocking in Captured Japanese Rations",
+        "views": 24056,
+        "published": "2026-12-15T18:00:18Z",
+        "first": "2026-11-14T18:00:32Z",
+        "ageKnown": false,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "via": "ww2 pow camps in america story",
+        "baseline": 314.5,
+        "median": 314.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "military",
+      "label": "Армейский быт и сухпайки Второй мировой",
+      "queries": [
+        "soldiers found",
+        "found shocking",
+        "shocking captured"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|soldiers found",
+      "query": "soldiers found",
+      "baseline": 7,
+      "examples": [],
+      "rank": 5.838564517391401,
+      "peers": []
     },
     {
       "anchor": {
@@ -1498,45 +1777,6 @@
     },
     {
       "anchor": {
-        "id": "UCkQ2Kn4ACqEbR1oIK5flO8Q",
-        "title": "Mechistory",
-        "subs": 4450,
-        "videoId": "SSfj-4uGeCs",
-        "videoTitle": "The 1896 Invention That Changed Gear Cutting Forever",
-        "views": 96018,
-        "published": "2026-11-29T21:00:22Z",
-        "first": "2026-11-06T21:00:15Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-12-11",
-        "via": "how engineers solved",
-        "baseline": 3044.5,
-        "median": 2917,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "engineering",
-      "label": "История станков и металлообработки",
-      "queries": [
-        "1896 invention",
-        "invention changed",
-        "changed gear"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|1896 invention",
-      "query": "1896 invention",
-      "baseline": 7,
-      "examples": [],
-      "rank": 5.353667745935618,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCVdBLp4IEnLkoaufU48aWHg",
         "title": "WOW Nature ",
         "subs": 700,
@@ -1654,6 +1894,66 @@
     },
     {
       "anchor": {
+        "id": "UC_Xy03JDmZ50Jjaq2lkVPJQ",
+        "title": "Zéro Turbulences",
+        "subs": 13200,
+        "videoId": "_ez3338Xbnw",
+        "videoTitle": "Les questions les plus FRÉQUENTES sur les avions",
+        "views": 239926,
+        "published": "2026-11-29T11:00:28Z",
+        "first": "2026-07-19T10:00:34Z",
+        "ageKnown": false,
+        "measured": "2026-12-18",
+        "found": "2026-11-12",
+        "via": "les secrets de l'aviation",
+        "baseline": 22092,
+        "median": 16105,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "fr",
+      "country": "FR",
+      "format": "stock_footage",
+      "niche": "aviation",
+      "label": "Устройство самолетов и авиабизнес",
+      "queries": [
+        "pourquoi avions",
+        "expliqués minutes",
+        "questions plus"
+      ],
+      "source": "tube",
+      "id": "fr|FR|stock_footage|pourquoi avions",
+      "query": "pourquoi avions",
+      "baseline": 5.5,
+      "examples": [],
+      "rank": 5.282762825080791,
+      "peers": [
+        {
+          "id": "UCKg5e5U4RqlJLM3Nv9jBAZQ",
+          "title": "Regis Air",
+          "topic": "Устройство самолетов и аэродинамика",
+          "videoId": "qC_-_1vGOyo",
+          "videoTitle": "LES AVIONS ÉLECTRIQUES sont ils vraiment possibles ?",
+          "measured": "2026-12-06",
+          "subs": 580,
+          "matching": 0
+        },
+        {
+          "id": "UC1mqRg256Qdil6JTm7lwWAA",
+          "title": "Curiosités Aériennes",
+          "topic": "Устройство самолетов и секреты полетов",
+          "videoId": "PpVtcEE9J5Y",
+          "videoTitle": "Le Crash du Learjet 60 à Palm Beach, en Floride | Tous les détails révélés",
+          "measured": "2026-11-28",
+          "subs": 7380,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
         "id": "UCp1CVNxPIMfqrH5A4CDPpsw",
         "title": "WWII",
         "subs": 5470,
@@ -1693,20 +1993,20 @@
     },
     {
       "anchor": {
-        "id": "UCqH2yiGP_fLtgl7ibJ8J2xQ",
-        "title": "Auto Insider",
-        "subs": 1640,
-        "videoId": "ZfNn--TEKWM",
-        "videoTitle": "Ford's Fathom Has Two Different Motors — and It's How Ford Plans to Shrink the Battery",
-        "views": 21538,
-        "published": "2026-11-18T16:24:12Z",
-        "first": "2026-11-18T16:24:12Z",
+        "id": "UCkMlZQPo2LI87MKHr7zZEVw",
+        "title": "The Lost Chapter",
+        "subs": 1200,
+        "videoId": "YdGHfaQY9cA",
+        "videoTitle": "Baker Refused to Sell Last Flour Sack to a Poor Girl—So She Found Another Way to Feed Entire Village",
+        "views": 14593,
+        "published": "2026-11-20T21:39:45Z",
+        "first": "2026-10-31T22:14:26Z",
         "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-11-05",
-        "via": "how engineers solved",
-        "baseline": 1243,
-        "median": 1231.5,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "via": "she paid almost nothing for this",
+        "baseline": 607,
+        "median": 626.5,
         "sample": 10,
         "steady": false,
         "jump": true,
@@ -1714,20 +2014,20 @@
       },
       "language": "en",
       "country": "US",
-      "format": "stock_footage",
-      "niche": "auto",
-      "label": "Аналитика электромобилей и пикапов",
+      "format": "ai_images",
+      "niche": "pov_stories",
+      "label": "Исторические мелодрамы и семейные тайны",
       "queries": [
-        "ford fathom",
-        "fathom two",
-        "two different"
+        "baker refused",
+        "she found",
+        "until she"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|ford fathom",
-      "query": "ford fathom",
-      "baseline": 8,
+      "id": "en|US|ai_images|baker refused",
+      "query": "baker refused",
+      "baseline": 6.5,
       "examples": [],
-      "rank": 5.150232110480766,
+      "rank": 5.119283389324291,
       "peers": []
     },
     {
@@ -1810,45 +2110,6 @@
     },
     {
       "anchor": {
-        "id": "UC0MSgR3-H0Mb0pBS5jHwJhQ",
-        "title": "EL TALLER DE MANOLO",
-        "subs": 4710,
-        "videoId": "jYmNd0NKEDk",
-        "videoTitle": "DUEÑOS DE DIÉSEL: ¿Cuánto Aguanta tu Coche PARADO? A los 3 Meses, la Avería Puede Pasar de 600 €",
-        "views": 26903,
-        "published": "2026-11-20T14:44:51Z",
-        "first": "2026-11-05T13:00:38Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-11-25",
-        "via": "echas gasolina en tu diésel qué",
-        "baseline": 4566,
-        "median": 2543.5,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "es",
-      "country": "ES",
-      "format": "ai_illustrations",
-      "niche": "auto",
-      "label": "Ремонт и эксплуатация дизельных автомобилей",
-      "queries": [
-        "dueños diésel",
-        "puede costarte",
-        "diésel cuánto"
-      ],
-      "source": "tube",
-      "id": "es|ES|ai_illustrations|duenos diesel",
-      "query": "dueños diésel",
-      "baseline": 6,
-      "examples": [],
-      "rank": 4.826844804200195,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCIGSc6SyfujZ5oTXbZ4lZug",
         "title": "The Way to Self-Thoughts",
         "subs": 3330,
@@ -1891,10 +2152,10 @@
         "id": "UC9QkQzH29Zorr1JN6ftG9uw",
         "title": "Pitbull Dog Dad",
         "subs": 6080,
-        "videoId": "SFOhnROcqqg",
-        "videoTitle": "90% of Owners Make THESE Winter Mistakes, And Their Pitbulls Suffer Silently",
-        "views": 32058,
-        "published": "2026-11-17T15:29:58Z",
+        "videoId": "tJ_w-nmRRDA",
+        "videoTitle": "If You Let Your Pitbull Sleep in Your Bed, This Is What It Does to Their Brain",
+        "views": 26965,
+        "published": "2026-11-30T16:48:27Z",
         "first": "2026-11-16T16:04:28Z",
         "ageKnown": false,
         "measured": "2026-12-17",
@@ -1913,16 +2174,16 @@
       "niche": "animals",
       "label": "Породы и воспитание питбулей",
       "queries": [
-        "owners make",
-        "make winter",
-        "winter mistakes"
+        "let pitbull",
+        "pitbull sleep",
+        "sleep bed"
       ],
       "source": "tube",
-      "id": "en|US|stock_footage|owners make",
-      "query": "owners make",
+      "id": "en|US|stock_footage|let pitbull",
+      "query": "let pitbull",
       "baseline": 4.5,
       "examples": [],
-      "rank": 4.797454335138922,
+      "rank": 4.735202176933714,
       "peers": []
     },
     {
@@ -2208,6 +2469,117 @@
       "baseline": 9,
       "examples": [],
       "rank": 8.448718496652877
+    },
+    {
+      "anchor": {
+        "id": "UCGRddBPKRrpAHGcEaDF9adw",
+        "title": "USA Property Hunter",
+        "subs": 2040,
+        "videoId": "eIR5-DBde4Q",
+        "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
+        "views": 136382,
+        "published": "2026-12-01T17:02:09Z",
+        "first": "2026-11-10T18:45:18Z",
+        "ageKnown": false,
+        "measured": "2026-12-11",
+        "found": "2026-12-07",
+        "via": "nobody wants these cheap florida farmhouses",
+        "baseline": 1262.5,
+        "median": 5605,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "real_estate",
+      "label": "Дешевая недвижимость и земля в США",
+      "queries": [
+        "cheap homes with land",
+        "cheap rural land USA",
+        "cheap houses with land"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|photos_stock|cheap homes with land",
+      "query": "cheap homes with land",
+      "baseline": 14,
+      "examples": [],
+      "rank": 9.83157495245853,
+      "peers": [
+        {
+          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+          "title": "Cheap Acres Australia",
+          "topic": "Дешёвые дома и земля в Австралии",
+          "videoId": "0m-PB4jVSnM",
+          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
+          "measured": "2026-12-07",
+          "subs": 668,
+          "matching": 6
+        },
+        {
+          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+          "title": "Property Room",
+          "topic": "Дешёвая земля и фермы",
+          "videoId": "Zsy1JzQz_u8",
+          "videoTitle": "Cheap American Homes With a Famous Past — And Nobody Wants Them",
+          "measured": "2026-12-11",
+          "subs": 2260,
+          "matching": 5
+        },
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "topic": "Дешевые дома и земля в США",
+          "videoId": "EHdt34akbyI",
+          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+          "measured": "2026-12-11",
+          "subs": 1410,
+          "matching": 4
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UCJyk4TZMHmc2K8RBivbUF9w",
+        "title": "Mr. Discovery",
+        "subs": 8680,
+        "videoId": "Vbp-70ctOoI",
+        "videoTitle": "How Every SON of ZEUS Died (Explained)",
+        "views": 105161,
+        "published": "2026-11-29T19:31:57Z",
+        "first": "2026-09-13T16:47:05Z",
+        "ageKnown": true,
+        "measured": "2026-12-11",
+        "found": "2026-11-29",
+        "via": "historia bíblica explicada",
+        "baseline": 22308.5,
+        "median": 17520,
+        "sample": 9,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "niche": "history",
+      "label": "Смерти богов и героев в мифологии",
+      "queries": [
+        "Greek mythology deaths explained",
+        "how mythological gods died",
+        "Greek mythology lore"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|2d_animation|greek mythology deaths explained",
+      "query": "Greek mythology deaths explained",
+      "baseline": 6,
+      "examples": [],
+      "rank": 11.117778976838022,
+      "peers": []
     },
     {
       "anchor": {
@@ -3777,6 +4149,552 @@
       "weeklyPressure": null,
       "priorEntrants": 0,
       "rivals": [],
+      "partial": true
+    },
+    "en|US|ai_video|wildlife documentary battles": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UCZC0C1_0MBTc6fAP72m5aWQ",
+          "title": "Wild Instinct Arena",
+          "subs": 1260,
+          "videoId": "wcmV4aZOqik",
+          "videoTitle": "Baboon Charges a Porcupine and Leaps Into the Air to Escape | Wildlife Documentary",
+          "views": 31771,
+          "published": "2026-12-15T03:16:59Z",
+          "first": "2026-10-09T09:38:21Z",
+          "ageKnown": true,
+          "measured": "2026-12-16",
+          "found": "2026-12-16",
+          "seed": "yUb1ROJ9J5k",
+          "via": "dos águilas reales defienden su nido en el",
+          "baseline": 6122,
+          "median": 4507.5,
+          "sample": 8,
+          "steady": true,
+          "jump": true,
+          "breakout": false
+        },
+        "language": "en",
+        "country": "US",
+        "format": "ai_video",
+        "niche": "animals",
+        "label": "Драматические истории о диких животных",
+        "queries": [
+          "wildlife documentary battles",
+          "wild animals fight",
+          "predator vs prey"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|ai_video|wildlife documentary battles",
+        "query": "wildlife documentary battles",
+        "baseline": 4.5,
+        "examples": [],
+        "rank": 10.418551176860493,
+        "peers": []
+      },
+      "date": "2026-12-18T11:32:23.860Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-18T11:32:23.860Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 26,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 4.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 1,
+      "uncertain": [
+        {
+          "id": "UCajDSdET3RwrIlpEq1wx6wA",
+          "title": "THE ANIMAL WORLD",
+          "video": "KISr20LMjmc"
+        },
+        {
+          "id": "UC06KL-Br-0EJNgbhvCHh2EQ",
+          "title": "WILD Nature - Free Documentary",
+          "video": "GBai_Dhno3c"
+        },
+        {
+          "id": "UCJjUlbs-ZEo4draiZzz66sQ",
+          "title": "WILD NATURE - Nature animal documentary",
+          "video": "HG403GTWJnI"
+        },
+        {
+          "id": "UCaF1lP9AuXd8w8NVLSeeDtA",
+          "title": "Wilder",
+          "video": "JwTesw9-3Vw"
+        },
+        {
+          "id": "UCy_9h71hzVXo0ywBPqJCKBQ",
+          "title": "Wildlife Chronicles Official ",
+          "video": "AAGV1OCyu08"
+        },
+        {
+          "id": "UCPhLQXVdFCaiAC7aqXdyKRg",
+          "title": "Natures Echo",
+          "video": "OG3RHUcHFzw"
+        },
+        {
+          "id": "UCIbKhLM9_6fgARwezny6eiw",
+          "title": "POW Wildlife",
+          "video": "qXneWvn2MKQ"
+        },
+        {
+          "id": "UCeycRq1ZiJdKernFqvYncJg",
+          "title": "Wolf — WILD",
+          "video": "8zz5sUVBf8M"
+        },
+        {
+          "id": "UCu0aiWa0oV_sYnnYB5ffAEw",
+          "title": "BG Wildlife Documentary",
+          "video": "0v6K0Tx9Lq0"
+        },
+        {
+          "id": "UCdYnTWFVPNdTwLw1wA0i2tQ",
+          "title": "Wildlife Frontiers",
+          "video": "_gCVPZJIHSI"
+        },
+        {
+          "id": "UCi09RFXyu_ZcFR-7lYJPNlQ",
+          "title": "Wild Extreme TV",
+          "video": "l_H7N_CO9f4"
+        },
+        {
+          "id": "UCuhMfNTI9H8uI5DE-S8BfOg",
+          "title": "Odd Biology",
+          "video": "0a_kzsplwgs"
+        },
+        {
+          "id": "UCO-K4Bggr246g8Yudin0_7Q",
+          "title": "Claw Wildlife ",
+          "video": "OLZHt18cV4A"
+        },
+        {
+          "id": "UC91_dGVjroS9CJfq8VlB9Ew",
+          "title": "Buzzbible Video",
+          "video": "kXnH14SYooU"
+        },
+        {
+          "id": "UC7R28A21ABhLnvY9bRed8MQ",
+          "title": "Nature's Moments",
+          "video": "q0d3cl7uTu0"
+        },
+        {
+          "id": "UCuMWs02WcqxbNQSCfxzLGng",
+          "title": "TV Discover",
+          "video": "Fkb9LH_3OTg"
+        },
+        {
+          "id": "UCw91vzYYcldtGnsoG1o2mZA",
+          "title": "Animal Maverick",
+          "video": "mkZ2Zu0Cmfw"
+        },
+        {
+          "id": "UC1-3GxlaUfG2COmPOK3HHgQ",
+          "title": "Bird Survival Stories",
+          "video": "9NKMrBtFnn8"
+        },
+        {
+          "id": "UCMrvKDTb2p7wH5gafbDiWWg",
+          "title": "Hostile Planet",
+          "video": "b9GDcpTN3gY"
+        },
+        {
+          "id": "UCQkZhB-pWmG1lx7ufqYeBeA",
+          "title": "Nature's Lens",
+          "video": "KILMSIZCfQg"
+        },
+        {
+          "id": "UCoBwTaPB8VSTrU3snsCFtog",
+          "title": "Wildlife Odyssey 360",
+          "video": "RRtYMLB6NVo"
+        },
+        {
+          "id": "UCJduEGukjOXzTW4jfkQ-ihw",
+          "title": "Relaxing Nature In 4K",
+          "video": "ErRUBVGVeIM"
+        },
+        {
+          "id": "UC0lERC4U6-KLsBpCxWdy5Iw",
+          "title": "Wild Atlas",
+          "video": "C--x1Yu5T5U"
+        },
+        {
+          "id": "UCdC-mGCP9dVn8eCHiekQ58Q",
+          "title": "Pulso Salvaje HH",
+          "video": "eN7OEBsBlc4"
+        },
+        {
+          "id": "UCe7X2JV1qlXs8WAdUM2w_uw",
+          "title": "Fauna Hub",
+          "video": "C_TQSgfhljs"
+        },
+        {
+          "id": "UC-HEfi05B8e71QhnnPW4VpQ",
+          "title": "Never Mock Grandpa",
+          "video": "JA-oVpj5qFA"
+        }
+      ],
+      "checked": 38,
+      "eligible": 38,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|photos_stock|cheap meals seniors": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UC1_fvh8HGKPFfS8ZCzrxVHw",
+          "title": "3 Hours of Forgotten Recipes",
+          "subs": 5220,
+          "videoId": "QZsXsp3xhzs",
+          "videoTitle": "50 Cheap Walmart Foods You’ll Be Glad You Bought When the Fridge Stops Working (3 HOURS)",
+          "views": 94701,
+          "published": "2026-12-05T17:15:28Z",
+          "first": "2026-11-03T17:15:01Z",
+          "ageKnown": true,
+          "measured": "2026-12-16",
+          "found": "2026-11-25",
+          "via": "easy ingredient dinners real food almost",
+          "baseline": 17820,
+          "median": 21968.5,
+          "sample": 10,
+          "steady": true,
+          "jump": true,
+          "breakout": false
+        },
+        "language": "en",
+        "country": "US",
+        "format": "photos_stock",
+        "niche": "food",
+        "label": "Бюджетные рецепты и выживание для пожилых",
+        "queries": [
+          "cheap meals seniors",
+          "emergency food prep",
+          "budget cooking seniors"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|photos_stock|cheap meals seniors",
+        "query": "cheap meals seniors",
+        "baseline": 6,
+        "examples": [],
+        "rank": 10.281986268764024,
+        "peers": []
+      },
+      "date": "2026-12-18T11:34:24.395Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-18T11:34:24.395Z",
+        "entrants": [
+          {
+            "id": "UC1_fvh8HGKPFfS8ZCzrxVHw",
+            "title": "3 Hours of Forgotten Recipes",
+            "state": "growing",
+            "ordinary": 22704.5,
+            "firstInNiche": "2026-11-09T17:15:15.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 1,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 14,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 1,
+        "comparable": 1
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCJ1IqDZIRUqWLOlAWC7Z1Ng",
+          "title": "Aiko's Japanese Kitchen",
+          "video": "m1wYdHkprQA"
+        },
+        {
+          "id": "UCqpHTw7hMQEH-vNPM2knGOg",
+          "title": "Penny-Smart Plates",
+          "video": "Z6It5aLMpe0"
+        },
+        {
+          "id": "UC-K2AmCwj_FbyBIzMpwgbow",
+          "title": "Anna Bontrager",
+          "video": "l9DLithsXg8"
+        },
+        {
+          "id": "UC2xNticPTSko_B26WNeARGA",
+          "title": "Seniors Way Kitchen",
+          "video": "sDOy4Z9cjeo"
+        },
+        {
+          "id": "UCPtSJlsHrskm1EdLJIrbnqA",
+          "title": "Supper at Rosie's",
+          "video": "ZMaM8Q85Pqk"
+        },
+        {
+          "id": "UCFR6vf9Kq0G5IcjwNtFsUnw",
+          "title": "Helen’s Easy Kitchen",
+          "video": "UbhYhXm-Yrg"
+        },
+        {
+          "id": "UC9xXGDYtRwnqeXfSpOy25kw",
+          "title": "Senior Cooking tips",
+          "video": "xjLnyaCpwBQ"
+        },
+        {
+          "id": "UCkIbjmQh0MjPcptxu9nHzVw",
+          "title": "The Uncle Kenji's Kitchen",
+          "video": "WAKAKtUSTFA"
+        },
+        {
+          "id": "UCAs0a16-B5pg-igd5HhEkUQ",
+          "title": "The State Explorer",
+          "video": "nQnmqLssSSY"
+        },
+        {
+          "id": "UC70iAQ9g_UvVwioM55fsS9A",
+          "title": "Nature Took Over",
+          "video": "0q7OanqDaLU"
+        },
+        {
+          "id": "UCtwEpvKZgIu8alJ5PWR7CHA",
+          "title": "Senior Kitchen Club",
+          "video": "WrWtPZsof4Q"
+        },
+        {
+          "id": "UC0ZuWqBdPsJ2hiY2d4q-FRg",
+          "title": "The Good Life After 60",
+          "video": "8JvvPv4YZF0"
+        },
+        {
+          "id": "UCi_58-g6BjEkhbYRtXBDTHg",
+          "title": "Julia Pacheco",
+          "video": "C7-NO1IAHm4"
+        },
+        {
+          "id": "UCd6XSTEhEkg4H4o_0B65VGQ",
+          "title": "The Grid-Down Kitchen",
+          "video": "npzPEqieut4"
+        }
+      ],
+      "checked": 43,
+      "eligible": 43,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UC1_fvh8HGKPFfS8ZCzrxVHw",
+          "title": "3 Hours of Forgotten Recipes"
+        }
+      ],
+      "partial": false
+    },
+    "en|US|stock_footage|harley davidson models": {
+      "version": 4,
+      "item": {
+        "anchor": {
+          "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
+          "title": "Moto Care Harley",
+          "subs": 501,
+          "videoId": "orlbmBE9J4E",
+          "videoTitle": "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)",
+          "views": 17260,
+          "published": "2026-11-18T15:00:13Z",
+          "first": "2026-10-26T15:00:08Z",
+          "ageKnown": false,
+          "measured": "2026-12-17",
+          "found": "2026-12-05",
+          "via": "we tested after 50000 miles",
+          "baseline": 2991,
+          "median": 3286,
+          "sample": 10,
+          "steady": true,
+          "jump": true,
+          "breakout": false
+        },
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "niche": "auto",
+        "label": "Выбор и обслуживание мотоциклов Harley-Davidson",
+        "queries": [
+          "harley davidson models",
+          "best used harley",
+          "harley buying guide"
+        ],
+        "source": "tube",
+        "refined": true,
+        "id": "en|US|stock_footage|harley davidson models",
+        "query": "harley davidson models",
+        "baseline": 8,
+        "examples": [],
+        "rank": 8.549629688405044,
+        "peers": [
+          {
+            "id": "UCowd7mWbzrOFA9BMjUYVTiA",
+            "title": "TheHarleyGuide",
+            "topic": "Обзоры и обслуживание мотоциклов Harley-Davidson",
+            "videoId": "wsxxIDX1dic",
+            "videoTitle": "12 SECRETS Will DOUBLE Your Harley Davidson's Mileage (USE THEM NOW)",
+            "measured": "2026-11-22",
+            "subs": 5650,
+            "matching": 2
+          }
+        ]
+      },
+      "date": "2026-12-18T11:34:34.852Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-18T11:34:34.852Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 8,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCU92OP7qhwzvjzr7dajBgmA",
+          "title": "dr Sofia",
+          "video": "idwfnso2F90"
+        },
+        {
+          "id": "UC2he6ZNLvmgACSGNApFTFKA",
+          "title": "Matt Laidlaw",
+          "video": "dYIOr_GlUaE"
+        },
+        {
+          "id": "UCU-IyK1Vxqi8W2P3vWvWqiA",
+          "title": "tumamoto",
+          "video": "85JiMOa2Y6c"
+        },
+        {
+          "id": "UCZGmGhZjaaBPpRTnQgisBRQ",
+          "title": "Adrian - YouMotorcycle",
+          "video": "t-Ai6QDdXnY"
+        },
+        {
+          "id": "UCDqQo07WTINbAjecx023UXQ",
+          "title": "MotorVibes",
+          "video": "VATpG0Tdrew"
+        },
+        {
+          "id": "UCEwjM5DxA7-wIRcpQyimbJg",
+          "title": "Professional Monkey",
+          "video": "vDQzUNYbr84"
+        },
+        {
+          "id": "UCOOVJpiuxEqBKoU1k37N25w",
+          "title": "TwoWheel Legends",
+          "video": "WuJNYqNyrTs"
+        },
+        {
+          "id": "UC9oO0k_5Dn7Pk2yTosUhGPQ",
+          "title": "GixxerFoo",
+          "video": "SEN_HTPydqs"
+        },
+        {
+          "id": "UCjxHHes-hy6B8lX5IqJAEug",
+          "title": "CYCLE FANATIX",
+          "video": "BBkqLcizNHU"
+        },
+        {
+          "id": "UCbqVd7XZqpqidIpdblY9dhQ",
+          "title": "Harley-Davidson",
+          "video": "BsVTRWKdBgY"
+        },
+        {
+          "id": "UCDy-dFyhXDV_7B8oHKSrneQ",
+          "title": "THRASHIN SUPPLY",
+          "video": "MInVBprTPuQ"
+        },
+        {
+          "id": "UC3ClRd7oNDm9tPuUPMaS0mA",
+          "title": "Riding in the Ozarks",
+          "video": "VOHWMQfujeY"
+        },
+        {
+          "id": "UCX0oN4JrmvbDwB2T9f28E1Q",
+          "title": "Throttle Blip",
+          "video": "sU9DoJiib88"
+        },
+        {
+          "id": "UCm5PR071dIb_Vj4ujmGA3ow",
+          "title": "BLOCKHEAD",
+          "video": "KGMXTZVxQQw"
+        },
+        {
+          "id": "UCiE263mut8BR4mu1tEgEWAQ",
+          "title": "Motorcycle Heads",
+          "video": "cKukMN6djH8"
+        },
+        {
+          "id": "UCejiqCPTYcqR4_LtSBt4Lug",
+          "title": "The Long Way Home",
+          "video": "voQ1140bPHI"
+        }
+      ],
+      "checked": 48,
+      "eligible": 59,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 4,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
+          "title": "Moto Care Harley"
+        }
+      ],
       "partial": true
     }
   }
