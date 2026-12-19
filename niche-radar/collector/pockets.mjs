@@ -1,7 +1,7 @@
 // Discover recurring concepts across publishers, including low-view channels.
 // Catalogue evidence selects searches only. It never certifies market conditions.
 const DAY=86400000;
-const ignored=new Set(('hat gerade schockiert alle jetzt wird wie ist dem einen nach dann sich nicht eine buying cheap then moments caught camera here happens watch see makes suddenly finally the this that there here have has how why what who when where will can did are was were your with you they his her about into for from and but all just never before after these those every most part full explained story stories finally getting deserve episode documentary video one our their without only not more its now like out than ever another life things nobody know told dont dont always first best worst happened actually really people world secret truth und die das ein eine der für mit von aus wie auf den sich por los las una que con del para como les des une pour dans').split(' '));
+const ignored=new Set(('make could trick idiots over look took back won believe hiding something saw millions incredible vraie raison cada rango ignores absolute konnte vie chaque filmed married hat gerade schockiert alle jetzt wird wie ist dem einen nach dann sich nicht eine buying cheap then moments caught camera here happens watch see makes suddenly finally the this that there here have has how why what who when where will can did are was were your with you they his her about into for from and but all just never before after these those every most part full explained story stories finally getting deserve episode documentary video one our their without only not more its now like out than ever another life things nobody know told dont dont always first best worst happened actually really people world secret truth und die das ein eine der für mit von aus wie auf den sich por los las una que con del para como les des une pour dans').split(' '));
 function median(values){
   const a=values.sort((x,y)=>x-y);
   return a.length?(a[Math.floor(a.length/2)]+a[Math.floor((a.length-1)/2)])/2:null;
@@ -25,9 +25,17 @@ export function mineTopics(channels,excluded,markets,tools,model,rates,now){
     }
     const pairs=new Map();
     for(const v of vids.values()){
-      const terms=tools.words(v.title).filter(w=>w.length>=3&&!ignored.has(w)&&!(/^\d+$/).test(w)).slice(0,14);
+      const words=tools.words(v.title);
+      const age=words.join(' ').match(/(?:women|men|seniors) (?:over|after) (?:40|50|60|70|80)\b/);
+      if(age){
+        if(!pairs.has(age[0]))pairs.set(age[0],new Map());
+        pairs.get(age[0]).set(v.id,v);
+      }
+      const terms=words.filter(w=>w.length>=3&&!ignored.has(w)&&!(/^\d+$/).test(w)).slice(0,14);
       for(let j=1;j<terms.length;j++){
         if(terms[j]===terms[j-1])continue;
+        if(!words.some((w,k)=>w===terms[j-1]&&words[k+1]===terms[j]) &&
+           !words.some((w,k)=>w===terms[j-1]&&['with','of','and','in','on','for','the','to'].includes(words[k+1])&&words[k+2]===terms[j]))continue;
         const phrase=terms[j-1]+' '+terms[j];
         if(!pairs.has(phrase))pairs.set(phrase,new Map());
         pairs.get(phrase).set(v.id,v);

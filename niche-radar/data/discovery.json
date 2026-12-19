@@ -1984,6 +1984,63 @@
       "peers": []
     },
     {
+      "niche": "aviation",
+      "label": "Расследования авиакатастроф · learjet crash",
+      "language": "en",
+      "country": "US",
+      "format": "3d_animation",
+      "query": "learjet crash",
+      "queries": [
+        "learjet crash",
+        "How 9 People Died in the Florida Learjet Crash",
+        "Learjet Crash Update:  It Wasn’t What We Thought"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+        "title": "reci",
+        "videoId": "NHOOknJyAaE",
+        "videoTitle": "Learjet Crash Update:  It Wasn’t What We Thought",
+        "views": 2766906,
+        "published": "2026-11-05T13:07:12Z",
+        "subs": 9140,
+        "measured": "2026-12-18",
+        "found": "2026-11-12",
+        "first": "2026-10-08T18:18:17Z",
+        "ageKnown": false,
+        "via": "learjet crash",
+        "median": 48794,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|3d_animation|learjet crash",
+      "baseline": 8,
+      "rank": 12.64253118319602,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCdZhRs4wM7SgVXoP9WSW2yA",
+          "title": "Reconstructed",
+          "videoId": "r0GEWIvgeDc",
+          "views": 1354252,
+          "measured": "2026-12-18",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+          "title": "reci",
+          "videoId": "NHOOknJyAaE",
+          "views": 2766906,
+          "measured": "2026-12-18",
+          "strong": true,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
       "niche": "education",
       "label": "Английский язык по историям · easy english",
       "language": "en",
@@ -2044,63 +2101,6 @@
           "measured": "2026-11-25",
           "strong": true,
           "titles": 6
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "aviation",
-      "label": "Расследования авиакатастроф · learjet crash",
-      "language": "en",
-      "country": "US",
-      "format": "3d_animation",
-      "query": "learjet crash",
-      "queries": [
-        "learjet crash",
-        "How 9 People Died in the Florida Learjet Crash",
-        "Learjet Crash Update:  It Wasn’t What We Thought"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCnvv-sfvCb0gBkb0LwpjDog",
-        "title": "reci",
-        "videoId": "NHOOknJyAaE",
-        "videoTitle": "Learjet Crash Update:  It Wasn’t What We Thought",
-        "views": 2766906,
-        "published": "2026-11-05T13:07:12Z",
-        "subs": 9140,
-        "measured": "2026-12-18",
-        "found": "2026-11-12",
-        "first": "2026-10-08T18:18:17Z",
-        "ageKnown": false,
-        "via": "learjet crash",
-        "median": 48794,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|3d_animation|learjet crash",
-      "baseline": 8,
-      "rank": 12.466439924140339,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCdZhRs4wM7SgVXoP9WSW2yA",
-          "title": "Reconstructed",
-          "videoId": "r0GEWIvgeDc",
-          "views": 1354252,
-          "measured": "2026-12-18",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCnvv-sfvCb0gBkb0LwpjDog",
-          "title": "reci",
-          "videoId": "NHOOknJyAaE",
-          "views": 2766906,
-          "measured": "2026-12-18",
-          "strong": true,
-          "titles": 3
         }
       ],
       "examples": [],
@@ -2335,242 +2335,6 @@
           "matching": 0
         }
       ]
-    },
-    {
-      "niche": "pov_stories",
-      "label": "Романтические ИИ-мини-сериалы · took back",
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "query": "took back",
-      "queries": [
-        "took back",
-        "Her Maid Stole Her Life—Then the Lost Countess Remembered Everything and Took It ALL Back!",
-        "Her Family Wanted to Control Her… She Married an Untouchable CEO and Took Back Her Life!"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCpPBD5YoGXbq8j0OdTSFO3Q",
-        "title": "Aurora Bloom",
-        "videoId": "GBC0G2Aal74",
-        "videoTitle": "Her Family Wanted to Control Her… She Married an Untouchable CEO and Took Back Her Life!",
-        "views": 175632,
-        "published": "2026-11-07T13:00:22Z",
-        "subs": 9680,
-        "measured": "2026-12-06",
-        "found": "2026-11-11",
-        "first": "2026-11-06T13:00:01Z",
-        "ageKnown": false,
-        "via": "took back",
-        "median": 59567,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|ai_video|took back",
-      "baseline": 6.5,
-      "rank": 11.467622848123522,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCUmxxcr5MyL9kb4G29u3AJA",
-          "title": "Gold Queen Drama",
-          "videoId": "yPGc1xSdLwM",
-          "views": 70564,
-          "measured": "2026-12-10",
-          "strong": false,
-          "titles": 5
-        },
-        {
-          "id": "UCpPBD5YoGXbq8j0OdTSFO3Q",
-          "title": "Aurora Bloom",
-          "videoId": "GBC0G2Aal74",
-          "views": 175632,
-          "measured": "2026-12-06",
-          "strong": true,
-          "titles": 3
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCIR8APIVLLUs-o_ODrBG1bQ",
-          "title": "Cozy Reel",
-          "topic": "ИИ-мини-сериалы и романтические драмы",
-          "videoId": "0S79cdQXufU",
-          "videoTitle": "FULL | They Mocked Her as a Cleaner… Unaware She Was the Most Feared War Goddess! 🔥",
-          "measured": "2026-11-28",
-          "subs": 7000,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "niche": "military",
-      "label": "Тактика и оружие Второй мировой · american trick",
-      "language": "en",
-      "country": "US",
-      "format": "3d_animation",
-      "query": "american trick",
-      "queries": [
-        "american trick",
-        "The American Trick That Turned an Obsolete 37mm Anti-Tank Gun Into a Giant Shotgun",
-        "The American Trick That Let a Quad .50 AA Gun Stop a Human Wave at 2,000 Rounds a Minute"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCA2upelOavjB4wXtHesUvzA",
-        "title": "The War Record",
-        "videoId": "H4Eu-LRDb9Y",
-        "videoTitle": "The American Trick That Let a Quad .50 AA Gun Stop a Human Wave at 2,000 Rounds a Minute",
-        "views": 263961,
-        "published": "2026-10-23T21:00:12Z",
-        "subs": 3140,
-        "measured": "2026-12-09",
-        "found": "2026-11-10",
-        "first": "2026-10-09T19:00:27Z",
-        "ageKnown": false,
-        "via": "american trick",
-        "median": 10004,
-        "sample": 6,
-        "steady": true
-      },
-      "id": "en|US|3d_animation|american trick",
-      "baseline": 7,
-      "rank": 11.460567488063084,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCVp_kRWIoQ0R6aoBMAizTDw",
-          "title": "WW2 True Tales",
-          "videoId": "cSBz4EtnG2s",
-          "views": 287776,
-          "measured": "2026-12-09",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCA2upelOavjB4wXtHesUvzA",
-          "title": "The War Record",
-          "videoId": "H4Eu-LRDb9Y",
-          "views": 263961,
-          "measured": "2026-12-09",
-          "strong": true,
-          "titles": 9
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "disasters",
-      "label": "моменты перед катастрофой на камеру · seconds disasters",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "seconds disasters",
-      "queries": [
-        "seconds disasters",
-        "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | 2026 New Update",
-        "Moments Filmed Seconds Before Disasters | Incredible Moments Caught On Camera #4"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCOrF7kclIryO6vG9E0WRQIg",
-        "title": "Incredible Moments - ATTV",
-        "videoId": "YmdfmvI-umE",
-        "videoTitle": "Moments Filmed Seconds Before Disasters | Incredible Moments Caught On Camera #4",
-        "views": 117096,
-        "published": "2026-11-22T16:30:00Z",
-        "subs": 1450,
-        "measured": "2026-12-17",
-        "found": "2026-12-05",
-        "first": "2026-11-16T12:00:33Z",
-        "ageKnown": true,
-        "via": "seconds disasters",
-        "median": 143,
-        "sample": 13,
-        "steady": false
-      },
-      "id": "en|US|stock_footage|seconds disasters",
-      "baseline": 7,
-      "rank": 11.45104189554268,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
-          "title": "FAST - Incredible Moments",
-          "videoId": "9hOuA6OruS0",
-          "views": 159,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCOrF7kclIryO6vG9E0WRQIg",
-          "title": "Incredible Moments - ATTV",
-          "videoId": "YmdfmvI-umE",
-          "views": 117096,
-          "measured": "2026-12-17",
-          "strong": true,
-          "titles": 14
-        },
-        {
-          "id": "UCVdBLp4IEnLkoaufU48aWHg",
-          "title": "WOW Nature ",
-          "videoId": "dkW4t2zGFQA",
-          "views": 658,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 8
-        },
-        {
-          "id": "UC964Zldv2MHxSfiaxyRvamw",
-          "title": "Incredible HUBB",
-          "videoId": "zx9xw5CzEzU",
-          "views": 535915,
-          "measured": "2026-12-05",
-          "strong": false,
-          "titles": 26
-        },
-        {
-          "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
-          "title": "NOW INCREDIBLE MOMENTS",
-          "videoId": "hAHOYzZxeQI",
-          "views": 7854,
-          "measured": "2026-11-23",
-          "strong": true,
-          "titles": 18
-        },
-        {
-          "id": "UC6aTRcVR6d-H80WNzY058Sg",
-          "title": "WLS Zone",
-          "videoId": "MQi-OiReNrc",
-          "views": 27107,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCl4GbFls9v3XHDl_upFGmlw",
-          "title": "Moments Worldwide",
-          "videoId": "ewkvf8lggww",
-          "views": 2178,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 8
-        },
-        {
-          "id": "UCbC566Q-SvlHIc8LTjcsRlg",
-          "title": "GOHA - Moments",
-          "videoId": "CVvDA6pbb8s",
-          "views": 2471,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 5
-        }
-      ],
-      "examples": [],
-      "peers": []
     },
     {
       "niche": "health",
@@ -2883,72 +2647,6 @@
       ]
     },
     {
-      "niche": "tech",
-      "label": "Китайские технологии и гаджеты · saw china",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "saw china",
-      "queries": [
-        "saw china",
-        "Nobody Saw China's New Digital Cameras Coming - Now They're Selling Like Crazy",
-        "Nobody Saw China's New Boomboxes Coming — Now They're Taking Over!"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCyFMbrEx37EmIWOA2Pam3-w",
-        "title": "The China Reporter",
-        "videoId": "_2r-aEVcGF8",
-        "videoTitle": "Nobody Saw China's New Digital Cameras Coming - Now They're Selling Like Crazy",
-        "views": 329972,
-        "published": "2026-11-16T19:30:00Z",
-        "subs": 22900,
-        "measured": "2026-11-26",
-        "found": "2026-11-11",
-        "first": "2026-09-30T18:00:25Z",
-        "ageKnown": false,
-        "via": "saw china",
-        "median": 142197,
-        "sample": 5,
-        "steady": true
-      },
-      "id": "en|US|stock_footage|saw china",
-      "baseline": 8,
-      "rank": 11.26271649214693,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCnbeFgQUUZEFRgFuEuVEHxQ",
-          "title": "Chronex",
-          "videoId": "0aKEJuvhgSg",
-          "views": 897,
-          "measured": "2026-12-10",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCpQd9myRItXqMsZA_Eq_C9A",
-          "title": "Prime Insights",
-          "videoId": "2Mqfa4SH0aE",
-          "views": 16774,
-          "measured": "2026-11-26",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCyFMbrEx37EmIWOA2Pam3-w",
-          "title": "The China Reporter",
-          "videoId": "_2r-aEVcGF8",
-          "views": 329972,
-          "measured": "2026-11-26",
-          "strong": true,
-          "titles": 7
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
       "niche": "comics",
       "label": "Теории и разборы фильмов Marvel · doctor doom",
       "language": "en",
@@ -3159,177 +2857,6 @@
       "peers": []
     },
     {
-      "niche": "finance",
-      "label": "Кризис стоимости жизни в США · millions americans",
-      "language": "en",
-      "country": "US",
-      "format": "highlights",
-      "query": "millions americans",
-      "queries": [
-        "millions americans",
-        "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
-        "Millions Of Americans Are Abandoning AMAZON (Everyone Gets Why)"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCNahngdAM3VT6cKBvaK5Ncw",
-        "title": "BROKE AMERICA",
-        "videoId": "d25OytOoDtQ",
-        "videoTitle": "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
-        "views": 186225,
-        "published": "2026-11-16T17:29:55Z",
-        "subs": 4660,
-        "measured": "2026-12-16",
-        "found": "2026-12-05",
-        "first": "2026-11-05T17:37:57Z",
-        "ageKnown": false,
-        "via": "millions americans",
-        "median": 40874.5,
-        "sample": 4,
-        "steady": true
-      },
-      "id": "en|US|highlights|millions americans",
-      "baseline": 14,
-      "rank": 11.014603087371695,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCNahngdAM3VT6cKBvaK5Ncw",
-          "title": "BROKE AMERICA",
-          "videoId": "d25OytOoDtQ",
-          "views": 186225,
-          "measured": "2026-12-16",
-          "strong": true,
-          "titles": 4
-        },
-        {
-          "id": "UC8u1q21ErKkN2rSEfteO6_A",
-          "title": "Flick",
-          "videoId": "p2zLhv_X-2M",
-          "views": 4763,
-          "measured": "2026-12-07",
-          "strong": false,
-          "titles": 4
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "aviation",
-      "label": "Секреты авиации и аэропортов · vraie raison",
-      "language": "fr",
-      "country": "FR",
-      "format": "stock_footage",
-      "query": "vraie raison",
-      "queries": [
-        "vraie raison",
-        "Pourquoi Boeing a-t-il TUÉ le 757, l’avion que TOUS les pilotes ADORAIENT ? La vraie raison révélée",
-        "Pourquoi prend-on un BUS jusqu'à l'avion alors qu'il y a une passerelle ? La vraie raison révélée"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCEE6UpJTu3fRe2yIXsIgQ_Q",
-        "title": "Les Coulisses du Vol",
-        "videoId": "xcm-EB5DH7U",
-        "videoTitle": "Pourquoi prend-on un BUS jusqu'à l'avion alors qu'il y a une passerelle ? La vraie raison révélée",
-        "views": 54686,
-        "published": "2026-11-15T16:00:22Z",
-        "subs": 352,
-        "measured": "2026-12-07",
-        "found": "2026-11-23",
-        "first": "2026-10-08T01:09:43Z",
-        "ageKnown": true,
-        "via": "vraie raison",
-        "median": 1500,
-        "sample": 10,
-        "steady": true
-      },
-      "id": "fr|FR|stock_footage|vraie raison",
-      "baseline": 5.5,
-      "rank": 11.009780300759587,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UC_Xy03JDmZ50Jjaq2lkVPJQ",
-          "title": "Zéro Turbulences",
-          "videoId": "Ny48NsW1lHs",
-          "views": 8813,
-          "measured": "2026-12-18",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCEE6UpJTu3fRe2yIXsIgQ_Q",
-          "title": "Les Coulisses du Vol",
-          "videoId": "xcm-EB5DH7U",
-          "views": 54686,
-          "measured": "2026-12-07",
-          "strong": true,
-          "titles": 12
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "pov_stories",
-      "label": "Иерархии банд, армий и выживание · cada rango",
-      "language": "es",
-      "country": "ES",
-      "format": "2d_animation",
-      "query": "cada rango",
-      "queries": [
-        "cada rango",
-        "Tu Vida en Cada Rango de Los Zetas",
-        "Así sería tu vida en cada rango de la Policía"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCloye9MphEj1W9uAy35Otsw",
-        "title": "Rango Cero",
-        "videoId": "60nxXwjbA1w",
-        "videoTitle": "Tu Vida en Cada Rango de Los Zetas",
-        "views": 57986,
-        "published": "2026-10-22T11:00:23Z",
-        "subs": 453,
-        "measured": "2026-11-23",
-        "found": "2026-11-23",
-        "first": "2026-10-17T11:00:32Z",
-        "ageKnown": false,
-        "via": "cada rango",
-        "median": 1079,
-        "sample": 12,
-        "steady": true
-      },
-      "id": "es|ES|2d_animation|cada rango",
-      "baseline": 4.5,
-      "rank": 10.855298235211169,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCloye9MphEj1W9uAy35Otsw",
-          "title": "Rango Cero",
-          "videoId": "60nxXwjbA1w",
-          "views": 57986,
-          "measured": "2026-11-23",
-          "strong": true,
-          "titles": 12
-        },
-        {
-          "id": "UCKb0GHE6EfQs6Nj6yDENDXQ",
-          "title": "La Vida Invisible",
-          "videoId": "Wevo_V6od98",
-          "views": 464,
-          "measured": "2026-11-23",
-          "strong": false,
-          "titles": 2
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
       "niche": "relocation",
       "label": "Обзор городов и стоимости жизни в штате Джорджия · georgia towns",
       "language": "en",
@@ -3381,424 +2908,6 @@
           "measured": "2026-11-21",
           "strong": false,
           "titles": 3
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "disasters",
-      "label": "Природные катаклизмы и катастрофы · cars incredible",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "cars incredible",
-      "queries": [
-        "cars incredible",
-        "Seconds Before Disaster  Idiots in Cars & Incredible Moments #1",
-        "Seconds Before Disaster | Idiots in Cars & Incredible Moments #1"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCVdBLp4IEnLkoaufU48aWHg",
-        "title": "WOW Nature ",
-        "videoId": "svKo5O7uEnA",
-        "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #1",
-        "views": 14563,
-        "published": "2026-12-05T12:30:27Z",
-        "subs": 700,
-        "measured": "2026-12-17",
-        "found": "2026-12-05",
-        "first": "2026-09-02T11:11:48Z",
-        "ageKnown": false,
-        "via": "cars incredible",
-        "median": 408,
-        "sample": 3,
-        "steady": false
-      },
-      "id": "en|US|stock_footage|cars incredible",
-      "baseline": 7,
-      "rank": 10.589251412565682,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
-          "title": "FAST - Incredible Moments",
-          "videoId": "3IECzoKXkAw",
-          "views": 80,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCVdBLp4IEnLkoaufU48aWHg",
-          "title": "WOW Nature ",
-          "videoId": "svKo5O7uEnA",
-          "views": 14563,
-          "measured": "2026-12-17",
-          "strong": true,
-          "titles": 6
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "travel",
-      "label": "Закулисье и секреты круизных лайнеров · villa vie",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "villa vie",
-      "queries": [
-        "villa vie",
-        "Villa Vie Odyssey: The Truth About the Cabin You Can Buy but Never Own",
-        "Villa Vie Odyssey: The Truth About The Never-Ending Cruise That Failed"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCWU3XCKBGBNQnULnjK3j92w",
-        "title": "Arthur Penhallow ",
-        "videoId": "atcuxgzgkNY",
-        "videoTitle": "Villa Vie Odyssey: The Truth About the Cabin You Can Buy but Never Own",
-        "views": 59675,
-        "published": "2026-11-01T20:24:54Z",
-        "subs": 1400,
-        "measured": "2026-12-16",
-        "found": "2026-11-13",
-        "first": "2026-09-22T21:44:49Z",
-        "ageKnown": false,
-        "via": "villa vie",
-        "median": 5343,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|stock_footage|villa vie",
-      "baseline": 9,
-      "rank": 10.574350319390714,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCWU3XCKBGBNQnULnjK3j92w",
-          "title": "Arthur Penhallow ",
-          "videoId": "atcuxgzgkNY",
-          "views": 59675,
-          "measured": "2026-12-16",
-          "strong": true,
-          "titles": 3
-        },
-        {
-          "id": "UCjVJmgfWMtRHMLvMX6Y2K1w",
-          "title": "CRUISE CURRENTS",
-          "videoId": "KWlxFTaVIaI",
-          "views": 4262,
-          "measured": "2026-11-28",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCqqp6GLp2lfgZ_6G58h46zA",
-          "title": "Cruise Compass",
-          "videoId": "nFXfMGw-m44",
-          "views": 1291,
-          "measured": "2026-11-25",
-          "strong": false,
-          "titles": 1
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCThRejb_bxS6n13HL6eUn0g",
-          "title": "The Deckside Insider",
-          "topic": "Устройство и закулисье круизных лайнеров",
-          "videoId": "p5-BM2-00SA",
-          "videoTitle": "Inside The Hidden Decks Where Icon Of The Seas Crew EAT, SHOWER & SLEEP",
-          "measured": "2026-11-25",
-          "subs": 13000,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "niche": "pov_stories",
-      "label": "Мелодрамы и романтические драмы с ИИ · she married",
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "query": "she married",
-      "queries": [
-        "she married",
-        "She Married a BILLIONAIRE for Protection… Unaware He Had Secretly Loved Her for Years!#AIStory",
-        "【Multi Sub】Killed By Her Twin, Reborn She Married A Beggar Who Was Actually The Dragon King!"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCPtN-90Jo2x0G10FjT3VhGQ",
-        "title": "ThroneFlix",
-        "videoId": "X0Zk4VyMtKk",
-        "videoTitle": "👑She Went Blind for Him, but He Betrayed Her! She Married His Rival and Was Spoiled Rotten! #drama",
-        "views": 163826,
-        "published": "2026-11-14T16:00:19Z",
-        "subs": 5210,
-        "measured": "2026-11-28",
-        "found": "2026-11-28",
-        "first": "2026-10-30T16:00:30Z",
-        "ageKnown": true,
-        "via": "she married",
-        "median": 78574,
-        "sample": 5,
-        "steady": true
-      },
-      "id": "en|US|ai_video|she married",
-      "baseline": 6.5,
-      "rank": 10.561683363160991,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCSw6ioYa5xF7xlSgHjc2Smg",
-          "title": "Nov Drama",
-          "videoId": "29VCMV2DLqU",
-          "views": 20944,
-          "measured": "2026-12-10",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCbzDXDmx8IdTWTFGwIzJXfg",
-          "title": "Coolfire Drama",
-          "videoId": "8fI4eZEGd4U",
-          "views": 2304,
-          "measured": "2026-12-06",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCZt4QdBFX6qJsqvHQ0aKZPQ",
-          "title": "AWEN DRAMA",
-          "videoId": "4worTi189Yw",
-          "views": 6780,
-          "measured": "2026-12-06",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCpPBD5YoGXbq8j0OdTSFO3Q",
-          "title": "Aurora Bloom",
-          "videoId": "GBC0G2Aal74",
-          "views": 175632,
-          "measured": "2026-12-06",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCIR8APIVLLUs-o_ODrBG1bQ",
-          "title": "Cozy Reel",
-          "videoId": "46hAz-ohiF4",
-          "views": 278154,
-          "measured": "2026-11-28",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCPtN-90Jo2x0G10FjT3VhGQ",
-          "title": "ThroneFlix",
-          "videoId": "X0Zk4VyMtKk",
-          "views": 163826,
-          "measured": "2026-11-28",
-          "strong": true,
-          "titles": 6
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "fashion",
-      "label": "Стиль и мода для женщин за 60 · over look",
-      "language": "en",
-      "country": "US",
-      "format": "ai_illustrations",
-      "query": "over look",
-      "queries": [
-        "over look",
-        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-        "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One Is Free)"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
-        "title": "ELEGANCE AFTER 60.",
-        "videoId": "CLOOB0Pyid0",
-        "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-        "views": 231686,
-        "published": "2026-11-26T19:50:36Z",
-        "subs": 9530,
-        "measured": "2026-12-17",
-        "found": "2026-12-09",
-        "first": "2026-11-10T23:30:29Z",
-        "ageKnown": false,
-        "via": "over look",
-        "median": 1210,
-        "sample": 3,
-        "steady": false
-      },
-      "id": "en|US|ai_illustrations|over look",
-      "baseline": 7,
-      "rank": 10.541858808861988,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
-          "title": "ELEGANCE AFTER 60.",
-          "videoId": "CLOOB0Pyid0",
-          "views": 231686,
-          "measured": "2026-12-17",
-          "strong": true,
-          "titles": 3
-        },
-        {
-          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
-          "title": "Ever Chic At 50",
-          "videoId": "T_7cuPe3DXo",
-          "views": 316,
-          "measured": "2026-12-09",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
-          "title": "Ageless style guide",
-          "videoId": "2mQAkZUNWBo",
-          "views": 1082,
-          "measured": "2026-11-26",
-          "strong": false,
-          "titles": 4
-        },
-        {
-          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
-          "title": "Classy Over 60",
-          "videoId": "kYYYg8m9yd4",
-          "views": 5594,
-          "measured": "2026-11-26",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
-          "title": "EverGrace Style",
-          "videoId": "iw5IjbxzbZs",
-          "views": 763,
-          "measured": "2026-11-26",
-          "strong": false,
-          "titles": 4
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
-          "title": "Ever Chic At 50",
-          "topic": "Стиль и мода для женщин 50+",
-          "videoId": "UnMg2kgUyww",
-          "videoTitle": "DON'T Get the “Granny” Cut! 5 Haircuts That Make Women Over 60 Look Younger Instantly ",
-          "measured": "2026-12-09",
-          "subs": 7880,
-          "matching": 0
-        },
-        {
-          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
-          "title": "Ageless style guide",
-          "topic": "Стиль и гардероб для женщин 50+",
-          "videoId": "ff6TTPeeahA",
-          "videoTitle": "5 Pants white Women Should Stop Wearing After 50+ (And What to Wear Instead)",
-          "measured": "2026-11-26",
-          "subs": 361,
-          "matching": 0
-        },
-        {
-          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
-          "title": "Classy Over 60",
-          "topic": "Стиль и мода для женщин 60+",
-          "videoId": "3g7aqGZqNrg",
-          "videoTitle": "Women Over 60: These Colors Make You Look Poor, Never Wear Them! (Wear This Instead)",
-          "measured": "2026-11-26",
-          "subs": 713,
-          "matching": 0
-        },
-        {
-          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
-          "title": "EverGrace Style",
-          "topic": "Стиль и гардероб для женщин за 60",
-          "videoId": "ZsHXoURiAaY",
-          "videoTitle": "The Best Clothing Shapes for Petite Women Over 60 — Look Taller, Elegant & Beautifully Proportioned!",
-          "measured": "2026-11-26",
-          "subs": 2810,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "niche": "geography",
-      "label": "Географические тайны и скрытые факты о странах · hiding something",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "hiding something",
-      "queries": [
-        "hiding something",
-        "The Ohio River Valley Is Hiding Something Nobody Talks About",
-        "Guyana Is Hiding Something Nobody Talks About"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCRCmBJXu7Iv7URxZY2__Kqw",
-        "title": "geography wine",
-        "videoId": "LN3PBqY_G2k",
-        "videoTitle": "Guyana Is Hiding Something Nobody Talks About",
-        "views": 61393,
-        "published": "2026-11-27T13:58:41Z",
-        "subs": 1160,
-        "measured": "2026-12-04",
-        "found": "2026-12-04",
-        "first": "2026-10-11T13:15:48Z",
-        "ageKnown": false,
-        "via": "hiding something",
-        "median": 504,
-        "sample": 5,
-        "steady": false
-      },
-      "id": "en|US|stock_footage|hiding something",
-      "baseline": 8,
-      "rank": 10.488018960795818,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCCKxgW8Q_DU3bcFQCMuHMLw",
-          "title": "Wacky Windows",
-          "videoId": "wJPYi4QLHuo",
-          "views": 99,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCRCmBJXu7Iv7URxZY2__Kqw",
-          "title": "geography wine",
-          "videoId": "LN3PBqY_G2k",
-          "views": 61393,
-          "measured": "2026-12-04",
-          "strong": true,
-          "titles": 6
-        },
-        {
-          "id": "UCBz7l4KkAVpvkeuixVhW0ww",
-          "title": "America with Amos",
-          "videoId": "xcL4njMMKog",
-          "views": 104903,
-          "measured": "2026-12-04",
-          "strong": false,
-          "titles": 15
         }
       ],
       "examples": [],
@@ -3860,6 +2969,131 @@
       ],
       "examples": [],
       "peers": []
+    },
+    {
+      "niche": "fashion",
+      "label": "Стиль и мода для женщин за 60 · women over 60",
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "query": "women over 60",
+      "queries": [
+        "women over 60",
+        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+        "French Women Over 60 Never Wear These 10 Things (Try Wearing These Instead)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
+        "title": "ELEGANCE AFTER 60.",
+        "videoId": "CLOOB0Pyid0",
+        "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+        "views": 231686,
+        "published": "2026-11-26T19:50:36Z",
+        "subs": 9530,
+        "measured": "2026-12-17",
+        "found": "2026-12-09",
+        "first": "2026-11-10T23:30:29Z",
+        "ageKnown": false,
+        "via": "women over 60",
+        "median": 649,
+        "sample": 9,
+        "steady": false
+      },
+      "id": "en|US|ai_illustrations|women over 60",
+      "baseline": 7,
+      "rank": 10.282221498356233,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
+          "title": "ELEGANCE AFTER 60.",
+          "videoId": "CLOOB0Pyid0",
+          "views": 231686,
+          "measured": "2026-12-17",
+          "strong": true,
+          "titles": 9
+        },
+        {
+          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+          "title": "Ever Chic At 50",
+          "videoId": "mylGRnCQDxA",
+          "views": 478,
+          "measured": "2026-12-09",
+          "strong": false,
+          "titles": 8
+        },
+        {
+          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+          "title": "Ageless style guide",
+          "videoId": "8Z_VvFMaQX0",
+          "views": 3619,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 10
+        },
+        {
+          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+          "title": "Classy Over 60",
+          "videoId": "kYYYg8m9yd4",
+          "views": 5594,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 4
+        },
+        {
+          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+          "title": "EverGrace Style",
+          "videoId": "kZhhoZxF6co",
+          "views": 1313,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 7
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+          "title": "Ever Chic At 50",
+          "topic": "Стиль и мода для женщин 50+",
+          "videoId": "UnMg2kgUyww",
+          "videoTitle": "DON'T Get the “Granny” Cut! 5 Haircuts That Make Women Over 60 Look Younger Instantly ",
+          "measured": "2026-12-09",
+          "subs": 7880,
+          "matching": 0
+        },
+        {
+          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+          "title": "Ageless style guide",
+          "topic": "Стиль и гардероб для женщин 50+",
+          "videoId": "ff6TTPeeahA",
+          "videoTitle": "5 Pants white Women Should Stop Wearing After 50+ (And What to Wear Instead)",
+          "measured": "2026-11-26",
+          "subs": 361,
+          "matching": 0
+        },
+        {
+          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+          "title": "Classy Over 60",
+          "topic": "Стиль и мода для женщин 60+",
+          "videoId": "3g7aqGZqNrg",
+          "videoTitle": "Women Over 60: These Colors Make You Look Poor, Never Wear Them! (Wear This Instead)",
+          "measured": "2026-11-26",
+          "subs": 713,
+          "matching": 0
+        },
+        {
+          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+          "title": "EverGrace Style",
+          "topic": "Стиль и гардероб для женщин за 60",
+          "videoId": "ZsHXoURiAaY",
+          "videoTitle": "The Best Clothing Shapes for Petite Women Over 60 — Look Taller, Elegant & Beautifully Proportioned!",
+          "measured": "2026-11-26",
+          "subs": 2810,
+          "matching": 0
+        }
+      ]
     },
     {
       "niche": "military",
@@ -4025,13 +3259,13 @@
     },
     {
       "niche": "tech",
-      "label": "Полупроводники и инновации · erfindung konnte",
+      "label": "Полупроводники и инновации · neue erfindung",
       "language": "de",
       "country": "DE",
       "format": "stock_footage",
-      "query": "erfindung konnte",
+      "query": "neue erfindung",
       "queries": [
-        "erfindung konnte",
+        "neue erfindung",
         "Deutschlands neue Erfindung könnte Solarmodule für immer ersetzen",
         "Aus Südkorea: Diese neue Erfindung könnte verändern, wie wir Wäsche waschen"
       ],
@@ -4048,12 +3282,12 @@
         "found": "2026-11-24",
         "first": "2026-11-03T14:00:34Z",
         "ageKnown": true,
-        "via": "erfindung konnte",
+        "via": "neue erfindung",
         "median": 3831,
         "sample": 5,
         "steady": true
       },
-      "id": "de|DE|stock_footage|erfindung konnte",
+      "id": "de|DE|stock_footage|neue erfindung",
       "baseline": 5.5,
       "rank": 10.057242454229144,
       "mined": true,
@@ -4065,7 +3299,7 @@
           "views": 81218,
           "measured": "2026-12-10",
           "strong": false,
-          "titles": 5
+          "titles": 4
         },
         {
           "id": "UCyVX8KDCbGVUMt0pnMAZkSA",
@@ -4075,72 +3309,6 @@
           "measured": "2026-12-04",
           "strong": true,
           "titles": 6
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "auto",
-      "label": "Ремонт и выбор мотоциклов Harley-Davidson · ignores absolute",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "ignores absolute",
-      "queries": [
-        "ignores absolute",
-        "5 MORE Cheap Corvettes EVERYONE IGNORES (Absolute GOLDMINES)",
-        "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
-        "title": "Moto Care Harley",
-        "videoId": "orlbmBE9J4E",
-        "videoTitle": "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)",
-        "views": 17260,
-        "published": "2026-11-18T15:00:13Z",
-        "subs": 501,
-        "measured": "2026-12-17",
-        "found": "2026-12-05",
-        "first": "2026-10-26T15:00:08Z",
-        "ageKnown": false,
-        "via": "ignores absolute",
-        "median": 5402,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|stock_footage|ignores absolute",
-      "baseline": 8,
-      "rank": 9.990707934448345,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCqPvIRlCW4YMK-247PRm90A",
-          "title": "Chevy Mechanic",
-          "videoId": "leMcjgGtW54",
-          "views": 15577,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
-          "title": "Moto Care Harley",
-          "videoId": "orlbmBE9J4E",
-          "views": 17260,
-          "measured": "2026-12-17",
-          "strong": true,
-          "titles": 3
-        },
-        {
-          "id": "UCy_vu45tMmf2G9s_lXX2MKg",
-          "title": "Dustin The Car Guy",
-          "videoId": "vU1z6Ot8hDk",
-          "views": 33987,
-          "measured": "2026-11-26",
-          "strong": false,
-          "titles": 3
         }
       ],
       "examples": [],
@@ -4297,272 +3465,6 @@
       "peers": []
     },
     {
-      "niche": "history",
-      "label": "Военная история и быт солдат разных эпох · vie chaque",
-      "language": "fr",
-      "country": "FR",
-      "format": "ai_illustrations",
-      "query": "vie chaque",
-      "queries": [
-        "vie chaque",
-        "Ta vie à chaque niveau comme Chevalier de la Guerre de Cent Ans",
-        "Ta vie à chaque grade de la GARDE ROYALE BRITANNIQUE"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCbS8g9a-viYLX6bgTZ2X_ng",
-        "title": "Mode Carrière",
-        "videoId": "5OyA-MjGKNg",
-        "videoTitle": "Ta vie à chaque niveau comme Chevalier de la Guerre de Cent Ans",
-        "views": 5179,
-        "published": "2026-11-02T16:00:25Z",
-        "subs": 1410,
-        "measured": "2026-11-23",
-        "found": "2026-11-08",
-        "first": "2026-10-02T15:26:30Z",
-        "ageKnown": false,
-        "via": "vie chaque",
-        "median": 4592,
-        "sample": 4,
-        "steady": true
-      },
-      "id": "fr|FR|ai_illustrations|vie chaque",
-      "baseline": 4.5,
-      "rank": 9.727000651528083,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCbS8g9a-viYLX6bgTZ2X_ng",
-          "title": "Mode Carrière",
-          "videoId": "5OyA-MjGKNg",
-          "views": 5179,
-          "measured": "2026-11-23",
-          "strong": true,
-          "titles": 4
-        },
-        {
-          "id": "UCE3LWmKmzZ5TEMpEsw9hF-A",
-          "title": "Matricule 001",
-          "videoId": "LrPy_XRHO2E",
-          "views": 6371,
-          "measured": "2026-11-23",
-          "strong": false,
-          "titles": 8
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "disasters",
-      "label": "Опасные моменты и аварии на видео · incredible filmed",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "incredible filmed",
-      "queries": [
-        "incredible filmed",
-        "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | 2026 New Update",
-        "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | BEST OF MONTH"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
-        "title": "NOW INCREDIBLE MOMENTS",
-        "videoId": "hAHOYzZxeQI",
-        "videoTitle": "Incredible Moments Caught On Camera | Moments Filmed Seconds Before Disasters #N93",
-        "views": 7854,
-        "published": "2026-11-15T11:16:32Z",
-        "subs": 1030,
-        "measured": "2026-11-23",
-        "found": "2026-11-23",
-        "first": "2026-09-24T11:16:18Z",
-        "ageKnown": false,
-        "via": "incredible filmed",
-        "median": 4016,
-        "sample": 15,
-        "steady": true
-      },
-      "id": "en|US|stock_footage|incredible filmed",
-      "baseline": 7,
-      "rank": 9.640250946720865,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
-          "title": "FAST - Incredible Moments",
-          "videoId": "9hOuA6OruS0",
-          "views": 159,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCVdBLp4IEnLkoaufU48aWHg",
-          "title": "WOW Nature ",
-          "videoId": "dkW4t2zGFQA",
-          "views": 658,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 8
-        },
-        {
-          "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
-          "title": "NOW INCREDIBLE MOMENTS",
-          "videoId": "hAHOYzZxeQI",
-          "views": 7854,
-          "measured": "2026-11-23",
-          "strong": true,
-          "titles": 18
-        },
-        {
-          "id": "UC6aTRcVR6d-H80WNzY058Sg",
-          "title": "WLS Zone",
-          "videoId": "MQi-OiReNrc",
-          "views": 27107,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCl4GbFls9v3XHDl_upFGmlw",
-          "title": "Moments Worldwide",
-          "videoId": "ewkvf8lggww",
-          "views": 2178,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 4
-        },
-        {
-          "id": "UCbC566Q-SvlHIc8LTjcsRlg",
-          "title": "GOHA - Moments",
-          "videoId": "CVvDA6pbb8s",
-          "views": 2471,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 5
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "fashion",
-      "label": "Стиль и причёски для женщин 50+ · over look",
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "query": "over look",
-      "queries": [
-        "over look",
-        "The 6 Skirts Making Women Over 60 Look Older",
-        "7 Haircuts That Make Women Over 50 Look Younger & More Elegant (Stylists Won't Tell You This!)"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCSYCtuNMFlSPPLuhoc6HUag",
-        "title": "Ageless elegant wardrobe",
-        "videoId": "8oY1yM63YsQ",
-        "videoTitle": "7 Haircuts That Make Women Over 50 Look Younger & More Elegant (Stylists Won't Tell You This!)",
-        "views": 6219,
-        "published": "2026-11-18T21:09:41Z",
-        "subs": 344,
-        "measured": "2026-12-09",
-        "found": "2026-12-09",
-        "first": "2026-11-09T21:00:24Z",
-        "ageKnown": false,
-        "via": "over look",
-        "median": 1825.5,
-        "sample": 6,
-        "steady": true
-      },
-      "id": "en|US|ai_video|over look",
-      "baseline": 7,
-      "rank": 9.418631388646007,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCgcDqGnrlH7Okj_x8c0ARkQ",
-          "title": "Ageless Silver Chic",
-          "videoId": "Hif1N146gXs",
-          "views": 1230,
-          "measured": "2026-12-09",
-          "strong": false,
-          "titles": 4
-        },
-        {
-          "id": "UCSYCtuNMFlSPPLuhoc6HUag",
-          "title": "Ageless elegant wardrobe",
-          "videoId": "8oY1yM63YsQ",
-          "views": 6219,
-          "measured": "2026-12-09",
-          "strong": true,
-          "titles": 7
-        },
-        {
-          "id": "UCf9O3MaUZAXbUeb5LllhekA",
-          "title": "Stylish60plus",
-          "videoId": "0sphWkmV1uk",
-          "views": 9609,
-          "measured": "2026-11-26",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UC35JHXEfvrb62DZpbmSs-Ww",
-          "title": "Style In Her Prime",
-          "videoId": "mz5QKadrEAM",
-          "views": 10721,
-          "measured": "2026-11-22",
-          "strong": false,
-          "titles": 4
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCgcDqGnrlH7Okj_x8c0ARkQ",
-          "title": "Ageless Silver Chic",
-          "topic": "Стиль и гардероб для женщин 50+",
-          "videoId": "eI7jFPSzNDs",
-          "videoTitle": "Over 60? Stop Wearing the Wrong Shoes With Your Jeans! 7 Elegant Picks",
-          "measured": "2026-12-09",
-          "subs": 785,
-          "matching": 0
-        },
-        {
-          "id": "UCf9O3MaUZAXbUeb5LllhekA",
-          "title": "Stylish60plus",
-          "topic": "Мода и стиль для женщин 60+",
-          "videoId": "RjTVuQslUsI",
-          "videoTitle": "10 MORE Things French Women Over 60 Never Wear And What They Wear INSTEAD!",
-          "measured": "2026-11-26",
-          "subs": 53500,
-          "matching": 0
-        },
-        {
-          "id": "UCqR-PbaWWIKtOukQ2Y4U4NQ",
-          "title": "Timeless Parisienne",
-          "topic": "элегантный французский стиль для зрелых женщин",
-          "videoId": "gx6yXi-KMms",
-          "videoTitle": "Stop Wearing Beige Head to Toe: 8 Color Pairs French Women Over 60 Wear Instead",
-          "measured": "2026-11-26",
-          "subs": 534,
-          "matching": 0
-        },
-        {
-          "id": "UC35JHXEfvrb62DZpbmSs-Ww",
-          "title": "Style In Her Prime",
-          "topic": "Мода и стиль для женщин за 60",
-          "videoId": "N_XF7Z1MPyc",
-          "videoTitle": "The Only 7 Accessories You Need All Winter (The French Way, 60+)",
-          "measured": "2026-11-22",
-          "subs": 19500,
-          "matching": 0
-        }
-      ]
-    },
-    {
       "niche": "health",
       "label": "Долголетие и здоровье пожилых · peanut butter",
       "language": "en",
@@ -4638,99 +3540,6 @@
           "matching": 0
         }
       ]
-    },
-    {
-      "niche": "travel",
-      "label": "Жизнь в трущобах и необычные места мира · won believe",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "won believe",
-      "queries": [
-        "won believe",
-        "WONDERS OF BELGIUM | Incredible Places You Won't Believe Actually Exist | 4K",
-        "THE WORLD'S MOST DANGEROUS RAILWAYS You Won't Believe Exist | Impossible Places | 4K Documentary"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCGqj0e-lo5uwbIAIcOa7CFw",
-        "title": "Life Documentary",
-        "videoId": "Aj6_V3D9DPs",
-        "videoTitle": "Real Life in Asia’s CHEAPEST Country: You WON’T BELIEVE What Just $10 Can Buy!",
-        "views": 17650,
-        "published": "2026-11-24T02:09:53Z",
-        "subs": 2880,
-        "measured": "2026-12-06",
-        "found": "2026-11-28",
-        "first": "2026-11-21T13:10:47Z",
-        "ageKnown": false,
-        "via": "won believe",
-        "median": 17650,
-        "sample": 1,
-        "steady": false
-      },
-      "id": "en|US|stock_footage|won believe",
-      "baseline": 9,
-      "rank": 9.353089297204077,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCzpX0PBuVbaMGtQeHvLRAFw",
-          "title": "Imagine Travels Channel",
-          "videoId": "bOLU-xeGOzw",
-          "views": 1609,
-          "measured": "2026-12-17",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCJSNtGRYjv07B1MPftnYoxg",
-          "title": "Planet Travel TV",
-          "videoId": "TQtxaGyrEYQ",
-          "views": 47020,
-          "measured": "2026-12-16",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCCNxk9rGXI-1_0u5y2Zr6QA",
-          "title": "Global Life Insights",
-          "videoId": "Q4mU8paMcOo",
-          "views": 19162,
-          "measured": "2026-12-06",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCGqj0e-lo5uwbIAIcOa7CFw",
-          "title": "Life Documentary",
-          "videoId": "Aj6_V3D9DPs",
-          "views": 17650,
-          "measured": "2026-12-06",
-          "strong": true,
-          "titles": 1
-        },
-        {
-          "id": "UCEHxxk0KHrXOqf2UbeBKRvA",
-          "title": "Medulla Travel",
-          "videoId": "YmHIGxzTCIo",
-          "views": 168232,
-          "measured": "2026-11-25",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UC0OtVCbtvRfBb5pPXZKid8Q",
-          "title": "Hidden Washington",
-          "videoId": "DGGmxt4__ag",
-          "views": 72803,
-          "measured": "2026-11-25",
-          "strong": false,
-          "titles": 1
-        }
-      ],
-      "examples": [],
-      "peers": []
     },
     {
       "niche": "animals",
@@ -7801,235 +6610,6 @@
         }
       ],
       "partial": false
-    },
-    "en|US|ai_illustrations|over look": {
-      "version": 4,
-      "item": {
-        "niche": "fashion",
-        "label": "Стиль и мода для женщин за 60 · over look",
-        "language": "en",
-        "country": "US",
-        "format": "ai_illustrations",
-        "query": "over look",
-        "queries": [
-          "over look",
-          "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-          "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One Is Free)"
-        ],
-        "source": "tube",
-        "anchor": {
-          "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
-          "title": "ELEGANCE AFTER 60.",
-          "videoId": "CLOOB0Pyid0",
-          "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-          "views": 231686,
-          "published": "2026-11-26T19:50:36Z",
-          "subs": 9530,
-          "measured": "2026-12-17",
-          "found": "2026-12-09",
-          "first": "2026-11-10T23:30:29Z",
-          "ageKnown": false,
-          "via": "over look",
-          "median": 1210,
-          "sample": 3,
-          "steady": false
-        },
-        "id": "en|US|ai_illustrations|over look",
-        "baseline": 7,
-        "rank": 10.541858808861988,
-        "mined": true,
-        "sample": [
-          {
-            "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
-            "title": "ELEGANCE AFTER 60.",
-            "videoId": "CLOOB0Pyid0",
-            "views": 231686,
-            "measured": "2026-12-17",
-            "strong": true,
-            "titles": 3
-          },
-          {
-            "id": "UCBCCodrcrSRDgF0GrEuAMbg",
-            "title": "Ever Chic At 50",
-            "videoId": "T_7cuPe3DXo",
-            "views": 316,
-            "measured": "2026-12-09",
-            "strong": false,
-            "titles": 3
-          },
-          {
-            "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
-            "title": "Ageless style guide",
-            "videoId": "2mQAkZUNWBo",
-            "views": 1082,
-            "measured": "2026-11-26",
-            "strong": false,
-            "titles": 4
-          },
-          {
-            "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
-            "title": "Classy Over 60",
-            "videoId": "kYYYg8m9yd4",
-            "views": 5594,
-            "measured": "2026-11-26",
-            "strong": false,
-            "titles": 2
-          },
-          {
-            "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
-            "title": "EverGrace Style",
-            "videoId": "iw5IjbxzbZs",
-            "views": 763,
-            "measured": "2026-11-26",
-            "strong": false,
-            "titles": 4
-          }
-        ],
-        "examples": [],
-        "peers": [
-          {
-            "id": "UCBCCodrcrSRDgF0GrEuAMbg",
-            "title": "Ever Chic At 50",
-            "topic": "Стиль и мода для женщин 50+",
-            "videoId": "UnMg2kgUyww",
-            "videoTitle": "DON'T Get the “Granny” Cut! 5 Haircuts That Make Women Over 60 Look Younger Instantly ",
-            "measured": "2026-12-09",
-            "subs": 7880,
-            "matching": 0
-          },
-          {
-            "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
-            "title": "Ageless style guide",
-            "topic": "Стиль и гардероб для женщин 50+",
-            "videoId": "ff6TTPeeahA",
-            "videoTitle": "5 Pants white Women Should Stop Wearing After 50+ (And What to Wear Instead)",
-            "measured": "2026-11-26",
-            "subs": 361,
-            "matching": 0
-          },
-          {
-            "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
-            "title": "Classy Over 60",
-            "topic": "Стиль и мода для женщин 60+",
-            "videoId": "3g7aqGZqNrg",
-            "videoTitle": "Women Over 60: These Colors Make You Look Poor, Never Wear Them! (Wear This Instead)",
-            "measured": "2026-11-26",
-            "subs": 713,
-            "matching": 0
-          },
-          {
-            "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
-            "title": "EverGrace Style",
-            "topic": "Стиль и гардероб для женщин за 60",
-            "videoId": "ZsHXoURiAaY",
-            "videoTitle": "The Best Clothing Shapes for Petite Women Over 60 — Look Taller, Elegant & Beautifully Proportioned!",
-            "measured": "2026-11-26",
-            "subs": 2810,
-            "matching": 0
-          }
-        ]
-      },
-      "date": "2026-12-19T09:24:47.560Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-19T09:24:47.560Z",
-        "reason": "Сбор завершился частично. Нужен полный замер."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 7,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "independent": true,
-      "topical": 22,
-      "orderedSearches": [
-        "over look",
-        "over look",
-        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
-        "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One Is Free)",
-        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and",
-        "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One"
-      ],
-      "inspected": 0,
-      "uncertain": [
-        {
-          "id": "UCbSuAqBrybr86OknXeFY71g",
-          "title": "Graceful Melanin Life",
-          "video": "JaXV0spe_8M"
-        },
-        {
-          "id": "UC7Ujr911LpxX8YUIjviRcTQ",
-          "title": "Radiant Woman Official",
-          "video": "jBp4jgYUTVc"
-        },
-        {
-          "id": "UCspJJ7Dh45zZRCMhdO8qhsA",
-          "title": "Parisian Grace",
-          "video": "5svmS_uJuhQ"
-        },
-        {
-          "id": "UCnval1uj2bav73hIXVpqoCQ",
-          "title": "Timeless allure 60 plus ",
-          "video": "uG4E9aIWtUc"
-        },
-        {
-          "id": "UCtx2FhHpPaqjC0wDppA-EBw",
-          "title": "The Wardrobe Mistress",
-          "video": "PjVNzcuJUA8"
-        },
-        {
-          "id": "UCZGxoWm0-0UiesAPQarb01Q",
-          "title": "Melanin Fashion Secrets ",
-          "video": "JIPIsDLCt4M"
-        },
-        {
-          "id": "UCjZNgu5OsQ6Q31gMneTbKIA",
-          "title": "classyafter60",
-          "video": "Edgo7nhiKz8"
-        },
-        {
-          "id": "UC-3WS-nyfXFoM3CGTTO0-hQ",
-          "title": "Ageless Elegance 60+",
-          "video": "caJOoMA-ak8"
-        },
-        {
-          "id": "UC2pIMMfbbavcSMs6vb2fwSw",
-          "title": "Timeless Queens",
-          "video": "2tLR8h2-ctU"
-        },
-        {
-          "id": "UCa9xJmc-1f9FZErv_KFi4jA",
-          "title": "Elegant Beyond 60",
-          "video": "emqfcbe40nk"
-        },
-        {
-          "id": "UCGOW4sxQjd-2EJVr7CcVUIA",
-          "title": "Sylvie Roch Beauty",
-          "video": "oysqvjnBx5E"
-        },
-        {
-          "id": "UC-KKYkHbb0oa-5MZmI9mgKg",
-          "title": "Always In Vogue",
-          "video": "bcvNI1A23MA"
-        }
-      ],
-      "checked": 48,
-      "eligible": 49,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 1,
-      "weeklyPressure": null,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": true
     }
   }
 }
