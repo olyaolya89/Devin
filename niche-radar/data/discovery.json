@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18T11:34:50.900Z",
+  "date": "2026-12-19T09:25:00.347Z",
   "collected": "2026-12-18T10:22:52.879531Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 547,
-  "signals": 55,
+  "scanned": 477,
+  "signals": 45,
   "attempts": 3,
   "unavailable": false,
   "provider": false,
@@ -46,46 +46,6 @@
       "baseline": 7,
       "examples": [],
       "rank": 11.837304889898776,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCDr87nnBoHk5x0It0J0FOCA",
-        "title": "Teslas Warning",
-        "subs": 9710,
-        "videoId": "Br_OARynPc0",
-        "videoTitle": "Demons Are Not What The Church Teaches — Tesla Explained What They Really Do To You",
-        "views": 470947,
-        "published": "2026-12-08T21:00:18Z",
-        "first": "2026-09-07T14:39:54Z",
-        "ageKnown": true,
-        "measured": "2026-12-12",
-        "found": "2026-12-12",
-        "via": "demons of the bible explained",
-        "baseline": 10728,
-        "median": 21710.5,
-        "sample": 6,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "GB",
-      "format": "stock_footage",
-      "niche": "religion",
-      "label": "Эзотерические теории об одержимости и духах",
-      "queries": [
-        "demon signs spiritual warfare",
-        "Nikola Tesla demon spirits",
-        "evil spirits warning signs"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|GB|stock_footage|demon signs spiritual warfare",
-      "query": "demon signs spiritual warfare",
-      "baseline": 6,
-      "examples": [],
-      "rank": 11.694616041590264,
       "peers": []
     },
     {
@@ -389,57 +349,6 @@
     },
     {
       "anchor": {
-        "id": "UCget5qZuzYkFjNNPlUaHhDw",
-        "title": "GEPA Drama",
-        "subs": 1570,
-        "videoId": "Nj-dtqFg2tg",
-        "videoTitle": "His Bride's Mother Threw an Apron at His Mom and Ordered Her to Serve at His Own Wedding",
-        "views": 88708,
-        "published": "2026-12-01T15:00:20Z",
-        "first": "2026-11-22T17:07:11Z",
-        "ageKnown": true,
-        "measured": "2026-12-12",
-        "found": "2026-12-12",
-        "via": "she opened a restaurant in the",
-        "baseline": 56860,
-        "median": 60552.5,
-        "sample": 4,
-        "steady": true,
-        "jump": false,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "niche": "pov_stories",
-      "label": "Истории мести и предательства в семье",
-      "queries": [
-        "cheating husband revenge story",
-        "mother in law drama",
-        "betrayal karma stories"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|ai_video|cheating husband revenge story",
-      "query": "cheating husband revenge story",
-      "baseline": 6.5,
-      "examples": [],
-      "rank": 9.759682276833608,
-      "peers": [
-        {
-          "id": "UC7Upp0hHBvb23_MIkPYDTLw",
-          "title": "Vein Drama",
-          "topic": "Кинематографичные AI-драмы и истории о мести",
-          "videoId": "LnB1F5zD6u0",
-          "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
-          "measured": "2026-11-28",
-          "subs": 3320,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "anchor": {
         "id": "UC8Q4Qguo4g0_ys0ZQVmHrOw",
         "title": "Ruinierte Geschichte ",
         "subs": 2390,
@@ -515,45 +424,6 @@
       "baseline": 14,
       "examples": [],
       "rank": 9.50344580771442,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCH-UN25tpiolpK1mtUtJleA",
-        "title": "Catholix",
-        "subs": 1780,
-        "videoId": "b0i4-8pLwTg",
-        "videoTitle": "The 7 Strangest Robes in Catholic History (And the Weird Stories Behind Them)",
-        "views": 23016,
-        "published": "2026-11-22T20:30:00Z",
-        "first": "2026-09-05T18:00:29Z",
-        "ageKnown": true,
-        "measured": "2026-12-12",
-        "found": "2026-10-29",
-        "via": "catholic orders explained",
-        "baseline": 30055,
-        "median": 44108,
-        "sample": 3,
-        "steady": true,
-        "jump": false,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "niche": "religion",
-      "label": "Католические традиции и история монашества",
-      "queries": [
-        "habits color",
-        "color means",
-        "nun headwear"
-      ],
-      "source": "tube",
-      "id": "en|US|2d_animation|habits color",
-      "query": "habits color",
-      "baseline": 6,
-      "examples": [],
-      "rank": 9.143961625370641,
       "peers": []
     },
     {
@@ -779,57 +649,6 @@
     },
     {
       "anchor": {
-        "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
-        "title": "Moto Care Harley",
-        "subs": 501,
-        "videoId": "orlbmBE9J4E",
-        "videoTitle": "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)",
-        "views": 17260,
-        "published": "2026-11-18T15:00:13Z",
-        "first": "2026-10-26T15:00:08Z",
-        "ageKnown": false,
-        "measured": "2026-12-17",
-        "found": "2026-12-05",
-        "via": "we tested after 50000 miles",
-        "baseline": 2991,
-        "median": 3286,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "auto",
-      "label": "Выбор и обслуживание мотоциклов Harley-Davidson",
-      "queries": [
-        "harley davidson models",
-        "best used harley",
-        "harley buying guide"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|stock_footage|harley davidson models",
-      "query": "harley davidson models",
-      "baseline": 8,
-      "examples": [],
-      "rank": 8.549629688405044,
-      "peers": [
-        {
-          "id": "UCowd7mWbzrOFA9BMjUYVTiA",
-          "title": "TheHarleyGuide",
-          "topic": "Обзоры и обслуживание мотоциклов Harley-Davidson",
-          "videoId": "wsxxIDX1dic",
-          "videoTitle": "12 SECRETS Will DOUBLE Your Harley Davidson's Mileage (USE THEM NOW)",
-          "measured": "2026-11-22",
-          "subs": 5650,
-          "matching": 2
-        }
-      ]
-    },
-    {
-      "anchor": {
         "id": "UCTbPWfk_949xyqinn4GMBUg",
         "title": "The Car Lab NZ",
         "subs": 1740,
@@ -866,46 +685,6 @@
       "baseline": 8,
       "examples": [],
       "rank": 8.420988959687795,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCNhHkXnPWIV3fI7UmhmEZqQ",
-        "title": "Uncommon Families",
-        "subs": 7450,
-        "videoId": "lfwzfvqJCI8",
-        "videoTitle": "What Happened to the Hatfields and McCoys? Their Descendants Today",
-        "views": 182016,
-        "published": "2026-11-29T16:29:34Z",
-        "first": "2026-09-01T20:00:19Z",
-        "ageKnown": true,
-        "measured": "2026-12-12",
-        "found": "2026-12-11",
-        "via": "the real story of the von",
-        "baseline": 8094,
-        "median": 4053,
-        "sample": 8,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "photos_stock",
-      "niche": "history",
-      "label": "Истории необычных семей и династий",
-      "queries": [
-        "what happened descendants",
-        "historical family mysteries",
-        "famous families history"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|photos_stock|what happened descendants",
-      "query": "what happened descendants",
-      "baseline": 6,
-      "examples": [],
-      "rank": 8.405375013655014,
       "peers": []
     },
     {
@@ -1030,46 +809,6 @@
     },
     {
       "anchor": {
-        "id": "UCq8rVKhgERlnS9WrRH5Djhw",
-        "title": "youSeeWhy",
-        "subs": 2360,
-        "videoId": "BESdSFDHPUU",
-        "videoTitle": "The CRAZIEST Tornado Records of the 21st Century Explained",
-        "views": 179626,
-        "published": "2026-11-18T22:00:15Z",
-        "first": "2026-10-23T01:33:47Z",
-        "ageKnown": true,
-        "measured": "2026-12-14",
-        "found": "2026-11-19",
-        "via": "natural disasters explained",
-        "baseline": null,
-        "median": null,
-        "sample": 2,
-        "steady": false,
-        "jump": false,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "niche": "disasters",
-      "label": "Метеорология и рекорды торнадо",
-      "queries": [
-        "tornado records explained",
-        "tornado intensity levels",
-        "tornado shapes explained"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|2d_animation|tornado records explained",
-      "query": "tornado records explained",
-      "baseline": 7,
-      "examples": [],
-      "rank": 7.887125976462169,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCggu5KX1ZqFa2Ya4rAl6Inw",
         "title": "Goretska AI",
         "subs": 19700,
@@ -1105,46 +844,6 @@
       "baseline": 5.5,
       "examples": [],
       "rank": 7.777238346648852,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC4DZol-t_U8GjevbB3zIeRw",
-        "title": "Everett Pruitt",
-        "subs": 775,
-        "videoId": "L-Ehm-DyuQ8",
-        "videoTitle": "Lake Mead Is Rising Again — And This Time the Water Came Through the Grand Canyon",
-        "views": 43018,
-        "published": "2026-11-18T16:06:31Z",
-        "first": "2026-11-14T12:30:18Z",
-        "ageKnown": true,
-        "measured": "2026-12-18",
-        "found": "2026-12-18",
-        "seed": "HWSgrproBgY",
-        "via": "europe's weather next weeks an atlantic storm is",
-        "baseline": 1235,
-        "median": 1426.5,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "maps_graphics",
-      "niche": "earth_science",
-      "label": "Метеорология и климатические аномалии",
-      "queries": [
-        "nobody stop",
-        "grand canyon",
-        "very strange"
-      ],
-      "source": "tube",
-      "id": "en|US|maps_graphics|nobody stop",
-      "query": "nobody stop",
-      "baseline": 7,
-      "examples": [],
-      "rank": 7.752102994657002,
       "peers": []
     },
     {
@@ -1186,6 +885,56 @@
       "examples": [],
       "rank": 7.268107363667756,
       "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
+        "title": "Moto Care Harley",
+        "subs": 501,
+        "videoId": "1_C7FdL500A",
+        "videoTitle": "Milwaukee-Eight vs Thunderstroke — The Hard Truth Nobody Wants to Accept",
+        "views": 8414,
+        "published": "2026-11-25T15:00:28Z",
+        "first": "2026-10-26T15:00:08Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "via": "we tested after 50000 miles",
+        "baseline": 2991,
+        "median": 3286,
+        "sample": 10,
+        "steady": true,
+        "jump": false,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "auto",
+      "label": "Ремонт и выбор мотоциклов Harley-Davidson",
+      "queries": [
+        "hard truth",
+        "truth nobody",
+        "nobody wants"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|hard truth",
+      "query": "hard truth",
+      "baseline": 8,
+      "examples": [],
+      "rank": 7.250283621644128,
+      "peers": [
+        {
+          "id": "UCowd7mWbzrOFA9BMjUYVTiA",
+          "title": "TheHarleyGuide",
+          "topic": "Обзоры и обслуживание мотоциклов Harley-Davidson",
+          "videoId": "ivKtNvQPhAM",
+          "videoTitle": "Harley's ALL-NEW $5,999 Motorcycle JUST SHOCKED the Entire Industry",
+          "measured": "2026-11-22",
+          "subs": 5650,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -1372,45 +1121,6 @@
     },
     {
       "anchor": {
-        "id": "UCsQNmbTrWaAiVqOPtFv-EoA",
-        "title": "Air Stories",
-        "subs": 3090,
-        "videoId": "-LWfXoe88Vs",
-        "videoTitle": "PANAM RETURNS IN 2027! The Epic Rise and Tragic Fall of the Airline That Built Modern Aviation",
-        "views": 206431,
-        "published": "2026-12-06T20:48:27Z",
-        "first": "2026-06-21T22:27:39Z",
-        "ageKnown": false,
-        "measured": "2026-12-18",
-        "found": "2026-12-07",
-        "via": "les secrets de l'aviation",
-        "baseline": 809,
-        "median": 2220,
-        "sample": 3,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "aviation",
-      "label": "История гражданской авиации и авиакатастрофы",
-      "queries": [
-        "panam returns",
-        "returns 2027",
-        "2027 epic"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|panam returns",
-      "query": "panam returns",
-      "baseline": 8,
-      "examples": [],
-      "rank": 6.8312690787942,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCnvv-sfvCb0gBkb0LwpjDog",
         "title": "reci",
         "subs": 9140,
@@ -1424,8 +1134,8 @@
         "found": "2026-11-12",
         "via": "plane crash investigation explained",
         "baseline": 30139,
-        "median": 48794,
-        "sample": 7,
+        "median": 45142,
+        "sample": 6,
         "steady": true,
         "jump": false,
         "breakout": false
@@ -1697,86 +1407,6 @@
     },
     {
       "anchor": {
-        "id": "UCqPvIRlCW4YMK-247PRm90A",
-        "title": "Chevy Mechanic",
-        "subs": 12800,
-        "videoId": "8oifQ0IelfQ",
-        "videoTitle": "This SECRET Silverado Function is NOT KNOWN to 99% of Drivers (USE IT NOW!)",
-        "views": 362922,
-        "published": "2026-11-18T12:15:31Z",
-        "first": "2026-10-16T12:52:29Z",
-        "ageKnown": false,
-        "measured": "2026-12-17",
-        "found": "2026-12-05",
-        "via": "we tested after 50000 miles",
-        "baseline": 11871,
-        "median": 4954,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "auto",
-      "label": "Ремонт и обслуживание автомобилей Chevrolet",
-      "queries": [
-        "000 miles",
-        "engines last",
-        "secret silverado"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|000 miles",
-      "query": "000 miles",
-      "baseline": 8,
-      "examples": [],
-      "rank": 5.467656655809102,
-      "peers": [
-        {
-          "id": "UC27kTlvxc69BnT5ck_DNEDw",
-          "title": "Car TalkX",
-          "topic": "Обзоры авто, ремонт и обслуживание",
-          "videoId": "R7TTtztKkRo",
-          "videoTitle": "10 Engines That Should NEVER Use 0W-20 Oil?",
-          "measured": "2026-12-17",
-          "subs": 223,
-          "matching": 0
-        },
-        {
-          "id": "UCySaYF89z2a_7ySOQk5Xd4Q",
-          "title": "Honda Decoded",
-          "topic": "Ремонт и выбор автомобилей Honda",
-          "videoId": "_xFJQ3JU71Y",
-          "videoTitle": "Is Your Steering About To Fail? The 635,000 Honda Recall You Can't Ignore",
-          "measured": "2026-12-07",
-          "subs": 3500,
-          "matching": 0
-        },
-        {
-          "id": "UCrOQFTPJw7r05F1UtVe2--g",
-          "title": "Modern Car Nightmares",
-          "topic": "Проблемы современных автомобилей и ремонт",
-          "videoId": "3qYvlgB1Nak",
-          "videoTitle": "Millions of Americans Are REJECTING New Cars — And Everyone Knows Why",
-          "measured": "2026-12-05",
-          "subs": 2490,
-          "matching": 0
-        },
-        {
-          "id": "UCckfOtf5_AnU7sh_apVaGMA",
-          "title": "Frank Knows Cars",
-          "topic": "Ремонт и выбор классических автомобилей",
-          "videoId": "CD7uodYS8Rc",
-          "videoTitle": "Old Mechanic TRICKS 99% of Drivers Don’t Know (Use Them Now)",
-          "measured": "2026-11-26",
-          "subs": 1680,
-          "matching": 0
-        }
-      ]
-    },
-    {
-      "anchor": {
         "id": "UCVdBLp4IEnLkoaufU48aWHg",
         "title": "WOW Nature ",
         "subs": 700,
@@ -1855,45 +1485,6 @@
     },
     {
       "anchor": {
-        "id": "UCS8aAkqGeCrPxb6aaamkQ5g",
-        "title": "Megaobras Fallidas",
-        "subs": 3900,
-        "videoId": "MwRPOU3WgC8",
-        "videoTitle": "Progreso: el mar se llevó 20 metros de playa bajo las casas — y México no las salva",
-        "views": 72239,
-        "published": "2026-11-18T13:15:17Z",
-        "first": "2026-11-17T00:01:00Z",
-        "ageKnown": false,
-        "measured": "2026-12-17",
-        "found": "2026-12-17",
-        "via": "el último invento de china",
-        "baseline": 967.5,
-        "median": 346,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "es",
-      "country": "ES",
-      "format": "stock_footage",
-      "niche": "engineering",
-      "label": "Ошибки гидротехники и эрозия берегов",
-      "queries": [
-        "bajo casas",
-        "perú salva",
-        "playa bajo"
-      ],
-      "source": "tube",
-      "id": "es|ES|stock_footage|bajo casas",
-      "query": "bajo casas",
-      "baseline": 5,
-      "examples": [],
-      "rank": 5.290542561520487,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UC_Xy03JDmZ50Jjaq2lkVPJQ",
         "title": "Zéro Turbulences",
         "subs": 13200,
@@ -1951,45 +1542,6 @@
           "matching": 0
         }
       ]
-    },
-    {
-      "anchor": {
-        "id": "UCp1CVNxPIMfqrH5A4CDPpsw",
-        "title": "WWII",
-        "subs": 5470,
-        "videoId": "StJujWGqM4g",
-        "videoTitle": "Hitler Thought the Battle Was Over — No One in Berlin Expected What Happened Next",
-        "views": 76552,
-        "published": "2026-11-22T15:00:21Z",
-        "first": "2026-11-12T14:00:14Z",
-        "ageKnown": false,
-        "measured": "2026-12-12",
-        "found": "2026-11-13",
-        "via": "german pows laughed at american tanks",
-        "baseline": 1474,
-        "median": 862.5,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_illustrations",
-      "niche": "military",
-      "label": "Военная история и тактика Второй мировой",
-      "queries": [
-        "american trick",
-        "trick let",
-        "hitler thought"
-      ],
-      "source": "tube",
-      "id": "en|US|ai_illustrations|american trick",
-      "query": "american trick",
-      "baseline": 7,
-      "examples": [],
-      "rank": 5.175943028454343,
-      "peers": []
     },
     {
       "anchor": {
@@ -2149,6 +1701,45 @@
     },
     {
       "anchor": {
+        "id": "UCS8aAkqGeCrPxb6aaamkQ5g",
+        "title": "Megaobras Fallidas",
+        "subs": 3900,
+        "videoId": "fj8cE_dPLjI",
+        "videoTitle": "Chicxulub: el mar avanza bajo las casas del puerto — y México no las salva",
+        "views": 18167,
+        "published": "2026-11-22T12:45:15Z",
+        "first": "2026-11-17T00:01:00Z",
+        "ageKnown": false,
+        "measured": "2026-12-17",
+        "found": "2026-12-17",
+        "via": "el último invento de china",
+        "baseline": 967.5,
+        "median": 346,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "es",
+      "country": "ES",
+      "format": "stock_footage",
+      "niche": "engineering",
+      "label": "Ошибки гидротехники и эрозия берегов",
+      "queries": [
+        "bajo casas",
+        "perú salva",
+        "méxico salva"
+      ],
+      "source": "tube",
+      "id": "es|ES|stock_footage|bajo casas",
+      "query": "bajo casas",
+      "baseline": 5,
+      "examples": [],
+      "rank": 4.752678687983595,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UC9QkQzH29Zorr1JN6ftG9uw",
         "title": "Pitbull Dog Dad",
         "subs": 6080,
@@ -2238,45 +1829,6 @@
     },
     {
       "anchor": {
-        "id": "UCoN361uDctrxFesvQhupTQg",
-        "title": "Better Ask Brenda",
-        "subs": 18300,
-        "videoId": "nhXO_lI23vY",
-        "videoTitle": "12 Things Retired People Wish They'd Never Bought",
-        "views": 156204,
-        "published": "2026-11-22T16:41:26Z",
-        "first": "2026-10-14T14:09:11Z",
-        "ageKnown": false,
-        "measured": "2026-12-12",
-        "found": "2026-12-12",
-        "via": "frugal habits that still work",
-        "baseline": 12123,
-        "median": 12310,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "finance",
-      "label": "Фругализм и жизнь на скромный доход",
-      "queries": [
-        "frugal habits",
-        "habits make",
-        "make stretch"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|frugal habits",
-      "query": "frugal habits",
-      "baseline": 14,
-      "examples": [],
-      "rank": 3.9793542966250417,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCXShA54fVZQ1DGUULFFZBmg",
         "title": "Cold Case Solved",
         "subs": 11200,
@@ -2319,10 +1871,10 @@
         "id": "UCR1p6wj-IYFiZ77D5zPy0jA",
         "title": "Captain Factory",
         "subs": 23400,
-        "videoId": "b8kPuRS4V5c",
-        "videoTitle": "How It’s Made: Macy’s Thanksgiving Day Parade Floats & Giant Balloons",
-        "views": 155780,
-        "published": "2026-11-18T16:00:41Z",
+        "videoId": "S7WZrPd6ZLI",
+        "videoTitle": "How It’s Made: Natural Diamonds, Platinum & Copper",
+        "views": 138711,
+        "published": "2026-11-22T16:00:54Z",
         "first": "2026-10-21T16:00:21Z",
         "ageKnown": false,
         "measured": "2026-12-17",
@@ -2350,7 +1902,7 @@
       "query": "inside amazing",
       "baseline": 7,
       "examples": [],
-      "rank": 3.884073674844659,
+      "rank": 3.8405966273780274,
       "peers": []
     },
     {
@@ -2432,6 +1984,3059 @@
       "peers": []
     },
     {
+      "niche": "education",
+      "label": "Английский язык по историям · easy english",
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "query": "easy english",
+      "queries": [
+        "easy english",
+        "Kevin Fell Off the Ship… Then THIS Happened! 😱🐋 | Easy English Listening (A2)",
+        "Sam vs Lola in the Elevator: Good vs Bad Safety Habits | Easy English Story A2 Level"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCFckyG3eunIVDL-c0aDNarA",
+        "title": "Story A Day Slow English",
+        "videoId": "5_DL4x8eDqI",
+        "videoTitle": "Sam vs Lola in the Elevator: Good vs Bad Safety Habits | Easy English Story A2 Level",
+        "views": 530249,
+        "published": "2026-11-16T12:29:38Z",
+        "subs": 3990,
+        "measured": "2026-12-07",
+        "found": "2026-11-24",
+        "first": "2026-11-16T12:29:38Z",
+        "ageKnown": true,
+        "via": "easy english",
+        "median": 27488,
+        "sample": 5,
+        "steady": true
+      },
+      "id": "en|US|ai_illustrations|easy english",
+      "baseline": 7,
+      "rank": 12.55416259833007,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCTMLr1eimJYEKGBuR8VMQ1Q",
+          "title": "Slow English Stories",
+          "videoId": "xJ8-jUMs_n4",
+          "views": 88785,
+          "measured": "2026-12-07",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCFckyG3eunIVDL-c0aDNarA",
+          "title": "Story A Day Slow English",
+          "videoId": "5_DL4x8eDqI",
+          "views": 530249,
+          "measured": "2026-12-07",
+          "strong": true,
+          "titles": 5
+        },
+        {
+          "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
+          "title": "Slow English By Jamie",
+          "videoId": "n5wsEdsFQpM",
+          "views": 29513,
+          "measured": "2026-11-25",
+          "strong": true,
+          "titles": 6
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "aviation",
+      "label": "Расследования авиакатастроф · learjet crash",
+      "language": "en",
+      "country": "US",
+      "format": "3d_animation",
+      "query": "learjet crash",
+      "queries": [
+        "learjet crash",
+        "How 9 People Died in the Florida Learjet Crash",
+        "Learjet Crash Update:  It Wasn’t What We Thought"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+        "title": "reci",
+        "videoId": "NHOOknJyAaE",
+        "videoTitle": "Learjet Crash Update:  It Wasn’t What We Thought",
+        "views": 2766906,
+        "published": "2026-11-05T13:07:12Z",
+        "subs": 9140,
+        "measured": "2026-12-18",
+        "found": "2026-11-12",
+        "first": "2026-10-08T18:18:17Z",
+        "ageKnown": false,
+        "via": "learjet crash",
+        "median": 48794,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|3d_animation|learjet crash",
+      "baseline": 8,
+      "rank": 12.466439924140339,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCdZhRs4wM7SgVXoP9WSW2yA",
+          "title": "Reconstructed",
+          "videoId": "r0GEWIvgeDc",
+          "views": 1354252,
+          "measured": "2026-12-18",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+          "title": "reci",
+          "videoId": "NHOOknJyAaE",
+          "views": 2766906,
+          "measured": "2026-12-18",
+          "strong": true,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "psychology",
+      "label": "Отношения и психология для мужчин · female psychology",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "female psychology",
+      "queries": [
+        "female psychology",
+        "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
+        "Once Men Understand THIS About Women, They Can Never Lose | Female Psychology    | DR.MYLES MUNROE"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCrfcG1v66Ybzv1zCThaS_zA",
+        "title": "Mia Relationship Talks",
+        "videoId": "l0an_a-ToXk",
+        "videoTitle": "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
+        "views": 245240,
+        "published": "2026-11-04T23:00:37Z",
+        "subs": 9790,
+        "measured": "2026-12-16",
+        "found": "2026-12-16",
+        "first": "2026-10-31T23:00:35Z",
+        "ageKnown": true,
+        "via": "female psychology",
+        "median": 45465,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|female psychology",
+      "baseline": 8,
+      "rank": 12.228517362602762,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCrfcG1v66Ybzv1zCThaS_zA",
+          "title": "Mia Relationship Talks",
+          "videoId": "l0an_a-ToXk",
+          "views": 245240,
+          "measured": "2026-12-16",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCI3jDIF_VA7kKXd-MRKgnVQ",
+          "title": "Myles Mindset",
+          "videoId": "NGRvvTt48_A",
+          "views": 42,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCDRZFmI3na1PLHh4OpzxA5g",
+          "title": "STOIC WISDOM VAULT-g9p",
+          "videoId": "YnRjnFjv33M",
+          "views": 11920,
+          "measured": "2026-12-08",
+          "strong": true,
+          "titles": 16
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "real_estate",
+      "label": "Дешёвые дома и земля в США · homes land",
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "query": "homes land",
+      "queries": [
+        "homes land",
+        "Nobody Is Buying These Cheap Homes With Land Under $100K — And It’s Not the Price",
+        "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCGRddBPKRrpAHGcEaDF9adw",
+        "title": "USA Property Hunter",
+        "videoId": "eIR5-DBde4Q",
+        "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
+        "views": 136382,
+        "published": "2026-12-01T17:02:09Z",
+        "subs": 2040,
+        "measured": "2026-12-11",
+        "found": "2026-12-07",
+        "first": "2026-11-10T18:45:18Z",
+        "ageKnown": false,
+        "via": "homes land",
+        "median": 924,
+        "sample": 9,
+        "steady": false
+      },
+      "id": "en|US|photos_stock|homes land",
+      "baseline": 14,
+      "rank": 11.887336426193336,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+          "title": "Property Room",
+          "videoId": "qRdwZMpqMLE",
+          "views": 923,
+          "measured": "2026-12-11",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "videoId": "eIR5-DBde4Q",
+          "views": 136382,
+          "measured": "2026-12-11",
+          "strong": true,
+          "titles": 15
+        },
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "videoId": "j3UX7Wb2p0Y",
+          "views": 393,
+          "measured": "2026-12-11",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+          "title": "Cheap Acres Australia",
+          "videoId": "uDntHFVYldI",
+          "views": 36469,
+          "measured": "2026-12-07",
+          "strong": true,
+          "titles": 1
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "topic": "Дешевые дома и земля в США",
+          "videoId": "EHdt34akbyI",
+          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+          "measured": "2026-12-11",
+          "subs": 1410,
+          "matching": 0
+        },
+        {
+          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+          "title": "Cheap Acres Australia",
+          "topic": "Дешёвые дома и земля в Австралии",
+          "videoId": "0m-PB4jVSnM",
+          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
+          "measured": "2026-12-07",
+          "subs": 668,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "fashion",
+      "label": "Стиль и одежда для женщин за 50 · outfit ideas",
+      "language": "en",
+      "country": "US",
+      "format": "ai_images",
+      "query": "outfit ideas",
+      "queries": [
+        "outfit ideas",
+        "50+ Winter Outfit Ideas 🧣 November Edition 2027 to Copy",
+        "How to Wear WIDE-LEG PANTS Over 60 Without Looking Frumpy | 7 Elegant Outfit Ideas"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCAsvbBGceKl1Y-ytJW--hFg",
+        "title": "BIG WOW",
+        "videoId": "G_SX4397mKE",
+        "videoTitle": "50+ Winter Outfit Ideas 🧣 November Edition 2027 to Copy",
+        "views": 1625215,
+        "published": "2026-11-05T17:00:33Z",
+        "subs": 2240,
+        "measured": "2026-11-26",
+        "found": "2026-11-15",
+        "first": "2026-10-09T16:00:10Z",
+        "ageKnown": false,
+        "via": "outfit ideas",
+        "median": 25183,
+        "sample": 6,
+        "steady": true
+      },
+      "id": "en|US|ai_images|outfit ideas",
+      "baseline": 7,
+      "rank": 11.86847682228781,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCAsvbBGceKl1Y-ytJW--hFg",
+          "title": "BIG WOW",
+          "videoId": "G_SX4397mKE",
+          "views": 1625215,
+          "measured": "2026-11-26",
+          "strong": true,
+          "titles": 9
+        },
+        {
+          "id": "UCTSYeyREkFQQYvtazAIeESQ",
+          "title": "خلاصة العمر ",
+          "videoId": "olb14RZ5vJg",
+          "views": 43,
+          "measured": "2026-11-23",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCTSYeyREkFQQYvtazAIeESQ",
+          "title": "خلاصة العمر ",
+          "topic": "Причёски и стиль для женщин за 60",
+          "videoId": "olb14RZ5vJg",
+          "videoTitle": "How to Wear WIDE-LEG PANTS Over 60 Without Looking Frumpy | 7 Elegant Outfit Ideas",
+          "measured": "2026-11-23",
+          "subs": 2190,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "pov_stories",
+      "label": "Романтические ИИ-мини-сериалы · took back",
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "query": "took back",
+      "queries": [
+        "took back",
+        "Her Maid Stole Her Life—Then the Lost Countess Remembered Everything and Took It ALL Back!",
+        "Her Family Wanted to Control Her… She Married an Untouchable CEO and Took Back Her Life!"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCpPBD5YoGXbq8j0OdTSFO3Q",
+        "title": "Aurora Bloom",
+        "videoId": "GBC0G2Aal74",
+        "videoTitle": "Her Family Wanted to Control Her… She Married an Untouchable CEO and Took Back Her Life!",
+        "views": 175632,
+        "published": "2026-11-07T13:00:22Z",
+        "subs": 9680,
+        "measured": "2026-12-06",
+        "found": "2026-11-11",
+        "first": "2026-11-06T13:00:01Z",
+        "ageKnown": false,
+        "via": "took back",
+        "median": 59567,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|ai_video|took back",
+      "baseline": 6.5,
+      "rank": 11.467622848123522,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCUmxxcr5MyL9kb4G29u3AJA",
+          "title": "Gold Queen Drama",
+          "videoId": "yPGc1xSdLwM",
+          "views": 70564,
+          "measured": "2026-12-10",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCpPBD5YoGXbq8j0OdTSFO3Q",
+          "title": "Aurora Bloom",
+          "videoId": "GBC0G2Aal74",
+          "views": 175632,
+          "measured": "2026-12-06",
+          "strong": true,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCIR8APIVLLUs-o_ODrBG1bQ",
+          "title": "Cozy Reel",
+          "topic": "ИИ-мини-сериалы и романтические драмы",
+          "videoId": "0S79cdQXufU",
+          "videoTitle": "FULL | They Mocked Her as a Cleaner… Unaware She Was the Most Feared War Goddess! 🔥",
+          "measured": "2026-11-28",
+          "subs": 7000,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "military",
+      "label": "Тактика и оружие Второй мировой · american trick",
+      "language": "en",
+      "country": "US",
+      "format": "3d_animation",
+      "query": "american trick",
+      "queries": [
+        "american trick",
+        "The American Trick That Turned an Obsolete 37mm Anti-Tank Gun Into a Giant Shotgun",
+        "The American Trick That Let a Quad .50 AA Gun Stop a Human Wave at 2,000 Rounds a Minute"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCA2upelOavjB4wXtHesUvzA",
+        "title": "The War Record",
+        "videoId": "H4Eu-LRDb9Y",
+        "videoTitle": "The American Trick That Let a Quad .50 AA Gun Stop a Human Wave at 2,000 Rounds a Minute",
+        "views": 263961,
+        "published": "2026-10-23T21:00:12Z",
+        "subs": 3140,
+        "measured": "2026-12-09",
+        "found": "2026-11-10",
+        "first": "2026-10-09T19:00:27Z",
+        "ageKnown": false,
+        "via": "american trick",
+        "median": 10004,
+        "sample": 6,
+        "steady": true
+      },
+      "id": "en|US|3d_animation|american trick",
+      "baseline": 7,
+      "rank": 11.460567488063084,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCVp_kRWIoQ0R6aoBMAizTDw",
+          "title": "WW2 True Tales",
+          "videoId": "cSBz4EtnG2s",
+          "views": 287776,
+          "measured": "2026-12-09",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCA2upelOavjB4wXtHesUvzA",
+          "title": "The War Record",
+          "videoId": "H4Eu-LRDb9Y",
+          "views": 263961,
+          "measured": "2026-12-09",
+          "strong": true,
+          "titles": 9
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "disasters",
+      "label": "моменты перед катастрофой на камеру · seconds disasters",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "seconds disasters",
+      "queries": [
+        "seconds disasters",
+        "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | 2026 New Update",
+        "Moments Filmed Seconds Before Disasters | Incredible Moments Caught On Camera #4"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCOrF7kclIryO6vG9E0WRQIg",
+        "title": "Incredible Moments - ATTV",
+        "videoId": "YmdfmvI-umE",
+        "videoTitle": "Moments Filmed Seconds Before Disasters | Incredible Moments Caught On Camera #4",
+        "views": 117096,
+        "published": "2026-11-22T16:30:00Z",
+        "subs": 1450,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "first": "2026-11-16T12:00:33Z",
+        "ageKnown": true,
+        "via": "seconds disasters",
+        "median": 143,
+        "sample": 13,
+        "steady": false
+      },
+      "id": "en|US|stock_footage|seconds disasters",
+      "baseline": 7,
+      "rank": 11.45104189554268,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
+          "title": "FAST - Incredible Moments",
+          "videoId": "9hOuA6OruS0",
+          "views": 159,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCOrF7kclIryO6vG9E0WRQIg",
+          "title": "Incredible Moments - ATTV",
+          "videoId": "YmdfmvI-umE",
+          "views": 117096,
+          "measured": "2026-12-17",
+          "strong": true,
+          "titles": 14
+        },
+        {
+          "id": "UCVdBLp4IEnLkoaufU48aWHg",
+          "title": "WOW Nature ",
+          "videoId": "dkW4t2zGFQA",
+          "views": 658,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 8
+        },
+        {
+          "id": "UC964Zldv2MHxSfiaxyRvamw",
+          "title": "Incredible HUBB",
+          "videoId": "zx9xw5CzEzU",
+          "views": 535915,
+          "measured": "2026-12-05",
+          "strong": false,
+          "titles": 26
+        },
+        {
+          "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
+          "title": "NOW INCREDIBLE MOMENTS",
+          "videoId": "hAHOYzZxeQI",
+          "views": 7854,
+          "measured": "2026-11-23",
+          "strong": true,
+          "titles": 18
+        },
+        {
+          "id": "UC6aTRcVR6d-H80WNzY058Sg",
+          "title": "WLS Zone",
+          "videoId": "MQi-OiReNrc",
+          "views": 27107,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCl4GbFls9v3XHDl_upFGmlw",
+          "title": "Moments Worldwide",
+          "videoId": "ewkvf8lggww",
+          "views": 2178,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 8
+        },
+        {
+          "id": "UCbC566Q-SvlHIc8LTjcsRlg",
+          "title": "GOHA - Moments",
+          "videoId": "CVvDA6pbb8s",
+          "views": 2471,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 5
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "health",
+      "label": "Питание и здоровье почек для пожилых · peanut butter",
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "query": "peanut butter",
+      "queries": [
+        "peanut butter",
+        "Doctor Explains: What Happens to Your Body When You Eat Peanut Butter Every Day?",
+        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+        "title": "Simple Health Lab",
+        "videoId": "Bgzk4pYvu3g",
+        "videoTitle": "PEANUT BUTTER: This Is What Happens to Your KIDNEYS When You Eat It",
+        "views": 516782,
+        "published": "2026-11-15T20:57:33Z",
+        "subs": 5730,
+        "measured": "2026-11-29",
+        "found": "2026-11-03",
+        "first": "2026-10-29T21:37:46Z",
+        "ageKnown": true,
+        "via": "peanut butter",
+        "median": 232053,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|2d_animation|peanut butter",
+      "baseline": 10,
+      "rank": 11.387550648271958,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+          "title": "Clinical Senior Health ",
+          "videoId": "PpM9uCQvPxc",
+          "views": 190,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "videoId": "9QuKOeAg3cI",
+          "views": 38037,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCey6oMPX2LY7BIHHgIsjt-g",
+          "title": "Dr. Max Wells",
+          "videoId": "D4UCaPCn7Mo",
+          "views": 317,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCBnkx1IgqNmzr-It0ssTonw",
+          "title": "Vitality 60+",
+          "videoId": "DMNEzvaQuVE",
+          "views": 2801,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 5
+        },
+        {
+          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+          "title": "Aging Strong Today",
+          "videoId": "87U2LNOLTo0",
+          "views": 642,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
+          "title": "Senior Health Secrets",
+          "videoId": "nhTCNlH__3Y",
+          "views": 281,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCtdjBmg3xjAMFkE_m677pFg",
+          "title": "Dr. Edward Mitchell",
+          "videoId": "m3ab6APX9BI",
+          "views": 3081,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+          "title": "Simple Health Lab",
+          "videoId": "Bgzk4pYvu3g",
+          "views": 516782,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 6
+        },
+        {
+          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
+          "title": "Dr. Nolan SeniorCare",
+          "videoId": "rmnmKbVPhf8",
+          "views": 124,
+          "measured": "2026-11-20",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "health",
+      "label": "Здоровье и привычки для пожилых · cardiologist warns",
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "query": "cardiologist warns",
+      "queries": [
+        "cardiologist warns",
+        "Cardiologist Warns: NEVER Do These 3 Morning Habits After 50 — Your Heart Is at Risk!",
+        "Cardiologist Warns: ALL Seniors Still Do This Every Morning Without Realizing the HIDDEN Danger!"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+        "title": "Healthy Life Secrets",
+        "videoId": "xPJSHgaN5ag",
+        "videoTitle": "Cardiologist Warns: ALL Seniors Still Do This Every Morning Without Realizing the HIDDEN Danger!",
+        "views": 554341,
+        "published": "2026-11-27T00:00:23Z",
+        "subs": 9220,
+        "measured": "2026-12-03",
+        "found": "2026-12-03",
+        "first": "2026-10-24T20:08:47Z",
+        "ageKnown": false,
+        "via": "cardiologist warns",
+        "median": 1630,
+        "sample": 1,
+        "steady": false
+      },
+      "id": "en|US|2d_animation|cardiologist warns",
+      "baseline": 10,
+      "rank": 11.360476996365865,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+          "title": "Clinical Senior Health ",
+          "videoId": "7UQugbeGM1I",
+          "views": 82,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "videoId": "xPJSHgaN5ag",
+          "views": 554341,
+          "measured": "2026-12-03",
+          "strong": true,
+          "titles": 2
+        },
+        {
+          "id": "UCBnkx1IgqNmzr-It0ssTonw",
+          "title": "Vitality 60+",
+          "videoId": "20RIZvKw4Ko",
+          "views": 92,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+          "title": "Aging Strong Today",
+          "videoId": "qdZNVk4UyaE",
+          "views": 84,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+          "title": "Robert Senior Health",
+          "videoId": "BXMl410dFP8",
+          "views": 152,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCfouvg3tcucJ0zbga3TSCUA",
+          "title": "Aging Strong",
+          "videoId": "y16g_SJDviA",
+          "views": 100,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCevoDidj5IcTYqL_w28p9GQ",
+          "title": "Ageless Health",
+          "videoId": "_551tAuvZSk",
+          "views": 4170,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCtdjBmg3xjAMFkE_m677pFg",
+          "title": "Dr. Edward Mitchell",
+          "videoId": "raoN4tf21ic",
+          "views": 25848,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 5
+        },
+        {
+          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+          "title": "Simple Health Lab",
+          "videoId": "EPWC-VfkeG0",
+          "views": 22954,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
+          "title": "Dr. Nolan SeniorCare",
+          "videoId": "YXN3Pe-LJqc",
+          "views": 254,
+          "measured": "2026-11-20",
+          "strong": false,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCdQNSi85JONN4kmNlUry_cQ",
+          "title": "Strong Roots After 60 ",
+          "topic": "Здоровье и долголетие для пожилых людей",
+          "videoId": "d6rXw-8hVd8",
+          "videoTitle": "12 FRUIT PROTEINS That Build Muscle 1,000,000x Better Than Eggs After 65",
+          "measured": "2026-12-04",
+          "subs": 313,
+          "matching": 0
+        },
+        {
+          "id": "UCBnkx1IgqNmzr-It0ssTonw",
+          "title": "Vitality 60+",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "kq6ckFdkzLA",
+          "videoTitle": "SENIORS: Drink THIS Instead Of Water And Never Wake Up To Pee At Night! | Senior Health Tips!",
+          "measured": "2026-11-29",
+          "subs": 351,
+          "matching": 0
+        },
+        {
+          "id": "UC7OBF_61DDfI9EmIME3HH6w",
+          "title": "Dr. John Senior",
+          "topic": "Здоровье и долголетие для пожилых людей",
+          "videoId": "SxSqELb6u2E",
+          "videoTitle": "The Hardest Stage of Life Is Between 65 and 75. Here’s Why!",
+          "measured": "2026-11-29",
+          "subs": 249,
+          "matching": 0
+        },
+        {
+          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+          "title": "Robert Senior Health",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "X1rV5MyIn7k",
+          "videoTitle": "The Deadly Sleeping Mistake 100% Seniors Make Every Night | Best Sleeping Position After 60",
+          "measured": "2026-11-29",
+          "subs": 225,
+          "matching": 0
+        },
+        {
+          "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
+          "title": "Senior Health Secrets",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "HEgOvc6xKqI",
+          "videoTitle": "The #1 Seed That Supports Aging Eyes — Eat This Every Morning",
+          "measured": "2026-11-29",
+          "subs": 233,
+          "matching": 0
+        },
+        {
+          "id": "UCevoDidj5IcTYqL_w28p9GQ",
+          "title": "Ageless Health",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "qF6Yo0aohgY",
+          "videoTitle": "How High Is TOO HIGH for Blood Pressure After 65 - Cardiologist Reveals The REAL Danger Zone",
+          "measured": "2026-11-29",
+          "subs": 215,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "tech",
+      "label": "Китайские технологии и гаджеты · saw china",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "saw china",
+      "queries": [
+        "saw china",
+        "Nobody Saw China's New Digital Cameras Coming - Now They're Selling Like Crazy",
+        "Nobody Saw China's New Boomboxes Coming — Now They're Taking Over!"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCyFMbrEx37EmIWOA2Pam3-w",
+        "title": "The China Reporter",
+        "videoId": "_2r-aEVcGF8",
+        "videoTitle": "Nobody Saw China's New Digital Cameras Coming - Now They're Selling Like Crazy",
+        "views": 329972,
+        "published": "2026-11-16T19:30:00Z",
+        "subs": 22900,
+        "measured": "2026-11-26",
+        "found": "2026-11-11",
+        "first": "2026-09-30T18:00:25Z",
+        "ageKnown": false,
+        "via": "saw china",
+        "median": 142197,
+        "sample": 5,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|saw china",
+      "baseline": 8,
+      "rank": 11.26271649214693,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCnbeFgQUUZEFRgFuEuVEHxQ",
+          "title": "Chronex",
+          "videoId": "0aKEJuvhgSg",
+          "views": 897,
+          "measured": "2026-12-10",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCpQd9myRItXqMsZA_Eq_C9A",
+          "title": "Prime Insights",
+          "videoId": "2Mqfa4SH0aE",
+          "views": 16774,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCyFMbrEx37EmIWOA2Pam3-w",
+          "title": "The China Reporter",
+          "videoId": "_2r-aEVcGF8",
+          "views": 329972,
+          "measured": "2026-11-26",
+          "strong": true,
+          "titles": 7
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "comics",
+      "label": "Теории и разборы фильмов Marvel · doctor doom",
+      "language": "en",
+      "country": "US",
+      "format": "highlights",
+      "query": "doctor doom",
+      "queries": [
+        "doctor doom",
+        "They ALL Warned Us About Doctor Doom... And Nobody Listened",
+        "What If Doctor Doom Adopted Spider-Man?"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCClnfDtdGq8T7Rtcziio53Q",
+        "title": "DypsyYaps",
+        "videoId": "sPeOz0V_4DY",
+        "videoTitle": "They ALL Warned Us About Doctor Doom... And Nobody Listened",
+        "views": 268289,
+        "published": "2026-10-21T16:33:46Z",
+        "subs": 10900,
+        "measured": "2026-12-10",
+        "found": "2026-12-10",
+        "first": "2026-09-19T02:53:07Z",
+        "ageKnown": false,
+        "via": "doctor doom",
+        "median": 140428,
+        "sample": 4,
+        "steady": true
+      },
+      "id": "en|US|highlights|doctor doom",
+      "baseline": 4.5,
+      "rank": 11.166344789821347,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCClnfDtdGq8T7Rtcziio53Q",
+          "title": "DypsyYaps",
+          "videoId": "sPeOz0V_4DY",
+          "views": 268289,
+          "measured": "2026-12-10",
+          "strong": true,
+          "titles": 8
+        },
+        {
+          "id": "UC1U3wFejIHh0F-BUJxPUmBA",
+          "title": "Specular Comics",
+          "videoId": "8gMdcsq9a8I",
+          "views": 93307,
+          "measured": "2026-11-28",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "health",
+      "label": "Питание и здоровье для пожилых · 변화가 생길까요",
+      "language": "ko",
+      "country": "KR",
+      "format": "ai_illustrations",
+      "query": "변화가 생길까요",
+      "queries": [
+        "변화가 생길까요",
+        "땅콩: 땅콩을 먹으면 신장에 어떤 변화가 생길까요?",
+        "의사가 설명합니다: 땅콩버터를 매일 먹기 시작하면 우리 몸에 어떤 변화가 생길까요?"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UC9-Xk3XsbqIcy2qqOGPtXog",
+        "title": "건강백세 365 ",
+        "videoId": "4hgg8cQumwc",
+        "videoTitle": "의사가 설명합니다: 땅콩버터를 매일 먹기 시작하면 우리 몸에 어떤 변화가 생길까요?",
+        "views": 82182,
+        "published": "2026-11-10T07:12:12Z",
+        "subs": 2360,
+        "measured": "2026-12-03",
+        "found": "2026-11-14",
+        "first": "2026-09-30T09:00:27Z",
+        "ageKnown": true,
+        "via": "변화가 생길까요",
+        "median": 78968,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "ko|KR|ai_illustrations|변화가 생길까요",
+      "baseline": 7,
+      "rank": 11.163616130770878,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCnxe2R_9YdJK0iRtO8Arx7Q",
+          "title": "건강한 인생",
+          "videoId": "fAbPX1svBJA",
+          "views": 43082,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UC9-Xk3XsbqIcy2qqOGPtXog",
+          "title": "건강백세 365 ",
+          "videoId": "4hgg8cQumwc",
+          "views": 82182,
+          "measured": "2026-12-03",
+          "strong": true,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCnxe2R_9YdJK0iRtO8Arx7Q",
+          "title": "건강한 인생",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "92sAGQga5UU",
+          "videoTitle": "매일 마그네슘을 섭취하면 신장에 어떤 일이 일어날까요?",
+          "measured": "2026-12-03",
+          "subs": 1240,
+          "matching": 0
+        },
+        {
+          "id": "UCjm55amdpzTysCQqBKCocVg",
+          "title": "건강한 노후",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "wA9KZdpZgzQ",
+          "videoTitle": "60세 이상이라면? 지금 바로 근손실을 되돌리세요! 아침에 '이 음식' 하나만 더하세요 | 시니어 건강 정보",
+          "measured": "2026-12-03",
+          "subs": 2380,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "education",
+      "label": "Изучение английского по историям · slow english",
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "query": "slow english",
+      "queries": [
+        "slow english",
+        "Dinosaur Got Stuck in the Mud… Can Henry Help Him Out? 😱🦖| Slow English Listening Story (A2 Level)",
+        "👽🐴 LEO AND THE ALIEN ANIMALS! 😱🚀 | Slow English Story | Easy English Listening (A2)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCas2wCEuK0sistpGna3Kbsw",
+        "title": "Izi English Dailly",
+        "videoId": "A45pHpLhg2I",
+        "videoTitle": "Baby Henry Was Left Alone on the Bus… THEN He Helped Catch a Criminal! 😱🚌 | Slow English Story (A2)",
+        "views": 477368,
+        "published": "2026-11-07T09:34:05Z",
+        "subs": 19100,
+        "measured": "2026-11-25",
+        "found": "2026-11-14",
+        "first": "2026-10-08T09:36:57Z",
+        "ageKnown": false,
+        "via": "slow english",
+        "median": 70026.5,
+        "sample": 16,
+        "steady": true
+      },
+      "id": "en|US|ai_illustrations|slow english",
+      "baseline": 7,
+      "rank": 11.159705760144883,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC6qHQlj5afIuW2f6guB0Vqw",
+          "title": "TVAE Daily English",
+          "videoId": "cXNp315vdcg",
+          "views": 341909,
+          "measured": "2026-12-07",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
+          "title": "Slow English By Jamie",
+          "videoId": "n5wsEdsFQpM",
+          "views": 29513,
+          "measured": "2026-11-25",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCfLPChiHFfunpcR1B47Ibwg",
+          "title": "Family Story English",
+          "videoId": "1yjcnaSH-kQ",
+          "views": 370035,
+          "measured": "2026-11-25",
+          "strong": false,
+          "titles": 25
+        },
+        {
+          "id": "UCas2wCEuK0sistpGna3Kbsw",
+          "title": "Izi English Dailly",
+          "videoId": "A45pHpLhg2I",
+          "views": 477368,
+          "measured": "2026-11-25",
+          "strong": true,
+          "titles": 18
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "finance",
+      "label": "Кризис стоимости жизни в США · millions americans",
+      "language": "en",
+      "country": "US",
+      "format": "highlights",
+      "query": "millions americans",
+      "queries": [
+        "millions americans",
+        "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
+        "Millions Of Americans Are Abandoning AMAZON (Everyone Gets Why)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCNahngdAM3VT6cKBvaK5Ncw",
+        "title": "BROKE AMERICA",
+        "videoId": "d25OytOoDtQ",
+        "videoTitle": "Millions Of Americans Can't Find A Job... And Their Savings Are Running Out!",
+        "views": 186225,
+        "published": "2026-11-16T17:29:55Z",
+        "subs": 4660,
+        "measured": "2026-12-16",
+        "found": "2026-12-05",
+        "first": "2026-11-05T17:37:57Z",
+        "ageKnown": false,
+        "via": "millions americans",
+        "median": 40874.5,
+        "sample": 4,
+        "steady": true
+      },
+      "id": "en|US|highlights|millions americans",
+      "baseline": 14,
+      "rank": 11.014603087371695,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCNahngdAM3VT6cKBvaK5Ncw",
+          "title": "BROKE AMERICA",
+          "videoId": "d25OytOoDtQ",
+          "views": 186225,
+          "measured": "2026-12-16",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UC8u1q21ErKkN2rSEfteO6_A",
+          "title": "Flick",
+          "videoId": "p2zLhv_X-2M",
+          "views": 4763,
+          "measured": "2026-12-07",
+          "strong": false,
+          "titles": 4
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "aviation",
+      "label": "Секреты авиации и аэропортов · vraie raison",
+      "language": "fr",
+      "country": "FR",
+      "format": "stock_footage",
+      "query": "vraie raison",
+      "queries": [
+        "vraie raison",
+        "Pourquoi Boeing a-t-il TUÉ le 757, l’avion que TOUS les pilotes ADORAIENT ? La vraie raison révélée",
+        "Pourquoi prend-on un BUS jusqu'à l'avion alors qu'il y a une passerelle ? La vraie raison révélée"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCEE6UpJTu3fRe2yIXsIgQ_Q",
+        "title": "Les Coulisses du Vol",
+        "videoId": "xcm-EB5DH7U",
+        "videoTitle": "Pourquoi prend-on un BUS jusqu'à l'avion alors qu'il y a une passerelle ? La vraie raison révélée",
+        "views": 54686,
+        "published": "2026-11-15T16:00:22Z",
+        "subs": 352,
+        "measured": "2026-12-07",
+        "found": "2026-11-23",
+        "first": "2026-10-08T01:09:43Z",
+        "ageKnown": true,
+        "via": "vraie raison",
+        "median": 1500,
+        "sample": 10,
+        "steady": true
+      },
+      "id": "fr|FR|stock_footage|vraie raison",
+      "baseline": 5.5,
+      "rank": 11.009780300759587,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC_Xy03JDmZ50Jjaq2lkVPJQ",
+          "title": "Zéro Turbulences",
+          "videoId": "Ny48NsW1lHs",
+          "views": 8813,
+          "measured": "2026-12-18",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCEE6UpJTu3fRe2yIXsIgQ_Q",
+          "title": "Les Coulisses du Vol",
+          "videoId": "xcm-EB5DH7U",
+          "views": 54686,
+          "measured": "2026-12-07",
+          "strong": true,
+          "titles": 12
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "pov_stories",
+      "label": "Иерархии банд, армий и выживание · cada rango",
+      "language": "es",
+      "country": "ES",
+      "format": "2d_animation",
+      "query": "cada rango",
+      "queries": [
+        "cada rango",
+        "Tu Vida en Cada Rango de Los Zetas",
+        "Así sería tu vida en cada rango de la Policía"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCloye9MphEj1W9uAy35Otsw",
+        "title": "Rango Cero",
+        "videoId": "60nxXwjbA1w",
+        "videoTitle": "Tu Vida en Cada Rango de Los Zetas",
+        "views": 57986,
+        "published": "2026-10-22T11:00:23Z",
+        "subs": 453,
+        "measured": "2026-11-23",
+        "found": "2026-11-23",
+        "first": "2026-10-17T11:00:32Z",
+        "ageKnown": false,
+        "via": "cada rango",
+        "median": 1079,
+        "sample": 12,
+        "steady": true
+      },
+      "id": "es|ES|2d_animation|cada rango",
+      "baseline": 4.5,
+      "rank": 10.855298235211169,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCloye9MphEj1W9uAy35Otsw",
+          "title": "Rango Cero",
+          "videoId": "60nxXwjbA1w",
+          "views": 57986,
+          "measured": "2026-11-23",
+          "strong": true,
+          "titles": 12
+        },
+        {
+          "id": "UCKb0GHE6EfQs6Nj6yDENDXQ",
+          "title": "La Vida Invisible",
+          "videoId": "Wevo_V6od98",
+          "views": 464,
+          "measured": "2026-11-23",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "relocation",
+      "label": "Обзор городов и стоимости жизни в штате Джорджия · georgia towns",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "georgia towns",
+      "queries": [
+        "georgia towns",
+        "12 Georgia Towns So Dangerous Locals Won't Drive Through After Dark",
+        "11 Georgia Towns Where Black Retirees Live Like Millionaires on Just Social Security !"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCdW2SRartOCHRuwcZe6ZRgg",
+        "title": "Inside Georgia",
+        "videoId": "2bBLIpdOuAo",
+        "videoTitle": "12 Georgia Towns So Dangerous Locals Won't Drive Through After Dark",
+        "views": 32263,
+        "published": "2026-12-04T21:06:30Z",
+        "subs": 1980,
+        "measured": "2026-12-10",
+        "found": "2026-12-10",
+        "first": "2026-11-05T19:23:12Z",
+        "ageKnown": false,
+        "via": "georgia towns",
+        "median": 523,
+        "sample": 5,
+        "steady": false
+      },
+      "id": "en|US|stock_footage|georgia towns",
+      "baseline": 11,
+      "rank": 10.824930326138983,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCdW2SRartOCHRuwcZe6ZRgg",
+          "title": "Inside Georgia",
+          "videoId": "2bBLIpdOuAo",
+          "views": 32263,
+          "measured": "2026-12-10",
+          "strong": true,
+          "titles": 7
+        },
+        {
+          "id": "UCBt9lJDE6HnhYKaufqB_dZA",
+          "title": "The Legacy Living",
+          "videoId": "ogsDdDeFdYs",
+          "views": 10980,
+          "measured": "2026-11-21",
+          "strong": false,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "disasters",
+      "label": "Природные катаклизмы и катастрофы · cars incredible",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "cars incredible",
+      "queries": [
+        "cars incredible",
+        "Seconds Before Disaster  Idiots in Cars & Incredible Moments #1",
+        "Seconds Before Disaster | Idiots in Cars & Incredible Moments #1"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCVdBLp4IEnLkoaufU48aWHg",
+        "title": "WOW Nature ",
+        "videoId": "svKo5O7uEnA",
+        "videoTitle": "Seconds Before Disaster | Idiots in Cars & Incredible Moments #1",
+        "views": 14563,
+        "published": "2026-12-05T12:30:27Z",
+        "subs": 700,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "first": "2026-09-02T11:11:48Z",
+        "ageKnown": false,
+        "via": "cars incredible",
+        "median": 408,
+        "sample": 3,
+        "steady": false
+      },
+      "id": "en|US|stock_footage|cars incredible",
+      "baseline": 7,
+      "rank": 10.589251412565682,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
+          "title": "FAST - Incredible Moments",
+          "videoId": "3IECzoKXkAw",
+          "views": 80,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCVdBLp4IEnLkoaufU48aWHg",
+          "title": "WOW Nature ",
+          "videoId": "svKo5O7uEnA",
+          "views": 14563,
+          "measured": "2026-12-17",
+          "strong": true,
+          "titles": 6
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "travel",
+      "label": "Закулисье и секреты круизных лайнеров · villa vie",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "villa vie",
+      "queries": [
+        "villa vie",
+        "Villa Vie Odyssey: The Truth About the Cabin You Can Buy but Never Own",
+        "Villa Vie Odyssey: The Truth About The Never-Ending Cruise That Failed"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCWU3XCKBGBNQnULnjK3j92w",
+        "title": "Arthur Penhallow ",
+        "videoId": "atcuxgzgkNY",
+        "videoTitle": "Villa Vie Odyssey: The Truth About the Cabin You Can Buy but Never Own",
+        "views": 59675,
+        "published": "2026-11-01T20:24:54Z",
+        "subs": 1400,
+        "measured": "2026-12-16",
+        "found": "2026-11-13",
+        "first": "2026-09-22T21:44:49Z",
+        "ageKnown": false,
+        "via": "villa vie",
+        "median": 5343,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|villa vie",
+      "baseline": 9,
+      "rank": 10.574350319390714,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCWU3XCKBGBNQnULnjK3j92w",
+          "title": "Arthur Penhallow ",
+          "videoId": "atcuxgzgkNY",
+          "views": 59675,
+          "measured": "2026-12-16",
+          "strong": true,
+          "titles": 3
+        },
+        {
+          "id": "UCjVJmgfWMtRHMLvMX6Y2K1w",
+          "title": "CRUISE CURRENTS",
+          "videoId": "KWlxFTaVIaI",
+          "views": 4262,
+          "measured": "2026-11-28",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCqqp6GLp2lfgZ_6G58h46zA",
+          "title": "Cruise Compass",
+          "videoId": "nFXfMGw-m44",
+          "views": 1291,
+          "measured": "2026-11-25",
+          "strong": false,
+          "titles": 1
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCThRejb_bxS6n13HL6eUn0g",
+          "title": "The Deckside Insider",
+          "topic": "Устройство и закулисье круизных лайнеров",
+          "videoId": "p5-BM2-00SA",
+          "videoTitle": "Inside The Hidden Decks Where Icon Of The Seas Crew EAT, SHOWER & SLEEP",
+          "measured": "2026-11-25",
+          "subs": 13000,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "pov_stories",
+      "label": "Мелодрамы и романтические драмы с ИИ · she married",
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "query": "she married",
+      "queries": [
+        "she married",
+        "She Married a BILLIONAIRE for Protection… Unaware He Had Secretly Loved Her for Years!#AIStory",
+        "【Multi Sub】Killed By Her Twin, Reborn She Married A Beggar Who Was Actually The Dragon King!"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCPtN-90Jo2x0G10FjT3VhGQ",
+        "title": "ThroneFlix",
+        "videoId": "X0Zk4VyMtKk",
+        "videoTitle": "👑She Went Blind for Him, but He Betrayed Her! She Married His Rival and Was Spoiled Rotten! #drama",
+        "views": 163826,
+        "published": "2026-11-14T16:00:19Z",
+        "subs": 5210,
+        "measured": "2026-11-28",
+        "found": "2026-11-28",
+        "first": "2026-10-30T16:00:30Z",
+        "ageKnown": true,
+        "via": "she married",
+        "median": 78574,
+        "sample": 5,
+        "steady": true
+      },
+      "id": "en|US|ai_video|she married",
+      "baseline": 6.5,
+      "rank": 10.561683363160991,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCSw6ioYa5xF7xlSgHjc2Smg",
+          "title": "Nov Drama",
+          "videoId": "29VCMV2DLqU",
+          "views": 20944,
+          "measured": "2026-12-10",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCbzDXDmx8IdTWTFGwIzJXfg",
+          "title": "Coolfire Drama",
+          "videoId": "8fI4eZEGd4U",
+          "views": 2304,
+          "measured": "2026-12-06",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCZt4QdBFX6qJsqvHQ0aKZPQ",
+          "title": "AWEN DRAMA",
+          "videoId": "4worTi189Yw",
+          "views": 6780,
+          "measured": "2026-12-06",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCpPBD5YoGXbq8j0OdTSFO3Q",
+          "title": "Aurora Bloom",
+          "videoId": "GBC0G2Aal74",
+          "views": 175632,
+          "measured": "2026-12-06",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCIR8APIVLLUs-o_ODrBG1bQ",
+          "title": "Cozy Reel",
+          "videoId": "46hAz-ohiF4",
+          "views": 278154,
+          "measured": "2026-11-28",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCPtN-90Jo2x0G10FjT3VhGQ",
+          "title": "ThroneFlix",
+          "videoId": "X0Zk4VyMtKk",
+          "views": 163826,
+          "measured": "2026-11-28",
+          "strong": true,
+          "titles": 6
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "fashion",
+      "label": "Стиль и мода для женщин за 60 · over look",
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "query": "over look",
+      "queries": [
+        "over look",
+        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+        "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One Is Free)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
+        "title": "ELEGANCE AFTER 60.",
+        "videoId": "CLOOB0Pyid0",
+        "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+        "views": 231686,
+        "published": "2026-11-26T19:50:36Z",
+        "subs": 9530,
+        "measured": "2026-12-17",
+        "found": "2026-12-09",
+        "first": "2026-11-10T23:30:29Z",
+        "ageKnown": false,
+        "via": "over look",
+        "median": 1210,
+        "sample": 3,
+        "steady": false
+      },
+      "id": "en|US|ai_illustrations|over look",
+      "baseline": 7,
+      "rank": 10.541858808861988,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
+          "title": "ELEGANCE AFTER 60.",
+          "videoId": "CLOOB0Pyid0",
+          "views": 231686,
+          "measured": "2026-12-17",
+          "strong": true,
+          "titles": 3
+        },
+        {
+          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+          "title": "Ever Chic At 50",
+          "videoId": "T_7cuPe3DXo",
+          "views": 316,
+          "measured": "2026-12-09",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+          "title": "Ageless style guide",
+          "videoId": "2mQAkZUNWBo",
+          "views": 1082,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 4
+        },
+        {
+          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+          "title": "Classy Over 60",
+          "videoId": "kYYYg8m9yd4",
+          "views": 5594,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+          "title": "EverGrace Style",
+          "videoId": "iw5IjbxzbZs",
+          "views": 763,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 4
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+          "title": "Ever Chic At 50",
+          "topic": "Стиль и мода для женщин 50+",
+          "videoId": "UnMg2kgUyww",
+          "videoTitle": "DON'T Get the “Granny” Cut! 5 Haircuts That Make Women Over 60 Look Younger Instantly ",
+          "measured": "2026-12-09",
+          "subs": 7880,
+          "matching": 0
+        },
+        {
+          "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+          "title": "Ageless style guide",
+          "topic": "Стиль и гардероб для женщин 50+",
+          "videoId": "ff6TTPeeahA",
+          "videoTitle": "5 Pants white Women Should Stop Wearing After 50+ (And What to Wear Instead)",
+          "measured": "2026-11-26",
+          "subs": 361,
+          "matching": 0
+        },
+        {
+          "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+          "title": "Classy Over 60",
+          "topic": "Стиль и мода для женщин 60+",
+          "videoId": "3g7aqGZqNrg",
+          "videoTitle": "Women Over 60: These Colors Make You Look Poor, Never Wear Them! (Wear This Instead)",
+          "measured": "2026-11-26",
+          "subs": 713,
+          "matching": 0
+        },
+        {
+          "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+          "title": "EverGrace Style",
+          "topic": "Стиль и гардероб для женщин за 60",
+          "videoId": "ZsHXoURiAaY",
+          "videoTitle": "The Best Clothing Shapes for Petite Women Over 60 — Look Taller, Elegant & Beautifully Proportioned!",
+          "measured": "2026-11-26",
+          "subs": 2810,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "geography",
+      "label": "Географические тайны и скрытые факты о странах · hiding something",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "hiding something",
+      "queries": [
+        "hiding something",
+        "The Ohio River Valley Is Hiding Something Nobody Talks About",
+        "Guyana Is Hiding Something Nobody Talks About"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCRCmBJXu7Iv7URxZY2__Kqw",
+        "title": "geography wine",
+        "videoId": "LN3PBqY_G2k",
+        "videoTitle": "Guyana Is Hiding Something Nobody Talks About",
+        "views": 61393,
+        "published": "2026-11-27T13:58:41Z",
+        "subs": 1160,
+        "measured": "2026-12-04",
+        "found": "2026-12-04",
+        "first": "2026-10-11T13:15:48Z",
+        "ageKnown": false,
+        "via": "hiding something",
+        "median": 504,
+        "sample": 5,
+        "steady": false
+      },
+      "id": "en|US|stock_footage|hiding something",
+      "baseline": 8,
+      "rank": 10.488018960795818,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCCKxgW8Q_DU3bcFQCMuHMLw",
+          "title": "Wacky Windows",
+          "videoId": "wJPYi4QLHuo",
+          "views": 99,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCRCmBJXu7Iv7URxZY2__Kqw",
+          "title": "geography wine",
+          "videoId": "LN3PBqY_G2k",
+          "views": 61393,
+          "measured": "2026-12-04",
+          "strong": true,
+          "titles": 6
+        },
+        {
+          "id": "UCBz7l4KkAVpvkeuixVhW0ww",
+          "title": "America with Amos",
+          "videoId": "xcL4njMMKog",
+          "views": 104903,
+          "measured": "2026-12-04",
+          "strong": false,
+          "titles": 15
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "relocation",
+      "label": "Жизнь, города и достопримечательности Миссури · missouri towns",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "missouri towns",
+      "queries": [
+        "missouri towns",
+        "12 Missouri Towns Famous for One Food (And Where Locals Eat It)",
+        "How One Company Built and Destroyed These 10 Missouri Towns"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCZ1Kc2lmTVva36SfCpAfmBQ",
+        "title": "Missouri Untold",
+        "videoId": "UpLdazUuZrQ",
+        "videoTitle": "12 Missouri Towns Famous for One Food (And Where Locals Eat It)",
+        "views": 16419,
+        "published": "2026-10-29T18:30:11Z",
+        "subs": 3320,
+        "measured": "2026-11-25",
+        "found": "2026-11-25",
+        "first": "2026-10-26T21:00:21Z",
+        "ageKnown": false,
+        "via": "missouri towns",
+        "median": 8515.5,
+        "sample": 4,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|missouri towns",
+      "baseline": 11,
+      "rank": 10.44479512015229,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCZ1Kc2lmTVva36SfCpAfmBQ",
+          "title": "Missouri Untold",
+          "videoId": "UpLdazUuZrQ",
+          "views": 16419,
+          "measured": "2026-11-25",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCahqASbfQyFKHgY2l0sEQcQ",
+          "title": "Missouri Uncovered",
+          "videoId": "8umeErhAZFc",
+          "views": 20120,
+          "measured": "2026-11-21",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "military",
+      "label": "Истории военнопленных и архивные расследования ВМВ · german pows",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "german pows",
+      "queries": [
+        "german pows",
+        "German POWs Were Told Americans Hated Germans. Then A Texas Farmer Greeted Them In German.",
+        "7 Rules German POWs in America Could Never Break"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UC-U3V7FbR0Z-BQH1I7be3Sw",
+        "title": "The World War Archive",
+        "videoId": "gmBmngrv1Rg",
+        "videoTitle": "German POWs Couldn't Believe This Minnesota Town Spoke German",
+        "views": 62395,
+        "published": "2026-11-04T15:00:48Z",
+        "subs": 1660,
+        "measured": "2026-11-24",
+        "found": "2026-11-09",
+        "first": "2026-10-27T16:56:35Z",
+        "ageKnown": false,
+        "via": "german pows",
+        "median": 6870.5,
+        "sample": 10,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|german pows",
+      "baseline": 7,
+      "rank": 10.206618585456656,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC-ckAAXfT7BVmX7ikp2i2bw",
+          "title": "WWII Untold",
+          "videoId": "fjCTtotWxH0",
+          "views": 49087,
+          "measured": "2026-12-18",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCyaCF7sLKVyOF245pucqapg",
+          "title": "The Unwritten Rules",
+          "videoId": "QNHGPNeHrtQ",
+          "views": 264,
+          "measured": "2026-12-06",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UC-U3V7FbR0Z-BQH1I7be3Sw",
+          "title": "The World War Archive",
+          "videoId": "gmBmngrv1Rg",
+          "views": 62395,
+          "measured": "2026-11-24",
+          "strong": true,
+          "titles": 14
+        },
+        {
+          "id": "UCU4PAPf_koMMRjDVpLB1qPA",
+          "title": "WWII Desk",
+          "videoId": "7BLApeCv6gw",
+          "views": 1101,
+          "measured": "2026-11-24",
+          "strong": false,
+          "titles": 1
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "real_estate",
+      "label": "Дешёвые дома и земля в Австралии · farmhouses land",
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "query": "farmhouses land",
+      "queries": [
+        "farmhouses land",
+        "10 Texas Farmhouses With Land And Dirt Cheap Prices You Can Snag Right Now!",
+        "17 Cheap Farmhouses With Land and Barns You Can Still Buy"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+        "title": "Cheap Acres Australia",
+        "videoId": "d2-KtzmFGnM",
+        "videoTitle": "10 Move-In Ready Farmhouses with Land Under $500k: You Can Still Buy These in Australia",
+        "views": 16367,
+        "published": "2026-11-28T02:45:19Z",
+        "subs": 668,
+        "measured": "2026-12-07",
+        "found": "2026-12-07",
+        "first": "2026-10-26T08:30:11Z",
+        "ageKnown": false,
+        "via": "farmhouses land",
+        "median": 1257.5,
+        "sample": 4,
+        "steady": false
+      },
+      "id": "en|US|photos_stock|farmhouses land",
+      "baseline": 14,
+      "rank": 10.15233406119725,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+          "title": "Property Room",
+          "videoId": "KIiaEjGTpL0",
+          "views": 2819,
+          "measured": "2026-12-11",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "videoId": "xyTkNxksB2I",
+          "views": 1212,
+          "measured": "2026-12-11",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+          "title": "Cheap Acres Australia",
+          "videoId": "d2-KtzmFGnM",
+          "views": 16367,
+          "measured": "2026-12-07",
+          "strong": true,
+          "titles": 4
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "topic": "Дешёвые дома и земля в США",
+          "videoId": "EHOtHFYXJ9c",
+          "videoTitle": "Nobody Is Buying These Government Homes With Land — Some Just $100 Down",
+          "measured": "2026-12-11",
+          "subs": 2040,
+          "matching": 0
+        },
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "topic": "Дешевые дома и земля в США",
+          "videoId": "EHdt34akbyI",
+          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+          "measured": "2026-12-11",
+          "subs": 1410,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "tech",
+      "label": "Полупроводники и инновации · erfindung konnte",
+      "language": "de",
+      "country": "DE",
+      "format": "stock_footage",
+      "query": "erfindung konnte",
+      "queries": [
+        "erfindung konnte",
+        "Deutschlands neue Erfindung könnte Solarmodule für immer ersetzen",
+        "Aus Südkorea: Diese neue Erfindung könnte verändern, wie wir Wäsche waschen"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCyVX8KDCbGVUMt0pnMAZkSA",
+        "title": "Technik Aktuell",
+        "videoId": "J_SJFTHH80U",
+        "videoTitle": "Aus Südkorea: Diese neue Erfindung könnte verändern, wie wir Wäsche waschen",
+        "views": 8039,
+        "published": "2026-12-02T14:00:04Z",
+        "subs": 736,
+        "measured": "2026-12-04",
+        "found": "2026-11-24",
+        "first": "2026-11-03T14:00:34Z",
+        "ageKnown": true,
+        "via": "erfindung konnte",
+        "median": 3831,
+        "sample": 5,
+        "steady": true
+      },
+      "id": "de|DE|stock_footage|erfindung konnte",
+      "baseline": 5.5,
+      "rank": 10.057242454229144,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCfK23AH2aUyRf48W306_WZQ",
+          "title": "Zukunft Deutschland",
+          "videoId": "GAsbOCUcxD0",
+          "views": 81218,
+          "measured": "2026-12-10",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCyVX8KDCbGVUMt0pnMAZkSA",
+          "title": "Technik Aktuell",
+          "videoId": "J_SJFTHH80U",
+          "views": 8039,
+          "measured": "2026-12-04",
+          "strong": true,
+          "titles": 6
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "auto",
+      "label": "Ремонт и выбор мотоциклов Harley-Davidson · ignores absolute",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "ignores absolute",
+      "queries": [
+        "ignores absolute",
+        "5 MORE Cheap Corvettes EVERYONE IGNORES (Absolute GOLDMINES)",
+        "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
+        "title": "Moto Care Harley",
+        "videoId": "orlbmBE9J4E",
+        "videoTitle": "7 Used Harleys EVERYONE IGNORES (But They’re Absolute Goldmines)",
+        "views": 17260,
+        "published": "2026-11-18T15:00:13Z",
+        "subs": 501,
+        "measured": "2026-12-17",
+        "found": "2026-12-05",
+        "first": "2026-10-26T15:00:08Z",
+        "ageKnown": false,
+        "via": "ignores absolute",
+        "median": 5402,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|ignores absolute",
+      "baseline": 8,
+      "rank": 9.990707934448345,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCqPvIRlCW4YMK-247PRm90A",
+          "title": "Chevy Mechanic",
+          "videoId": "leMcjgGtW54",
+          "views": 15577,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
+          "title": "Moto Care Harley",
+          "videoId": "orlbmBE9J4E",
+          "views": 17260,
+          "measured": "2026-12-17",
+          "strong": true,
+          "titles": 3
+        },
+        {
+          "id": "UCy_vu45tMmf2G9s_lXX2MKg",
+          "title": "Dustin The Car Guy",
+          "videoId": "vU1z6Ot8hDk",
+          "views": 33987,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "fashion",
+      "label": "элегантный французский стиль для зрелых женщин · french women",
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "query": "french women",
+      "queries": [
+        "french women",
+        "5 Shoes Every Elegant Woman Over 60 Should Own (French Women Swear By These!)",
+        "10 Essentials French Women Over 60 Always Carry in Their Handbag"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCqR-PbaWWIKtOukQ2Y4U4NQ",
+        "title": "Timeless Parisienne",
+        "videoId": "TpgDzpM4lpI",
+        "videoTitle": "French Women Over 60 Never Wear These 10 Colors (And What They Wear Instead)",
+        "views": 42179,
+        "published": "2026-11-20T18:01:41Z",
+        "subs": 534,
+        "measured": "2026-11-26",
+        "found": "2026-11-26",
+        "first": "2026-11-15T20:25:55Z",
+        "ageKnown": true,
+        "via": "french women",
+        "median": 5081,
+        "sample": 1,
+        "steady": false
+      },
+      "id": "en|US|ai_video|french women",
+      "baseline": 7,
+      "rank": 9.926103066519671,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCSYCtuNMFlSPPLuhoc6HUag",
+          "title": "Ageless elegant wardrobe",
+          "videoId": "cJADsjqDQZw",
+          "views": 240,
+          "measured": "2026-12-09",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCf9O3MaUZAXbUeb5LllhekA",
+          "title": "Stylish60plus",
+          "videoId": "zS2_XlcI66s",
+          "views": 1977,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCqR-PbaWWIKtOukQ2Y4U4NQ",
+          "title": "Timeless Parisienne",
+          "videoId": "TpgDzpM4lpI",
+          "views": 42179,
+          "measured": "2026-11-26",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UC35JHXEfvrb62DZpbmSs-Ww",
+          "title": "Style In Her Prime",
+          "videoId": "3MqJy-0OASM",
+          "views": 294,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 1
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "education",
+      "label": "Изучение английского языка через истории · english listening",
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "query": "english listening",
+      "queries": [
+        "english listening",
+        "Kevin Fell Off the Ship… Then THIS Happened! 😱🐋 | Easy English Listening (A2)",
+        "Dinosaur Got Stuck in the Mud… Can Henry Help Him Out? 😱🦖| Slow English Listening Story (A2 Level)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
+        "title": "Slow English By Jamie",
+        "videoId": "n5wsEdsFQpM",
+        "videoTitle": "👽🐴 LEO AND THE ALIEN ANIMALS! 😱🚀 | Slow English Story | Easy English Listening (A2)",
+        "views": 29513,
+        "published": "2026-10-22T10:30:33Z",
+        "subs": 3880,
+        "measured": "2026-11-25",
+        "found": "2026-11-14",
+        "first": "2026-08-22T12:30:14Z",
+        "ageKnown": false,
+        "via": "english listening",
+        "median": 14441,
+        "sample": 6,
+        "steady": true
+      },
+      "id": "en|US|ai_illustrations|english listening",
+      "baseline": 7,
+      "rank": 9.892497495032911,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCTMLr1eimJYEKGBuR8VMQ1Q",
+          "title": "Slow English Stories",
+          "videoId": "xJ8-jUMs_n4",
+          "views": 88785,
+          "measured": "2026-12-07",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UC6qHQlj5afIuW2f6guB0Vqw",
+          "title": "TVAE Daily English",
+          "videoId": "cXNp315vdcg",
+          "views": 341909,
+          "measured": "2026-12-07",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
+          "title": "Slow English By Jamie",
+          "videoId": "n5wsEdsFQpM",
+          "views": 29513,
+          "measured": "2026-11-25",
+          "strong": true,
+          "titles": 6
+        },
+        {
+          "id": "UCas2wCEuK0sistpGna3Kbsw",
+          "title": "Izi English Dailly",
+          "videoId": "1fCinX3XS1I",
+          "views": 150477,
+          "measured": "2026-11-25",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "history",
+      "label": "Военная история и быт солдат разных эпох · vie chaque",
+      "language": "fr",
+      "country": "FR",
+      "format": "ai_illustrations",
+      "query": "vie chaque",
+      "queries": [
+        "vie chaque",
+        "Ta vie à chaque niveau comme Chevalier de la Guerre de Cent Ans",
+        "Ta vie à chaque grade de la GARDE ROYALE BRITANNIQUE"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCbS8g9a-viYLX6bgTZ2X_ng",
+        "title": "Mode Carrière",
+        "videoId": "5OyA-MjGKNg",
+        "videoTitle": "Ta vie à chaque niveau comme Chevalier de la Guerre de Cent Ans",
+        "views": 5179,
+        "published": "2026-11-02T16:00:25Z",
+        "subs": 1410,
+        "measured": "2026-11-23",
+        "found": "2026-11-08",
+        "first": "2026-10-02T15:26:30Z",
+        "ageKnown": false,
+        "via": "vie chaque",
+        "median": 4592,
+        "sample": 4,
+        "steady": true
+      },
+      "id": "fr|FR|ai_illustrations|vie chaque",
+      "baseline": 4.5,
+      "rank": 9.727000651528083,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCbS8g9a-viYLX6bgTZ2X_ng",
+          "title": "Mode Carrière",
+          "videoId": "5OyA-MjGKNg",
+          "views": 5179,
+          "measured": "2026-11-23",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCE3LWmKmzZ5TEMpEsw9hF-A",
+          "title": "Matricule 001",
+          "videoId": "LrPy_XRHO2E",
+          "views": 6371,
+          "measured": "2026-11-23",
+          "strong": false,
+          "titles": 8
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "disasters",
+      "label": "Опасные моменты и аварии на видео · incredible filmed",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "incredible filmed",
+      "queries": [
+        "incredible filmed",
+        "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | 2026 New Update",
+        "Incredible Moments Caught on Camera | Moments Filmed Seconds Before Disasters | BEST OF MONTH"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
+        "title": "NOW INCREDIBLE MOMENTS",
+        "videoId": "hAHOYzZxeQI",
+        "videoTitle": "Incredible Moments Caught On Camera | Moments Filmed Seconds Before Disasters #N93",
+        "views": 7854,
+        "published": "2026-11-15T11:16:32Z",
+        "subs": 1030,
+        "measured": "2026-11-23",
+        "found": "2026-11-23",
+        "first": "2026-09-24T11:16:18Z",
+        "ageKnown": false,
+        "via": "incredible filmed",
+        "median": 4016,
+        "sample": 15,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|incredible filmed",
+      "baseline": 7,
+      "rank": 9.640250946720865,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC8qkaVdjEiOAmvn_smgMsEw",
+          "title": "FAST - Incredible Moments",
+          "videoId": "9hOuA6OruS0",
+          "views": 159,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCVdBLp4IEnLkoaufU48aWHg",
+          "title": "WOW Nature ",
+          "videoId": "dkW4t2zGFQA",
+          "views": 658,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 8
+        },
+        {
+          "id": "UCCSkeBWuacmzuE6A9jsdtWQ",
+          "title": "NOW INCREDIBLE MOMENTS",
+          "videoId": "hAHOYzZxeQI",
+          "views": 7854,
+          "measured": "2026-11-23",
+          "strong": true,
+          "titles": 18
+        },
+        {
+          "id": "UC6aTRcVR6d-H80WNzY058Sg",
+          "title": "WLS Zone",
+          "videoId": "MQi-OiReNrc",
+          "views": 27107,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCl4GbFls9v3XHDl_upFGmlw",
+          "title": "Moments Worldwide",
+          "videoId": "ewkvf8lggww",
+          "views": 2178,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 4
+        },
+        {
+          "id": "UCbC566Q-SvlHIc8LTjcsRlg",
+          "title": "GOHA - Moments",
+          "videoId": "CVvDA6pbb8s",
+          "views": 2471,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 5
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "fashion",
+      "label": "Стиль и причёски для женщин 50+ · over look",
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "query": "over look",
+      "queries": [
+        "over look",
+        "The 6 Skirts Making Women Over 60 Look Older",
+        "7 Haircuts That Make Women Over 50 Look Younger & More Elegant (Stylists Won't Tell You This!)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCSYCtuNMFlSPPLuhoc6HUag",
+        "title": "Ageless elegant wardrobe",
+        "videoId": "8oY1yM63YsQ",
+        "videoTitle": "7 Haircuts That Make Women Over 50 Look Younger & More Elegant (Stylists Won't Tell You This!)",
+        "views": 6219,
+        "published": "2026-11-18T21:09:41Z",
+        "subs": 344,
+        "measured": "2026-12-09",
+        "found": "2026-12-09",
+        "first": "2026-11-09T21:00:24Z",
+        "ageKnown": false,
+        "via": "over look",
+        "median": 1825.5,
+        "sample": 6,
+        "steady": true
+      },
+      "id": "en|US|ai_video|over look",
+      "baseline": 7,
+      "rank": 9.418631388646007,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCgcDqGnrlH7Okj_x8c0ARkQ",
+          "title": "Ageless Silver Chic",
+          "videoId": "Hif1N146gXs",
+          "views": 1230,
+          "measured": "2026-12-09",
+          "strong": false,
+          "titles": 4
+        },
+        {
+          "id": "UCSYCtuNMFlSPPLuhoc6HUag",
+          "title": "Ageless elegant wardrobe",
+          "videoId": "8oY1yM63YsQ",
+          "views": 6219,
+          "measured": "2026-12-09",
+          "strong": true,
+          "titles": 7
+        },
+        {
+          "id": "UCf9O3MaUZAXbUeb5LllhekA",
+          "title": "Stylish60plus",
+          "videoId": "0sphWkmV1uk",
+          "views": 9609,
+          "measured": "2026-11-26",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UC35JHXEfvrb62DZpbmSs-Ww",
+          "title": "Style In Her Prime",
+          "videoId": "mz5QKadrEAM",
+          "views": 10721,
+          "measured": "2026-11-22",
+          "strong": false,
+          "titles": 4
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCgcDqGnrlH7Okj_x8c0ARkQ",
+          "title": "Ageless Silver Chic",
+          "topic": "Стиль и гардероб для женщин 50+",
+          "videoId": "eI7jFPSzNDs",
+          "videoTitle": "Over 60? Stop Wearing the Wrong Shoes With Your Jeans! 7 Elegant Picks",
+          "measured": "2026-12-09",
+          "subs": 785,
+          "matching": 0
+        },
+        {
+          "id": "UCf9O3MaUZAXbUeb5LllhekA",
+          "title": "Stylish60plus",
+          "topic": "Мода и стиль для женщин 60+",
+          "videoId": "RjTVuQslUsI",
+          "videoTitle": "10 MORE Things French Women Over 60 Never Wear And What They Wear INSTEAD!",
+          "measured": "2026-11-26",
+          "subs": 53500,
+          "matching": 0
+        },
+        {
+          "id": "UCqR-PbaWWIKtOukQ2Y4U4NQ",
+          "title": "Timeless Parisienne",
+          "topic": "элегантный французский стиль для зрелых женщин",
+          "videoId": "gx6yXi-KMms",
+          "videoTitle": "Stop Wearing Beige Head to Toe: 8 Color Pairs French Women Over 60 Wear Instead",
+          "measured": "2026-11-26",
+          "subs": 534,
+          "matching": 0
+        },
+        {
+          "id": "UC35JHXEfvrb62DZpbmSs-Ww",
+          "title": "Style In Her Prime",
+          "topic": "Мода и стиль для женщин за 60",
+          "videoId": "N_XF7Z1MPyc",
+          "videoTitle": "The Only 7 Accessories You Need All Winter (The French Way, 60+)",
+          "measured": "2026-11-22",
+          "subs": 19500,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "health",
+      "label": "Долголетие и здоровье пожилых · peanut butter",
+      "language": "en",
+      "country": "US",
+      "format": "ai_images",
+      "query": "peanut butter",
+      "queries": [
+        "peanut butter",
+        "PEANUT BUTTER: This Is What Happens to Your KIDNEYS When You Eat It",
+        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day? DR William li"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCS7UGc9LGKAc6HfbiCHip3w",
+        "title": "Wellness Secrets Hub",
+        "videoId": "Qv4wE8N31QI",
+        "videoTitle": "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day? DR William li",
+        "views": 30915,
+        "published": "2026-11-19T13:16:50Z",
+        "subs": 3620,
+        "measured": "2026-12-16",
+        "found": "2026-11-29",
+        "first": "2026-11-14T10:35:21Z",
+        "ageKnown": false,
+        "via": "peanut butter",
+        "median": 15598.5,
+        "sample": 2,
+        "steady": false
+      },
+      "id": "en|US|ai_images|peanut butter",
+      "baseline": 10,
+      "rank": 9.388913388078162,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCGrkYlKqpaIVzVs5TD__E0g",
+          "title": "Health Science Lab",
+          "videoId": "q-bFDdJaFdQ",
+          "views": 125,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCS7UGc9LGKAc6HfbiCHip3w",
+          "title": "Wellness Secrets Hub",
+          "videoId": "Qv4wE8N31QI",
+          "views": 30915,
+          "measured": "2026-12-16",
+          "strong": true,
+          "titles": 2
+        },
+        {
+          "id": "UCTm1C8xloAwnX5ahY1Glxhg",
+          "title": "Golden Health",
+          "videoId": "dJwKMtQpA4c",
+          "views": 1213,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCGrkYlKqpaIVzVs5TD__E0g",
+          "title": "Health Science Lab",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "bkW_7UJeWKU",
+          "videoTitle": "Doctor Reveals: The #1 Best Fruit to Eat for Healthy Eyesight!",
+          "measured": "2026-12-16",
+          "subs": 3730,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "travel",
+      "label": "Жизнь в трущобах и необычные места мира · won believe",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "won believe",
+      "queries": [
+        "won believe",
+        "WONDERS OF BELGIUM | Incredible Places You Won't Believe Actually Exist | 4K",
+        "THE WORLD'S MOST DANGEROUS RAILWAYS You Won't Believe Exist | Impossible Places | 4K Documentary"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCGqj0e-lo5uwbIAIcOa7CFw",
+        "title": "Life Documentary",
+        "videoId": "Aj6_V3D9DPs",
+        "videoTitle": "Real Life in Asia’s CHEAPEST Country: You WON’T BELIEVE What Just $10 Can Buy!",
+        "views": 17650,
+        "published": "2026-11-24T02:09:53Z",
+        "subs": 2880,
+        "measured": "2026-12-06",
+        "found": "2026-11-28",
+        "first": "2026-11-21T13:10:47Z",
+        "ageKnown": false,
+        "via": "won believe",
+        "median": 17650,
+        "sample": 1,
+        "steady": false
+      },
+      "id": "en|US|stock_footage|won believe",
+      "baseline": 9,
+      "rank": 9.353089297204077,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCzpX0PBuVbaMGtQeHvLRAFw",
+          "title": "Imagine Travels Channel",
+          "videoId": "bOLU-xeGOzw",
+          "views": 1609,
+          "measured": "2026-12-17",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCJSNtGRYjv07B1MPftnYoxg",
+          "title": "Planet Travel TV",
+          "videoId": "TQtxaGyrEYQ",
+          "views": 47020,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCCNxk9rGXI-1_0u5y2Zr6QA",
+          "title": "Global Life Insights",
+          "videoId": "Q4mU8paMcOo",
+          "views": 19162,
+          "measured": "2026-12-06",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCGqj0e-lo5uwbIAIcOa7CFw",
+          "title": "Life Documentary",
+          "videoId": "Aj6_V3D9DPs",
+          "views": 17650,
+          "measured": "2026-12-06",
+          "strong": true,
+          "titles": 1
+        },
+        {
+          "id": "UCEHxxk0KHrXOqf2UbeBKRvA",
+          "title": "Medulla Travel",
+          "videoId": "YmHIGxzTCIo",
+          "views": 168232,
+          "measured": "2026-11-25",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UC0OtVCbtvRfBb5pPXZKid8Q",
+          "title": "Hidden Washington",
+          "videoId": "DGGmxt4__ag",
+          "views": 72803,
+          "measured": "2026-11-25",
+          "strong": false,
+          "titles": 1
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "animals",
+      "label": "ИИ-истории и битвы диких животных · aguila real",
+      "language": "es",
+      "country": "ES",
+      "format": "ai_video",
+      "query": "aguila real",
+      "queries": [
+        "aguila real",
+        "Un Aguilucho De Águila Real Cae Junto A Un Lince Canadiense. Entonces Su Madre Se Lanza",
+        "¡ÁGUILA REAL, LEOPARDO y LOBOS! Una Madre Lucha por Salvar a su Cría"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCCJkXUsGKeyRAgVI4CoND5A",
+        "title": "Risco Salvaje",
+        "videoId": "E5bppXkm7V8",
+        "videoTitle": "Un Aguilucho De Águila Real Cae Junto A Un Lince Canadiense. Entonces Su Madre Se Lanza",
+        "views": 92063,
+        "published": "2026-11-18T12:02:13Z",
+        "subs": 2730,
+        "measured": "2026-12-16",
+        "found": "2026-12-16",
+        "first": "2026-11-14T15:01:08Z",
+        "ageKnown": true,
+        "via": "aguila real",
+        "median": 25041,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "es|ES|ai_video|aguila real",
+      "baseline": 3.5,
+      "rank": 9.2078383340024,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCCJkXUsGKeyRAgVI4CoND5A",
+          "title": "Risco Salvaje",
+          "videoId": "E5bppXkm7V8",
+          "views": 92063,
+          "measured": "2026-12-16",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCbmMDHTVmGFMdmDTVHI0TIQ",
+          "title": "Fieraverso",
+          "videoId": "YKcaNkPsbAs",
+          "views": 9193,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "gaming",
+      "label": "Лор и рейтинги Warhammer 40K · warhammer 40k",
+      "language": "es",
+      "country": "ES",
+      "format": "2d_animation",
+      "query": "warhammer 40k",
+      "queries": [
+        "warhammer 40k",
+        "¿Qué Pasa Si una Niña Humana Crece Entre Necrones? — La Mano de Metal Le Da Cuerda (Warhammer 40K)",
+        "¿Qué pasaría si el Doom Slayer llegara a Warhammer 40K? El Único al que los Demonios Temen..."
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCDLGuEFXK7aajLXfX8DN3Xw",
+        "title": "Escalón 41",
+        "videoId": "k2R7VSGaRxQ",
+        "videoTitle": "¿Qué pasaría si el Doom Slayer llegara a Warhammer 40K? El Único al que los Demonios Temen...",
+        "views": 27931,
+        "published": "2026-11-03T21:20:13Z",
+        "subs": 2050,
+        "measured": "2026-11-23",
+        "found": "2026-11-23",
+        "first": "2026-09-10T17:12:30Z",
+        "ageKnown": true,
+        "via": "warhammer 40k",
+        "median": 14647,
+        "sample": 9,
+        "steady": true
+      },
+      "id": "es|ES|2d_animation|warhammer 40k",
+      "baseline": 3,
+      "rank": 8.47693430111796,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCB-YketvCHChxbeafN0GDew",
+          "title": "Nivel 1",
+          "videoId": "nry5llQnd_s",
+          "views": 16942,
+          "measured": "2026-11-23",
+          "strong": false,
+          "titles": 12
+        },
+        {
+          "id": "UCDLGuEFXK7aajLXfX8DN3Xw",
+          "title": "Escalón 41",
+          "videoId": "k2R7VSGaRxQ",
+          "views": 27931,
+          "measured": "2026-11-23",
+          "strong": true,
+          "titles": 10
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "health",
+      "label": "Здоровье и долголетие для пожилых · doctor explains",
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "query": "doctor explains",
+      "queries": [
+        "doctor explains",
+        "Doctor Explains: What Happens to Your Body When You Eat Peanut Butter Every Day?",
+        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCBnkx1IgqNmzr-It0ssTonw",
+        "title": "Vitality 60+",
+        "videoId": "xWmA7gSWtG0",
+        "videoTitle": "Stool STUCK in the Rectum! What is it and what to do Doctor Explains",
+        "views": 1391,
+        "published": "2026-11-08T19:00:17Z",
+        "subs": 351,
+        "measured": "2026-11-29",
+        "found": "2026-11-29",
+        "first": "2026-11-02T18:59:38Z",
+        "ageKnown": true,
+        "via": "doctor explains",
+        "median": 1346,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|2d_animation|doctor explains",
+      "baseline": 10,
+      "rank": 8.45759184752344,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+          "title": "Clinical Senior Health ",
+          "videoId": "PpM9uCQvPxc",
+          "views": 190,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "videoId": "9QuKOeAg3cI",
+          "views": 38037,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCds8gI2_XbjQhBsCnlRsUGA",
+          "title": " Dr. Hargrove",
+          "videoId": "0EiGneRJpnU",
+          "views": 522,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCBnkx1IgqNmzr-It0ssTonw",
+          "title": "Vitality 60+",
+          "videoId": "xWmA7gSWtG0",
+          "views": 1391,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+          "title": "Aging Strong Today",
+          "videoId": "T5L--xSaKdw",
+          "views": 224,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+          "title": "Robert Senior Health",
+          "videoId": "APHl38hIgIU",
+          "views": 312,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCevoDidj5IcTYqL_w28p9GQ",
+          "title": "Ageless Health",
+          "videoId": "OawOLRXy-5U",
+          "views": 114,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCtdjBmg3xjAMFkE_m677pFg",
+          "title": "Dr. Edward Mitchell",
+          "videoId": "m3ab6APX9BI",
+          "views": 3081,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+          "title": "Simple Health Lab",
+          "videoId": "vATx4jKBOvw",
+          "views": 232053,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
+          "title": "Dr. Nolan SeniorCare",
+          "videoId": "B6EVOOw6vmA",
+          "views": 223,
+          "measured": "2026-11-20",
+          "strong": false,
+          "titles": 5
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCdQNSi85JONN4kmNlUry_cQ",
+          "title": "Strong Roots After 60 ",
+          "topic": "Здоровье и долголетие для пожилых людей",
+          "videoId": "d6rXw-8hVd8",
+          "videoTitle": "12 FRUIT PROTEINS That Build Muscle 1,000,000x Better Than Eggs After 65",
+          "measured": "2026-12-04",
+          "subs": 313,
+          "matching": 0
+        },
+        {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "topic": "Здоровье и привычки для пожилых",
+          "videoId": "ay_OCgkNZnI",
+          "videoTitle": "Forget Sardines: 4 Canned Superfoods to Build Muscle & Stop Sarcopenia After 60",
+          "measured": "2026-12-03",
+          "subs": 9220,
+          "matching": 0
+        },
+        {
+          "id": "UC7OBF_61DDfI9EmIME3HH6w",
+          "title": "Dr. John Senior",
+          "topic": "Здоровье и долголетие для пожилых людей",
+          "videoId": "SxSqELb6u2E",
+          "videoTitle": "The Hardest Stage of Life Is Between 65 and 75. Here’s Why!",
+          "measured": "2026-11-29",
+          "subs": 249,
+          "matching": 0
+        },
+        {
+          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+          "title": "Robert Senior Health",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "X1rV5MyIn7k",
+          "videoTitle": "The Deadly Sleeping Mistake 100% Seniors Make Every Night | Best Sleeping Position After 60",
+          "measured": "2026-11-29",
+          "subs": 225,
+          "matching": 0
+        },
+        {
+          "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
+          "title": "Senior Health Secrets",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "HEgOvc6xKqI",
+          "videoTitle": "The #1 Seed That Supports Aging Eyes — Eat This Every Morning",
+          "measured": "2026-11-29",
+          "subs": 233,
+          "matching": 0
+        },
+        {
+          "id": "UCevoDidj5IcTYqL_w28p9GQ",
+          "title": "Ageless Health",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "qF6Yo0aohgY",
+          "videoTitle": "How High Is TOO HIGH for Blood Pressure After 65 - Cardiologist Reveals The REAL Danger Zone",
+          "measured": "2026-11-29",
+          "subs": 215,
+          "matching": 0
+        }
+      ]
+    },
+    {
       "anchor": {
         "id": "UC4hSUooV6lgML6PjNA1rsgA",
         "title": "Cruise Ship Uncovered",
@@ -2472,74 +5077,82 @@
     },
     {
       "anchor": {
-        "id": "UCGRddBPKRrpAHGcEaDF9adw",
-        "title": "USA Property Hunter",
-        "subs": 2040,
-        "videoId": "eIR5-DBde4Q",
-        "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
-        "views": 136382,
-        "published": "2026-12-01T17:02:09Z",
-        "first": "2026-11-10T18:45:18Z",
-        "ageKnown": false,
-        "measured": "2026-12-11",
-        "found": "2026-12-07",
-        "via": "nobody wants these cheap florida farmhouses",
-        "baseline": 1262.5,
-        "median": 5605,
-        "sample": 10,
-        "steady": true,
+        "id": "UCNhHkXnPWIV3fI7UmhmEZqQ",
+        "title": "Uncommon Families",
+        "subs": 7450,
+        "videoId": "lfwzfvqJCI8",
+        "videoTitle": "What Happened to the Hatfields and McCoys? Their Descendants Today",
+        "views": 182016,
+        "published": "2026-11-29T16:29:34Z",
+        "first": "2026-09-01T20:00:19Z",
+        "ageKnown": true,
+        "measured": "2026-12-12",
+        "found": "2026-12-11",
+        "via": "the real story of the von",
+        "baseline": 8094,
+        "median": 4581,
+        "sample": 9,
+        "steady": false,
         "jump": true,
         "breakout": true
       },
       "language": "en",
       "country": "US",
       "format": "photos_stock",
-      "niche": "real_estate",
-      "label": "Дешевая недвижимость и земля в США",
+      "niche": "history",
+      "label": "Истории необычных семей и династий",
       "queries": [
-        "cheap homes with land",
-        "cheap rural land USA",
-        "cheap houses with land"
+        "what happened descendants",
+        "historical family mysteries",
+        "famous families history"
       ],
       "source": "tube",
       "refined": true,
-      "id": "en|US|photos_stock|cheap homes with land",
-      "query": "cheap homes with land",
-      "baseline": 14,
+      "id": "en|US|photos_stock|what happened descendants",
+      "query": "what happened descendants",
+      "baseline": 6,
       "examples": [],
-      "rank": 9.83157495245853,
-      "peers": [
-        {
-          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-          "title": "Cheap Acres Australia",
-          "topic": "Дешёвые дома и земля в Австралии",
-          "videoId": "0m-PB4jVSnM",
-          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
-          "measured": "2026-12-07",
-          "subs": 668,
-          "matching": 6
-        },
-        {
-          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
-          "title": "Property Room",
-          "topic": "Дешёвая земля и фермы",
-          "videoId": "Zsy1JzQz_u8",
-          "videoTitle": "Cheap American Homes With a Famous Past — And Nobody Wants Them",
-          "measured": "2026-12-11",
-          "subs": 2260,
-          "matching": 5
-        },
-        {
-          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
-          "title": "Dirt Cheap America",
-          "topic": "Дешевые дома и земля в США",
-          "videoId": "EHdt34akbyI",
-          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
-          "measured": "2026-12-11",
-          "subs": 1410,
-          "matching": 4
-        }
-      ]
+      "rank": 8.405375013655014
+    },
+    {
+      "anchor": {
+        "id": "UCDr87nnBoHk5x0It0J0FOCA",
+        "title": "Teslas Warning",
+        "subs": 9710,
+        "videoId": "Br_OARynPc0",
+        "videoTitle": "Demons Are Not What The Church Teaches — Tesla Explained What They Really Do To You",
+        "views": 470947,
+        "published": "2026-12-08T21:00:18Z",
+        "first": "2026-09-07T14:39:54Z",
+        "ageKnown": true,
+        "measured": "2026-12-12",
+        "found": "2026-12-12",
+        "via": "demons of the bible explained",
+        "baseline": 10728,
+        "median": 21710.5,
+        "sample": 6,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "GB",
+      "format": "stock_footage",
+      "niche": "religion",
+      "label": "Эзотерические теории об одержимости и духах",
+      "queries": [
+        "demon signs spiritual warfare",
+        "Nikola Tesla demon spirits",
+        "evil spirits warning signs"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|GB|stock_footage|demon signs spiritual warfare",
+      "query": "demon signs spiritual warfare",
+      "baseline": 6,
+      "examples": [],
+      "rank": 11.694616041590264,
+      "peers": []
     },
     {
       "anchor": {
@@ -2620,6 +5233,57 @@
       "examples": [],
       "rank": 10.87820278622168,
       "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCget5qZuzYkFjNNPlUaHhDw",
+        "title": "GEPA Drama",
+        "subs": 1570,
+        "videoId": "Nj-dtqFg2tg",
+        "videoTitle": "His Bride's Mother Threw an Apron at His Mom and Ordered Her to Serve at His Own Wedding",
+        "views": 88708,
+        "published": "2026-12-01T15:00:20Z",
+        "first": "2026-11-22T17:07:11Z",
+        "ageKnown": true,
+        "measured": "2026-12-12",
+        "found": "2026-12-12",
+        "via": "she opened a restaurant in the",
+        "baseline": 56860,
+        "median": 60552.5,
+        "sample": 4,
+        "steady": true,
+        "jump": false,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "pov_stories",
+      "label": "Истории мести и предательства в семье",
+      "queries": [
+        "cheating husband revenge story",
+        "mother in law drama",
+        "betrayal karma stories"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|ai_video|cheating husband revenge story",
+      "query": "cheating husband revenge story",
+      "baseline": 6.5,
+      "examples": [],
+      "rank": 9.759682276833608,
+      "peers": [
+        {
+          "id": "UC7Upp0hHBvb23_MIkPYDTLw",
+          "title": "Vein Drama",
+          "topic": "Кинематографичные AI-драмы и истории о мести",
+          "videoId": "LnB1F5zD6u0",
+          "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
+          "measured": "2026-11-28",
+          "subs": 3320,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -4695,6 +7359,676 @@
           "title": "Moto Care Harley"
         }
       ],
+      "partial": true
+    },
+    "en|US|2d_animation|cardiologist warns": {
+      "version": 4,
+      "item": {
+        "niche": "health",
+        "label": "Здоровье и привычки для пожилых · cardiologist warns",
+        "language": "en",
+        "country": "US",
+        "format": "2d_animation",
+        "query": "cardiologist warns",
+        "queries": [
+          "cardiologist warns",
+          "Cardiologist Warns: NEVER Do These 3 Morning Habits After 50 — Your Heart Is at Risk!",
+          "Cardiologist Warns: ALL Seniors Still Do This Every Morning Without Realizing the HIDDEN Danger!"
+        ],
+        "source": "tube",
+        "anchor": {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "videoId": "xPJSHgaN5ag",
+          "videoTitle": "Cardiologist Warns: ALL Seniors Still Do This Every Morning Without Realizing the HIDDEN Danger!",
+          "views": 554341,
+          "published": "2026-11-27T00:00:23Z",
+          "subs": 9220,
+          "measured": "2026-12-03",
+          "found": "2026-12-03",
+          "first": "2026-10-24T20:08:47Z",
+          "ageKnown": false,
+          "via": "cardiologist warns",
+          "median": 1630,
+          "sample": 1,
+          "steady": false
+        },
+        "id": "en|US|2d_animation|cardiologist warns",
+        "baseline": 10,
+        "rank": 11.360476996365865,
+        "mined": true,
+        "sample": [
+          {
+            "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+            "title": "Clinical Senior Health ",
+            "videoId": "7UQugbeGM1I",
+            "views": 82,
+            "measured": "2026-12-08",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+            "title": "Healthy Life Secrets",
+            "videoId": "xPJSHgaN5ag",
+            "views": 554341,
+            "measured": "2026-12-03",
+            "strong": true,
+            "titles": 2
+          },
+          {
+            "id": "UCBnkx1IgqNmzr-It0ssTonw",
+            "title": "Vitality 60+",
+            "videoId": "20RIZvKw4Ko",
+            "views": 92,
+            "measured": "2026-11-29",
+            "strong": false,
+            "titles": 1
+          },
+          {
+            "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+            "title": "Aging Strong Today",
+            "videoId": "qdZNVk4UyaE",
+            "views": 84,
+            "measured": "2026-11-29",
+            "strong": false,
+            "titles": 1
+          },
+          {
+            "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+            "title": "Robert Senior Health",
+            "videoId": "BXMl410dFP8",
+            "views": 152,
+            "measured": "2026-11-29",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCfouvg3tcucJ0zbga3TSCUA",
+            "title": "Aging Strong",
+            "videoId": "y16g_SJDviA",
+            "views": 100,
+            "measured": "2026-11-29",
+            "strong": false,
+            "titles": 1
+          },
+          {
+            "id": "UCevoDidj5IcTYqL_w28p9GQ",
+            "title": "Ageless Health",
+            "videoId": "_551tAuvZSk",
+            "views": 4170,
+            "measured": "2026-11-29",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCtdjBmg3xjAMFkE_m677pFg",
+            "title": "Dr. Edward Mitchell",
+            "videoId": "raoN4tf21ic",
+            "views": 25848,
+            "measured": "2026-11-29",
+            "strong": true,
+            "titles": 5
+          },
+          {
+            "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+            "title": "Simple Health Lab",
+            "videoId": "EPWC-VfkeG0",
+            "views": 22954,
+            "measured": "2026-11-29",
+            "strong": false,
+            "titles": 1
+          },
+          {
+            "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
+            "title": "Dr. Nolan SeniorCare",
+            "videoId": "YXN3Pe-LJqc",
+            "views": 254,
+            "measured": "2026-11-20",
+            "strong": false,
+            "titles": 3
+          }
+        ],
+        "examples": [],
+        "peers": [
+          {
+            "id": "UCdQNSi85JONN4kmNlUry_cQ",
+            "title": "Strong Roots After 60 ",
+            "topic": "Здоровье и долголетие для пожилых людей",
+            "videoId": "d6rXw-8hVd8",
+            "videoTitle": "12 FRUIT PROTEINS That Build Muscle 1,000,000x Better Than Eggs After 65",
+            "measured": "2026-12-04",
+            "subs": 313,
+            "matching": 0
+          },
+          {
+            "id": "UCBnkx1IgqNmzr-It0ssTonw",
+            "title": "Vitality 60+",
+            "topic": "Здоровье и долголетие для пожилых",
+            "videoId": "kq6ckFdkzLA",
+            "videoTitle": "SENIORS: Drink THIS Instead Of Water And Never Wake Up To Pee At Night! | Senior Health Tips!",
+            "measured": "2026-11-29",
+            "subs": 351,
+            "matching": 0
+          },
+          {
+            "id": "UC7OBF_61DDfI9EmIME3HH6w",
+            "title": "Dr. John Senior",
+            "topic": "Здоровье и долголетие для пожилых людей",
+            "videoId": "SxSqELb6u2E",
+            "videoTitle": "The Hardest Stage of Life Is Between 65 and 75. Here’s Why!",
+            "measured": "2026-11-29",
+            "subs": 249,
+            "matching": 0
+          },
+          {
+            "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+            "title": "Robert Senior Health",
+            "topic": "Здоровье и долголетие для пожилых",
+            "videoId": "X1rV5MyIn7k",
+            "videoTitle": "The Deadly Sleeping Mistake 100% Seniors Make Every Night | Best Sleeping Position After 60",
+            "measured": "2026-11-29",
+            "subs": 225,
+            "matching": 0
+          },
+          {
+            "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
+            "title": "Senior Health Secrets",
+            "topic": "Здоровье и долголетие для пожилых",
+            "videoId": "HEgOvc6xKqI",
+            "videoTitle": "The #1 Seed That Supports Aging Eyes — Eat This Every Morning",
+            "measured": "2026-11-29",
+            "subs": 233,
+            "matching": 0
+          },
+          {
+            "id": "UCevoDidj5IcTYqL_w28p9GQ",
+            "title": "Ageless Health",
+            "topic": "Здоровье и долголетие для пожилых",
+            "videoId": "qF6Yo0aohgY",
+            "videoTitle": "How High Is TOO HIGH for Blood Pressure After 65 - Cardiologist Reveals The REAL Danger Zone",
+            "measured": "2026-11-29",
+            "subs": 215,
+            "matching": 0
+          }
+        ]
+      },
+      "date": "2026-12-19T09:22:33.663Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T09:22:33.663Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 10,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": true,
+      "topical": 0,
+      "orderedSearches": [
+        "cardiologist warns",
+        "cardiologist warns",
+        "Cardiologist Warns: NEVER Do These 3 Morning Habits After 50 — Your Heart Is at Risk!",
+        "Cardiologist Warns: ALL Seniors Still Do This Every Morning Without Realizing the HIDDEN Danger!",
+        "Cardiologist Warns: ALL Seniors Still Do This Every Morning Without Realizing the",
+        "Cardiologist Warns: These 5 Morning Habits Are Triggering Heart Attacks After 50!"
+      ],
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 48,
+      "eligible": 153,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 1,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": true
+    },
+    "en|US|photos_stock|homes land": {
+      "version": 4,
+      "item": {
+        "niche": "real_estate",
+        "label": "Дешёвые дома и земля в США · homes land",
+        "language": "en",
+        "country": "US",
+        "format": "photos_stock",
+        "query": "homes land",
+        "queries": [
+          "homes land",
+          "Nobody Is Buying These Cheap Homes With Land Under $100K — And It’s Not the Price",
+          "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)"
+        ],
+        "source": "tube",
+        "anchor": {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "videoId": "eIR5-DBde4Q",
+          "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
+          "views": 136382,
+          "published": "2026-12-01T17:02:09Z",
+          "subs": 2040,
+          "measured": "2026-12-11",
+          "found": "2026-12-07",
+          "first": "2026-11-10T18:45:18Z",
+          "ageKnown": false,
+          "via": "homes land",
+          "median": 924,
+          "sample": 9,
+          "steady": false
+        },
+        "id": "en|US|photos_stock|homes land",
+        "baseline": 14,
+        "rank": 11.887336426193336,
+        "mined": true,
+        "sample": [
+          {
+            "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+            "title": "Property Room",
+            "videoId": "qRdwZMpqMLE",
+            "views": 923,
+            "measured": "2026-12-11",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCGRddBPKRrpAHGcEaDF9adw",
+            "title": "USA Property Hunter",
+            "videoId": "eIR5-DBde4Q",
+            "views": 136382,
+            "measured": "2026-12-11",
+            "strong": true,
+            "titles": 15
+          },
+          {
+            "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+            "title": "Dirt Cheap America",
+            "videoId": "j3UX7Wb2p0Y",
+            "views": 393,
+            "measured": "2026-12-11",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+            "title": "Cheap Acres Australia",
+            "videoId": "uDntHFVYldI",
+            "views": 36469,
+            "measured": "2026-12-07",
+            "strong": true,
+            "titles": 1
+          }
+        ],
+        "examples": [],
+        "peers": [
+          {
+            "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+            "title": "Dirt Cheap America",
+            "topic": "Дешевые дома и земля в США",
+            "videoId": "EHdt34akbyI",
+            "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+            "measured": "2026-12-11",
+            "subs": 1410,
+            "matching": 0
+          },
+          {
+            "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
+            "title": "Cheap Acres Australia",
+            "topic": "Дешёвые дома и земля в Австралии",
+            "videoId": "0m-PB4jVSnM",
+            "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
+            "measured": "2026-12-07",
+            "subs": 668,
+            "matching": 0
+          }
+        ]
+      },
+      "date": "2026-12-19T09:22:40.496Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T09:22:40.496Z",
+        "entrants": [
+          {
+            "id": "UCgpY2sEMC28GeG7qqAghhqw",
+            "title": "Cheap Land homes USA",
+            "state": "low",
+            "ordinary": 1181,
+            "firstInNiche": "2026-11-13T21:30:34.000Z"
+          },
+          {
+            "id": "UCaA8V9ZUG8hpcbcPrVz1Ekw",
+            "title": "Penny Acre Houses",
+            "state": "low",
+            "ordinary": 220,
+            "firstInNiche": "2026-10-18T12:23:27.000Z"
+          },
+          {
+            "id": "UCZOYL0KIcEea8blBl3kLwMQ",
+            "title": "PropertyVista",
+            "state": "low",
+            "ordinary": 83,
+            "firstInNiche": "2026-09-27T05:57:13.000Z"
+          },
+          {
+            "id": "UCZlV6B7GEKS5ml-aBg8vh0A",
+            "title": "PropertyTrail",
+            "state": "low",
+            "ordinary": 121,
+            "firstInNiche": "2026-09-26T14:43:01.000Z"
+          }
+        ],
+        "rivals": 4,
+        "growing": 0,
+        "comparable": 4,
+        "unknown": 0,
+        "unknownFormat": 3,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 14,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 1
+      },
+      "independent": true,
+      "topical": 9,
+      "orderedSearches": [
+        "homes land",
+        "homes land",
+        "Nobody Is Buying These Cheap Homes With Land Under $100K — And It’s Not the Price",
+        "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
+        "Nobody Is Buying These Cheap Farmhouses With Acreage — Here's Why They're",
+        "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why"
+      ],
+      "inspected": 4,
+      "uncertain": [
+        {
+          "id": "UCp7vo4fT6sy6TU0Sfyl_7hQ",
+          "title": "America Decoded",
+          "video": "rd3-0sXub0U"
+        },
+        {
+          "id": "UCYu8w-v_qomvssq7Q-iJgRg",
+          "title": "Affordable Canada",
+          "video": "nPLObOazBhI"
+        },
+        {
+          "id": "UC9WS_6jB4QEgrNl4nWqjweQ",
+          "title": "US Houses",
+          "video": "Tbi3EXuOQB8"
+        }
+      ],
+      "checked": 38,
+      "eligible": 38,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 5,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCgpY2sEMC28GeG7qqAghhqw",
+          "title": "Cheap Land homes USA"
+        },
+        {
+          "id": "UCaA8V9ZUG8hpcbcPrVz1Ekw",
+          "title": "Penny Acre Houses"
+        },
+        {
+          "id": "UCZlV6B7GEKS5ml-aBg8vh0A",
+          "title": "PropertyTrail"
+        },
+        {
+          "id": "UCZOYL0KIcEea8blBl3kLwMQ",
+          "title": "PropertyVista"
+        }
+      ],
+      "partial": false
+    },
+    "en|US|ai_illustrations|over look": {
+      "version": 4,
+      "item": {
+        "niche": "fashion",
+        "label": "Стиль и мода для женщин за 60 · over look",
+        "language": "en",
+        "country": "US",
+        "format": "ai_illustrations",
+        "query": "over look",
+        "queries": [
+          "over look",
+          "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+          "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One Is Free)"
+        ],
+        "source": "tube",
+        "anchor": {
+          "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
+          "title": "ELEGANCE AFTER 60.",
+          "videoId": "CLOOB0Pyid0",
+          "videoTitle": "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+          "views": 231686,
+          "published": "2026-11-26T19:50:36Z",
+          "subs": 9530,
+          "measured": "2026-12-17",
+          "found": "2026-12-09",
+          "first": "2026-11-10T23:30:29Z",
+          "ageKnown": false,
+          "via": "over look",
+          "median": 1210,
+          "sample": 3,
+          "steady": false
+        },
+        "id": "en|US|ai_illustrations|over look",
+        "baseline": 7,
+        "rank": 10.541858808861988,
+        "mined": true,
+        "sample": [
+          {
+            "id": "UCZYB8pvmPEfCO3h0vDxh1kA",
+            "title": "ELEGANCE AFTER 60.",
+            "videoId": "CLOOB0Pyid0",
+            "views": 231686,
+            "measured": "2026-12-17",
+            "strong": true,
+            "titles": 3
+          },
+          {
+            "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+            "title": "Ever Chic At 50",
+            "videoId": "T_7cuPe3DXo",
+            "views": 316,
+            "measured": "2026-12-09",
+            "strong": false,
+            "titles": 3
+          },
+          {
+            "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+            "title": "Ageless style guide",
+            "videoId": "2mQAkZUNWBo",
+            "views": 1082,
+            "measured": "2026-11-26",
+            "strong": false,
+            "titles": 4
+          },
+          {
+            "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+            "title": "Classy Over 60",
+            "videoId": "kYYYg8m9yd4",
+            "views": 5594,
+            "measured": "2026-11-26",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+            "title": "EverGrace Style",
+            "videoId": "iw5IjbxzbZs",
+            "views": 763,
+            "measured": "2026-11-26",
+            "strong": false,
+            "titles": 4
+          }
+        ],
+        "examples": [],
+        "peers": [
+          {
+            "id": "UCBCCodrcrSRDgF0GrEuAMbg",
+            "title": "Ever Chic At 50",
+            "topic": "Стиль и мода для женщин 50+",
+            "videoId": "UnMg2kgUyww",
+            "videoTitle": "DON'T Get the “Granny” Cut! 5 Haircuts That Make Women Over 60 Look Younger Instantly ",
+            "measured": "2026-12-09",
+            "subs": 7880,
+            "matching": 0
+          },
+          {
+            "id": "UCWnwh5PY0yIYQt29e_Wsb0w",
+            "title": "Ageless style guide",
+            "topic": "Стиль и гардероб для женщин 50+",
+            "videoId": "ff6TTPeeahA",
+            "videoTitle": "5 Pants white Women Should Stop Wearing After 50+ (And What to Wear Instead)",
+            "measured": "2026-11-26",
+            "subs": 361,
+            "matching": 0
+          },
+          {
+            "id": "UCO5kOPbA6Jw1Ixv6OJqcVFw",
+            "title": "Classy Over 60",
+            "topic": "Стиль и мода для женщин 60+",
+            "videoId": "3g7aqGZqNrg",
+            "videoTitle": "Women Over 60: These Colors Make You Look Poor, Never Wear Them! (Wear This Instead)",
+            "measured": "2026-11-26",
+            "subs": 713,
+            "matching": 0
+          },
+          {
+            "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
+            "title": "EverGrace Style",
+            "topic": "Стиль и гардероб для женщин за 60",
+            "videoId": "ZsHXoURiAaY",
+            "videoTitle": "The Best Clothing Shapes for Petite Women Over 60 — Look Taller, Elegant & Beautifully Proportioned!",
+            "measured": "2026-11-26",
+            "subs": 2810,
+            "matching": 0
+          }
+        ]
+      },
+      "date": "2026-12-19T09:24:47.560Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T09:24:47.560Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 7,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": true,
+      "topical": 22,
+      "orderedSearches": [
+        "over look",
+        "over look",
+        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and Expensive (No Sequins Needed)",
+        "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One Is Free)",
+        "The 5 Christmas Outfits That Make Women Over 60 Look Elegant and",
+        "9 Fall Wardrobe Swaps That Make Women Over 60 Look Modern (One"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCbSuAqBrybr86OknXeFY71g",
+          "title": "Graceful Melanin Life",
+          "video": "JaXV0spe_8M"
+        },
+        {
+          "id": "UC7Ujr911LpxX8YUIjviRcTQ",
+          "title": "Radiant Woman Official",
+          "video": "jBp4jgYUTVc"
+        },
+        {
+          "id": "UCspJJ7Dh45zZRCMhdO8qhsA",
+          "title": "Parisian Grace",
+          "video": "5svmS_uJuhQ"
+        },
+        {
+          "id": "UCnval1uj2bav73hIXVpqoCQ",
+          "title": "Timeless allure 60 plus ",
+          "video": "uG4E9aIWtUc"
+        },
+        {
+          "id": "UCtx2FhHpPaqjC0wDppA-EBw",
+          "title": "The Wardrobe Mistress",
+          "video": "PjVNzcuJUA8"
+        },
+        {
+          "id": "UCZGxoWm0-0UiesAPQarb01Q",
+          "title": "Melanin Fashion Secrets ",
+          "video": "JIPIsDLCt4M"
+        },
+        {
+          "id": "UCjZNgu5OsQ6Q31gMneTbKIA",
+          "title": "classyafter60",
+          "video": "Edgo7nhiKz8"
+        },
+        {
+          "id": "UC-3WS-nyfXFoM3CGTTO0-hQ",
+          "title": "Ageless Elegance 60+",
+          "video": "caJOoMA-ak8"
+        },
+        {
+          "id": "UC2pIMMfbbavcSMs6vb2fwSw",
+          "title": "Timeless Queens",
+          "video": "2tLR8h2-ctU"
+        },
+        {
+          "id": "UCa9xJmc-1f9FZErv_KFi4jA",
+          "title": "Elegant Beyond 60",
+          "video": "emqfcbe40nk"
+        },
+        {
+          "id": "UCGOW4sxQjd-2EJVr7CcVUIA",
+          "title": "Sylvie Roch Beauty",
+          "video": "oysqvjnBx5E"
+        },
+        {
+          "id": "UC-KKYkHbb0oa-5MZmI9mgKg",
+          "title": "Always In Vogue",
+          "video": "bcvNI1A23MA"
+        }
+      ],
+      "checked": 48,
+      "eligible": 49,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 1,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
       "partial": true
     }
   }
