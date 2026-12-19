@@ -6,8 +6,8 @@
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-12T00:11:13.466Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z"
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z",
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z"
   },
   "opportunities": {
     "pt|PT|stock_footage|tecnologia chinesa": {
@@ -1134,6 +1134,177 @@
       "priorEntrants": 0,
       "rivals": [],
       "partial": false
+    },
+    "en|US|ai_video|not knowing movie": {
+      "version": 4,
+      "item": {
+        "niche": "pov_stories",
+        "label": "ИИ-драмы и истории кармы · not knowing",
+        "language": "en",
+        "country": "US",
+        "format": "ai_video",
+        "query": "not knowing movie",
+        "queries": [
+          "not knowing movie",
+          "A Poor Black Chef Fed a Wounded Stranger, Not Knowing He Was",
+          "She Ripped an Old Widow's Wedding Dress—Not Knowing She Was the CEO's"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UC0paop3-bqDa6Fvq56wVnIQ",
+          "title": "Karma Never Forgets",
+          "videoId": "nzzmIwquGH8",
+          "views": 786107,
+          "creators": 1
+        },
+        "id": "en|US|ai_video|not knowing movie"
+      },
+      "date": "2026-12-19T10:01:14.469Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T10:01:14.469Z",
+        "entrants": [
+          {
+            "id": "UCiJstHrqvt_yCIJr-5a9uiQ",
+            "title": "Life Turns",
+            "state": "low",
+            "ordinary": 13582.5,
+            "firstInNiche": "2026-09-01T10:30:52.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 2,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": false,
+      "topical": 3,
+      "orderedSearches": [
+        "not knowing movie",
+        "not knowing movie",
+        "A Poor Black Chef Fed a Wounded Stranger, Not Knowing He Was",
+        "She Ripped an Old Widow's Wedding Dress—Not Knowing She Was the CEO's",
+        "She Humiliated a Poor Man at the Car Dealership… Not Knowing He",
+        "\"Your Turn, Grandma.\" The Young Black Belt Laughed — Not Knowing She"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCCNBUIEIZAXypvX0EmH0_ng",
+          "title": "Their Tragedy",
+          "video": "5vHw6o76yYU"
+        },
+        {
+          "id": "UCNIqCs7IYEk9QJfl4qCQbmA",
+          "title": "Their Tragedy",
+          "video": "mI5AkAo2DhM"
+        }
+      ],
+      "checked": 38,
+      "eligible": 38,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 1,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCiJstHrqvt_yCIJr-5a9uiQ",
+          "title": "Life Turns"
+        }
+      ],
+      "partial": false
+    },
+    "en|US|stock_footage|living on remote islands documentary": {
+      "version": 4,
+      "item": {
+        "niche": "travel",
+        "label": "Жизнь на удалённых островах",
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "query": "living on remote islands documentary",
+        "queries": [
+          "living on remote islands documentary",
+          "living on American islands",
+          "life on a remote Alaska island",
+          "how people live on isolated islands"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "en|US|stock_footage|living on remote islands documentary"
+      },
+      "date": "2026-12-19T10:01:25.140Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T10:01:25.140Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 9,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": false,
+      "topical": 4,
+      "orderedSearches": [
+        "living on remote islands documentary"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCK18EAktpJh3yuKgRgvawGA",
+          "title": "Island Survival 365 ",
+          "video": "qWr4iY-n8Fg"
+        },
+        {
+          "id": "UC_BHm_-OY7pp9Dt5b8UXJWA",
+          "title": "Ultima Terra Travel",
+          "video": "Qy-IkNVUbIs"
+        }
+      ],
+      "checked": 12,
+      "eligible": 12,
+      "hops": 0,
+      "searches": 1,
+      "cloneChannels": 0,
+      "recentTitles": 11,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCWsxGuK2muBznCiOedgOw-Q",
+          "title": "Mindful Travel"
+        },
+        {
+          "id": "UC1APoCkcNBcRD6Mx9wTRkFg",
+          "title": "Remote Earth Journeys"
+        }
+      ],
+      "partial": true
     }
   },
   "opportunity_attempts": {
@@ -1153,6 +1324,7 @@
     "en|US|stock_footage|doing make run": "2026-12-17T10:59:05.733Z",
     "en|US|3d_animation|plane crash": "2026-12-17T10:59:05.733Z",
     "en|US|2d_animation|animated survival scenarios": "2026-12-18T10:30:01.609Z",
-    "fr|FR|screencast_slides|any style make": "2026-12-18T10:30:01.609Z"
+    "fr|FR|screencast_slides|any style make": "2026-12-18T10:30:01.609Z",
+    "en|US|ai_video|not knowing movie": "2026-12-19T10:01:14.430Z"
   }
 }

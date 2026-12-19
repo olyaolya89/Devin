@@ -513,37 +513,37 @@
     "checked_at": "2026-12-18"
   },
   "military|de": {
-    "channels": 16,
-    "videos": 45,
+    "channels": 15,
+    "videos": 47,
     "query": "zweiter weltkrieg dokumentation geschichte",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
     "region_code": "AT",
     "raw_videos": 50,
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-19"
   },
   "aviation|en": {
     "channels": 22,
-    "videos": 24,
+    "videos": 22,
     "query": "what happens when you flush the toilet on a plane",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "NZ",
+    "region_code": "GB",
     "raw_videos": 50,
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-19"
   },
   "aviation|fr": {
-    "channels": 5,
-    "videos": 9,
+    "channels": 9,
+    "videos": 14,
     "query": "les secrets de l'aviation",
     "language_verified": true,
     "market_verified": true,
     "language": "fr",
     "region_code": "LU",
     "raw_videos": 50,
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-19"
   },
   "aviation|es": {
     "channels": 6,
@@ -554,51 +554,51 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-19"
   },
   "earth_science|en": {
-    "channels": 3,
-    "videos": 3,
+    "channels": 5,
+    "videos": 5,
     "query": "the ground opened up and no one told you",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "NZ",
-    "raw_videos": 9,
-    "checked_at": "2026-12-04"
+    "region_code": "GB",
+    "raw_videos": 10,
+    "checked_at": "2026-12-19"
   },
   "earth_science|pt": {
-    "channels": 1,
-    "videos": 1,
+    "channels": 0,
+    "videos": 0,
     "query": "o que existe embaixo da terra",
     "language_verified": true,
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 48,
-    "checked_at": "2026-12-04"
+    "raw_videos": 49,
+    "checked_at": "2026-12-19"
   },
   "earth_science|es": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 4,
+    "videos": 4,
     "query": "el volcán que podría despertar",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 37,
-    "checked_at": "2026-12-04"
+    "raw_videos": 35,
+    "checked_at": "2026-12-19"
   },
   "real_estate|en": {
-    "channels": 12,
-    "videos": 26,
+    "channels": 14,
+    "videos": 28,
     "query": "dirt cheap farmhouses with land for sale",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
+    "region_code": "GB",
     "raw_videos": 50,
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-19"
   },
   "real_estate|es": {
     "channels": 6,
