@@ -1,3 +1,4 @@
+import { mineTopics } from './pockets.mjs';
 import { readFile,writeFile,rename } from 'node:fs/promises';
 import vm from 'node:vm';
 import { identify,groupSignals,findPeers } from './signals.mjs';
@@ -60,7 +61,10 @@ for(let offset=0;google && !preview && !measureOnly && offset<Math.min(48,refine
     }
   } catch {console.log('Using title phrases for unclassified topics');}
 }
-const items = groupSignals(signals,model,rates);
+const mined=mineTopics(channels,excluded,markets,tools,model,rates,now);
+const items=[...new Map([...groupSignals(signals,model,rates),...mined].map(i=>[i.id,i])).values()];
+console.log('Independent topics',mined.length);
+if(preview)for(const i of mined.slice(0,10))console.log(i.label,i.sample.length,i.sample.filter(x=>x.strong).length);
 findPeers(items,channels,excluded,tools,now);
 console.log({scanned,signals:signals.length,items:items.length,refined:items.filter(i=>i.refined).length});
 if(preview) {
@@ -69,15 +73,17 @@ if(preview) {
 }
 const results = {};
 for(const r of Object.values(previous.results||{})){
-  if(!r.item.refined || excluded.has(r.item.anchor.id) || model.status(r,now)==='stale') continue;
+  if(!(r.item.refined||r.item.mined) || excluded.has(r.item.anchor.id) || model.status(r,now)==='stale') continue;
   results[r.item.id]=r;
   if(!items.some(i=>i.id===r.item.id || i.anchor.id===r.item.anchor.id)) items.push(r.item);
 }
 let attempts=0,unavailable=false;
 // Use only topic-specific query sets. Raw adjacent words can drift to unrelated videos.
-const queue=items.filter(i=>!results[i.id] && i.refined && i.queries.length===3)
+const queue=items.filter(i=>!results[i.id] && (i.refined||i.mined) && i.queries.length===3)
   .sort((a,b)=>(b.rank+Math.min(3,b.peers.length))-(a.rank+Math.min(3,a.peers.length)));
-for(const item of queue.slice(0,3)){
+const selected=queue.filter(i=>i.mined).slice(0,2);
+for(const i of queue)if(selected.length<3&&!selected.some(s=>s.anchor.id===i.anchor.id))selected.push(i);
+for(const item of selected){
   attempts++;
   try{
     const result = await model.measure(item,{key,markets,channels,rates,inspectFormats});

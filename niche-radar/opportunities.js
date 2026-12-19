@@ -221,6 +221,9 @@
       key, ...scope, markets, plan, catalogue: channels, topic: scope.query,
       marketResearch: true, expectedNiche: item.niche, relatedQueries: ['case_study', 'tube'].includes(item.source) ? item.queries.slice(1) : [],
     }, progress);
+    if (item.source==='tube') {
+      data.channels=data.channels.filter(c=>c.id!==item.anchor.id);
+    }
     if (inspectFormats && !data.stop && !data.truncated && !data.playlistFailures) {
       await inspectFormats(data.channels.filter(row => row.direct_match && !row.production_style));
     }
@@ -266,6 +269,8 @@
       ({ id, title, videoId, ordinary, state }));
     return {
       version: VERSION, item, date: data.date, reading, rpm, references, recent,
+      independent: item.source==='tube', topical:data.channels.filter(c=>c.direct_match).length,
+      orderedSearches:data.searches.map(s=>s.query),
       inspected: data.channels.filter(row => row.formatFromVideo).length,
       uncertain: data.channels.filter(row => row.direct_match && !row.production_style)
         .map(row => ({ id: row.id, title: row.title, video: row.videos[0]?.id })),
