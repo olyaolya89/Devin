@@ -133,4 +133,11 @@ console.log('Opportunity ranking, expansion, freshness and RPM checks passed.');
 
 const tubeItem={...item,source:'tube',anchor:{id:result.reading.entrants[0].id}};
 assert.equal(engine.status({...result,item:tubeItem},now),'insufficient','Require five independent entrants beyond the channel which triggered discovery');
-assert.equal(engine.status({...result,item:{...tubeItem,anchor:{id:'another'}}},now),'recommended');
+assert.equal(engine.status({...result,independent:true,item:{...tubeItem,anchor:{id:'another'}}},now),'recommended');
+const verifiedMarket={...result,independent:true,topical:7,recent:{comparable:3,growing:2},item:{...tubeItem,anchor:{id:'another'}}};
+assert.ok(engine.lowCompetition(verifiedMarket,now));
+for(const patch of [{partial:true},{weeklyPressure:3},{topical:14},{cloneChannels:3},{independent:false},{recent:{comparable:1,growing:1}},{rivals:Array(11).fill({})}]){
+  assert.equal(engine.lowCompetition({...verifiedMarket,...patch},now),false);
+}
+assert.equal(engine.lowCompetition({...verifiedMarket,rpm:{count:0}},now),true);
+assert.equal(engine.status({...verifiedMarket,rpm:{count:0}},now),'rpm_unknown');

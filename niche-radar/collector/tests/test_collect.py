@@ -21,6 +21,16 @@ seed_spec.loader.exec_module(seed)
 
 
 class CollectTests(unittest.TestCase):
+    def test_follow_independent_signals(self):
+        now = dt.datetime.now(dt.timezone.utc)
+        item = dict(mined=True, id="topic", country="US", language="en", niche="travel",
+                    query="remote islands", sample=[dict(strong=True), dict(strong=True)])
+        snapshot = dict(date=now.isoformat(), items=[item])
+        self.assertEqual(collect.follow_discoveries(snapshot, now)[0]["region"], "US")
+        self.assertFalse(collect.follow_discoveries(snapshot, now + dt.timedelta(days=7)))
+        snapshot["results"] = {"topic": {"weeklyPressure": 6}}
+        self.assertFalse(collect.follow_discoveries(snapshot, now))
+
     def test_tube_discovery(self):
         now = dt.datetime.now(dt.timezone.utc)
         self.assertTrue(collect.eligible({"videoCount": 1, "subscriberCount": 18}))

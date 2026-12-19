@@ -52,8 +52,11 @@ function prepare(){
       result={...result,rpm:{...result.rpm,count:list.length,evidence:list,observed}};
     }
     const status=result?engine.status(result,now):now-Date.parse(item.anchor.measured)>=7*86400000?'stale':'pending';
-    return {item,result,status,index};
+    return {item,result,status,index,low:engine.lowCompetition(result,now)};
   });
+  const screened=rows.filter(x=>x.item.mined);
+  const low=rows.filter(x=>x.low);
+  $('autoReport').textContent='Повторяющихся тем · '+screened.length+'   /   Низкая конкуренция · '+low.length+'   /   Из них с RPM от $4 · '+low.filter(x=>x.status==='recommended').length;
   const count=s=>rows.filter(r=>r.status===s).length;
   $('funnel').innerHTML=[[data.scanned,'каналов вне витрины','all'],[data.signals,'каналов с ростом или хитом','all'],
     [rows.filter(r=>r.result&&r.status!=='stale').length,'подниш с замером за неделю','measured'],
@@ -66,9 +69,9 @@ function prepare(){
     !data.provider?'Автозагрузка RPM NexLev отключена. Справочный RPM не даёт рекомендации.':''].filter(Boolean).join(' ');
   render();
 }
-function card({index,item:i,status,result:r}){
+function card({index,item:i,status,result:r,low}){
   const a=i.anchor;
-  const badge=a.steady?'Устойчивый спрос':a.jump?'Прострел ×'+(a.views/a.baseline).toFixed(1):'Хит от 100 тыс.';
+  const badge=i.mined?'Автопоиск · каналов '+i.sample.length:a.steady?'Устойчивый спрос':a.jump?'Прострел ×'+(a.views/a.baseline).toFixed(1):'Хит от 100 тыс.';
   return `<article class="card">
    <button class="preview" data-open="${index}" aria-label="Разбор подниши ${esc(i.label)}"><img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(a.videoId)}/mqdefault.jpg" alt=""><span class="score">${badge}</span></button>
    <div class="content">
@@ -76,37 +79,40 @@ function card({index,item:i,status,result:r}){
    <h2>${esc(i.label||i.query)}</h2>
    <div class="channel"><b>${channel(a)}</b>${num(a.subs)} подписчиков</div>
    <div class="topic-stats"><span><strong>${num(a.views)}</strong>у ролика</span><span><strong>${num(a.median)}</strong>медиана</span><span><strong>${money(r?.rpm.observed??i.baseline)}</strong>${r?.rpm.count?'RPM · каналов '+r.rpm.count:'справ. RPM'}</span></div>
-   <div class="decision ${status}">${status==='pending'&&!i.refined?'Уточняем запросы':labels[status]}</div>
+   <div class="decision ${status}">${status==='pending'&&!i.refined&&!i.mined?'Уточняем запросы':labels[status]}</div>
    <div class="topic-meta">${r?'Других прямых конкурентов '+others(r)+' · в выборке растут '+(r.reading.growing??'—')+' из '+(r.reading.comparable??'—'):'Видео '+date(a.published)+' · замер '+date(a.measured)}</div>
+   ${low?'<div class="decision recommended">Низкая конкуренция в выборке</div>':''}
+   ${i.mined?'<div class="topic-meta">Сильный результат в каталоге · '+i.sample.filter(x=>x.strong).length+' из '+i.sample.length+'</div>':''}
    <div class="actions-row"><button data-open="${index}">Открыть разбор →</button><button data-save="${index}" aria-pressed="${saved.has(i.id)}">${saved.has(i.id)?'★ Сохранено':'☆ Сохранить'}</button></div>
    </div></article>`;
 }
 function render(){
   const q=$('findNiche').value.toLowerCase().trim();
   const sort=$('orderFilter').value;
-  const filtered=rows.filter(({item:i,result,status})=>{
+  const filtered=rows.filter(({item:i,result,status,low})=>{
     if($('marketFilter').value && $('marketFilter').value!==market(i) || $('formatFilter').value && $('formatFilter').value!==format(i)) return false;
     if(q && ![i.label,i.anchor.title,i.anchor.videoTitle,...i.queries].join(' ').toLowerCase().includes(q)) return false;
-    return stage==='all'||stage===status||stage==='measured'&&result&&status!=='stale'||stage==='steady'&&i.anchor.steady||
+    return stage==='min'&&low&&status==='recommended'||stage==='low'&&low||stage==='mined'&&i.mined||stage==='all'||stage===status||stage==='measured'&&result&&status!=='stale'||stage==='steady'&&i.anchor.steady||
       stage==='peers'&&i.peers?.length||stage==='tiny'&&i.anchor.subs<=10000||stage==='saved'&&saved.has(i.id);
   }).sort((a,b)=>{
     const x=a.item.anchor,y=b.item.anchor;
     if(sort==='fresh')return (y.found||'').localeCompare(x.found||'');
     if(sort==='small')return x.subs-y.subs;
     if(sort==='views')return y.views-x.views;
-    return order.indexOf(a.status)-order.indexOf(b.status)||(b.result?.reading.score||0)-(a.result?.reading.score||0)||b.item.rank-a.item.rank;
+    const band=x=>x.low&&x.status==='recommended'?0:x.status==='recommended'?1:x.low&&x.status==='rpm_unknown'?2:x.status==='rpm_unknown'?3:x.status==='early'?4:x.status==='pending'&&x.item.mined?5:6+order.indexOf(x.status);
+    return band(a)-band(b)||(a.low&&b.low?others(a.result)-others(b.result):0)||(b.result?.reading.score||0)-(a.result?.reading.score||0)||engine.priority(b.item)-engine.priority(a.item);
   });
   $('topicCount').textContent='Подниши · '+filtered.length+' из '+rows.length;
   $('topics').innerHTML=filtered.slice(0,limit).map(card).join('');
   $('nextTopics').hidden=filtered.length<=limit;
   $('noTopics').hidden=filtered.length>0;
-  $('noTopics').textContent=stage==='recommended'?'По текущим фильтрам нет подниш с подтверждённым входом и RPM от $4. Откройте замеры конкурентов, чтобы увидеть причины.':'Нет совпадений. Попробуйте сбросить фильтры.';
+  $('noTopics').textContent=stage==='low'?'Пока нет полных замеров, прошедших порог низкой конкуренции. Маленькая выборка не доказывает свободный вход.':['recommended','min'].includes(stage)?'По текущим фильтрам нет подниш с подтверждённым входом и RPM от $4. Откройте замеры конкурентов, чтобы увидеть причины.':'Нет совпадений. Попробуйте сбросить фильтры.';
   for(const b of $('stages').querySelectorAll('button')) b.classList.toggle('on',b.dataset.stage===stage);
 }
 function detail({item:i,result:r,status,index}){
   const a=i.anchor,score=r?.reading;
   const params=new URLSearchParams(engine.scopeFor(i));
-  if(!i.refined)params.set('query',a.videoTitle.split(/\s+/).slice(0,10).join(' '));
+  if(!i.refined&&!i.mined)params.set('query',a.videoTitle.split(/\s+/).slice(0,10).join(' '));
   const rivals=r?.rivals.map(c=>{
     const row=score.entrants?.find(e=>e.id===c.id);
     const evidence=r.rpm.evidence.find(e=>e.channelId===c.id);
@@ -116,6 +122,8 @@ function detail({item:i,result:r,status,index}){
   $('detailBody').innerHTML=`<div class="topic-detail"><span class="decision ${status}">${labels[status]}</span>
     <h2>${esc(i.label||i.query)}</h2>${esc(market(i))} · ${esc(format(i))}
     <p>${esc(status==='early'&&others(r)===0?'В выборке растёт только исходный канал. Повторяемость успеха у других новичков не подтверждена.':status==='insufficient'&&score.reason||reasons[status])}</p>
+    ${i.mined?'<h3>Как радар нашёл тему</h3><p>Повторяется «'+esc(i.query)+'». Учитываем и слабые результаты. У каждого автора показан лучший совпавший ролик. Возраст канала по неполной истории может быть занижен.</p><ul>'+i.sample.map(c=>'<li>'+channel(c)+' · видео по теме '+c.titles+' · '+video(c.videoId,num(c.views)+' просмотров')+' · '+date(c.measured)+(c.strong?' · сильный результат':'')+'</li>').join('')+'</ul><p>В индексе учитывается только отдельный поиск на YouTube.</p>':''}
+    ${r?.independent?'<p>Исходный канал исключён. По теме совпало '+r.topical+', по формату и теме — '+others(r)+'. '+(engine.lowCompetition(r)?'Конкуренция в выборке низкая.':'Порог низкой конкуренции не пройден.')+'</p>':''}
     <h3>Что привлекло внимание</h3>
     ${video(a.videoId,a.videoTitle)}<p>${channel(a)} · ${num(a.subs)} подписчиков · ${num(a.views)} просмотров за период с ${date(a.published)} по ${date(a.measured)}.</p>
     <p>${a.steady?'Медиана '+a.sample+' роликов за 7–45 дней — '+num(a.median).replace(/\.$/,'')+'. ':''}${a.jump?'Ролик набрал в '+(a.views/a.baseline).toFixed(1)+' раза больше обычного. Медиана других видео — '+num(a.baseline).replace(/\.$/,'')+'. ':''}${a.breakout?'Ролик набрал больше 100 тыс. просмотров при небольшой аудитории.':''}</p>
@@ -125,7 +133,7 @@ function detail({item:i,result:r,status,index}){
     <p>Совпали рынок, формат и тематика. Эта подборка помогает планировать поиск. В индекс входа она не входит.</p>
     <ul>${i.peers.map(c=>`<li>${channel(c)} · ${num(c.subs)} подписчиков · ${date(c.measured)}<br>${video(c.videoId,c.videoTitle)}</li>`).join('')}</ul>`:''}
     <h3>Проверка конкурентов</h3>
-    <p>${i.refined?'Запросы по поднише · '+esc(i.queries.join(' / ')):'Уточняем поисковые фразы по заголовкам канала.'}</p>
+    <p>${i.refined||i.mined?'Запросы по поднише · '+esc(i.queries.join(' / ')):'Уточняем поисковые фразы по заголовкам канала.'}</p>
     ${r?`<p>Замер ${date(r.date)} · запросов ${r.searches}, из них по найденным конкурентам ${r.hops}. Проверено ${r.checked} из ${r.eligible} каналов. Других прямых конкурентов ${others(r)}. Формат не определён у ${r.uncertain.length}. ${r.rivals.length>others(r)?"В статистику роста включён исходный канал.":""}</p>
       ${r.partial?'<p>Замер неполный. Его нельзя использовать для оценки входа.</p>':`<div class="detail-grid"><div><strong>${score.score??'—'}</strong><small>вход из 100</small></div><div><strong>${score.growing??'—'} / ${score.comparable??'—'}</strong><small>растут</small></div><div><strong>${r.weeklyPressure??'—'}</strong><small>пришли за неделю</small></div></div>
       <p>${r.recent.comparable?'Среди новичков за 45 дней растут '+r.recent.growing+' из '+r.recent.comparable+'.':'За 45 дней нет сопоставимых новичков.'} Каналов со схожими заголовками за неделю — ${r.cloneChannels}.</p>`}

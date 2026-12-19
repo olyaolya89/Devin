@@ -80,8 +80,12 @@ for(const r of Object.values(previous.results||{})){
 let attempts=0,unavailable=false;
 // Use only topic-specific query sets. Raw adjacent words can drift to unrelated videos.
 const queue=items.filter(i=>!results[i.id] && (i.refined||i.mined) && i.queries.length===3)
-  .sort((a,b)=>(b.rank+Math.min(3,b.peers.length))-(a.rank+Math.min(3,a.peers.length)));
-const selected=queue.filter(i=>i.mined).slice(0,2);
+  .sort((a,b)=>model.priority(b)-model.priority(a));
+const selected=[];
+for(const i of queue.filter(i=>i.mined)){
+  if(selected.length===2)break;
+  if(!selected.some(s=>s.niche===i.niche))selected.push(i);
+}
 for(const i of queue)if(selected.length<3&&!selected.some(s=>s.anchor.id===i.anchor.id))selected.push(i);
 for(const item of selected){
   attempts++;

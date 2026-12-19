@@ -195,6 +195,30 @@ def snowball_queries(
     return (pool[offset:] + pool[:offset])[:limit]
 
 
+def follow_discoveries(snapshot, now, limit=4):
+    """Look for recent publishers in independently mined, replicated topics."""
+    stamp = _parse_time(snapshot.get("date"))
+    if not stamp or not 0 <= (now - stamp).days < 7 or limit <= 0:
+        return []
+    choices = []
+    for item in snapshot.get("items", []):
+        if not item.get("mined") or not allowed_market(item.get("language"), item.get("country")):
+            continue
+        rows = item.get("sample", [])
+        strong = sum(bool(row.get("strong")) for row in rows)
+        if strong < 2 or not item.get("query"):
+            continue
+        result = snapshot.get("results", {}).get(item["id"], {})
+        if (result.get("weeklyPressure") or 0) > 5 or result.get("cloneChannels", 0) > 4:
+            continue
+        choices.append(dict(text=item["query"], lang=item["language"], region=item["country"],
+                            niche=item["niche"], order="date", duration="medium"))
+    if not choices:
+        return []
+    offset = now.toordinal() % len(choices)
+    return (choices[offset:] + choices[:offset])[:limit]
+
+
 def tube_queries(feed, now, limit=6):
     """Rotate through recent hits of benchmark channels, keeping room for open discovery."""
     pool = {}
@@ -1089,7 +1113,9 @@ def main(argv: list[str] | None = None) -> int:
             queries.append(related[index])
     limit = DEFAULT_DISCOVERY_QUERIES if args.max_queries is None else max(0, args.max_queries)
     feed = _load_json(os.path.join(BASE_DIR, "..", "data", "tube.json"), {})
-    queries = (tube_queries(feed, now, min(6, limit // 3)) + queries)[:limit]
+    snapshot = _load_json(os.path.join(BASE_DIR, "..", "data", "discovery.json"), {})
+    follow = follow_discoveries(snapshot, now, min(4, limit // 4))
+    queries = (follow + tube_queries(feed, now, min(6, limit // 3)) + queries)[:limit]
     discovery_quota_exhausted = False
     candidates: dict[str, tuple[dict[str, Any], dict[str, Any]]] = {}
     forced_ids: set[str] = set()
@@ -1101,7 +1127,7 @@ def main(argv: list[str] | None = None) -> int:
         regions = MARKETS.get(language)
         if not regions:
             continue
-        query = {**query, "region": regions[(now.toordinal() + index) % len(regions)]}
+        query = {**query, "region": query.get("region") or regions[(now.toordinal() + index) % len(regions)]}
         try:
             items = search(query, index, state, queries_data.get("modifiers", []))
         except QuotaExhausted:

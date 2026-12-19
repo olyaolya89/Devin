@@ -40,3 +40,11 @@ findPeers([parent],['example','independent','candidate','wrong','old'].map(id=>(
 })),new Set(['example']),window.NR_CATALOGUE_TOOLS,now);
 assert.deepEqual(parent.peers.map(c=>c.id),['candidate']);
 assert.equal(parent.peers[0].matching,4);
+const {mineTopics}=await import('../collector/pockets.mjs');
+const study=(id,views)=>({...anchor,id,subs:200,first_video_at:date(30),videos_count:2,videos:[1,2].map(n=>({...video(id+n,views,12+n),title:'Remote islands winter '+id+n}))});
+const inputs=[study('a',18000),study('b',31),study('example',20000),{...study('foreign',20000),country:'GB'}];
+const mine=list=>mineTopics(list,new Set(['example']),{en:['US','GB']},window.NR_CATALOGUE_TOOLS,window.NR_OPPORTUNITIES,{},now);
+assert.equal(mine(inputs).length,1);
+assert.deepEqual(mine(inputs)[0].sample.map(x=>x.strong),[true,false]);
+assert.equal(mine(inputs.slice(1)).length,0);
+assert.equal(mine([inputs[0],inputs[0]]).length,0);

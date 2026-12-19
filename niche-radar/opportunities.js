@@ -300,10 +300,26 @@
     if (reading.score < 65 || reading.growing / reading.comparable < 0.6) return 'weak';
     if (!(rpm.count >= 2) || !Number.isFinite(rpm.observed)) return 'rpm_unknown';
     if (rpm.evidence && rpm.evidence.filter(row => row.value >= MIN_RPM).length < 2) return 'rpm_low';
+    if (result.item?.source==='tube' && !result.independent) return 'insufficient';
     return rpm.observed >= MIN_RPM ? 'recommended' : 'rpm_low';
   }
 
-  window.NR_OPPORTUNITIES = {
+  // A sparse or truncated search is never a low competition verdict.
+  function lowCompetition(result,now=Date.now()){
+    if(!result?.independent || !['recommended','rpm_unknown','rpm_low'].includes(status(result,now)))return false;
+    const {reading:r,recent}=result;
+    return result.rivals.length<=10 && result.topical<=12 && result.weeklyPressure<=2 &&
+      result.cloneChannels<=2 && recent.comparable>=2 && recent.growing>=2 &&
+      recent.growing/recent.comparable>=0.6 && r.growing>=3;
+  }
+  function priority(item){
+    if(!item.mined)return item.rank;
+    const successes=item.sample.filter(x=>x.strong).length;
+    // Prefer replicated traction, discount noisy matches and a long tail of failed copies.
+    return item.rank+Math.min(successes,3)*2-0.8*(item.sample.length-successes)
+      -Number(successes<2)*4;
+  }
+  window.NR_OPPORTUNITIES = { lowCompetition,priority,
     MIN_RPM, caseStudies, languageCases, hypotheses, custom, inMarket, scopeFor, rpmEvidence, measure, status,
   };
 })();
