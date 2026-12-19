@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19T09:25:00.347Z",
-  "collected": "2026-12-18T10:22:52.879531Z",
+  "date": "2026-12-19T11:00:19.421Z",
+  "collected": "2026-12-19T09:53:43.047848Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 477,
-  "signals": 45,
+  "scanned": 567,
+  "signals": 56,
   "attempts": 3,
-  "unavailable": false,
+  "unavailable": true,
   "provider": false,
   "items": [
     {
@@ -100,6 +100,47 @@
     },
     {
       "anchor": {
+        "id": "UCZC0C1_0MBTc6fAP72m5aWQ",
+        "title": "Wild Instinct Arena",
+        "subs": 1310,
+        "videoId": "wcmV4aZOqik",
+        "videoTitle": "Baboon Charges a Porcupine and Leaps Into the Air to Escape | Wildlife Documentary",
+        "views": 62588,
+        "published": "2026-12-15T03:16:59Z",
+        "first": "2026-10-09T09:38:21Z",
+        "ageKnown": true,
+        "measured": "2026-12-19",
+        "found": "2026-12-16",
+        "seed": "yUb1ROJ9J5k",
+        "via": "dos águilas reales defienden su nido en el",
+        "baseline": 6131,
+        "median": 4543,
+        "sample": 8,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "animals",
+      "label": "Драматические истории о диких животных",
+      "queries": [
+        "wildlife documentary battles",
+        "wild animals fight",
+        "predator vs prey"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "en|US|ai_video|wildlife documentary battles",
+      "query": "wildlife documentary battles",
+      "baseline": 4.5,
+      "examples": [],
+      "rank": 10.688215969348379,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UC-ckAAXfT7BVmX7ikp2i2bw",
         "title": "WWII Untold",
         "subs": 1250,
@@ -135,6 +176,45 @@
       "baseline": 7,
       "examples": [],
       "rank": 10.674883176262423,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC6cNiyB5WDKaBYYSLSmIRNw",
+        "title": "Hjd Bui Van Lương",
+        "subs": 661,
+        "videoId": "gC3aPszX4wE",
+        "videoTitle": "Los 10 Pueblos Más ODIADOS de Puerto Rico el #3 es SURREAL",
+        "views": 29942,
+        "published": "2026-11-22T21:30:33Z",
+        "first": "2026-11-03T19:00:26Z",
+        "ageKnown": true,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "via": "casas baratas con terreno en venta",
+        "baseline": 1873,
+        "median": 1862.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "es",
+      "country": "ES",
+      "format": "stock_footage",
+      "niche": "relocation",
+      "label": "Жизнь и города Пуэрто-Рико",
+      "queries": [
+        "puerto rico",
+        "pueblos puerto",
+        "pueblos más"
+      ],
+      "source": "tube",
+      "id": "es|ES|stock_footage|puerto rico",
+      "query": "puerto rico",
+      "baseline": 8,
+      "examples": [],
+      "rank": 10.665562542799307,
       "peers": []
     },
     {
@@ -224,47 +304,6 @@
       "baseline": 6,
       "examples": [],
       "rank": 10.520984160441074,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UCZC0C1_0MBTc6fAP72m5aWQ",
-        "title": "Wild Instinct Arena",
-        "subs": 1260,
-        "videoId": "wcmV4aZOqik",
-        "videoTitle": "Baboon Charges a Porcupine and Leaps Into the Air to Escape | Wildlife Documentary",
-        "views": 31771,
-        "published": "2026-12-15T03:16:59Z",
-        "first": "2026-10-09T09:38:21Z",
-        "ageKnown": true,
-        "measured": "2026-12-16",
-        "found": "2026-12-16",
-        "seed": "yUb1ROJ9J5k",
-        "via": "dos águilas reales defienden su nido en el",
-        "baseline": 6122,
-        "median": 4507.5,
-        "sample": 8,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "niche": "animals",
-      "label": "Драматические истории о диких животных",
-      "queries": [
-        "wildlife documentary battles",
-        "wild animals fight",
-        "predator vs prey"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|ai_video|wildlife documentary battles",
-      "query": "wildlife documentary battles",
-      "baseline": 4.5,
-      "examples": [],
-      "rank": 10.418551176860493,
       "peers": []
     },
     {
@@ -425,6 +464,56 @@
       "examples": [],
       "rank": 9.50344580771442,
       "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC23Kj7eSeq52gUrjxJ1OJug",
+        "title": "Beyond The Truth",
+        "subs": 1350,
+        "videoId": "Kg7uXRoxrCg",
+        "videoTitle": "Billionaire Followed His Maid After Work—What He Found Inside an Abandoned House Changed Everything",
+        "views": 171319,
+        "published": "2026-11-28T21:00:09Z",
+        "first": "2026-11-06T21:00:27Z",
+        "ageKnown": true,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "via": "inside the billionaire life of richest",
+        "baseline": 985,
+        "median": 1020.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "pov_stories",
+      "label": "ИИ-мелодрамы о миллиардерах и домработницах",
+      "queries": [
+        "billionaire followed",
+        "followed maid",
+        "maid work"
+      ],
+      "source": "tube",
+      "id": "en|US|ai_video|billionaire followed",
+      "query": "billionaire followed",
+      "baseline": 6.5,
+      "examples": [],
+      "rank": 9.10688060533526,
+      "peers": [
+        {
+          "id": "UC4JRS7SxwvNLrHVAI5dJvZg",
+          "title": "Crown Drama",
+          "topic": "ИИ-мелодрамы о мести и миллиардерах",
+          "videoId": "ntlxvQmwwyw",
+          "videoTitle": "She Disappeared Seven Years Ago—Now Her NFL Superstar Ex Wants Her Back!",
+          "measured": "2026-12-19",
+          "subs": 12700,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -649,6 +738,105 @@
     },
     {
       "anchor": {
+        "id": "UCbfGBoXrnleIghsYA-C--QA",
+        "title": "The Racket Archive",
+        "subs": 647,
+        "videoId": "FVBEiAh59Ig",
+        "videoTitle": "How Snauwaert Disappeared From Tennis - Then Made Its Comeback",
+        "views": 1495,
+        "published": "2026-11-28T17:00:11Z",
+        "first": "2026-10-05T17:15:14Z",
+        "ageKnown": true,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "via": "why this brand disappeared",
+        "baseline": 4733,
+        "median": 1335.5,
+        "sample": 10,
+        "steady": true,
+        "jump": false,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "AU",
+      "format": "photos_stock",
+      "niche": "business",
+      "label": "История спортивных брендов и экипировки",
+      "queries": [
+        "snauwaert disappeared",
+        "disappeared tennis",
+        "tennis then"
+      ],
+      "source": "tube",
+      "id": "en|AU|photos_stock|snauwaert disappeared",
+      "query": "snauwaert disappeared",
+      "baseline": 12,
+      "examples": [],
+      "rank": 8.519915185827136,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC4JRS7SxwvNLrHVAI5dJvZg",
+        "title": "Crown Drama",
+        "subs": 12700,
+        "videoId": "qV090Wkzfj8",
+        "videoTitle": "She Took In a Broke Stranger—Unaware He Was a Powerful Billionaire Heir!",
+        "views": 368526,
+        "published": "2026-11-20T00:00:25Z",
+        "first": "2026-11-19T00:00:03Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "via": "inside the billionaire life of richest",
+        "baseline": 35090,
+        "median": 39295.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "pov_stories",
+      "label": "ИИ-мелодрамы о мести и миллиардерах",
+      "queries": [
+        "she took",
+        "took broke",
+        "broke stranger"
+      ],
+      "source": "tube",
+      "id": "en|US|ai_video|she took",
+      "query": "she took",
+      "baseline": 6.5,
+      "examples": [],
+      "rank": 8.477378791344723,
+      "peers": [
+        {
+          "id": "UC23Kj7eSeq52gUrjxJ1OJug",
+          "title": "Beyond The Truth",
+          "topic": "ИИ-мелодрамы о миллиардерах и домработницах",
+          "videoId": "eUQaslHAknU",
+          "videoTitle": "He Saved a Billionaire's Mother in the Rain—Then This Happened",
+          "measured": "2026-12-19",
+          "subs": 1350,
+          "matching": 0
+        },
+        {
+          "id": "UCget5qZuzYkFjNNPlUaHhDw",
+          "title": "GEPA Drama",
+          "topic": "ИИ-мелодрамы о мести и семье",
+          "videoId": "oR6gqTpXAF4",
+          "videoTitle": "My Husband Betrayed Me… But God Sent Me Back 6 Months to Make Him Pay",
+          "measured": "2026-12-12",
+          "subs": 1570,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
         "id": "UCTbPWfk_949xyqinn4GMBUg",
         "title": "The Car Lab NZ",
         "subs": 1740,
@@ -725,6 +913,96 @@
       "baseline": 9,
       "examples": [],
       "rank": 8.377728286101725,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC3XPGEItpBG7-LE8cyEDIsA",
+        "title": "Grace English Learning",
+        "subs": 14000,
+        "videoId": "0AFSa4mtjzo",
+        "videoTitle": "Leo and Dad Packed Suitcases to Leave on Christmas... Until Maya Stepped In! 🎄 | Slow English (A2)",
+        "views": 275215,
+        "published": "2026-12-05T13:00:05Z",
+        "first": "2026-11-11T13:00:07Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-11-14",
+        "via": "aprende inglés con una historia fácil",
+        "baseline": 78328,
+        "median": 96197.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "3d_animation",
+      "niche": "education",
+      "label": "Обучение английскому через истории",
+      "queries": [
+        "slow english",
+        "english twins",
+        "leo dad"
+      ],
+      "source": "tube",
+      "id": "en|US|3d_animation|slow english",
+      "query": "slow english",
+      "baseline": 7,
+      "examples": [],
+      "rank": 8.315092778007505,
+      "peers": [
+        {
+          "id": "UCKFJIxgnt0vays77IdlwAgQ",
+          "title": "K4U Talk & Learn",
+          "topic": "Обучение английскому языку через истории",
+          "videoId": "nxR1Ev0PN-c",
+          "videoTitle": "💍❤️ WEDDING DAY DRAMA! GOOD vs BAD MANNERS! 👠 | Learn English (A2)",
+          "measured": "2026-12-19",
+          "subs": 28300,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UCDXV8SRZo9aJmFjxPq9R1SA",
+        "title": "The Gear Archive",
+        "subs": 10300,
+        "videoId": "3b88D75W98g",
+        "videoTitle": "How a Machinist Who Died Poor Built One of History's Greatest Engines",
+        "views": 173898,
+        "published": "2026-11-19T18:30:11Z",
+        "first": "2026-10-18T16:22:54Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-11-09",
+        "seed": "UHOpBU5EOVM",
+        "via": "the cargill empire the only family wall street",
+        "baseline": 7495,
+        "median": 24074,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "engineering",
+      "label": "История станкостроения и точной механики",
+      "queries": [
+        "machinists keep",
+        "machinist died",
+        "died poor"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|machinists keep",
+      "query": "machinists keep",
+      "baseline": 7,
+      "examples": [],
+      "rank": 8.25244768566337,
       "peers": []
     },
     {
@@ -806,6 +1084,92 @@
       "examples": [],
       "rank": 8.056037250744934,
       "peers": []
+    },
+    {
+      "niche": "psychology",
+      "label": "Отношения и психология для мужчин · female psychology",
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "query": "female psychology",
+      "queries": [
+        "female psychology",
+        "Women Can't Resist Men Over 60 Who Do This - Most Men Are Wasting It Female Psychology Secrets",
+        "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCrfcG1v66Ybzv1zCThaS_zA",
+        "title": "Mia Relationship Talks",
+        "videoId": "l0an_a-ToXk",
+        "videoTitle": "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
+        "views": 245240,
+        "published": "2026-11-04T23:00:37Z",
+        "subs": 9790,
+        "measured": "2026-12-16",
+        "found": "2026-12-16",
+        "first": "2026-10-31T23:00:35Z",
+        "ageKnown": true,
+        "via": "female psychology",
+        "median": 45465,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|stock_footage|female psychology",
+      "baseline": 8,
+      "rank": 13.253858748958411,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCdMs0ayFOxInfkTNwg85q4A",
+          "title": "Psychology of Women",
+          "videoId": "fK2MNi8Z8Kw",
+          "views": 65491,
+          "measured": "2026-12-19",
+          "strong": true,
+          "titles": 11
+        },
+        {
+          "id": "UCrfcG1v66Ybzv1zCThaS_zA",
+          "title": "Mia Relationship Talks",
+          "videoId": "l0an_a-ToXk",
+          "views": 245240,
+          "measured": "2026-12-16",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCI3jDIF_VA7kKXd-MRKgnVQ",
+          "title": "Myles Mindset",
+          "videoId": "NGRvvTt48_A",
+          "views": 42,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCDRZFmI3na1PLHh4OpzxA5g",
+          "title": "STOIC WISDOM VAULT-g9p",
+          "videoId": "YnRjnFjv33M",
+          "views": 11920,
+          "measured": "2026-12-08",
+          "strong": true,
+          "titles": 16
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCdMs0ayFOxInfkTNwg85q4A",
+          "title": "Psychology of Women",
+          "topic": "Женская психология и дейтинг для мужчин 50+",
+          "videoId": "j5IkWtEcDeQ",
+          "videoTitle": "2 Words Older Men Use to Attract Women | Female Psychology | Mia Khalifa",
+          "measured": "2026-12-19",
+          "subs": 670,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -938,47 +1302,6 @@
     },
     {
       "anchor": {
-        "id": "UCCJkXUsGKeyRAgVI4CoND5A",
-        "title": "Risco Salvaje",
-        "subs": 2730,
-        "videoId": "JBBvLnhMYS8",
-        "videoTitle": "Una Madre Oso Pardo Lo Da Todo Cuando Un Águila Levanta A Su Cachorro | Risco Salvaje",
-        "views": 474944,
-        "published": "2026-11-22T11:31:14Z",
-        "first": "2026-11-14T15:01:08Z",
-        "ageKnown": true,
-        "measured": "2026-12-16",
-        "found": "2026-12-16",
-        "seed": "yUb1ROJ9J5k",
-        "via": "dos águilas reales defienden su nido en el",
-        "baseline": 2198,
-        "median": 3158,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "es",
-      "country": "ES",
-      "format": "ai_video",
-      "niche": "animals",
-      "label": "Драматические схватки диких животных",
-      "queries": [
-        "batallas de animales",
-        "depredadores atacando crias",
-        "animales salvajes peleas"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "es|ES|ai_video|batallas de animales",
-      "query": "batallas de animales",
-      "baseline": 3.5,
-      "examples": [],
-      "rank": 7.242968956051623,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCukEK_FJR9KqMsAiJUiLcsw",
         "title": "Rosalind's English Home",
         "subs": 12900,
@@ -1064,6 +1387,86 @@
           "videoTitle": "They Asked Ribbentrop Why Germany Invaded Russia. His Answer Was Terrifying.",
           "measured": "2026-11-24",
           "subs": 6730,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "id": "UCNlq0kb6vkso_nDdRF2t03A",
+        "title": "Vitality After 60",
+        "subs": 4790,
+        "videoId": "IsRa3unXXP4",
+        "videoTitle": "Forget Sardines: 4 Canned Superfoods to Build Muscle & Stop Sarcopenia After 60",
+        "views": 369605,
+        "published": "2026-11-27T21:00:25Z",
+        "first": "2026-11-17T21:00:12Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "via": "over this fish may help your",
+        "baseline": 470,
+        "median": 701,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "niche": "health",
+      "label": "Питание и здоровье после 60",
+      "queries": [
+        "eat sardines",
+        "forget sardines",
+        "sardines canned"
+      ],
+      "source": "tube",
+      "id": "en|US|2d_animation|eat sardines",
+      "query": "eat sardines",
+      "baseline": 10,
+      "examples": [],
+      "rank": 6.892994526739887,
+      "peers": [
+        {
+          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+          "title": "Clinical Senior Health ",
+          "topic": "Здоровье пожилых и здоровое питание",
+          "videoId": "UyDxmATRq4k",
+          "videoTitle": "Over 60? What REALLY Happens to Your Kidneys When You Eat Eggs Every Day?",
+          "measured": "2026-12-08",
+          "subs": 746,
+          "matching": 0
+        },
+        {
+          "id": "UCey6oMPX2LY7BIHHgIsjt-g",
+          "title": "Dr. Max Wells",
+          "topic": "Здоровье и долголетие после 60 лет",
+          "videoId": "rcjjVJq3bOI",
+          "videoTitle": "Over 60 With High Blood Sugar? Stop These 7 Foods (#1 Is in Almost Every Fridge)",
+          "measured": "2026-12-03",
+          "subs": 615,
+          "matching": 0
+        },
+        {
+          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+          "title": "Aging Strong Today",
+          "topic": "Здоровье и долголетие после 60 лет",
+          "videoId": "cG7m1NavrDo",
+          "videoTitle": "Urologist Warns: 7 Masturbation Mistakes After 60 That Are Silently Harming Older Men",
+          "measured": "2026-11-29",
+          "subs": 518,
+          "matching": 0
+        },
+        {
+          "id": "UCfouvg3tcucJ0zbga3TSCUA",
+          "title": "Aging Strong",
+          "topic": "Здоровье и фитнес после 60",
+          "videoId": "904i8Wjantk",
+          "videoTitle": "Over 60? Try These 5 Safe Exercises to Wake Up Less at Night (No Medication)",
+          "measured": "2026-11-29",
+          "subs": 310,
           "matching": 0
         }
       ]
@@ -1195,6 +1598,45 @@
       "baseline": 8,
       "examples": [],
       "rank": 6.597659446671319,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCKjU5KaBTZa3lKZZQJpYdCg",
+        "title": "aspiration to attain Nirvana",
+        "subs": 3410,
+        "videoId": "-4UnUhehvdI",
+        "videoTitle": "Rust Car Restoration | She Changes a Huge Truck Tire in Just 20 Minutes Using Amazing Technology",
+        "views": 129238,
+        "published": "2026-11-24T11:00:31Z",
+        "first": "2026-08-05T11:00:06Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-11-14",
+        "via": "how china builds giant factories",
+        "baseline": 5079,
+        "median": 4079,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "auto",
+      "label": "Ремонт грузовиков и замена колес",
+      "queries": [
+        "rust car",
+        "car restoration",
+        "restoration she"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|rust car",
+      "query": "rust car",
+      "baseline": 8,
+      "examples": [],
+      "rank": 6.589946327300884,
       "peers": []
     },
     {
@@ -1545,6 +1987,47 @@
     },
     {
       "anchor": {
+        "id": "UCCJkXUsGKeyRAgVI4CoND5A",
+        "title": "Risco Salvaje",
+        "subs": 2760,
+        "videoId": "JBBvLnhMYS8",
+        "videoTitle": "Una Madre Oso Pardo Lo Da Todo Cuando Un Águila Levanta A Su Cachorro | Risco Salvaje",
+        "views": 505546,
+        "published": "2026-11-22T11:31:14Z",
+        "first": "2026-11-14T15:01:08Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-12-16",
+        "seed": "yUb1ROJ9J5k",
+        "via": "dos águilas reales defienden su nido en el",
+        "baseline": 3029,
+        "median": 3888.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "es",
+      "country": "ES",
+      "format": "ai_video",
+      "niche": "animals",
+      "label": "Драматические схватки диких животных",
+      "queries": [
+        "batallas de animales",
+        "depredadores atacando crias",
+        "animales salvajes peleas"
+      ],
+      "source": "tube",
+      "refined": true,
+      "id": "es|ES|ai_video|batallas de animales",
+      "query": "batallas de animales",
+      "baseline": 3.5,
+      "examples": [],
+      "rank": 5.265216154042192,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCkMlZQPo2LI87MKHr7zZEVw",
         "title": "The Lost Chapter",
         "subs": 1200,
@@ -1619,6 +2102,45 @@
       "baseline": 7,
       "examples": [],
       "rank": 5.069271154314341,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCuz1oV37M6qDVZLzzB1HCBw",
+        "title": "TheDailyFiles",
+        "subs": 6480,
+        "videoId": "L_bF1lg43U4",
+        "videoTitle": "The Miss Universe Who Married A 'Dictator’s' DYNASTY Inside Her GOLDEN Cage",
+        "views": 57818,
+        "published": "2026-11-21T17:06:35Z",
+        "first": "2026-10-06T20:15:06Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "via": "inside the billionaire life of richest",
+        "baseline": 14559.5,
+        "median": 3114,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "celebrities",
+      "label": "Роскошная жизнь и особняки звезд",
+      "queries": [
+        "life world",
+        "miss universe",
+        "universe married"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|life world",
+      "query": "life world",
+      "baseline": 5,
+      "examples": [],
+      "rank": 4.9966224584615215,
       "peers": []
     },
     {
@@ -1775,6 +2297,45 @@
       "baseline": 4.5,
       "examples": [],
       "rank": 4.735202176933714,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC33kAVar3VWXYFiZnzlu8AQ",
+        "title": "Deutsch in Motion",
+        "subs": 9780,
+        "videoId": "N3v0zedPruE",
+        "videoTitle": "Nora wacht OHNE BEINE auf?! 😱",
+        "views": 43240,
+        "published": "2026-12-07T14:00:07Z",
+        "first": "2026-09-21T12:00:01Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-11-25",
+        "via": "deutsch lernen mit geschichten",
+        "baseline": 11632.5,
+        "median": 12957,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "de",
+      "country": "DE",
+      "format": "2d_animation",
+      "niche": "pov_stories",
+      "label": "Анимированные жизненные истории на немецком",
+      "queries": [
+        "nora wacht",
+        "ohne beine",
+        "gebrochenen beinen"
+      ],
+      "source": "tube",
+      "id": "de|DE|2d_animation|nora wacht",
+      "query": "nora wacht",
+      "baseline": 4.5,
+      "examples": [],
+      "rank": 4.734100868609473,
       "peers": []
     },
     {
@@ -2049,7 +2610,7 @@
       "query": "easy english",
       "queries": [
         "easy english",
-        "Kevin Fell Off the Ship… Then THIS Happened! 😱🐋 | Easy English Listening (A2)",
+        "Kevin Finds a Hidden Island on a Family Adventure | Easy English Listening (A2)",
         "Sam vs Lola in the Elevator: Good vs Bad Safety Habits | Easy English Story A2 Level"
       ],
       "source": "tube",
@@ -2072,15 +2633,15 @@
       },
       "id": "en|US|ai_illustrations|easy english",
       "baseline": 7,
-      "rank": 12.55416259833007,
+      "rank": 12.496170651352383,
       "mined": true,
       "sample": [
         {
           "id": "UCTMLr1eimJYEKGBuR8VMQ1Q",
           "title": "Slow English Stories",
           "videoId": "xJ8-jUMs_n4",
-          "views": 88785,
-          "measured": "2026-12-07",
+          "views": 89792,
+          "measured": "2026-12-19",
           "strong": false,
           "titles": 2
         },
@@ -2105,168 +2666,6 @@
       ],
       "examples": [],
       "peers": []
-    },
-    {
-      "niche": "psychology",
-      "label": "Отношения и психология для мужчин · female psychology",
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "query": "female psychology",
-      "queries": [
-        "female psychology",
-        "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
-        "Once Men Understand THIS About Women, They Can Never Lose | Female Psychology    | DR.MYLES MUNROE"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCrfcG1v66Ybzv1zCThaS_zA",
-        "title": "Mia Relationship Talks",
-        "videoId": "l0an_a-ToXk",
-        "videoTitle": "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
-        "views": 245240,
-        "published": "2026-11-04T23:00:37Z",
-        "subs": 9790,
-        "measured": "2026-12-16",
-        "found": "2026-12-16",
-        "first": "2026-10-31T23:00:35Z",
-        "ageKnown": true,
-        "via": "female psychology",
-        "median": 45465,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|stock_footage|female psychology",
-      "baseline": 8,
-      "rank": 12.228517362602762,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCrfcG1v66Ybzv1zCThaS_zA",
-          "title": "Mia Relationship Talks",
-          "videoId": "l0an_a-ToXk",
-          "views": 245240,
-          "measured": "2026-12-16",
-          "strong": true,
-          "titles": 4
-        },
-        {
-          "id": "UCI3jDIF_VA7kKXd-MRKgnVQ",
-          "title": "Myles Mindset",
-          "videoId": "NGRvvTt48_A",
-          "views": 42,
-          "measured": "2026-12-08",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCDRZFmI3na1PLHh4OpzxA5g",
-          "title": "STOIC WISDOM VAULT-g9p",
-          "videoId": "YnRjnFjv33M",
-          "views": 11920,
-          "measured": "2026-12-08",
-          "strong": true,
-          "titles": 16
-        }
-      ],
-      "examples": [],
-      "peers": []
-    },
-    {
-      "niche": "real_estate",
-      "label": "Дешёвые дома и земля в США · homes land",
-      "language": "en",
-      "country": "US",
-      "format": "photos_stock",
-      "query": "homes land",
-      "queries": [
-        "homes land",
-        "Nobody Is Buying These Cheap Homes With Land Under $100K — And It’s Not the Price",
-        "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCGRddBPKRrpAHGcEaDF9adw",
-        "title": "USA Property Hunter",
-        "videoId": "eIR5-DBde4Q",
-        "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
-        "views": 136382,
-        "published": "2026-12-01T17:02:09Z",
-        "subs": 2040,
-        "measured": "2026-12-11",
-        "found": "2026-12-07",
-        "first": "2026-11-10T18:45:18Z",
-        "ageKnown": false,
-        "via": "homes land",
-        "median": 924,
-        "sample": 9,
-        "steady": false
-      },
-      "id": "en|US|photos_stock|homes land",
-      "baseline": 14,
-      "rank": 11.887336426193336,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
-          "title": "Property Room",
-          "videoId": "qRdwZMpqMLE",
-          "views": 923,
-          "measured": "2026-12-11",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCGRddBPKRrpAHGcEaDF9adw",
-          "title": "USA Property Hunter",
-          "videoId": "eIR5-DBde4Q",
-          "views": 136382,
-          "measured": "2026-12-11",
-          "strong": true,
-          "titles": 15
-        },
-        {
-          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
-          "title": "Dirt Cheap America",
-          "videoId": "j3UX7Wb2p0Y",
-          "views": 393,
-          "measured": "2026-12-11",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-          "title": "Cheap Acres Australia",
-          "videoId": "uDntHFVYldI",
-          "views": 36469,
-          "measured": "2026-12-07",
-          "strong": true,
-          "titles": 1
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
-          "title": "Dirt Cheap America",
-          "topic": "Дешевые дома и земля в США",
-          "videoId": "EHdt34akbyI",
-          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
-          "measured": "2026-12-11",
-          "subs": 1410,
-          "matching": 0
-        },
-        {
-          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-          "title": "Cheap Acres Australia",
-          "topic": "Дешёвые дома и земля в Австралии",
-          "videoId": "0m-PB4jVSnM",
-          "videoTitle": "These Old Australian Schools Are Now Homes — And They're For Sale Cheap",
-          "measured": "2026-12-07",
-          "subs": 668,
-          "matching": 0
-        }
-      ]
     },
     {
       "niche": "fashion",
@@ -2335,126 +2734,6 @@
           "matching": 0
         }
       ]
-    },
-    {
-      "niche": "health",
-      "label": "Питание и здоровье почек для пожилых · peanut butter",
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "query": "peanut butter",
-      "queries": [
-        "peanut butter",
-        "Doctor Explains: What Happens to Your Body When You Eat Peanut Butter Every Day?",
-        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
-        "title": "Simple Health Lab",
-        "videoId": "Bgzk4pYvu3g",
-        "videoTitle": "PEANUT BUTTER: This Is What Happens to Your KIDNEYS When You Eat It",
-        "views": 516782,
-        "published": "2026-11-15T20:57:33Z",
-        "subs": 5730,
-        "measured": "2026-11-29",
-        "found": "2026-11-03",
-        "first": "2026-10-29T21:37:46Z",
-        "ageKnown": true,
-        "via": "peanut butter",
-        "median": 232053,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|2d_animation|peanut butter",
-      "baseline": 10,
-      "rank": 11.387550648271958,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
-          "title": "Clinical Senior Health ",
-          "videoId": "PpM9uCQvPxc",
-          "views": 190,
-          "measured": "2026-12-08",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
-          "title": "Healthy Life Secrets",
-          "videoId": "9QuKOeAg3cI",
-          "views": 38037,
-          "measured": "2026-12-03",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCey6oMPX2LY7BIHHgIsjt-g",
-          "title": "Dr. Max Wells",
-          "videoId": "D4UCaPCn7Mo",
-          "views": 317,
-          "measured": "2026-12-03",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCBnkx1IgqNmzr-It0ssTonw",
-          "title": "Vitality 60+",
-          "videoId": "DMNEzvaQuVE",
-          "views": 2801,
-          "measured": "2026-11-29",
-          "strong": true,
-          "titles": 5
-        },
-        {
-          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
-          "title": "Aging Strong Today",
-          "videoId": "87U2LNOLTo0",
-          "views": 642,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
-          "title": "Senior Health Secrets",
-          "videoId": "nhTCNlH__3Y",
-          "views": 281,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCtdjBmg3xjAMFkE_m677pFg",
-          "title": "Dr. Edward Mitchell",
-          "videoId": "m3ab6APX9BI",
-          "views": 3081,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
-          "title": "Simple Health Lab",
-          "videoId": "Bgzk4pYvu3g",
-          "views": 516782,
-          "measured": "2026-11-29",
-          "strong": true,
-          "titles": 6
-        },
-        {
-          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
-          "title": "Dr. Nolan SeniorCare",
-          "videoId": "rmnmKbVPhf8",
-          "views": 124,
-          "measured": "2026-11-20",
-          "strong": false,
-          "titles": 2
-        }
-      ],
-      "examples": [],
-      "peers": []
     },
     {
       "niche": "health",
@@ -2647,6 +2926,135 @@
       ]
     },
     {
+      "niche": "health",
+      "label": "Питание и здоровье почек для пожилых · peanut butter",
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "query": "peanut butter",
+      "queries": [
+        "peanut butter",
+        "Doctor Explains: 1 Spoon of Peanut Butter a Day Changes This in Your Body",
+        "Doctor Explains: What Happens to Your Body When You Eat Peanut Butter Every Day?"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+        "title": "Simple Health Lab",
+        "videoId": "Bgzk4pYvu3g",
+        "videoTitle": "PEANUT BUTTER: This Is What Happens to Your KIDNEYS When You Eat It",
+        "views": 516782,
+        "published": "2026-11-15T20:57:33Z",
+        "subs": 5730,
+        "measured": "2026-11-29",
+        "found": "2026-11-03",
+        "first": "2026-10-29T21:37:46Z",
+        "ageKnown": true,
+        "via": "peanut butter",
+        "median": 232053,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "en|US|2d_animation|peanut butter",
+      "baseline": 10,
+      "rank": 11.353429202750029,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCNlq0kb6vkso_nDdRF2t03A",
+          "title": "Vitality After 60",
+          "videoId": "ajWgBknqiGE",
+          "views": 273,
+          "measured": "2026-12-19",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+          "title": "Clinical Senior Health ",
+          "videoId": "PpM9uCQvPxc",
+          "views": 190,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "videoId": "9QuKOeAg3cI",
+          "views": 38037,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCey6oMPX2LY7BIHHgIsjt-g",
+          "title": "Dr. Max Wells",
+          "videoId": "D4UCaPCn7Mo",
+          "views": 317,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCBnkx1IgqNmzr-It0ssTonw",
+          "title": "Vitality 60+",
+          "videoId": "DMNEzvaQuVE",
+          "views": 2801,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 5
+        },
+        {
+          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+          "title": "Aging Strong Today",
+          "videoId": "87U2LNOLTo0",
+          "views": 642,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
+          "title": "Senior Health Secrets",
+          "videoId": "nhTCNlH__3Y",
+          "views": 281,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCtdjBmg3xjAMFkE_m677pFg",
+          "title": "Dr. Edward Mitchell",
+          "videoId": "m3ab6APX9BI",
+          "views": 3081,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+          "title": "Simple Health Lab",
+          "videoId": "Bgzk4pYvu3g",
+          "views": 516782,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 6
+        },
+        {
+          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
+          "title": "Dr. Nolan SeniorCare",
+          "videoId": "rmnmKbVPhf8",
+          "views": 124,
+          "measured": "2026-11-20",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
       "niche": "comics",
       "label": "Теории и разборы фильмов Marvel · doctor doom",
       "language": "en",
@@ -2807,8 +3215,8 @@
         "first": "2026-10-08T09:36:57Z",
         "ageKnown": false,
         "via": "slow english",
-        "median": 70026.5,
-        "sample": 16,
+        "median": 73059,
+        "sample": 15,
         "steady": true
       },
       "id": "en|US|ai_illustrations|slow english",
@@ -2820,10 +3228,10 @@
           "id": "UC6qHQlj5afIuW2f6guB0Vqw",
           "title": "TVAE Daily English",
           "videoId": "cXNp315vdcg",
-          "views": 341909,
-          "measured": "2026-12-07",
+          "views": 347056,
+          "measured": "2026-12-19",
           "strong": false,
-          "titles": 5
+          "titles": 2
         },
         {
           "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
@@ -2841,7 +3249,7 @@
           "views": 370035,
           "measured": "2026-11-25",
           "strong": false,
-          "titles": 25
+          "titles": 24
         },
         {
           "id": "UCas2wCEuK0sistpGna3Kbsw",
@@ -2850,7 +3258,7 @@
           "views": 477368,
           "measured": "2026-11-25",
           "strong": true,
-          "titles": 18
+          "titles": 17
         }
       ],
       "examples": [],
@@ -2908,6 +3316,278 @@
           "measured": "2026-11-21",
           "strong": false,
           "titles": 3
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "real_estate",
+      "label": "Дешёвые дома и земля в США · homes land",
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "query": "homes land",
+      "queries": [
+        "homes land",
+        "Nobody Is Buying These Cheap Homes With Land Under $100K — And It’s Not the Price",
+        "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCGRddBPKRrpAHGcEaDF9adw",
+        "title": "USA Property Hunter",
+        "videoId": "eIR5-DBde4Q",
+        "videoTitle": "Nobody Is Buying These Cheap Arizona Homes With Land — Here's Why (From $25,000)",
+        "views": 136382,
+        "published": "2026-12-01T17:02:09Z",
+        "subs": 2040,
+        "measured": "2026-12-11",
+        "found": "2026-12-07",
+        "first": "2026-11-10T18:45:18Z",
+        "ageKnown": false,
+        "via": "homes land",
+        "median": 924,
+        "sample": 9,
+        "steady": false
+      },
+      "id": "en|US|photos_stock|homes land",
+      "baseline": 14,
+      "rank": 10.799851005574297,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
+          "title": "Property Room",
+          "videoId": "qRdwZMpqMLE",
+          "views": 923,
+          "measured": "2026-12-11",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCGRddBPKRrpAHGcEaDF9adw",
+          "title": "USA Property Hunter",
+          "videoId": "eIR5-DBde4Q",
+          "views": 136382,
+          "measured": "2026-12-11",
+          "strong": true,
+          "titles": 15
+        },
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "videoId": "j3UX7Wb2p0Y",
+          "views": 393,
+          "measured": "2026-12-11",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
+          "title": "Dirt Cheap America",
+          "topic": "Дешевые дома и земля в США",
+          "videoId": "EHdt34akbyI",
+          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
+          "measured": "2026-12-11",
+          "subs": 1410,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "niche": "relocation",
+      "label": "Жизнь и города Пуэрто-Рико · pueblos mas",
+      "language": "es",
+      "country": "ES",
+      "format": "stock_footage",
+      "query": "pueblos mas",
+      "queries": [
+        "pueblos mas",
+        "Los 10 Pueblos Más ODIADOS de Puerto Rico el #3 es SURREAL",
+        "13 Pueblos Más Extraños y Aislados de Galicia"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UC6cNiyB5WDKaBYYSLSmIRNw",
+        "title": "Hjd Bui Van Lương",
+        "videoId": "gC3aPszX4wE",
+        "videoTitle": "Los 10 Pueblos Más ODIADOS de Puerto Rico el #3 es SURREAL",
+        "views": 29942,
+        "published": "2026-11-22T21:30:33Z",
+        "subs": 661,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "first": "2026-11-03T19:00:26Z",
+        "ageKnown": true,
+        "via": "pueblos mas",
+        "median": 5916,
+        "sample": 3,
+        "steady": true
+      },
+      "id": "es|ES|stock_footage|pueblos mas",
+      "baseline": 8,
+      "rank": 10.624308552615652,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC6cNiyB5WDKaBYYSLSmIRNw",
+          "title": "Hjd Bui Van Lương",
+          "videoId": "gC3aPszX4wE",
+          "views": 29942,
+          "measured": "2026-12-19",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCrkTwwuD2vMRct5NbEXOvOw",
+          "title": "Explorando España",
+          "videoId": "iyNcFzwR5mg",
+          "views": 4483,
+          "measured": "2026-11-23",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": []
+    },
+    {
+      "niche": "health",
+      "label": "Питание и здоровье после 60 · doctor explains",
+      "language": "en",
+      "country": "US",
+      "format": "2d_animation",
+      "query": "doctor explains",
+      "queries": [
+        "doctor explains",
+        "The DEADLY Mistakes Everyone Makes When Eating Sardines – Doctor Explains!",
+        "Doctor Explains: What Happens to Your Body When You Eat Peanut Butter Every Day?"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCNlq0kb6vkso_nDdRF2t03A",
+        "title": "Vitality After 60",
+        "videoId": "66U5H67mhhc",
+        "videoTitle": "The DEADLY Mistakes Everyone Makes When Eating Sardines – Doctor Explains!",
+        "views": 93616,
+        "published": "2026-11-29T21:00:19Z",
+        "subs": 4790,
+        "measured": "2026-12-19",
+        "found": "2026-12-19",
+        "first": "2026-11-17T21:00:12Z",
+        "ageKnown": false,
+        "via": "doctor explains",
+        "median": 273,
+        "sample": 3,
+        "steady": false
+      },
+      "id": "en|US|2d_animation|doctor explains",
+      "baseline": 10,
+      "rank": 10.489674828457506,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UCNlq0kb6vkso_nDdRF2t03A",
+          "title": "Vitality After 60",
+          "videoId": "66U5H67mhhc",
+          "views": 93616,
+          "measured": "2026-12-19",
+          "strong": true,
+          "titles": 3
+        },
+        {
+          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
+          "title": "Clinical Senior Health ",
+          "videoId": "PpM9uCQvPxc",
+          "views": 190,
+          "measured": "2026-12-08",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
+          "title": "Healthy Life Secrets",
+          "videoId": "9QuKOeAg3cI",
+          "views": 38037,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCds8gI2_XbjQhBsCnlRsUGA",
+          "title": " Dr. Hargrove",
+          "videoId": "0EiGneRJpnU",
+          "views": 522,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCBnkx1IgqNmzr-It0ssTonw",
+          "title": "Vitality 60+",
+          "videoId": "xWmA7gSWtG0",
+          "views": 1391,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
+          "title": "Aging Strong Today",
+          "videoId": "T5L--xSaKdw",
+          "views": 224,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
+          "title": "Robert Senior Health",
+          "videoId": "APHl38hIgIU",
+          "views": 312,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCevoDidj5IcTYqL_w28p9GQ",
+          "title": "Ageless Health",
+          "videoId": "OawOLRXy-5U",
+          "views": 114,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCtdjBmg3xjAMFkE_m677pFg",
+          "title": "Dr. Edward Mitchell",
+          "videoId": "m3ab6APX9BI",
+          "views": 3081,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
+          "title": "Simple Health Lab",
+          "videoId": "vATx4jKBOvw",
+          "views": 232053,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
+          "title": "Dr. Nolan SeniorCare",
+          "videoId": "B6EVOOw6vmA",
+          "views": 223,
+          "measured": "2026-11-20",
+          "strong": false,
+          "titles": 5
         }
       ],
       "examples": [],
@@ -3171,93 +3851,6 @@
       "peers": []
     },
     {
-      "niche": "real_estate",
-      "label": "Дешёвые дома и земля в Австралии · farmhouses land",
-      "language": "en",
-      "country": "US",
-      "format": "photos_stock",
-      "query": "farmhouses land",
-      "queries": [
-        "farmhouses land",
-        "10 Texas Farmhouses With Land And Dirt Cheap Prices You Can Snag Right Now!",
-        "17 Cheap Farmhouses With Land and Barns You Can Still Buy"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-        "title": "Cheap Acres Australia",
-        "videoId": "d2-KtzmFGnM",
-        "videoTitle": "10 Move-In Ready Farmhouses with Land Under $500k: You Can Still Buy These in Australia",
-        "views": 16367,
-        "published": "2026-11-28T02:45:19Z",
-        "subs": 668,
-        "measured": "2026-12-07",
-        "found": "2026-12-07",
-        "first": "2026-10-26T08:30:11Z",
-        "ageKnown": false,
-        "via": "farmhouses land",
-        "median": 1257.5,
-        "sample": 4,
-        "steady": false
-      },
-      "id": "en|US|photos_stock|farmhouses land",
-      "baseline": 14,
-      "rank": 10.15233406119725,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
-          "title": "Property Room",
-          "videoId": "KIiaEjGTpL0",
-          "views": 2819,
-          "measured": "2026-12-11",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCGRddBPKRrpAHGcEaDF9adw",
-          "title": "USA Property Hunter",
-          "videoId": "xyTkNxksB2I",
-          "views": 1212,
-          "measured": "2026-12-11",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCcwTMuU-sx0v6ij8jrNgLiw",
-          "title": "Cheap Acres Australia",
-          "videoId": "d2-KtzmFGnM",
-          "views": 16367,
-          "measured": "2026-12-07",
-          "strong": true,
-          "titles": 4
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCGRddBPKRrpAHGcEaDF9adw",
-          "title": "USA Property Hunter",
-          "topic": "Дешёвые дома и земля в США",
-          "videoId": "EHOtHFYXJ9c",
-          "videoTitle": "Nobody Is Buying These Government Homes With Land — Some Just $100 Down",
-          "measured": "2026-12-11",
-          "subs": 2040,
-          "matching": 0
-        },
-        {
-          "id": "UC4tdJWHiKeyrGIUCQo0jOJQ",
-          "title": "Dirt Cheap America",
-          "topic": "Дешевые дома и земля в США",
-          "videoId": "EHdt34akbyI",
-          "videoTitle": "10 Ohio River Towns Where Houses Cost Under $50,000, and Why They're So Cheap (2026)",
-          "measured": "2026-12-11",
-          "subs": 1410,
-          "matching": 0
-        }
-      ]
-    },
-    {
       "niche": "tech",
       "label": "Полупроводники и инновации · neue erfindung",
       "language": "de",
@@ -3398,7 +3991,7 @@
       "query": "english listening",
       "queries": [
         "english listening",
-        "Kevin Fell Off the Ship… Then THIS Happened! 😱🐋 | Easy English Listening (A2)",
+        "Kevin Finds a Hidden Island on a Family Adventure | Easy English Listening (A2)",
         "Dinosaur Got Stuck in the Mud… Can Henry Help Him Out? 😱🦖| Slow English Listening Story (A2 Level)"
       ],
       "source": "tube",
@@ -3428,8 +4021,8 @@
           "id": "UCTMLr1eimJYEKGBuR8VMQ1Q",
           "title": "Slow English Stories",
           "videoId": "xJ8-jUMs_n4",
-          "views": 88785,
-          "measured": "2026-12-07",
+          "views": 89792,
+          "measured": "2026-12-19",
           "strong": false,
           "titles": 1
         },
@@ -3437,10 +4030,10 @@
           "id": "UC6qHQlj5afIuW2f6guB0Vqw",
           "title": "TVAE Daily English",
           "videoId": "cXNp315vdcg",
-          "views": 341909,
-          "measured": "2026-12-07",
+          "views": 347056,
+          "measured": "2026-12-19",
           "strong": false,
-          "titles": 5
+          "titles": 2
         },
         {
           "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
@@ -3496,7 +4089,7 @@
       },
       "id": "en|US|ai_images|peanut butter",
       "baseline": 10,
-      "rank": 9.388913388078162,
+      "rank": 9.377014164778455,
       "mined": true,
       "sample": [
         {
@@ -3559,29 +4152,29 @@
         "title": "Risco Salvaje",
         "videoId": "E5bppXkm7V8",
         "videoTitle": "Un Aguilucho De Águila Real Cae Junto A Un Lince Canadiense. Entonces Su Madre Se Lanza",
-        "views": 92063,
+        "views": 93058,
         "published": "2026-11-18T12:02:13Z",
-        "subs": 2730,
-        "measured": "2026-12-16",
+        "subs": 2760,
+        "measured": "2026-12-19",
         "found": "2026-12-16",
         "first": "2026-11-14T15:01:08Z",
-        "ageKnown": true,
+        "ageKnown": false,
         "via": "aguila real",
-        "median": 25041,
-        "sample": 3,
+        "median": 13374,
+        "sample": 4,
         "steady": true
       },
       "id": "es|ES|ai_video|aguila real",
       "baseline": 3.5,
-      "rank": 9.2078383340024,
+      "rank": 9.212051714386245,
       "mined": true,
       "sample": [
         {
           "id": "UCCJkXUsGKeyRAgVI4CoND5A",
           "title": "Risco Salvaje",
           "videoId": "E5bppXkm7V8",
-          "views": 92063,
-          "measured": "2026-12-16",
+          "views": 93058,
+          "measured": "2026-12-19",
           "strong": true,
           "titles": 4
         },
@@ -3589,8 +4182,8 @@
           "id": "UCbmMDHTVmGFMdmDTVHI0TIQ",
           "title": "Fieraverso",
           "videoId": "YKcaNkPsbAs",
-          "views": 9193,
-          "measured": "2026-12-16",
+          "views": 9219,
+          "measured": "2026-12-19",
           "strong": false,
           "titles": 3
         }
@@ -3654,196 +4247,6 @@
       ],
       "examples": [],
       "peers": []
-    },
-    {
-      "niche": "health",
-      "label": "Здоровье и долголетие для пожилых · doctor explains",
-      "language": "en",
-      "country": "US",
-      "format": "2d_animation",
-      "query": "doctor explains",
-      "queries": [
-        "doctor explains",
-        "Doctor Explains: What Happens to Your Body When You Eat Peanut Butter Every Day?",
-        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCBnkx1IgqNmzr-It0ssTonw",
-        "title": "Vitality 60+",
-        "videoId": "xWmA7gSWtG0",
-        "videoTitle": "Stool STUCK in the Rectum! What is it and what to do Doctor Explains",
-        "views": 1391,
-        "published": "2026-11-08T19:00:17Z",
-        "subs": 351,
-        "measured": "2026-11-29",
-        "found": "2026-11-29",
-        "first": "2026-11-02T18:59:38Z",
-        "ageKnown": true,
-        "via": "doctor explains",
-        "median": 1346,
-        "sample": 3,
-        "steady": true
-      },
-      "id": "en|US|2d_animation|doctor explains",
-      "baseline": 10,
-      "rank": 8.45759184752344,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCmGrX6faHltXQBZl2mrM7Fg",
-          "title": "Clinical Senior Health ",
-          "videoId": "PpM9uCQvPxc",
-          "views": 190,
-          "measured": "2026-12-08",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
-          "title": "Healthy Life Secrets",
-          "videoId": "9QuKOeAg3cI",
-          "views": 38037,
-          "measured": "2026-12-03",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCds8gI2_XbjQhBsCnlRsUGA",
-          "title": " Dr. Hargrove",
-          "videoId": "0EiGneRJpnU",
-          "views": 522,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCBnkx1IgqNmzr-It0ssTonw",
-          "title": "Vitality 60+",
-          "videoId": "xWmA7gSWtG0",
-          "views": 1391,
-          "measured": "2026-11-29",
-          "strong": true,
-          "titles": 4
-        },
-        {
-          "id": "UCZyWhcP5mxgFRU6id5s1hWQ",
-          "title": "Aging Strong Today",
-          "videoId": "T5L--xSaKdw",
-          "views": 224,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
-          "title": "Robert Senior Health",
-          "videoId": "APHl38hIgIU",
-          "views": 312,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 2
-        },
-        {
-          "id": "UCevoDidj5IcTYqL_w28p9GQ",
-          "title": "Ageless Health",
-          "videoId": "OawOLRXy-5U",
-          "views": 114,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 3
-        },
-        {
-          "id": "UCtdjBmg3xjAMFkE_m677pFg",
-          "title": "Dr. Edward Mitchell",
-          "videoId": "m3ab6APX9BI",
-          "views": 3081,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCCOFHsXlT-_BaqWMx5YoWcA",
-          "title": "Simple Health Lab",
-          "videoId": "vATx4jKBOvw",
-          "views": 232053,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 5
-        },
-        {
-          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
-          "title": "Dr. Nolan SeniorCare",
-          "videoId": "B6EVOOw6vmA",
-          "views": 223,
-          "measured": "2026-11-20",
-          "strong": false,
-          "titles": 5
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCdQNSi85JONN4kmNlUry_cQ",
-          "title": "Strong Roots After 60 ",
-          "topic": "Здоровье и долголетие для пожилых людей",
-          "videoId": "d6rXw-8hVd8",
-          "videoTitle": "12 FRUIT PROTEINS That Build Muscle 1,000,000x Better Than Eggs After 65",
-          "measured": "2026-12-04",
-          "subs": 313,
-          "matching": 0
-        },
-        {
-          "id": "UCIFunln3I2JxJldpXPQJ4Pg",
-          "title": "Healthy Life Secrets",
-          "topic": "Здоровье и привычки для пожилых",
-          "videoId": "ay_OCgkNZnI",
-          "videoTitle": "Forget Sardines: 4 Canned Superfoods to Build Muscle & Stop Sarcopenia After 60",
-          "measured": "2026-12-03",
-          "subs": 9220,
-          "matching": 0
-        },
-        {
-          "id": "UC7OBF_61DDfI9EmIME3HH6w",
-          "title": "Dr. John Senior",
-          "topic": "Здоровье и долголетие для пожилых людей",
-          "videoId": "SxSqELb6u2E",
-          "videoTitle": "The Hardest Stage of Life Is Between 65 and 75. Here’s Why!",
-          "measured": "2026-11-29",
-          "subs": 249,
-          "matching": 0
-        },
-        {
-          "id": "UCgQPN2sBafnuHQjUhv4g9AA",
-          "title": "Robert Senior Health",
-          "topic": "Здоровье и долголетие для пожилых",
-          "videoId": "X1rV5MyIn7k",
-          "videoTitle": "The Deadly Sleeping Mistake 100% Seniors Make Every Night | Best Sleeping Position After 60",
-          "measured": "2026-11-29",
-          "subs": 225,
-          "matching": 0
-        },
-        {
-          "id": "UCm1ve-QHpfpVO2iSDuIfUBA",
-          "title": "Senior Health Secrets",
-          "topic": "Здоровье и долголетие для пожилых",
-          "videoId": "HEgOvc6xKqI",
-          "videoTitle": "The #1 Seed That Supports Aging Eyes — Eat This Every Morning",
-          "measured": "2026-11-29",
-          "subs": 233,
-          "matching": 0
-        },
-        {
-          "id": "UCevoDidj5IcTYqL_w28p9GQ",
-          "title": "Ageless Health",
-          "topic": "Здоровье и долголетие для пожилых",
-          "videoId": "qF6Yo0aohgY",
-          "videoTitle": "How High Is TOO HIGH for Blood Pressure After 65 - Cardiologist Reveals The REAL Danger Zone",
-          "measured": "2026-11-29",
-          "subs": 215,
-          "matching": 0
-        }
-      ]
     },
     {
       "anchor": {
@@ -6610,6 +7013,459 @@
         }
       ],
       "partial": false
+    },
+    "en|US|stock_footage|female psychology": {
+      "version": 4,
+      "item": {
+        "niche": "psychology",
+        "label": "Отношения и психология для мужчин · female psychology",
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "query": "female psychology",
+        "queries": [
+          "female psychology",
+          "Women Can't Resist Men Over 60 Who Do This - Most Men Are Wasting It Female Psychology Secrets",
+          "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa"
+        ],
+        "source": "tube",
+        "anchor": {
+          "id": "UCrfcG1v66Ybzv1zCThaS_zA",
+          "title": "Mia Relationship Talks",
+          "videoId": "l0an_a-ToXk",
+          "videoTitle": "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
+          "views": 245240,
+          "published": "2026-11-04T23:00:37Z",
+          "subs": 9790,
+          "measured": "2026-12-16",
+          "found": "2026-12-16",
+          "first": "2026-10-31T23:00:35Z",
+          "ageKnown": true,
+          "via": "female psychology",
+          "median": 45465,
+          "sample": 3,
+          "steady": true
+        },
+        "id": "en|US|stock_footage|female psychology",
+        "baseline": 8,
+        "rank": 13.253858748958411,
+        "mined": true,
+        "sample": [
+          {
+            "id": "UCdMs0ayFOxInfkTNwg85q4A",
+            "title": "Psychology of Women",
+            "videoId": "fK2MNi8Z8Kw",
+            "views": 65491,
+            "measured": "2026-12-19",
+            "strong": true,
+            "titles": 11
+          },
+          {
+            "id": "UCrfcG1v66Ybzv1zCThaS_zA",
+            "title": "Mia Relationship Talks",
+            "videoId": "l0an_a-ToXk",
+            "views": 245240,
+            "measured": "2026-12-16",
+            "strong": true,
+            "titles": 4
+          },
+          {
+            "id": "UCI3jDIF_VA7kKXd-MRKgnVQ",
+            "title": "Myles Mindset",
+            "videoId": "NGRvvTt48_A",
+            "views": 42,
+            "measured": "2026-12-08",
+            "strong": false,
+            "titles": 1
+          },
+          {
+            "id": "UCDRZFmI3na1PLHh4OpzxA5g",
+            "title": "STOIC WISDOM VAULT-g9p",
+            "videoId": "YnRjnFjv33M",
+            "views": 11920,
+            "measured": "2026-12-08",
+            "strong": true,
+            "titles": 16
+          }
+        ],
+        "examples": [],
+        "peers": [
+          {
+            "id": "UCdMs0ayFOxInfkTNwg85q4A",
+            "title": "Psychology of Women",
+            "topic": "Женская психология и дейтинг для мужчин 50+",
+            "videoId": "j5IkWtEcDeQ",
+            "videoTitle": "2 Words Older Men Use to Attract Women | Female Psychology | Mia Khalifa",
+            "measured": "2026-12-19",
+            "subs": 670,
+            "matching": 0
+          }
+        ]
+      },
+      "date": "2026-12-19T11:00:01.157Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T11:00:01.157Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 8,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": true,
+      "topical": 33,
+      "orderedSearches": [
+        "female psychology",
+        "female psychology",
+        "Women Can't Resist Men Over 60 Who Do This - Most Men Are Wasting It Female Psychology Secrets",
+        "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology |  Mia Khalifa",
+        "Women Can't Resist Men Over 60 Who Do This - Most Men",
+        "EVERY OLDER MAN SHOULD WATCH THIS VIDEO | Female Psychology | Stoicism"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCKlgBiL2aK0zLNzKqYgtmGw",
+          "title": "HealthVibe 360",
+          "video": "Lug845CFsZQ"
+        },
+        {
+          "id": "UCu71SE_jtN3juUJB4xsafhQ",
+          "title": "The Untold Mia",
+          "video": "rdXGa0sj_90"
+        },
+        {
+          "id": "UCBJcY0n_tYgpex0jFE3jLUw",
+          "title": "Opare Vision",
+          "video": "gyVLiyPrYi4"
+        },
+        {
+          "id": "UCCk6ReDXfklGqVYh2hyYvNg",
+          "title": "Lauren's World",
+          "video": "opcA1nOtXCw"
+        },
+        {
+          "id": "UCn90xnoFJmxwrX3peIwMFqw",
+          "title": "Mia Romantic Mind",
+          "video": "F3Oq-nMxMY0"
+        },
+        {
+          "id": "UC2Z1il-aqnGcR_ZxWGtzvpA",
+          "title": "HerLure",
+          "video": "kMYO7fCvCYY"
+        },
+        {
+          "id": "UCXU6JUyynrpRiVO5TPf83Qw",
+          "title": "The Stoic Resolve",
+          "video": "j77o3_ho46E"
+        },
+        {
+          "id": "UCOozH33921NiqM2t1GIYMYw",
+          "title": "Masculine Wisdom",
+          "video": "sIei66SyRf0"
+        },
+        {
+          "id": "UC0pV6Ic5COWIN4Yx8jfTWCg",
+          "title": "Female Mind Secrets",
+          "video": "JjpSy5DEy58"
+        },
+        {
+          "id": "UCEAMFZ9qv78PeI2yjwPikmg",
+          "title": "The Best Mia Khalifa Speech",
+          "video": "WJH69coV5ck"
+        },
+        {
+          "id": "UCcr3d1mhR7z9dU6c7B8RNJg",
+          "title": "Female Psychology Hub",
+          "video": "wOYAZZtDgqY"
+        },
+        {
+          "id": "UC8EIKY2O5sHRjGcL0CaR-Kg",
+          "title": "Mia Khalifa Relationship Wisdom",
+          "video": "PP6r_OLX4MA"
+        },
+        {
+          "id": "UCUsL6yhpTi3EbtjQpTcHntw",
+          "title": "Mia Relationship Love",
+          "video": "8OFlFDSuKkY"
+        },
+        {
+          "id": "UCm5YEu6Xo7zncbDrXwPRxiA",
+          "title": "Motivated By Mia",
+          "video": "lE45B5nrs0M"
+        },
+        {
+          "id": "UCQ3lYGbbNUYrIquJxN-566w",
+          "title": "The Relationship Mind",
+          "video": "EG_OBBAZMFk"
+        },
+        {
+          "id": "UCmRBs6XFkQE3nbemfuVxrMQ",
+          "title": "The Luxe Romance",
+          "video": "4S_pgDuOTlk"
+        },
+        {
+          "id": "UCO01m0ABUqeudakLpMt2nlg",
+          "title": "Female Psychology",
+          "video": "VnsI0MKT3KM"
+        },
+        {
+          "id": "UCLueTv4YJltRDXVh-E1ACzw",
+          "title": "Modern PsycheLoom",
+          "video": "PXJG8roBPiA"
+        },
+        {
+          "id": "UC5Q_OnkbrODW1SOaBuUBO9Q",
+          "title": "The Female Mind Code",
+          "video": "v4kV-b8bhkY"
+        },
+        {
+          "id": "UCyhRA5g58DJqBcQz_vJvl1Q",
+          "title": " Female Psychology Wisdom | Mia Khalifa",
+          "video": "QrtJxFJJfUE"
+        },
+        {
+          "id": "UCH7hxpdnqcsZQ10gyzRByew",
+          "title": "Lauren's Couple World",
+          "video": "JR5VAYJ7y4Q"
+        },
+        {
+          "id": "UCC-hAmCqOBOpPBRhlGxv73g",
+          "title": "Female Attraction",
+          "video": "jRnV3S_nS_Q"
+        },
+        {
+          "id": "UCVXTB1kj-NPZkuQaCDED2Hw",
+          "title": "Mia Khalifa Reality Talks",
+          "video": "9R7XRdhwArA"
+        },
+        {
+          "id": "UCiONBaNtHfbpcooDftyOi1A",
+          "title": "True Wisdom Stories",
+          "video": "Lg6inGtFWNM"
+        },
+        {
+          "id": "UCC-t1Y_yzPlj2ZzVB2HC6Pg",
+          "title": "THE FEMALE PARADOX",
+          "video": "sBABAQ__uYM"
+        },
+        {
+          "id": "UCxTer5JJsu_LlaAO08r6cBw",
+          "title": "The Mia Effect",
+          "video": "vYCpyHCQS2U"
+        },
+        {
+          "id": "UCD1m_CPgIx5QakRGecHjDxQ",
+          "title": "The Mind Blueprint | Mai Khalifa",
+          "video": "A_A7fpMh8ds"
+        },
+        {
+          "id": "UCyqdodcJ3Fy3r_m1tZNSHpQ",
+          "title": "Mia Khalifa Daily",
+          "video": "oXney4SFG4k"
+        },
+        {
+          "id": "UCJQtCcI4ohXGszPgJ41xPig",
+          "title": "Her Mind Psychology",
+          "video": "SFJjctA8BCc"
+        }
+      ],
+      "checked": 48,
+      "eligible": 126,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": true
+    },
+    "en|US|ai_illustrations|easy english": {
+      "version": 4,
+      "item": {
+        "niche": "education",
+        "label": "Английский язык по историям · easy english",
+        "language": "en",
+        "country": "US",
+        "format": "ai_illustrations",
+        "query": "easy english",
+        "queries": [
+          "easy english",
+          "Kevin Finds a Hidden Island on a Family Adventure | Easy English Listening (A2)",
+          "Sam vs Lola in the Elevator: Good vs Bad Safety Habits | Easy English Story A2 Level"
+        ],
+        "source": "tube",
+        "anchor": {
+          "id": "UCFckyG3eunIVDL-c0aDNarA",
+          "title": "Story A Day Slow English",
+          "videoId": "5_DL4x8eDqI",
+          "videoTitle": "Sam vs Lola in the Elevator: Good vs Bad Safety Habits | Easy English Story A2 Level",
+          "views": 530249,
+          "published": "2026-11-16T12:29:38Z",
+          "subs": 3990,
+          "measured": "2026-12-07",
+          "found": "2026-11-24",
+          "first": "2026-11-16T12:29:38Z",
+          "ageKnown": true,
+          "via": "easy english",
+          "median": 27488,
+          "sample": 5,
+          "steady": true
+        },
+        "id": "en|US|ai_illustrations|easy english",
+        "baseline": 7,
+        "rank": 12.496170651352383,
+        "mined": true,
+        "sample": [
+          {
+            "id": "UCTMLr1eimJYEKGBuR8VMQ1Q",
+            "title": "Slow English Stories",
+            "videoId": "xJ8-jUMs_n4",
+            "views": 89792,
+            "measured": "2026-12-19",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCFckyG3eunIVDL-c0aDNarA",
+            "title": "Story A Day Slow English",
+            "videoId": "5_DL4x8eDqI",
+            "views": 530249,
+            "measured": "2026-12-07",
+            "strong": true,
+            "titles": 5
+          },
+          {
+            "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
+            "title": "Slow English By Jamie",
+            "videoId": "n5wsEdsFQpM",
+            "views": 29513,
+            "measured": "2026-11-25",
+            "strong": true,
+            "titles": 6
+          }
+        ],
+        "examples": [],
+        "peers": []
+      },
+      "date": "2026-12-19T11:00:12.018Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-19T11:00:12.018Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 7,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": true,
+      "topical": 24,
+      "orderedSearches": [
+        "easy english",
+        "easy english",
+        "Kevin Finds a Hidden Island on a Family Adventure | Easy English Listening (A2)",
+        "Sam vs Lola in the Elevator: Good vs Bad Safety Habits | Easy English Story A2 Level",
+        "Kevin’s Balloon Adventure by the Beach | Easy English Listening (A2)"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCaV5-f4JNOPktVsEVMiku-Q",
+          "title": "Daily English with Family",
+          "video": "lw2XT8qpKFE"
+        },
+        {
+          "id": "UCmouYovgtPydiSSAnlGeGlw",
+          "title": "Rio English Stories",
+          "video": "I8X7wAfE4D0"
+        },
+        {
+          "id": "UCCmqip31LoJ74jCuVDs_pCQ",
+          "title": "Everyday Story English",
+          "video": "mjIrfPa9tws"
+        },
+        {
+          "id": "UCHf5VPfGIS0_D-HguhDpDVA",
+          "title": "Luma Story English",
+          "video": "4xc2pCXjGZY"
+        },
+        {
+          "id": "UCwUibwsb1jJWHi3izlT8KkA",
+          "title": "Family English Stories",
+          "video": "_w5Ql4sYHjA"
+        },
+        {
+          "id": "UC-D-a2XMYn3xcKGTQipnASA",
+          "title": "Simple Daily English",
+          "video": "8F7pwmW2WeE"
+        },
+        {
+          "id": "UCsuRH1e5JY4a53IsQTWLc5A",
+          "title": "English Learning World",
+          "video": "6xMfYEFWSvw"
+        },
+        {
+          "id": "UCBz5FKj1M26B7_sIHKIiiVw",
+          "title": "Cozy English Stories ⭐",
+          "video": "wjGJ8-PxL5g"
+        },
+        {
+          "id": "UCtWkz4P2SjhYjo9gp183vBw",
+          "title": "Grace Daily Stories",
+          "video": "DQF_oSmglAM"
+        },
+        {
+          "id": "UCaFtVbCpgTkHUMUYyF3EVow",
+          "title": "Oliver Daily English",
+          "video": "AvBhNq2Tzzo"
+        },
+        {
+          "id": "UCld0O9NcTRNP9wJoWMqHATg",
+          "title": "EasySay English",
+          "video": "c-kGlpFZfpU"
+        },
+        {
+          "id": "UCvFAnBY7Bqt4_0CNaIbPPog",
+          "title": "Enjoy English Talks:The Podcast",
+          "video": "retu9BCynLs"
+        }
+      ],
+      "checked": 28,
+      "eligible": 28,
+      "hops": 1,
+      "searches": 5,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCTMLr1eimJYEKGBuR8VMQ1Q",
+          "title": "Slow English Stories"
+        },
+        {
+          "id": "UCfLPChiHFfunpcR1B47Ibwg",
+          "title": "Family Story English"
+        }
+      ],
+      "partial": true
     }
   }
 }
