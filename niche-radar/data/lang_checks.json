@@ -602,14 +602,14 @@
   },
   "real_estate|es": {
     "channels": 6,
-    "videos": 11,
+    "videos": 20,
     "query": "casas baratas con terreno en venta",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 47,
-    "checked_at": "2026-12-05"
+    "raw_videos": 50,
+    "checked_at": "2026-12-20"
   },
   "real_estate|pt": {
     "channels": 0,
@@ -619,19 +619,19 @@
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 7,
-    "checked_at": "2026-12-05"
+    "raw_videos": 11,
+    "checked_at": "2026-12-20"
   },
   "education|en": {
-    "channels": 21,
+    "channels": 20,
     "videos": 33,
     "query": "learn english with an easy story",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
+    "region_code": "CA",
     "raw_videos": 50,
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-20"
   },
   "education|es": {
     "channels": 0,
@@ -642,7 +642,7 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-20"
   },
   "education|pt": {
     "channels": 0,
@@ -653,40 +653,40 @@
     "language": "pt",
     "region_code": "PT",
     "raw_videos": 50,
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-20"
   },
   "education|de": {
-    "channels": 10,
-    "videos": 43,
+    "channels": 13,
+    "videos": 45,
     "query": "deutsch lernen mit geschichten",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
     "region_code": "CH",
     "raw_videos": 50,
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-20"
   },
   "business|en": {
-    "channels": 12,
-    "videos": 20,
+    "channels": 15,
+    "videos": 17,
     "query": "the rise and fall of the company",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
+    "region_code": "CA",
     "raw_videos": 50,
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-20"
   },
   "business|es": {
     "channels": 3,
-    "videos": 4,
+    "videos": 3,
     "query": "negocios invisibles que ganan más que un doctor",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 18,
-    "checked_at": "2026-12-06"
+    "raw_videos": 15,
+    "checked_at": "2026-12-20"
   },
   "business|de": {
     "channels": 11,

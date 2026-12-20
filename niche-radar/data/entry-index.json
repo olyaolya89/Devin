@@ -4,234 +4,12 @@
     "UCmKjefsbN1_nOS0rIUdlo9Q": "2026-12-16T15:17:24.509Z",
     "UCjw4TogAifphMJ8HfZpk22w": "2026-12-16T00:15:25.576Z",
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
-    "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-12T00:11:13.466Z",
+    "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-20T10:04:09.552Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
     "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z",
     "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z"
   },
   "opportunities": {
-    "pt|PT|stock_footage|tecnologia chinesa": {
-      "version": 4,
-      "item": {
-        "niche": "tech",
-        "label": "Китайские технологии",
-        "language": "pt",
-        "country": "PT",
-        "format": "stock_footage",
-        "query": "tecnologia chinesa",
-        "queries": [
-          "tecnologia chinesa",
-          "invenções chinesas",
-          "inovação tecnológica chinesa"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "pt|PT|stock_footage|tecnologia chinesa"
-      },
-      "date": "2026-12-12T14:57:16.574Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-12T14:57:16.574Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 5.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 1,
-      "eligible": 1,
-      "hops": 1,
-      "searches": 5,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
-    "en|US|2d_animation|greek villain": {
-      "version": 4,
-      "item": {
-        "niche": "history",
-        "label": "Мифы · greek villain",
-        "language": "en",
-        "country": "US",
-        "format": "2d_animation",
-        "query": "greek villain",
-        "queries": [
-          "greek villain",
-          "How Every Major Greek Villain Died (Part 1)",
-          "How Every Greek Villain Was Born - Monsters Or Just Misunderstood?",
-          "Major Greek Villain Deaths (Part 2)"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCJyk4TZMHmc2K8RBivbUF9w",
-          "title": "Mr. Discovery",
-          "videoId": "2QhsrayNzjI",
-          "views": 1835730,
-          "creators": 1
-        },
-        "id": "en|US|2d_animation|greek villain"
-      },
-      "date": "2026-12-12T14:57:19.658Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-12T14:57:19.658Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 6,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 15,
-      "eligible": 15,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
-    "en|US|photos_stock|farmhouses acreage": {
-      "version": 4,
-      "item": {
-        "niche": "real_estate",
-        "label": "Дешёвая земля и фермы · farmhouses acreage",
-        "language": "en",
-        "country": "US",
-        "format": "photos_stock",
-        "query": "farmhouses acreage",
-        "queries": [
-          "farmhouses acreage",
-          "Nobody Is Buying These Cheap Farmhouses With Acreage — Here's Why They're",
-          "Government Is Selling These Farmhouses With Acreage — Some for $100 Down",
-          "Time Capsule Farmhouses With Acreage — Untouched For Decades"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCjVPsCWTp51yKuqM46Ha6Dg",
-          "title": "Property Room",
-          "videoId": "4qsD167eDpk",
-          "views": 246499,
-          "creators": 1
-        },
-        "id": "en|US|photos_stock|farmhouses acreage"
-      },
-      "date": "2026-12-12T14:57:24.546Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-12T14:57:24.546Z",
-        "entrants": [
-          {
-            "id": "UCGRddBPKRrpAHGcEaDF9adw",
-            "title": "USA Property Hunter",
-            "state": "low",
-            "ordinary": 1792,
-            "firstInNiche": "2026-10-23T20:46:18.000Z"
-          },
-          {
-            "id": "UCZOYL0KIcEea8blBl3kLwMQ",
-            "title": "PropertyVista",
-            "state": "low",
-            "ordinary": 125.5,
-            "firstInNiche": "2026-09-27T05:57:13.000Z"
-          }
-        ],
-        "rivals": 2,
-        "growing": 0,
-        "comparable": 2,
-        "unknown": 0,
-        "unknownFormat": 3,
-        "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 14,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 1,
-      "uncertain": [
-        {
-          "id": "UCZlV6B7GEKS5ml-aBg8vh0A",
-          "title": "PropertyTrail",
-          "video": "756eJJSeMeE"
-        },
-        {
-          "id": "UC4dE-MzGx_BHv-hpS5om8kQ",
-          "title": "Farmonomics",
-          "video": "zrw3TITOHIA"
-        },
-        {
-          "id": "UCp7vo4fT6sy6TU0Sfyl_7hQ",
-          "title": "America Decoded",
-          "video": "wHhivYpfs5o"
-        }
-      ],
-      "checked": 30,
-      "eligible": 30,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 3,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UCGRddBPKRrpAHGcEaDF9adw",
-          "title": "USA Property Hunter"
-        },
-        {
-          "id": "UCZOYL0KIcEea8blBl3kLwMQ",
-          "title": "PropertyVista"
-        }
-      ],
-      "partial": false
-    },
     "en|US|photos_stock|costco jewelry": {
       "version": 4,
       "item": {
@@ -1305,6 +1083,175 @@
         }
       ],
       "partial": true
+    },
+    "en|US|ai_illustrations|james webb": {
+      "version": 4,
+      "item": {
+        "niche": "science",
+        "label": "Космос и астрономические открытия · james webb",
+        "language": "en",
+        "country": "US",
+        "format": "ai_illustrations",
+        "query": "james webb",
+        "queries": [
+          "james webb",
+          "¡James Webb acaba de observar Plutón por primera vez y es IMPACTANTE!",
+          "James Webb Telescope Just CONFIRMED 3I/ATLAS Is On a COLLISION Course With",
+          "James Webb Telescope CONFIRMS 3I/ATLAS Is Much Bigger Than We Thought"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCDp8_cOatTlgpgcQ7faeCAw",
+          "title": "Misterio Celeste",
+          "videoId": "ahNg1-lLkvQ",
+          "views": 1590159,
+          "creators": 1
+        },
+        "id": "en|US|ai_illustrations|james webb"
+      },
+      "date": "2026-12-20T10:04:09.588Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-20T10:04:09.588Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 19,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": false,
+      "topical": 19,
+      "orderedSearches": [
+        "james webb",
+        "james webb",
+        "¡James Webb acaba de observar Plutón por primera vez y es IMPACTANTE!",
+        "James Webb Telescope Just CONFIRMED 3I/ATLAS Is On a COLLISION Course With",
+        "We Were Wrong About Jupiter! James Webb’s New Discovery Changes Everything",
+        "James Webb Just Saw Alpha Centauri for The First Time — And"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UC6WXrp19gE2LPLD9aTZtcQw",
+          "title": "Astropia",
+          "video": "rL-OTSoA69U"
+        },
+        {
+          "id": "UCNjJ0ogbBKZcWMMh6PZisow",
+          "title": "Ambrose Cosmos",
+          "video": "3RpkV685Jh4"
+        },
+        {
+          "id": "UCN_-zwADfz1N85es9GZVH-Q",
+          "title": "Abismo Cósmico",
+          "video": "4WlSr05cd54"
+        },
+        {
+          "id": "UCWCui-HBJ3C7iIXh3IgizeA",
+          "title": "Quantum Orbit",
+          "video": "qM5kRcDSGmw"
+        },
+        {
+          "id": "UCGhRgdxdcHi0CutEcI4k8jA",
+          "title": "Quantum Grid",
+          "video": "qLComEMW6Hg"
+        },
+        {
+          "id": "UCnQPubaaBFgJ9LT04WvfOTg",
+          "title": "COSMIC PROOF",
+          "video": "ydft7Y3FhhY"
+        },
+        {
+          "id": "UCc5_ypYD8JjI95A1som0fOg",
+          "title": "Clave Global",
+          "video": "Eg4TWFkVvWY"
+        },
+        {
+          "id": "UCkM7OxJIhh6PX7WuFJF1a9w",
+          "title": "Space LoopX",
+          "video": "NHiyABIVt_A"
+        },
+        {
+          "id": "UCqD6M1w474lHdXklBNBFAWA",
+          "title": "Space Nova",
+          "video": "JiFZhZKayXA"
+        },
+        {
+          "id": "UCSljmVKj-YZ9CwwVLE0suhA",
+          "title": "Astro Verse 11",
+          "video": "_ZQ9tsCoy0c"
+        },
+        {
+          "id": "UCDJOEdnhP-3lyZoiSel9U-A",
+          "title": "Cosmic Chronicles",
+          "video": "FVGHSEhYA0s"
+        },
+        {
+          "id": "UCBBrNSvlOsSS5Z3JA4IqlBQ",
+          "title": "Cosmos Prodigy",
+          "video": "Qnt4sHsUAYs"
+        },
+        {
+          "id": "UCWncFOGrxizdZXJ9wFJFRcw",
+          "title": "Stellar Mysteries",
+          "video": "_vh7wqTHCt4"
+        },
+        {
+          "id": "UC7_d9HREiJqtwbMZXlCJeXA",
+          "title": "DeepCore",
+          "video": "474TWgnQrWk"
+        },
+        {
+          "id": "UC8O9XOjc4aerO34Jiy0ReYQ",
+          "title": "Space Like Im Sleepy",
+          "video": "0zxe7svJfis"
+        },
+        {
+          "id": "UCzM6Xrm8aWcz5omo2lJ0N7A",
+          "title": "Astrion X ",
+          "video": "Rz3J36iLf2Q"
+        },
+        {
+          "id": "UC4ZnpguP3WK4KP_Osy0Swvg",
+          "title": "Vastreon",
+          "video": "YCgLkyu9Xas"
+        },
+        {
+          "id": "UCZSTh_0671SEA4FcrbLEOvw",
+          "title": "Beyond S Zone",
+          "video": "w2RVPeGOozg"
+        },
+        {
+          "id": "UCaG2em3VkGhKyJyE5lDJ07A",
+          "title": "kinzone2",
+          "video": "tywN6NvI-Jw"
+        }
+      ],
+      "checked": 45,
+      "eligible": 45,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 2,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
     }
   },
   "opportunity_attempts": {
@@ -1325,6 +1272,7 @@
     "en|US|3d_animation|plane crash": "2026-12-17T10:59:05.733Z",
     "en|US|2d_animation|animated survival scenarios": "2026-12-18T10:30:01.609Z",
     "fr|FR|screencast_slides|any style make": "2026-12-18T10:30:01.609Z",
-    "en|US|ai_video|not knowing movie": "2026-12-19T10:01:14.430Z"
+    "en|US|ai_video|not knowing movie": "2026-12-19T10:01:14.430Z",
+    "en|US|ai_illustrations|james webb": "2026-12-20T10:04:09.552Z"
   }
 }
