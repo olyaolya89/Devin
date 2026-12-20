@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19T11:00:19.421Z",
-  "collected": "2026-12-19T09:53:43.047848Z",
+  "date": "2026-12-20T11:04:34.882Z",
+  "collected": "2026-12-20T09:57:24.661932Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 567,
-  "signals": 56,
-  "attempts": 3,
+  "scanned": 637,
+  "signals": 66,
+  "attempts": 2,
   "unavailable": true,
   "provider": false,
   "items": [
@@ -100,6 +100,116 @@
     },
     {
       "anchor": {
+        "id": "UC_iZHiSZPWNWv2U9vxVpTFg",
+        "title": "Colossal Feats",
+        "subs": 17400,
+        "videoId": "Vjy1MHpbqck",
+        "videoTitle": "The Life of Technicians Among Giant Wind Turbines: 14 Days on the Open Sea",
+        "views": 1544344,
+        "published": "2026-11-29T10:48:41Z",
+        "first": "2026-10-30T16:07:27Z",
+        "ageKnown": true,
+        "measured": "2026-12-20",
+        "found": "2026-11-21",
+        "via": "the world's largest icebreaker a reactor",
+        "baseline": 324080.5,
+        "median": 494587.5,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "engineering",
+      "label": "Крупнейшие инженерные сооружения и мегамашины",
+      "queries": [
+        "life inside",
+        "inside world",
+        "world biggest"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|life inside",
+      "query": "life inside",
+      "baseline": 7,
+      "examples": [
+        {
+          "id": "UCipxcvrtxDN6rNXxgNKJ3yg",
+          "title": "Megaform Atlas",
+          "subs": 1660,
+          "videoId": "xYMtZvd_-Bo",
+          "videoTitle": "LIVING INSIDE CHINA'S LARGEST CARRIER | A Day With 3,000 Sailors | 4K Documentary",
+          "views": 394577,
+          "published": "2026-12-03T12:00:08Z",
+          "first": "2026-11-27T11:30:07Z",
+          "ageKnown": false,
+          "measured": "2026-12-20",
+          "found": "2026-12-20",
+          "via": "the biggest aircraft carrier in the",
+          "baseline": 10433.5,
+          "median": 11376,
+          "sample": 9,
+          "steady": true,
+          "jump": true,
+          "breakout": true
+        }
+      ],
+      "rank": 10.953060597840569,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC20Hfzg0ayV-VxwC8Rwd81w",
+        "title": "Better Days English",
+        "subs": 1620,
+        "videoId": "NcBRc2isomc",
+        "videoTitle": "🦷 GOOD vs BAD MANNERS at the DENTIST! | Easy English Listening Story (A2)",
+        "views": 82341,
+        "published": "2026-11-26T11:03:33Z",
+        "first": "2026-11-14T08:35:01Z",
+        "ageKnown": true,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "via": "easy english",
+        "baseline": 10043.5,
+        "median": 11628,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "niche": "education",
+      "label": "Изучение английского через 3D-истории",
+      "queries": [
+        "good bad",
+        "easy english",
+        "english listening"
+      ],
+      "source": "tube",
+      "id": "en|US|ai_video|good bad",
+      "query": "good bad",
+      "baseline": 7,
+      "examples": [],
+      "rank": 10.714562587972491,
+      "peers": [
+        {
+          "id": "UCBQ_YRZoh8jNm-IBMgEJjVg",
+          "title": "DG Slow English",
+          "topic": "Изучение английского языка через истории",
+          "videoId": "vJrnu7eVjeE",
+          "videoTitle": "Henry Needs to Go Potty at the Park… Then Dad Teaches Him THIS Lesson!😲| Easy English Listening (A2)",
+          "measured": "2026-11-24",
+          "subs": 71700,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
         "id": "UCZC0C1_0MBTc6fAP72m5aWQ",
         "title": "Wild Instinct Arena",
         "subs": 1310,
@@ -114,8 +224,8 @@
         "seed": "yUb1ROJ9J5k",
         "via": "dos águilas reales defienden su nido en el",
         "baseline": 6131,
-        "median": 4543,
-        "sample": 8,
+        "median": 3742,
+        "sample": 7,
         "steady": true,
         "jump": true,
         "breakout": false
@@ -321,8 +431,8 @@
         "found": "2026-11-09",
         "via": "japan new invention could replace",
         "baseline": 57881,
-        "median": 23148,
-        "sample": 10,
+        "median": 18276,
+        "sample": 9,
         "steady": true,
         "jump": false,
         "breakout": true
@@ -384,6 +494,86 @@
       "baseline": 6,
       "examples": [],
       "rank": 10.281986268764024,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCm57asLU_vJHXVtAbwDmkDg",
+        "title": "Everyday Survival Knowledge",
+        "subs": 3960,
+        "videoId": "zic1Jrv5BGs",
+        "videoTitle": "15 Tractor Supply Items Every Family Should Own Before a Winter Blackout",
+        "views": 69458,
+        "published": "2026-11-20T18:00:07Z",
+        "first": "2026-10-23T18:00:16Z",
+        "ageKnown": true,
+        "measured": "2026-12-18",
+        "found": "2026-12-18",
+        "seed": "tDwISMY6NIo",
+        "via": "always buy these things at tractor supply before",
+        "baseline": 8252,
+        "median": 8335,
+        "sample": 7,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "gear",
+      "label": "Бюджетный преппинг и подготовка к блэкаутам",
+      "queries": [
+        "power goes",
+        "items family",
+        "family should"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|power goes",
+      "query": "power goes",
+      "baseline": 9,
+      "examples": [],
+      "rank": 10.268107363667756,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC8ozoTOeSxIomh3519DOHLg",
+        "title": "Terravorn",
+        "subs": 552,
+        "videoId": "lkc4bPyL-fk",
+        "videoTitle": "Inside America's Largest Underground Business City",
+        "views": 342759,
+        "published": "2026-12-11T23:00:28Z",
+        "first": "2026-11-24T18:06:47Z",
+        "ageKnown": true,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "seed": "P1jAtM2OAoM",
+        "via": "how did desert families turn living trees into",
+        "baseline": 320,
+        "median": 337.5,
+        "sample": 4,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "geography",
+      "label": "Подземные города и скрытая инфраструктура",
+      "queries": [
+        "inside america",
+        "america largest",
+        "largest underground"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|inside america",
+      "query": "inside america",
+      "baseline": 8,
+      "examples": [],
+      "rank": 9.793748641113872,
       "peers": []
     },
     {
@@ -618,83 +808,53 @@
     },
     {
       "anchor": {
-        "id": "UC4sJoLs6jdsghZJZBfK4VeA",
-        "title": "Apartment Life After 60",
-        "subs": 1080,
-        "videoId": "3yqMOpv5Sw4",
-        "videoTitle": "Why Smart Seniors Just Want to Stay Home in a SMALL APARTMENT — 9 Reasons It’s a Good Sign",
-        "views": 83129,
-        "published": "2026-11-19T23:00:28Z",
-        "first": "2026-11-13T11:00:05Z",
+        "id": "UC5L9T2Z4NajhdPH76qbBRSQ",
+        "title": "Pacific Deterrent",
+        "subs": 12500,
+        "videoId": "oZoYiX0AH0k",
+        "videoTitle": "America's Newest Stealth Bomber Just Dropped Its First Weapon — What It Does That the B-2 Can't",
+        "views": 743845,
+        "published": "2026-11-21T15:00:00Z",
+        "first": "2026-11-17T15:00:39Z",
         "ageKnown": false,
-        "measured": "2026-12-13",
-        "found": "2026-12-13",
-        "via": "why smart seniors just want to",
-        "baseline": 2662.5,
-        "median": 5418.5,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "via": "the biggest aircraft carrier in the",
+        "baseline": 100189,
+        "median": 80545.5,
         "sample": 10,
         "steady": true,
         "jump": true,
-        "breakout": false
+        "breakout": true
       },
       "language": "en",
       "country": "US",
       "format": "stock_footage",
-      "niche": "finance",
-      "label": "Жизнь и быт пожилых людей в маленьких квартирах",
+      "niche": "military",
+      "label": "Военная техника и авиация США",
       "queries": [
-        "seniors small apartment living",
-        "living alone after 60",
-        "smart seniors small apartments"
+        "replacement real",
+        "america new",
+        "america newest"
       ],
       "source": "tube",
-      "refined": true,
-      "id": "en|US|stock_footage|seniors small apartment living",
-      "query": "seniors small apartment living",
-      "baseline": 14,
+      "id": "en|US|stock_footage|replacement real",
+      "query": "replacement real",
+      "baseline": 7,
       "examples": [],
-      "rank": 8.891934754557324,
-      "peers": []
-    },
-    {
-      "anchor": {
-        "id": "UC0f18JAAoGbO-OtYFNIUuZA",
-        "title": "Mildly Curious",
-        "subs": 1240,
-        "videoId": "l9m5bRB_nx0",
-        "videoTitle": "An Elderly Person's Final Year of Life Shows 5 Subtle Signs",
-        "views": 57185,
-        "published": "2026-12-06T14:00:04Z",
-        "first": "2026-11-28T18:00:29Z",
-        "ageKnown": false,
-        "measured": "2026-12-13",
-        "found": "2026-12-13",
-        "via": "habits explained stick figure",
-        "baseline": 4645,
-        "median": 4184.5,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stickman",
-      "niche": "health",
-      "label": "Скрытые привычки организма и влияние сна на здоровье",
-      "queries": [
-        "sleeping positions habits",
-        "things brain sleep",
-        "habits slow aging"
-      ],
-      "source": "tube",
-      "refined": true,
-      "id": "en|US|stickman|sleeping positions habits",
-      "query": "sleeping positions habits",
-      "baseline": 10,
-      "examples": [],
-      "rank": 8.673177035902029,
-      "peers": []
+      "rank": 8.78180992722713,
+      "peers": [
+        {
+          "id": "UCEGpJqBkj_jTuvyXd2bCw9g",
+          "title": "Signature Discoveries",
+          "topic": "Военная подготовка и спецназ США",
+          "videoId": "bOP1JHV3E-c",
+          "videoTitle": "U.S. Army Basic Training: 10 Weeks at Fort Benning",
+          "measured": "2026-11-23",
+          "subs": 352,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -734,6 +894,46 @@
       "baseline": 4.5,
       "examples": [],
       "rank": 8.66780517016226,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCI5aP-b2CASIvUkb30FtN0Q",
+        "title": "The Sharp Gear",
+        "subs": 1570,
+        "videoId": "ILk_OSBL-jY",
+        "videoTitle": "The Only 3 Hunting Knife Brands Still Fully Made in AMERICA (Not Buck or Gerber)",
+        "views": 54420,
+        "published": "2026-12-16T13:58:35Z",
+        "first": "2026-09-18T14:38:36Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-11-11",
+        "seed": "E5KLWaXvPWM",
+        "via": "edc you can actually buy for life",
+        "baseline": 8728.5,
+        "median": 10286,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "stock_footage",
+      "niche": "gear",
+      "label": "Ножи, EDC и туристическое снаряжение",
+      "queries": [
+        "knife brands",
+        "pocket knives",
+        "hunting knife"
+      ],
+      "source": "tube",
+      "id": "en|US|stock_footage|knife brands",
+      "query": "knife brands",
+      "baseline": 9,
+      "examples": [],
+      "rank": 8.55221081508575,
       "peers": []
     },
     {
@@ -780,10 +980,10 @@
         "id": "UC4JRS7SxwvNLrHVAI5dJvZg",
         "title": "Crown Drama",
         "subs": 12700,
-        "videoId": "qV090Wkzfj8",
-        "videoTitle": "She Took In a Broke Stranger—Unaware He Was a Powerful Billionaire Heir!",
-        "views": 368526,
-        "published": "2026-11-20T00:00:25Z",
+        "videoId": "g92rd0KKG5o",
+        "videoTitle": "Her Sister Forced Her to Marry a Hunter—But He Treated Her Like a Queen!",
+        "views": 323753,
+        "published": "2026-11-24T00:00:14Z",
         "first": "2026-11-19T00:00:03Z",
         "ageKnown": false,
         "measured": "2026-12-19",
@@ -802,16 +1002,16 @@
       "niche": "pov_stories",
       "label": "ИИ-мелодрамы о мести и миллиардерах",
       "queries": [
-        "she took",
-        "took broke",
-        "broke stranger"
+        "sister forced",
+        "forced marry",
+        "marry hunter"
       ],
       "source": "tube",
-      "id": "en|US|ai_video|she took",
-      "query": "she took",
+      "id": "en|US|ai_video|sister forced",
+      "query": "sister forced",
       "baseline": 6.5,
       "examples": [],
-      "rank": 8.477378791344723,
+      "rank": 8.423120684108422,
       "peers": [
         {
           "id": "UC23Kj7eSeq52gUrjxJ1OJug",
@@ -967,46 +1167,6 @@
     },
     {
       "anchor": {
-        "id": "UCDXV8SRZo9aJmFjxPq9R1SA",
-        "title": "The Gear Archive",
-        "subs": 10300,
-        "videoId": "3b88D75W98g",
-        "videoTitle": "How a Machinist Who Died Poor Built One of History's Greatest Engines",
-        "views": 173898,
-        "published": "2026-11-19T18:30:11Z",
-        "first": "2026-10-18T16:22:54Z",
-        "ageKnown": false,
-        "measured": "2026-12-19",
-        "found": "2026-11-09",
-        "seed": "UHOpBU5EOVM",
-        "via": "the cargill empire the only family wall street",
-        "baseline": 7495,
-        "median": 24074,
-        "sample": 10,
-        "steady": true,
-        "jump": true,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "photos_stock",
-      "niche": "engineering",
-      "label": "История станкостроения и точной механики",
-      "queries": [
-        "machinists keep",
-        "machinist died",
-        "died poor"
-      ],
-      "source": "tube",
-      "id": "en|US|photos_stock|machinists keep",
-      "query": "machinists keep",
-      "baseline": 7,
-      "examples": [],
-      "rank": 8.25244768566337,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UCcA6K5dyBGmQbVeUe6ZIkMQ",
         "title": "Antique Treasure Finds",
         "subs": 1970,
@@ -1043,6 +1203,46 @@
       "baseline": 9,
       "examples": [],
       "rank": 8.174869696937536,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCDXV8SRZo9aJmFjxPq9R1SA",
+        "title": "The Gear Archive",
+        "subs": 10300,
+        "videoId": "m5WD7kVidoQ",
+        "videoTitle": "Why did Machinists Keep Machining a Deadly Metal that was Destroying Their Lungs?",
+        "views": 123728,
+        "published": "2026-11-23T20:00:15Z",
+        "first": "2026-10-18T16:22:54Z",
+        "ageKnown": false,
+        "measured": "2026-12-19",
+        "found": "2026-11-09",
+        "seed": "UHOpBU5EOVM",
+        "via": "the cargill empire the only family wall street",
+        "baseline": 7495,
+        "median": 24074,
+        "sample": 10,
+        "steady": true,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "engineering",
+      "label": "История станкостроения и точной механики",
+      "queries": [
+        "machinists keep",
+        "keep machining",
+        "machining deadly"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|machinists keep",
+      "query": "machinists keep",
+      "baseline": 7,
+      "examples": [],
+      "rank": 8.114358312280508,
       "peers": []
     },
     {
@@ -1117,7 +1317,7 @@
       },
       "id": "en|US|stock_footage|female psychology",
       "baseline": 8,
-      "rank": 13.253858748958411,
+      "rank": 13.20270622651103,
       "mined": true,
       "sample": [
         {
@@ -1212,46 +1412,6 @@
     },
     {
       "anchor": {
-        "id": "UCm57asLU_vJHXVtAbwDmkDg",
-        "title": "Everyday Survival Knowledge",
-        "subs": 3960,
-        "videoId": "zic1Jrv5BGs",
-        "videoTitle": "15 Tractor Supply Items Every Family Should Own Before a Winter Blackout",
-        "views": 69458,
-        "published": "2026-11-20T18:00:07Z",
-        "first": "2026-10-23T18:00:16Z",
-        "ageKnown": true,
-        "measured": "2026-12-18",
-        "found": "2026-12-18",
-        "seed": "tDwISMY6NIo",
-        "via": "always buy these things at tractor supply before",
-        "baseline": 8252,
-        "median": 5247,
-        "sample": 8,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "gear",
-      "label": "Бюджетный преппинг и подготовка к блэкаутам",
-      "queries": [
-        "power goes",
-        "items family",
-        "family should"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|power goes",
-      "query": "power goes",
-      "baseline": 9,
-      "examples": [],
-      "rank": 7.268107363667756,
-      "peers": []
-    },
-    {
-      "anchor": {
         "id": "UC_C1XPHqhvq9fcpgSt-aUXA",
         "title": "Moto Care Harley",
         "subs": 501,
@@ -1338,6 +1498,45 @@
       "baseline": 6,
       "examples": [],
       "rank": 7.133407689235339,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCWXCRtxfmhkVOO7UuhV95Qg",
+        "title": "Ingeniería Monumental",
+        "subs": 13000,
+        "videoId": "9C2ygf5_-ug",
+        "videoTitle": "La Vida Dentro del Faro de Piedra Más Alto del Mundo Bajo la Tormenta",
+        "views": 155036,
+        "published": "2026-11-29T10:04:04Z",
+        "first": "2026-09-26T13:30:48Z",
+        "ageKnown": true,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "via": "the world's largest icebreaker a reactor",
+        "baseline": 41129,
+        "median": 20842,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "es",
+      "country": "ES",
+      "format": "stock_footage",
+      "niche": "engineering",
+      "label": "Мегасооружения и гигантская техника",
+      "queries": [
+        "más grande",
+        "grande mundo",
+        "gigante china"
+      ],
+      "source": "tube",
+      "id": "es|ES|stock_footage|mas grande",
+      "query": "más grande",
+      "baseline": 5,
+      "examples": [],
+      "rank": 7.111458982552668,
       "peers": []
     },
     {
@@ -1559,6 +1758,46 @@
       "baseline": 8,
       "examples": [],
       "rank": 6.74346173165301,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCcwLWrVHf7mg7KD_EOHY0zQ",
+        "title": "Manfreds Werkstatt",
+        "subs": 2900,
+        "videoId": "QHVuRWtGy_g",
+        "videoTitle": "THÜRINGENS NEUER 19.900 € TRAKTOR MISCHT DEN GESAMTEN DEUTSCHEN TRAKTORMARKT AUF!",
+        "views": 115779,
+        "published": "2026-11-28T18:00:15Z",
+        "first": "2026-07-03T15:22:43Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-11-24",
+        "seed": "XkCukKHH-VM",
+        "via": "tractor brands going out of business already shut",
+        "baseline": 28542.5,
+        "median": 4071,
+        "sample": 7,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "de",
+      "country": "DE",
+      "format": "stock_footage",
+      "niche": "auto",
+      "label": "Надежность и рынки сельхозтехники",
+      "queries": [
+        "traktor mischt",
+        "mischt gesamten",
+        "gesamten deutschen"
+      ],
+      "source": "tube",
+      "id": "de|DE|stock_footage|traktor mischt",
+      "query": "traktor mischt",
+      "baseline": 6,
+      "examples": [],
+      "rank": 6.611975880356637,
       "peers": []
     },
     {
@@ -1810,6 +2049,95 @@
     },
     {
       "anchor": {
+        "id": "UC6VJyq8-uP2aVmZMGxOJ0Kg",
+        "title": "Science with Alex",
+        "subs": 24100,
+        "videoId": "QKleLWl8lLE",
+        "videoTitle": "Cómo Japón construyó un túnel submarino y por qué no colapsa bajo la enorme presión",
+        "views": 1594972,
+        "published": "2026-12-01T18:00:11Z",
+        "first": "2026-09-06T10:33:20Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-11-11",
+        "via": "the world's largest icebreaker a reactor",
+        "baseline": 22436.5,
+        "median": 27840,
+        "sample": 8,
+        "steady": false,
+        "jump": true,
+        "breakout": true
+      },
+      "language": "es",
+      "country": "ES",
+      "format": "ai_illustrations",
+      "niche": "engineering",
+      "label": "Мегаинженерия и гигантская техника",
+      "queries": [
+        "cómo viven",
+        "submarino qué",
+        "cómo japón"
+      ],
+      "source": "tube",
+      "id": "es|ES|ai_illustrations|como viven",
+      "query": "cómo viven",
+      "baseline": 5,
+      "examples": [],
+      "rank": 5.827249119648188,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UC5kwxPA2MEFYA_mjqZRtHww",
+        "title": "The Relationship Code ",
+        "subs": 689,
+        "videoId": "fHof3SQELRE",
+        "videoTitle": "Signs a Woman Likes You and Is Trying Not to Show It |FemaleXPsychology |MAGDAKAYMotivation",
+        "views": 33189,
+        "published": "2026-11-21T13:57:12Z",
+        "first": "2026-11-10T13:57:20Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "via": "doctor explains what happens to your body",
+        "baseline": 1255,
+        "median": 1100,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "photos_stock",
+      "niche": "psychology",
+      "label": "Психология отношений и флирта",
+      "queries": [
+        "doctor explains",
+        "signs woman",
+        "woman likes"
+      ],
+      "source": "tube",
+      "id": "en|US|photos_stock|doctor explains",
+      "query": "doctor explains",
+      "baseline": 8,
+      "examples": [],
+      "rank": 5.691698541775777,
+      "peers": [
+        {
+          "id": "UCIGSc6SyfujZ5oTXbZ4lZug",
+          "title": "The Way to Self-Thoughts",
+          "topic": "Психология отношений и влечения",
+          "videoId": "1XN3Dja8RM0",
+          "videoTitle": "The Dark Psychology of Ignoring a Man | The Art of Silence & Emotional Control  | Shi Heng Yi",
+          "measured": "2026-12-14",
+          "subs": 3330,
+          "matching": 0
+        }
+      ]
+    },
+    {
+      "anchor": {
         "id": "UCiYZNZinA9RDNNOEfRbmo2w",
         "title": "Gloam",
         "subs": 1610,
@@ -2028,6 +2356,85 @@
     },
     {
       "anchor": {
+        "id": "UCzQ8o7zshgRO65Xcg864ITw",
+        "title": "Autark mit MIKA",
+        "subs": 1260,
+        "videoId": "D5t-dmXSFr8",
+        "videoTitle": "11 Heizartikel von Action für den WINTER-Blackout (JETZT BESORGEN!)",
+        "views": 18545,
+        "published": "2026-12-03T16:58:29Z",
+        "first": "2026-10-29T17:00:09Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-11-11",
+        "via": "bundesländer in deutschland die optimal sind",
+        "baseline": 1190,
+        "median": 2012,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "de",
+      "country": "DE",
+      "format": "ai_images",
+      "niche": "gear",
+      "label": "Подготовка к кризисам и блэкаутам в Германии",
+      "queries": [
+        "winter blackout",
+        "blackout jetzt",
+        "jetzt besorgen"
+      ],
+      "source": "tube",
+      "id": "de|DE|ai_images|winter blackout",
+      "query": "winter blackout",
+      "baseline": 6,
+      "examples": [],
+      "rank": 5.196404301622749,
+      "peers": []
+    },
+    {
+      "anchor": {
+        "id": "UCnTJdI-tMZyj8tff5nJmCBA",
+        "title": "Fancy & Fakes",
+        "subs": 2590,
+        "videoId": "juUMHRshNgE",
+        "videoTitle": "Who Really Makes Ozark Trail Knives for Walmart ? The Answer May Surprise You",
+        "views": 33632,
+        "published": "2026-12-04T15:34:51Z",
+        "first": "2026-10-17T14:14:29Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "seed": "E5KLWaXvPWM",
+        "via": "edc you can actually buy for life",
+        "baseline": 718,
+        "median": 388,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "highlights",
+      "niche": "gear",
+      "label": "Обзоры складных ножей и EDC",
+      "queries": [
+        "pocket knives",
+        "folding knives",
+        "knives worth"
+      ],
+      "source": "tube",
+      "id": "en|US|highlights|pocket knives",
+      "query": "pocket knives",
+      "baseline": 9,
+      "examples": [],
+      "rank": 5.145672662155865,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCkMlZQPo2LI87MKHr7zZEVw",
         "title": "The Lost Chapter",
         "subs": 1200,
@@ -2219,7 +2626,18 @@
       "baseline": 8,
       "examples": [],
       "rank": 4.81835668908924,
-      "peers": []
+      "peers": [
+        {
+          "id": "UC5kwxPA2MEFYA_mjqZRtHww",
+          "title": "The Relationship Code ",
+          "topic": "Психология отношений и флирта",
+          "videoId": "FwXMO7nuIpU",
+          "videoTitle": "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?",
+          "measured": "2026-12-20",
+          "subs": 689,
+          "matching": 0
+        }
+      ]
     },
     {
       "anchor": {
@@ -2340,6 +2758,45 @@
     },
     {
       "anchor": {
+        "id": "UCDp8_cOatTlgpgcQ7faeCAw",
+        "title": "Misterio Celeste",
+        "subs": 9280,
+        "videoId": "MYaoff3Ralw",
+        "videoTitle": "3I/ATLAS’s Sent This Transmission and CONFIRMS what WE ALL FEARED",
+        "views": 21106,
+        "published": "2026-12-02T17:04:49Z",
+        "first": "2026-10-28T23:02:26Z",
+        "ageKnown": false,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "via": "ce que les astronautes ont découvert",
+        "baseline": 489,
+        "median": 893.5,
+        "sample": 10,
+        "steady": false,
+        "jump": true,
+        "breakout": false
+      },
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "niche": "science",
+      "label": "Космос и астрономические открытия",
+      "queries": [
+        "james webb",
+        "atlas sent",
+        "sent transmission"
+      ],
+      "source": "tube",
+      "id": "en|US|ai_illustrations|james webb",
+      "query": "james webb",
+      "baseline": 6,
+      "examples": [],
+      "rank": 4.515125557284468,
+      "peers": []
+    },
+    {
+      "anchor": {
         "id": "UCYz_cKfCNjqrnC9I57NVYtA",
         "title": "Cursed Domain",
         "subs": 20600,
@@ -2353,8 +2810,8 @@
         "found": "2026-11-04",
         "via": "every marvel villain ranked",
         "baseline": 39795,
-        "median": 6154,
-        "sample": 5,
+        "median": 11902,
+        "sample": 4,
         "steady": false,
         "jump": true,
         "breakout": false
@@ -2387,45 +2844,6 @@
           "matching": 0
         }
       ]
-    },
-    {
-      "anchor": {
-        "id": "UCXShA54fVZQ1DGUULFFZBmg",
-        "title": "Cold Case Solved",
-        "subs": 11200,
-        "videoId": "cJ1QymYQ4tI",
-        "videoTitle": "8 Suburban Houses That Were Secret Drug Cartel Stash Houses — Hidden in Plain Sight",
-        "views": 93235,
-        "published": "2026-11-19T18:00:39Z",
-        "first": "2026-10-23T18:00:18Z",
-        "ageKnown": false,
-        "measured": "2026-12-17",
-        "found": "2026-11-05",
-        "via": "california where famous murders happened and",
-        "baseline": 12753,
-        "median": 9284,
-        "sample": 10,
-        "steady": false,
-        "jump": true,
-        "breakout": false
-      },
-      "language": "en",
-      "country": "US",
-      "format": "stock_footage",
-      "niche": "true_crime",
-      "label": "Расследования нераскрытых преступлений и домов с убийствами",
-      "queries": [
-        "then sold",
-        "murders happened",
-        "happened then"
-      ],
-      "source": "tube",
-      "id": "en|US|stock_footage|then sold",
-      "query": "then sold",
-      "baseline": 5,
-      "examples": [],
-      "rank": 3.969628048404987,
-      "peers": []
     },
     {
       "anchor": {
@@ -2633,7 +3051,7 @@
       },
       "id": "en|US|ai_illustrations|easy english",
       "baseline": 7,
-      "rank": 12.496170651352383,
+      "rank": 12.445018128905001,
       "mined": true,
       "sample": [
         {
@@ -2767,7 +3185,7 @@
       },
       "id": "en|US|2d_animation|cardiologist warns",
       "baseline": 10,
-      "rank": 11.360476996365865,
+      "rank": 11.417461324847299,
       "mined": true,
       "sample": [
         {
@@ -2850,15 +3268,6 @@
           "measured": "2026-11-29",
           "strong": false,
           "titles": 1
-        },
-        {
-          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
-          "title": "Dr. Nolan SeniorCare",
-          "videoId": "YXN3Pe-LJqc",
-          "views": 254,
-          "measured": "2026-11-20",
-          "strong": false,
-          "titles": 3
         }
       ],
       "examples": [],
@@ -2957,7 +3366,7 @@
       },
       "id": "en|US|2d_animation|peanut butter",
       "baseline": 10,
-      "rank": 11.353429202750029,
+      "rank": 11.39978510468897,
       "mined": true,
       "sample": [
         {
@@ -3040,15 +3449,6 @@
           "measured": "2026-11-29",
           "strong": true,
           "titles": 6
-        },
-        {
-          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
-          "title": "Dr. Nolan SeniorCare",
-          "videoId": "rmnmKbVPhf8",
-          "views": 124,
-          "measured": "2026-11-20",
-          "strong": false,
-          "titles": 2
         }
       ],
       "examples": [],
@@ -3198,7 +3598,7 @@
       "query": "slow english",
       "queries": [
         "slow english",
-        "Dinosaur Got Stuck in the Mud… Can Henry Help Him Out? 😱🦖| Slow English Listening Story (A2 Level)",
+        "Henry Built a Wooden Airplane… Then It Suddenly Caught Fire| Slow English Listening Story (A2 Level)",
         "👽🐴 LEO AND THE ALIEN ANIMALS! 😱🚀 | Slow English Story | Easy English Listening (A2)"
       ],
       "source": "tube",
@@ -3215,23 +3615,23 @@
         "first": "2026-10-08T09:36:57Z",
         "ageKnown": false,
         "via": "slow english",
-        "median": 73059,
-        "sample": 15,
+        "median": 90261.5,
+        "sample": 14,
         "steady": true
       },
       "id": "en|US|ai_illustrations|slow english",
       "baseline": 7,
-      "rank": 11.159705760144883,
+      "rank": 11.09275897051427,
       "mined": true,
       "sample": [
         {
           "id": "UC6qHQlj5afIuW2f6guB0Vqw",
           "title": "TVAE Daily English",
-          "videoId": "cXNp315vdcg",
-          "views": 347056,
+          "videoId": "YhOIFekSrUI",
+          "views": 12424,
           "measured": "2026-12-19",
           "strong": false,
-          "titles": 2
+          "titles": 1
         },
         {
           "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
@@ -3249,7 +3649,7 @@
           "views": 370035,
           "measured": "2026-11-25",
           "strong": false,
-          "titles": 24
+          "titles": 23
         },
         {
           "id": "UCas2wCEuK0sistpGna3Kbsw",
@@ -3258,7 +3658,7 @@
           "views": 477368,
           "measured": "2026-11-25",
           "strong": true,
-          "titles": 17
+          "titles": 16
         }
       ],
       "examples": [],
@@ -3363,7 +3763,7 @@
           "views": 923,
           "measured": "2026-12-11",
           "strong": false,
-          "titles": 2
+          "titles": 1
         },
         {
           "id": "UCGRddBPKRrpAHGcEaDF9adw",
@@ -3487,7 +3887,7 @@
       },
       "id": "en|US|2d_animation|doctor explains",
       "baseline": 10,
-      "rank": 10.489674828457506,
+      "rank": 10.516456818401242,
       "mined": true,
       "sample": [
         {
@@ -3579,19 +3979,78 @@
           "measured": "2026-11-29",
           "strong": false,
           "titles": 5
-        },
-        {
-          "id": "UCG5hOAHnrtYRZGUO2g6m2ug",
-          "title": "Dr. Nolan SeniorCare",
-          "videoId": "B6EVOOw6vmA",
-          "views": 223,
-          "measured": "2026-11-20",
-          "strong": false,
-          "titles": 5
         }
       ],
       "examples": [],
       "peers": []
+    },
+    {
+      "niche": "education",
+      "label": "Изучение английского через 3D-истории · easy english",
+      "language": "en",
+      "country": "US",
+      "format": "ai_video",
+      "query": "easy english",
+      "queries": [
+        "easy english",
+        "🦷 GOOD vs BAD MANNERS at the DENTIST! | Easy English Listening Story (A2)",
+        "Henry Needs to Go Potty at the Park… Then Dad Teaches Him THIS Lesson!😲| Easy English Listening (A2)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UC20Hfzg0ayV-VxwC8Rwd81w",
+        "title": "Better Days English",
+        "videoId": "NcBRc2isomc",
+        "videoTitle": "🦷 GOOD vs BAD MANNERS at the DENTIST! | Easy English Listening Story (A2)",
+        "views": 82341,
+        "published": "2026-11-26T11:03:33Z",
+        "subs": 1620,
+        "measured": "2026-12-20",
+        "found": "2026-12-20",
+        "first": "2026-11-14T08:35:01Z",
+        "ageKnown": true,
+        "via": "easy english",
+        "median": 14497.5,
+        "sample": 8,
+        "steady": true
+      },
+      "id": "en|US|ai_video|easy english",
+      "baseline": 7,
+      "rank": 10.511152063961093,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC20Hfzg0ayV-VxwC8Rwd81w",
+          "title": "Better Days English",
+          "videoId": "NcBRc2isomc",
+          "views": 82341,
+          "measured": "2026-12-20",
+          "strong": true,
+          "titles": 10
+        },
+        {
+          "id": "UCBQ_YRZoh8jNm-IBMgEJjVg",
+          "title": "DG Slow English",
+          "videoId": "vJrnu7eVjeE",
+          "views": 2488239,
+          "measured": "2026-11-24",
+          "strong": false,
+          "titles": 2
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UCBQ_YRZoh8jNm-IBMgEJjVg",
+          "title": "DG Slow English",
+          "topic": "Изучение английского языка через истории",
+          "videoId": "vJrnu7eVjeE",
+          "videoTitle": "Henry Needs to Go Potty at the Park… Then Dad Teaches Him THIS Lesson!😲| Easy English Listening (A2)",
+          "measured": "2026-11-24",
+          "subs": 71700,
+          "matching": 0
+        }
+      ]
     },
     {
       "niche": "relocation",
@@ -3724,11 +4183,11 @@
         {
           "id": "UCcgDZKiLyJG4wpvNLoFCcYg",
           "title": "EverGrace Style",
-          "videoId": "kZhhoZxF6co",
-          "views": 1313,
+          "videoId": "iw5IjbxzbZs",
+          "views": 763,
           "measured": "2026-11-26",
           "strong": false,
-          "titles": 7
+          "titles": 6
         }
       ],
       "examples": [],
@@ -3817,7 +4276,7 @@
           "views": 49087,
           "measured": "2026-12-18",
           "strong": false,
-          "titles": 3
+          "titles": 2
         },
         {
           "id": "UCyaCF7sLKVyOF245pucqapg",
@@ -3992,7 +4451,7 @@
       "queries": [
         "english listening",
         "Kevin Finds a Hidden Island on a Family Adventure | Easy English Listening (A2)",
-        "Dinosaur Got Stuck in the Mud… Can Henry Help Him Out? 😱🦖| Slow English Listening Story (A2 Level)"
+        "Henry Built a Wooden Airplane… Then It Suddenly Caught Fire| Slow English Listening Story (A2 Level)"
       ],
       "source": "tube",
       "anchor": {
@@ -4014,7 +4473,7 @@
       },
       "id": "en|US|ai_illustrations|english listening",
       "baseline": 7,
-      "rank": 9.892497495032911,
+      "rank": 9.846740004472236,
       "mined": true,
       "sample": [
         {
@@ -4029,11 +4488,11 @@
         {
           "id": "UC6qHQlj5afIuW2f6guB0Vqw",
           "title": "TVAE Daily English",
-          "videoId": "cXNp315vdcg",
-          "views": 347056,
+          "videoId": "YhOIFekSrUI",
+          "views": 12424,
           "measured": "2026-12-19",
           "strong": false,
-          "titles": 2
+          "titles": 1
         },
         {
           "id": "UCSLgpWhn2Z5qHkcC9SAEJQw",
@@ -4056,83 +4515,6 @@
       ],
       "examples": [],
       "peers": []
-    },
-    {
-      "niche": "health",
-      "label": "Долголетие и здоровье пожилых · peanut butter",
-      "language": "en",
-      "country": "US",
-      "format": "ai_images",
-      "query": "peanut butter",
-      "queries": [
-        "peanut butter",
-        "PEANUT BUTTER: This Is What Happens to Your KIDNEYS When You Eat It",
-        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day? DR William li"
-      ],
-      "source": "tube",
-      "anchor": {
-        "id": "UCS7UGc9LGKAc6HfbiCHip3w",
-        "title": "Wellness Secrets Hub",
-        "videoId": "Qv4wE8N31QI",
-        "videoTitle": "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day? DR William li",
-        "views": 30915,
-        "published": "2026-11-19T13:16:50Z",
-        "subs": 3620,
-        "measured": "2026-12-16",
-        "found": "2026-11-29",
-        "first": "2026-11-14T10:35:21Z",
-        "ageKnown": false,
-        "via": "peanut butter",
-        "median": 15598.5,
-        "sample": 2,
-        "steady": false
-      },
-      "id": "en|US|ai_images|peanut butter",
-      "baseline": 10,
-      "rank": 9.377014164778455,
-      "mined": true,
-      "sample": [
-        {
-          "id": "UCGrkYlKqpaIVzVs5TD__E0g",
-          "title": "Health Science Lab",
-          "videoId": "q-bFDdJaFdQ",
-          "views": 125,
-          "measured": "2026-12-16",
-          "strong": false,
-          "titles": 1
-        },
-        {
-          "id": "UCS7UGc9LGKAc6HfbiCHip3w",
-          "title": "Wellness Secrets Hub",
-          "videoId": "Qv4wE8N31QI",
-          "views": 30915,
-          "measured": "2026-12-16",
-          "strong": true,
-          "titles": 2
-        },
-        {
-          "id": "UCTm1C8xloAwnX5ahY1Glxhg",
-          "title": "Golden Health",
-          "videoId": "dJwKMtQpA4c",
-          "views": 1213,
-          "measured": "2026-11-29",
-          "strong": false,
-          "titles": 2
-        }
-      ],
-      "examples": [],
-      "peers": [
-        {
-          "id": "UCGrkYlKqpaIVzVs5TD__E0g",
-          "title": "Health Science Lab",
-          "topic": "Здоровье и долголетие для пожилых",
-          "videoId": "bkW_7UJeWKU",
-          "videoTitle": "Doctor Reveals: The #1 Best Fruit to Eat for Healthy Eyesight!",
-          "measured": "2026-12-16",
-          "subs": 3730,
-          "matching": 0
-        }
-      ]
     },
     {
       "niche": "animals",
@@ -4190,6 +4572,196 @@
       ],
       "examples": [],
       "peers": []
+    },
+    {
+      "niche": "health",
+      "label": "Здоровье и долголетие для пожилых · doctor explains",
+      "language": "en",
+      "country": "US",
+      "format": "ai_illustrations",
+      "query": "doctor explains",
+      "queries": [
+        "doctor explains",
+        "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?",
+        "Smell THIS Every Night After 60? What One Study Found About Memory (Doctor Explains)"
+      ],
+      "source": "tube",
+      "anchor": {
+        "id": "UCLAj4wvyt2qwDhO_JtbTYbw",
+        "title": "Senior Health Secrets",
+        "videoId": "Ivkm90Q1mmg",
+        "videoTitle": "Stool STUCK in the Rectum! What is it and what to do Doctor Explains",
+        "views": 21826,
+        "published": "2026-10-23T22:09:31Z",
+        "subs": 760,
+        "measured": "2026-11-29",
+        "found": "2026-11-29",
+        "first": "2026-10-20T20:01:02Z",
+        "ageKnown": true,
+        "via": "doctor explains",
+        "median": 2224.5,
+        "sample": 4,
+        "steady": true
+      },
+      "id": "en|US|ai_illustrations|doctor explains",
+      "baseline": 10,
+      "rank": 8.903812054106213,
+      "mined": true,
+      "sample": [
+        {
+          "id": "UC1rXgYI3Eqsyyt06QEbGg3Q",
+          "title": "Dr. Wade Collins",
+          "videoId": "mANAN3eoMK4",
+          "views": 67622,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UC9204UoKTMWp_X3NmZGTIAQ",
+          "title": "Longevity & Wellness",
+          "videoId": "Og2z77vClAA",
+          "views": 511035,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 5
+        },
+        {
+          "id": "UCXW0I34d4v6zUHt2cy9-KhQ",
+          "title": "Dr. Robert Hayes",
+          "videoId": "dCG0v2yySTY",
+          "views": 363,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 12
+        },
+        {
+          "id": "UC3r3TkvjWfq0uAUM0L8JWtQ",
+          "title": "Food Facts",
+          "videoId": "xaruGARnnRg",
+          "views": 237378,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 3
+        },
+        {
+          "id": "UCQcBYZxFW7YwNMU8-DsT3Uw",
+          "title": "Dr. Elias Senior Health ",
+          "videoId": "eFss5oQv_A8",
+          "views": 13915,
+          "measured": "2026-12-16",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCHqQLTgwDoMWivyLpbeOb6w",
+          "title": "Dr. Matthew Stone",
+          "videoId": "W2CCyeYzvvw",
+          "views": 503,
+          "measured": "2026-12-03",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCvFbVtff3NNjn0XQ8C4RUKg",
+          "title": "Dr. Norman | Senior Health",
+          "videoId": "eHt4GTMG8eM",
+          "views": 74,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 1
+        },
+        {
+          "id": "UCC0gA5_2R6ohwQV5wpCTsHA",
+          "title": "Dr. Evan Brooks",
+          "videoId": "78oGJIgKm-8",
+          "views": 1070,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 2
+        },
+        {
+          "id": "UCLAj4wvyt2qwDhO_JtbTYbw",
+          "title": "Senior Health Secrets",
+          "videoId": "Ivkm90Q1mmg",
+          "views": 21826,
+          "measured": "2026-11-29",
+          "strong": true,
+          "titles": 4
+        },
+        {
+          "id": "UCBFjUUiyeBLBXVLkMsfLGZQ",
+          "title": "Aging Decoded",
+          "videoId": "N2QLaA-0CF8",
+          "views": 3306,
+          "measured": "2026-11-29",
+          "strong": false,
+          "titles": 4
+        }
+      ],
+      "examples": [],
+      "peers": [
+        {
+          "id": "UC1rXgYI3Eqsyyt06QEbGg3Q",
+          "title": "Dr. Wade Collins",
+          "topic": "Здоровье и гигиена для пожилых",
+          "videoId": "X_st-Cu0Atc",
+          "videoTitle": "99% of People Don't Know This! Even 2 Eggs a Day Start THIS Process in Your Body!",
+          "measured": "2026-12-16",
+          "subs": 22000,
+          "matching": 0
+        },
+        {
+          "id": "UC9204UoKTMWp_X3NmZGTIAQ",
+          "title": "Longevity & Wellness",
+          "topic": "Здоровье и долголетие для пожилых",
+          "videoId": "O4C38GHmzyc",
+          "videoTitle": "Nobel Prize Winner REVEALS: The Fastest Way to Regain Muscle (It’s Very Simple)",
+          "measured": "2026-12-16",
+          "subs": 40400,
+          "matching": 0
+        },
+        {
+          "id": "UCXW0I34d4v6zUHt2cy9-KhQ",
+          "title": "Dr. Robert Hayes",
+          "topic": "Здоровье и питание для пожилых людей",
+          "videoId": "A_fCb32y6Jc",
+          "videoTitle": "Regain Muscle After 60? The 3-Second Chair Exercise (Doctor Explains)",
+          "measured": "2026-12-16",
+          "subs": 2550,
+          "matching": 0
+        },
+        {
+          "id": "UCQcBYZxFW7YwNMU8-DsT3Uw",
+          "title": "Dr. Elias Senior Health ",
+          "topic": "Здоровье и медицина для пожилых",
+          "videoId": "kwSh1-nRNYU",
+          "videoTitle": "Doctor Explains: What Happens When You Start Eating Oats Everyday!",
+          "measured": "2026-12-16",
+          "subs": 95800,
+          "matching": 0
+        },
+        {
+          "id": "UCNGLnH9rUVgqBVvlK4Lzsww",
+          "title": "Feynman Insight",
+          "topic": "Здоровье мозга и долголетие для пожилых",
+          "videoId": "ANiJ3jXu0cY",
+          "videoTitle": "Ages 75–85: If You Still Do These 6 Things, You’re Truly One Of A Kind",
+          "measured": "2026-12-04",
+          "subs": 16000,
+          "matching": 0
+        },
+        {
+          "id": "UCp5OZdHy_ag8Kh79E_pmlug",
+          "title": "Senior Health Secrets",
+          "topic": "Здоровье и питание для пожилых людей",
+          "videoId": "Wj4-tYQin58",
+          "videoTitle": "8 Fruits for Constipation After 60 (And the Water Rule Most People Miss)",
+          "measured": "2026-12-04",
+          "subs": 563,
+          "matching": 0
+        }
+      ]
     },
     {
       "niche": "gaming",
@@ -7463,6 +8035,116 @@
         {
           "id": "UCfLPChiHFfunpcR1B47Ibwg",
           "title": "Family Story English"
+        }
+      ],
+      "partial": true
+    },
+    "en|US|3d_animation|learjet crash": {
+      "version": 4,
+      "item": {
+        "niche": "aviation",
+        "label": "Расследования авиакатастроф · learjet crash",
+        "language": "en",
+        "country": "US",
+        "format": "3d_animation",
+        "query": "learjet crash",
+        "queries": [
+          "learjet crash",
+          "How 9 People Died in the Florida Learjet Crash",
+          "Learjet Crash Update:  It Wasn’t What We Thought"
+        ],
+        "source": "tube",
+        "anchor": {
+          "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+          "title": "reci",
+          "videoId": "NHOOknJyAaE",
+          "videoTitle": "Learjet Crash Update:  It Wasn’t What We Thought",
+          "views": 2766906,
+          "published": "2026-11-05T13:07:12Z",
+          "subs": 9140,
+          "measured": "2026-12-18",
+          "found": "2026-11-12",
+          "first": "2026-10-08T18:18:17Z",
+          "ageKnown": false,
+          "via": "learjet crash",
+          "median": 48794,
+          "sample": 3,
+          "steady": true
+        },
+        "id": "en|US|3d_animation|learjet crash",
+        "baseline": 8,
+        "rank": 12.64253118319602,
+        "mined": true,
+        "sample": [
+          {
+            "id": "UCdZhRs4wM7SgVXoP9WSW2yA",
+            "title": "Reconstructed",
+            "videoId": "r0GEWIvgeDc",
+            "views": 1354252,
+            "measured": "2026-12-18",
+            "strong": false,
+            "titles": 2
+          },
+          {
+            "id": "UCnvv-sfvCb0gBkb0LwpjDog",
+            "title": "reci",
+            "videoId": "NHOOknJyAaE",
+            "views": 2766906,
+            "measured": "2026-12-18",
+            "strong": true,
+            "titles": 3
+          }
+        ],
+        "examples": [],
+        "peers": []
+      },
+      "date": "2026-12-20T11:04:20.538Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-20T11:04:20.538Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 8,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "independent": true,
+      "topical": 2,
+      "orderedSearches": [
+        "learjet crash",
+        "learjet crash",
+        "How 9 People Died in the Florida Learjet Crash",
+        "Learjet Crash Update:  It Wasn’t What We Thought",
+        "Florida Learjet Crash - Final 78 Seconds Reconstructed in God's Eye View"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCy6StoSZiLLqSMzBfY2fsOA",
+          "title": "Sec by sec",
+          "video": "0g0-6VLRMBc"
+        }
+      ],
+      "checked": 32,
+      "eligible": 32,
+      "hops": 1,
+      "searches": 5,
+      "cloneChannels": 0,
+      "recentTitles": 9,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCqHxo3Rq1mOBE3ZHnCUfv4w",
+          "title": "Last Altitude"
         }
       ],
       "partial": true
