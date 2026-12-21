@@ -13,8 +13,9 @@ function summarize(c){
   const typical=mature.length>=3?center(mature.map(v=>v[2])):null;
   const age=c.known?days(c.measured,c.first?.slice(0,10)):NaN;
   const young=age>=0&&age<=180;
+  const proof=c.proof&&c.proof.count===videos.length&&videos.length>=3&&videos.every(v=>v[2]>=5000&&v[2]>c.subs)&&Number.isFinite(c.subs);
   const state=!young||!recent.length||typical==null||!Number.isFinite(c.subs)?'unknown':
-    typical>=Math.max(1000,2*c.subs)?'up':'down';
+    proof&&typical>=Math.max(1000,2*c.subs)?'up':'down';
   const pairs=new Map();
   for(const v of videos.slice(0,15)){
     const tokens=terms(v[1]);
@@ -25,8 +26,7 @@ function summarize(c){
   const peers=videos.filter(v=>v!==top&&days(c.measured,v[3])>=7);
   const baseline=peers.length>=3?center(peers.map(v=>v[2])):null;
   const ratio=baseline>0&&top?top[2]/baseline:null;
-  const hit=young&&top&&Number.isFinite(c.subs)&&c.subs<=25000&&
-    ((ratio>=3&&top[2]>=Math.max(10000,c.subs*2))||top[2]>=Math.max(100000,c.subs*10));
+  const hit=Boolean(proof&&young&&top&&c.subs<=25000);
   return {...c,videos,recent,mature,typical,age,young,state,phrases,top,ratio,hit,roots:roots(c.label)};
 }
 function overlap(a,b){return [...a].filter(x=>b.has(x)).length}

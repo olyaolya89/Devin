@@ -66,8 +66,8 @@ async function load(){
  $('#reload').disabled=true;$('#count').textContent='Загружаю свежий файл…';
  try{
  const res=await fetch('data/tube.json',{cache:'no-store'});if(!res.ok)throw Error();
- loaded=await res.json();rows=build(loaded.channels);
- $('#coverage').textContent=loaded.channels.length+' / '+loaded.source.ids.length+' каналов · '+rows.length.toLocaleString('ru-RU')+' длинных видео';
+ loaded=await res.json();rows=build(loaded.channels.filter(c=>window.NR_CATALOGUE_TOOLS.seriesProof(c)));
+ $('#coverage').textContent=new Set(rows.map(r=>r.c.id)).size+' / '+loaded.source.ids.length+' каналов · '+rows.length.toLocaleString('ru-RU')+' длинных видео';
  const dates=loaded.channels.map(c=>Date.parse(c.updated_at)).filter(Number.isFinite);
  $('#date').textContent='Последний замер '+date(Math.max(...dates))+' · база «Разгона» от '+date(loaded.source.observed);
  $('#notice').textContent=loaded.missing.length||loaded.failures.length?'Данные части каналов ещё не обновились. Недоступных каналов — '+loaded.missing.length+', ошибок обновления — '+loaded.failures.length+'.':'';

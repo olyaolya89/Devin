@@ -43,7 +43,7 @@ $('feedMode').onclick=()=>switchMode(true);
 $('discoverMode').onclick=()=>switchMode(false);
 function prepare(){
   const now=Date.now();
-  rows=data.items.map((item,index)=>{
+  rows=data.items.filter(i=>i.anchor.proof).map((item,index)=>{
     let result=data.results[item.id];
     if(result){
       const evidence=result.rpm.evidence||[];
@@ -60,7 +60,7 @@ function prepare(){
   const low=rows.filter(x=>x.low);
   $('autoReport').textContent='Повторяющихся тем · '+screened.length+'   /   Низкая конкуренция · '+low.length+'   /   Из них с RPM от $4 · '+low.filter(x=>x.status==='recommended').length;
   const count=s=>rows.filter(r=>r.status===s).length;
-  $('funnel').innerHTML=[[data.scanned,'каналов вне витрины','all'],[data.signals,'каналов с ростом или хитом','all'],
+  $('funnel').innerHTML=[[data.scanned,'каналов вне витрины','all'],[data.signals,'каналов прошли все пороги','all'],
     [rows.filter(r=>r.result&&r.status!=='stale').length,'подниш с замером за неделю','measured'],
     [count('recommended'),'хороший вход · RPM ≥ $4','recommended']]
     .map(([n,label,key])=>`<button data-stage="${key}"><strong>${n}</strong>${label}</button>`).join('');
@@ -73,7 +73,7 @@ function prepare(){
 }
 function card({index,item:i,status,result:r,low}){
   const a=i.anchor;
-  const badge=engine.compactGroup(i)?'Малая группа · проверить рынок':i.mined?'Автопоиск · каналов '+i.sample.length:a.steady?'Устойчивый спрос':a.jump?'Прострел ×'+(a.views/a.baseline).toFixed(1):'Хит от 100 тыс.';
+  const badge=a.proof?('Минимум '+a.proof.min.toLocaleString('ru-RU')+' · '+a.proof.count+' видео'):engine.compactGroup(i)?'Малая группа · проверить рынок':i.mined?'Автопоиск · каналов '+i.sample.length:a.steady?'Устойчивый спрос':a.jump?'Прострел ×'+(a.views/a.baseline).toFixed(1):'Хит от 100 тыс.';
   return `<article class="card">
    <button class="preview" data-open="${index}" aria-label="Разбор подниши ${esc(i.label)}"><img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(a.videoId)}/mqdefault.jpg" alt=""><span class="score">${badge}</span></button>
    <div class="content">

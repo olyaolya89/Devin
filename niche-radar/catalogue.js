@@ -236,7 +236,20 @@
     return last[metric] - baseline[metric];
   }
 
-  window.NR_CATALOGUE_TOOLS = {
+  // Verify coverage before filtering. Missing counters cannot count as success.
+  function seriesProof(c) {
+    const total=c.videos_count??c.total_videos;
+    const all=c.videos||[];
+    if(!Number.isInteger(total)||total<3||c.history_limited||!Number.isFinite(c.subs)||c.subs<0||
+       new Set(all.map(v=>v.id).filter(Boolean)).size!==total||
+       all.some(v=>!v.id||!(v.duration_sec>0)))return null;
+    const long=all.filter(v=>v.duration_sec>180);
+    if(long.some(v=>v.made_for_kids||v.kids||v.views_available===false||!Number.isFinite(v.views)||
+       v.views<5000||v.views<=c.subs||!Number.isFinite(Date.parse(v.published_at))))return null;
+    const count=new Set(long.map(v=>v.id)).size;
+    return count>=3?{count,min:Math.min(...long.map(v=>v.views))}:null;
+  }
+  window.NR_CATALOGUE_TOOLS = { seriesProof,
     words, makeSearchIndex, matches, snapshots, changeSeries, measuredChange, discoveryIsFresh, discoveryExpiresAt,
     languageCode, channelLanguage, videoLanguage, competitionFor, competitionEvidence, competitionCoverage,
     marketKey, allowedMarket, clusterKey, clusters, checkTopic, topicConfirmed, topicSignals, isPropertyTopic, nicheFor, COMPETITION_METHOD,

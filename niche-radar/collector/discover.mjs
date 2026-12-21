@@ -74,7 +74,7 @@ if(preview) {
 }
 const results = {};
 for(const r of Object.values(previous.results||{})){
-  if(r.item.mined && !mined.some(i=>i.id===r.item.id))continue;
+  if(!items.some(i=>i.id===r.item.id && i.anchor.id===r.item.anchor.id && i.anchor.proof))continue;
   if(!(r.item.refined||r.item.mined) || excluded.has(r.item.anchor.id) || model.status(r,now)==='stale') continue;
   results[r.item.id]=r;
   if(!items.some(i=>i.id===r.item.id || i.anchor.id===r.item.anchor.id)) items.push(r.item);
@@ -106,7 +106,7 @@ for(const item of regroup?[]:selected){
     break;
   }
 }
-const snapshot=regroup?{...previous,items,results}:{date:new Date().toISOString(),collected:data.generated_at,searches:data.queries_run,
+const snapshot=regroup?{...previous,scanned,signals:signals.length,items,results}:{date:new Date().toISOString(),collected:data.generated_at,searches:data.queries_run,
   excluded:excluded.size,scanned,signals:signals.length,attempts,unavailable,provider:Boolean(process.env.NEXLEV_API_KEY?.trim()),items,results};
 const temporary=new URL('data/discovery.json.tmp',root);
 await writeFile(temporary,JSON.stringify(snapshot,null,2)+'\n');

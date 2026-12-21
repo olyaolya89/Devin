@@ -23,6 +23,8 @@ export function identify(channels, excluded, markets, tools, analysis, now) {
     // "stale" only means absent from the last rotating search. Use actual observation time.
     if (!c.id || excluded.has(c.id) || c.labeled_role || !(measured <= now && now-measured < 7*DAY)) continue;
     scanned++;
+    const proof=tools.seriesProof(c);
+    if(!proof)continue;
     const language = tools.channelLanguage(c);
     const format = c.production_style;
     if (!tools.allowedMarket(markets,language,c.country) || !c.verified || !tools.topicConfirmed(c) ||
@@ -43,10 +45,10 @@ export function identify(channels, excluded, markets, tools, analysis, now) {
     const steady = median!=null && median>=Math.max(1000,2*c.subs);
     const jump = baseline>0 && best.views>=Math.max(10000,baseline*3,2*c.subs);
     const breakout = best.views>=Math.max(100000,c.subs*10);
-    if (!steady && !jump && !breakout) continue;
+
     const titles = [...new Set([best.title,...videos.map(v=>v.title)])].slice(0,9);
     const queries = phrases(titles);
-    const anchor = {id:c.id,title:c.title,subs:c.subs,videoId:best.id,videoTitle:best.title,views:best.views,
+    const anchor = {proof,id:c.id,title:c.title,subs:c.subs,videoId:best.id,videoTitle:best.title,views:best.views,
       published:best.publishedAt,first:c.first_video_at,ageKnown,measured:c.updated_at,found:c.added_at,
       seed:c.tube_seed,via:c.found_by_queries?.[0],baseline,median,sample:ordinary.length,steady,jump,breakout};
     const rank = 3*Number(steady)+Number(jump)+Number(breakout)+2*Number(ageKnown)+

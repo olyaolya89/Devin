@@ -113,7 +113,7 @@
       const ordinary = recent.length >= ENTRY_MIN_VIDEOS ? median(recent.map(video => video.views)) : null;
       const subs = validNumber(channel.subs);
       const state = ordinary == null || subs == null ? 'unknown'
-        : ordinary >= TRACTION_VIEWS && ordinary >= 2 * subs ? 'growing' : 'low';
+        : channel.consistent !== false && ordinary >= TRACTION_VIEWS && ordinary >= 2 * subs ? 'growing' : 'low';
       return [{ channel, nicheStart, active, ageKnown, newcomer: ageKnown && now - publicStart <= NEWCOMER_DAYS * DAY, ordinary, state, recent }];
     });
     const newcomers = rows.filter(row => row.active && row.newcomer);

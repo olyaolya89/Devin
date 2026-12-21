@@ -49,7 +49,7 @@ export function mineTopics(channels,excluded,markets,tools,model,rates,now){
       const mature=videos.filter(v=>measured-v.time>=7*DAY&&measured-v.time<=45*DAY);
       const ordinary=median(mature.map(v=>v.views));
       const top=videos[0];
-      const strong=c.subs!=null&&c.subs<=25000&&Date.parse(c.first_video_at)>=now-180*DAY&&
+      const strong=!!tools.seriesProof(c)&&now-measured<7*DAY&&c.is_faceless!==false&&c.subs!=null&&c.subs<=25000&&Date.parse(c.first_video_at)>=now-180*DAY&&
         ((mature.length>=3&&ordinary>=Math.max(1000,2*c.subs))||
          (top.time>=now-30*DAY&&top.views>=Math.max(10000,c.subs*5)));
       index.get(key).push({c,lang,niche,top,strong,ordinary,n:mature.length,titles:videos.length});
@@ -71,7 +71,7 @@ export function mineTopics(channels,excluded,markets,tools,model,rates,now){
     const rank=6+2*Number(baseline>=4)+Math.min(3,good.length)+good.length/rows.length+
       Number(rows.some(x=>x.titles>=2&&x.c.id!==c.id))+Math.log10(1+top.views/10000)-Math.log10(frequencies.get(phrase));
     pool.push({...base,source:'tube',label:(c.subniche_ru||niche)+' · '+phrase,niche,baseline,rank,queries,
-      mined:true,sample,examples:[],anchor:{id:c.id,title:c.title,videoId:top.id,videoTitle:top.title,views:top.views,
+      mined:true,sample,examples:[],anchor:{proof:tools.seriesProof(c),id:c.id,title:c.title,videoId:top.id,videoTitle:top.title,views:top.views,
       published:top.published_at,subs:c.subs,measured:c.updated_at,found:c.added_at,first:c.first_video_at,
       ageKnown:c.videos_count<=c.videos.length,via:phrase,median:ordinary,sample:n,steady:n>=3&&ordinary>=Math.max(1000,2*c.subs)}});
   }

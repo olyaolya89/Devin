@@ -465,6 +465,7 @@
         if (requiresProperty && topicSignals({ videos: latestLong })?.niche !== 'real_estate') return;
         channels.push({
           ...reportChannel(channel, videos, now, historyLimited), language, first_public_at: firstPublic,
+          ...(marketResearch?{consistent:!!window.NR_CATALOGUE_TOOLS.seriesProof(reportChannel(channel, uploaded, now, historyLimited))}:{}),
           production_style: reportStyle(channel, videos, knownChannels.get(channel.id)),
           direct_match: marketResearch ? inScope >= 3 && inScope * 2 >= titlesInSample.size : distinctTitles.size >= 2,
         });
