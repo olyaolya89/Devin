@@ -30,6 +30,8 @@ const channel=c=>link('https://www.youtube.com/channel/'+encodeURIComponent(c.id
 const video=(id,title)=>link('https://www.youtube.com/watch?v='+encodeURIComponent(id),title);
 let data,rows=[],stage='all',limit=12;
 function switchMode(feed){
+  $('studio').hidden=true;
+  for(const b of document.querySelectorAll('[data-studio]')){ b.classList.remove('active');b.setAttribute('aria-pressed','false'); }
   $('referenceFeed').hidden=!feed;
   $('discover').hidden=feed;
   for(const [id,active] of [['feedMode',feed],['discoverMode',!feed]]){
@@ -71,7 +73,7 @@ function prepare(){
 }
 function card({index,item:i,status,result:r,low}){
   const a=i.anchor;
-  const badge=i.mined?'Автопоиск · каналов '+i.sample.length:a.steady?'Устойчивый спрос':a.jump?'Прострел ×'+(a.views/a.baseline).toFixed(1):'Хит от 100 тыс.';
+  const badge=engine.compactGroup(i)?'Малая группа · проверить рынок':i.mined?'Автопоиск · каналов '+i.sample.length:a.steady?'Устойчивый спрос':a.jump?'Прострел ×'+(a.views/a.baseline).toFixed(1):'Хит от 100 тыс.';
   return `<article class="card">
    <button class="preview" data-open="${index}" aria-label="Разбор подниши ${esc(i.label)}"><img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(a.videoId)}/mqdefault.jpg" alt=""><span class="score">${badge}</span></button>
    <div class="content">
@@ -83,7 +85,7 @@ function card({index,item:i,status,result:r,low}){
    <div class="topic-meta">${r?'Других прямых конкурентов '+others(r)+' · в выборке растут '+(r.reading.growing??'—')+' из '+(r.reading.comparable??'—'):'Видео '+date(a.published)+' · замер '+date(a.measured)}</div>
    ${low?'<div class="decision recommended">Низкая конкуренция в выборке</div>':''}
    ${i.mined?'<div class="topic-meta">Сильный результат в каталоге · '+i.sample.filter(x=>x.strong).length+' из '+i.sample.length+'</div>':''}
-   <div class="actions-row"><button data-open="${index}">Открыть разбор →</button><button data-save="${index}" aria-pressed="${saved.has(i.id)}">${saved.has(i.id)?'★ Сохранено':'☆ Сохранить'}</button></div>
+   <div class="actions-row"><button data-analyze="${index}">Подробный анализ</button><button data-open="${index}">Открыть разбор →</button><button data-save="${index}" aria-pressed="${saved.has(i.id)}">${saved.has(i.id)?'★ Сохранено':'☆ Сохранить'}</button></div>
    </div></article>`;
 }
 function render(){
@@ -92,7 +94,7 @@ function render(){
   const filtered=rows.filter(({item:i,result,status,low})=>{
     if($('marketFilter').value && $('marketFilter').value!==market(i) || $('formatFilter').value && $('formatFilter').value!==format(i)) return false;
     if(q && ![i.label,i.anchor.title,i.anchor.videoTitle,...i.queries].join(' ').toLowerCase().includes(q)) return false;
-    return stage==='min'&&low&&status==='recommended'||stage==='low'&&low||stage==='mined'&&i.mined||stage==='all'||stage===status||stage==='measured'&&result&&status!=='stale'||stage==='steady'&&i.anchor.steady||
+    return stage==='compact'&&engine.compactGroup(i)||stage==='min'&&low&&status==='recommended'||stage==='low'&&low||stage==='mined'&&i.mined||stage==='all'||stage===status||stage==='measured'&&result&&status!=='stale'||stage==='steady'&&i.anchor.steady||
       stage==='peers'&&i.peers?.length||stage==='tiny'&&i.anchor.subs<=10000||stage==='saved'&&saved.has(i.id);
   }).sort((a,b)=>{
     const x=a.item.anchor,y=b.item.anchor;
@@ -159,6 +161,7 @@ function detail({item:i,result:r,status,index}){
 $('topics').onclick=e=>{
   const b=e.target.closest('button');
   if(!b)return;
+  if(b.dataset.analyze)return window.openRadarChannel(rows[b.dataset.analyze].item.anchor.id,rows[b.dataset.analyze].item);
   if(b.dataset.open!=null)return detail(rows[b.dataset.open]);
   const id=rows[b.dataset.save].item.id;
   saved.has(id)?saved.delete(id):saved.add(id);

@@ -83,7 +83,8 @@ let attempts=0,unavailable=false;
 // Use only topic-specific query sets. Raw adjacent words can drift to unrelated videos.
 const queue=items.filter(i=>!results[i.id] && (i.refined||i.mined) && i.queries.length===3)
   .sort((a,b)=>model.priority(b)-model.priority(a));
-const selected=[];
+// Reserve one daily probe for repeated successes in small clusters.
+const selected=queue.filter(i=>model.compactGroup(i)).slice(0,1);
 for(const i of queue.filter(i=>i.mined)){
   if(selected.length===2)break;
   if(!selected.some(s=>s.niche===i.niche))selected.push(i);

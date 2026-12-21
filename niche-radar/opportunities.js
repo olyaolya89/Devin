@@ -50,7 +50,7 @@
   const keyFor = ({ language, country, format, query }) => [language, country, format, normalized(query)].join('|');
   const wordsWithMeaning = text => words(text).filter(word => word.length > 2 && !/^\d+$/.test(word) && !STOP.has(word));
   const scopeFor = ({ language, country, format, query }) =>
-    ({ niche: 'custom', language, country, format, query, minSeconds: analysis.ENTRY_MIN_LENGTH });
+    ({ niche: 'custom', language, country, format, query, minSeconds: Math.max(181,analysis.ENTRY_MIN_LENGTH) });
 
   function candidate(niche, label, language, country, format, queries, source, anchor) {
     const item = { niche, label, language, country, format, query: queries[0], queries, source, anchor };
@@ -267,8 +267,21 @@
     const rpm = rpmEvidence(item, rivals, channels, rates, now);
     const references = (reading.evidence || []).map(({ id, title, videoId, ordinary, state }) =>
       ({ id, title, videoId, ordinary, state }));
+    if (!references.length && reading.entrants?.length>=2 && reading.entrants.length<=4) {
+      for (const {id,title,ordinary,state} of reading.entrants) {
+        const sample=rivals.find(c=>c.id===id)?.videos.filter(v=>v.views_available!==false &&
+          v.duration_sec>180 && current(v.published_at,30,now) && now-Date.parse(v.published_at)>=7*DAY)
+          .sort((a,b)=>Math.abs(a.views-ordinary)-Math.abs(b.views-ordinary))[0];
+        if(sample)references.push({id,title,ordinary,state,videoId:sample.id});
+      }
+    }
     return {
       version: VERSION, item, date: data.date, reading, rpm, references, recent,
+      samples: rivals.map(channel=>({
+        id:channel.id,subs:channel.subs,first:channel.first_public_at,
+        videos:channel.videos.filter(v=>v.views_available!==false && current(v.published_at,60,now))
+          .sort((a,b)=>b.views-a.views).slice(0,5).map(v=>[v.id,channelTitle(v),v.views,v.published_at,v.duration_sec])
+      })),
       independent: item.source==='tube', topical:data.channels.filter(c=>c.direct_match).length,
       orderedSearches:data.searches.map(s=>s.query),
       inspected: data.channels.filter(row => row.formatFromVideo).length,
@@ -285,6 +298,12 @@
   function status(result, now = Date.now()) {
     if (result?.version !== VERSION || !current(result.date, 7, now)) return 'stale';
     const { reading, rpm, partial, hops, cloneChannels, recentTitles, weeklyPressure } = result;
+    // Sparse markets may not have five entrants. Require the whole small
+    // cohort, two recent successes and a complete second-hop check instead.
+    if (smallMarket(result)) {
+      if (!(rpm.count >= 2) || !Number.isFinite(rpm.observed)) return 'rpm_unknown';
+      return rpm.observed >= MIN_RPM && (rpm.evidence||[]).filter(x=>x.value>=MIN_RPM).length>=2 ? 'recommended' : 'rpm_low';
+    }
     if (!partial && reading.score == null && hops > 0 && reading.growing >= 1 &&
         reading.comparable < 5 && weeklyPressure <= 5 && cloneChannels <= 4) return 'early';
     if (partial || !Number.isFinite(reading.score) || !Number.isFinite(weeklyPressure) ||
@@ -307,19 +326,35 @@
   // A sparse or truncated search is never a low competition verdict.
   function lowCompetition(result,now=Date.now()){
     if(!result?.independent || !['recommended','rpm_unknown','rpm_low'].includes(status(result,now)))return false;
+    if(smallMarket(result))return true;
     const {reading:r,recent}=result;
     return result.rivals.length<=10 && result.topical<=12 && result.weeklyPressure<=2 &&
       result.cloneChannels<=2 && recent.comparable>=2 && recent.growing>=2 &&
       recent.growing/recent.comparable>=0.6 && r.growing>=3;
   }
+  function smallMarket(r){
+    if (!r?.independent || r.partial!==false || !(r.hops>=1 && r.recentTitles>=6 &&
+        r.weeklyPressure!=null && r.weeklyPressure<=2 && r.cloneChannels<=2 &&
+        r.checked>=r.eligible && r.uncertain?.length===0 && r.topical<=4))return false;
+    const ids=new Set(r.rivals.map(c=>c.id));
+    if(ids.size<2 || ids.size>4 || ids.has(r.item.anchor?.id) || r.topical!==ids.size)return false;
+    const rows=r.reading.entrants||[];
+    return rows.length===ids.size && rows.every(x=>ids.delete(x.id)) &&
+      rows.filter(x=>x.state==='growing').length/rows.length>=0.6 &&
+      rows.filter(x=>x.state==='growing'&&current(x.firstInNiche,45,Date.parse(r.date))).length>=2;
+  }
+  function compactGroup(item){
+    return !!item?.mined && item.sample.length>=2 && item.sample.length<=4 &&
+      item.sample.filter(x=>x.strong && x.titles>=2).length>=2;
+  }
   function priority(item){
     if(!item.mined)return item.rank;
     const successes=item.sample.filter(x=>x.strong).length;
     // Prefer replicated traction, discount noisy matches and a long tail of failed copies.
-    return item.rank+Math.min(successes,3)*2-0.8*(item.sample.length-successes)
+    return item.rank+Number(compactGroup(item))*3+Math.min(successes,3)*2-0.8*(item.sample.length-successes)
       -Number(successes<2)*4;
   }
-  window.NR_OPPORTUNITIES = { lowCompetition,priority,
+  window.NR_OPPORTUNITIES = { lowCompetition,priority,compactGroup,smallMarket,
     MIN_RPM, caseStudies, languageCases, hypotheses, custom, inMarket, scopeFor, rpmEvidence, measure, status,
   };
 })();

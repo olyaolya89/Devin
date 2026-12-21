@@ -68,6 +68,9 @@ jobs:
           YOUTUBE_DISCOVERY_SEARCHES: ${{ steps.collect_channels.outputs.search_requests || '100' }}
           YOUTUBE_COMPETITION_SEARCHES: ${{ steps.measure_competition.outputs.search_requests || '100' }}
         run: node niche-radar/collector/entry-index.mjs
+      - name: Build channel and video index
+        if: ${{ !cancelled() && !inputs.niches_only }}
+        run: node niche-radar/collector/studio.mjs
       - name: Commit changed data
         if: ${{ !cancelled() }}
         run: |
@@ -75,6 +78,7 @@ jobs:
           git config user.email "niche-radar-bot@users.noreply.github.com"
           git add niche-radar/data/channels.json niche-radar/data/lang_checks.json
           git add niche-radar/data/history
+          if [ -f niche-radar/data/studio.json ]; then git add niche-radar/data/studio.json; fi
           if [ -f niche-radar/data/entry-index.json ]; then git add niche-radar/data/entry-index.json; fi
           git diff --cached --quiet && exit 0
           git commit -m "Update niche-radar channel data"

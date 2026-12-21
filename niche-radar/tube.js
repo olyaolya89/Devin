@@ -10,7 +10,7 @@ const saved=read('saved'),liked=read('liked');let rows=[],tab='all',limit=24,loa
 const median=a=>{a.sort((x,y)=>x-y);return a.length?(a[Math.floor(a.length/2)]+a[Math.floor((a.length-1)/2)])/2:null};
 function build(channels){
  return channels.flatMap(c=>{
-  const unique=[...new Map((c.videos||[]).filter(v=>/^[\w-]{11}$/.test(v.id)&&v.duration_sec>=180&&!v.kids&&v.views_available!==false&&Number.isFinite(v.views)&&Date.parse(v.published_at)<=now).map(v=>[v.id,v])).values()];
+  const unique=[...new Map((c.videos||[]).filter(v=>/^[\w-]{11}$/.test(v.id)&&v.duration_sec>180&&!v.kids&&v.views_available!==false&&Number.isFinite(v.views)&&Date.parse(v.published_at)<=now).map(v=>[v.id,v])).values()];
   return unique.map(v=>{
    const peers=unique.filter(x=>x.id!==v.id&&now-Date.parse(x.published_at)>=7*day);
    const base=peers.length>=3?median(peers.map(x=>x.views)):null;
@@ -19,7 +19,7 @@ function build(channels){
    const young=Number.isFinite(born)&&born<=now&&now-born<=180*day;
    return {c,v,age,young,baseline:base,peers:peers.length,ratio:base>0?v.views/base:null,velocity:v.views/Math.max(1,age)};
   })
- }).filter(r=>r.v.duration_sec>=180)
+ }).filter(r=>r.v.duration_sec>180)
 }
 const ageText=r=>r.age<1?'сегодня':Math.floor(r.age)+' дн. назад';
 function opts(id,values,names){const select=$(id),prev=select.value;select.replaceChildren(new Option(select.options[0].text,''),...[...new Set(values.filter(Boolean))].sort().map(v=>new Option(names(v),v)));select.value=prev}

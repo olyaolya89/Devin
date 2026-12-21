@@ -262,8 +262,10 @@
     }, st, 1);
     const channel = data.items?.[0];
     if (!channel) throw new Error('Канал не найден по этому адресу.');
-    const videos = await fetchChannelVideos(channel, st);
-    return reportChannel(channel, videos, new Date(), num(channel.statistics?.videoCount) > videos.length);
+    const all = await fetchChannelVideos(channel, st, true);
+    const videos = all.filter(v=>!v.made_for_kids);
+    return {...reportChannel(channel, videos, new Date(), num(channel.statistics?.videoCount) > videos.length),
+      production_style:reportStyle(channel,videos),first_public_at:all.map(v=>v.published_at).filter(Boolean).sort()[0]};
   }
 
   const reportVideoLanguage = video => languageCode(video.audio_language) || languageCode(video.text_language);
