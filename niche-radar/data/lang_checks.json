@@ -689,48 +689,48 @@
     "checked_at": "2026-12-20"
   },
   "business|de": {
-    "channels": 11,
-    "videos": 15,
+    "channels": 14,
+    "videos": 18,
     "query": "aufstieg und fall der firma",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
     "region_code": "DE",
-    "raw_videos": 40,
-    "checked_at": "2026-12-06"
+    "raw_videos": 42,
+    "checked_at": "2026-12-21"
   },
   "travel|en": {
-    "channels": 20,
-    "videos": 30,
+    "channels": 16,
+    "videos": 31,
     "query": "best countries to retire abroad ranked",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
+    "region_code": "AU",
     "raw_videos": 50,
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-21"
   },
   "travel|es": {
-    "channels": 1,
-    "videos": 1,
+    "channels": 2,
+    "videos": 2,
     "query": "japón vs estados unidos diferencias de cultura",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 7,
-    "checked_at": "2026-12-06"
+    "raw_videos": 10,
+    "checked_at": "2026-12-21"
   },
   "food|en": {
-    "channels": 12,
-    "videos": 19,
+    "channels": 9,
+    "videos": 14,
     "query": "butcher reveals budget meats better than ribeye",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
-    "raw_videos": 32,
-    "checked_at": "2026-12-06"
+    "region_code": "AU",
+    "raw_videos": 24,
+    "checked_at": "2026-12-21"
   },
   "food|es": {
     "channels": 1,
@@ -741,40 +741,40 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-21"
   },
   "health|en": {
-    "channels": 22,
-    "videos": 23,
+    "channels": 23,
+    "videos": 27,
     "query": "every supplement explained",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
+    "region_code": "AU",
     "raw_videos": 50,
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-21"
   },
   "health|es": {
-    "channels": 5,
-    "videos": 6,
+    "channels": 6,
+    "videos": 7,
     "query": "peinados para cabello canoso después de los 60",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 48,
-    "checked_at": "2026-12-06"
+    "raw_videos": 50,
+    "checked_at": "2026-12-21"
   },
   "gardening|en": {
-    "channels": 19,
-    "videos": 23,
+    "channels": 16,
+    "videos": 18,
     "query": "raising backyard chickens mistakes",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "CA",
+    "region_code": "AU",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-21"
   },
   "gardening|es": {
     "channels": 1,

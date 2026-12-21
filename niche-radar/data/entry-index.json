@@ -5,273 +5,11 @@
     "UCjw4TogAifphMJ8HfZpk22w": "2026-12-16T00:15:25.576Z",
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-20T10:04:09.552Z",
-    "UC9DltgGxltZs45koX1sDpdA": "2026-12-13T19:02:00.152Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z"
+    "UC9DltgGxltZs45koX1sDpdA": "2026-12-21T11:45:52.867Z",
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z",
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z"
   },
   "opportunities": {
-    "en|US|photos_stock|costco jewelry": {
-      "version": 4,
-      "item": {
-        "niche": "fashion",
-        "label": "Бюджетный шопинг и аксессуары для женщин · costco jewelry",
-        "language": "en",
-        "country": "US",
-        "format": "photos_stock",
-        "query": "costco jewelry",
-        "queries": [
-          "costco jewelry",
-          "9 NEW Affordable Costco Jewelry Pieces to Gift This Christmas — Before",
-          "8 JUST IN Costco Jewelry Pieces That Look AMAZING for Less —",
-          "8 TRENDING Costco Jewelry Finds Worth the Hype This Black Friday for"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCCK-NbZ4jTG0YwK8RnIQCKA",
-          "title": "LookWorthy ",
-          "videoId": "NCOpBeUpMs8",
-          "views": 88713,
-          "creators": 1
-        },
-        "id": "en|US|photos_stock|costco jewelry"
-      },
-      "date": "2026-12-13T19:02:00.197Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-13T19:02:00.197Z",
-        "entrants": [],
-        "rivals": 1,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 1,
-        "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 7,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 1,
-      "uncertain": [
-        {
-          "id": "UCGySvJSQ0l8rwtHxmRpoWLg",
-          "title": "Price Tag IQ",
-          "video": "Kp8C3CplgGg"
-        }
-      ],
-      "checked": 13,
-      "eligible": 13,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UCs4sP83zWl-dMlxxMV3tswg",
-          "title": "Jewelry Audit"
-        }
-      ],
-      "partial": false
-    },
-    "fr|FR|stock_footage|technologie chinoise": {
-      "version": 4,
-      "item": {
-        "niche": "tech",
-        "label": "Китайские технологии",
-        "language": "fr",
-        "country": "FR",
-        "format": "stock_footage",
-        "query": "technologie chinoise",
-        "queries": [
-          "technologie chinoise",
-          "innovations chinoises",
-          "inventions chinoises"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "fr|FR|stock_footage|technologie chinoise"
-      },
-      "date": "2026-12-13T19:03:25.653Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-13T19:03:25.653Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 5.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 3,
-      "eligible": 3,
-      "hops": 0,
-      "searches": 4,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
-    "en|US|stock_footage|seniors small apartments": {
-      "version": 4,
-      "item": {
-        "niche": "finance",
-        "label": "Быт и психология одиноких пенсионеров · seniors small",
-        "language": "en",
-        "country": "US",
-        "format": "stock_footage",
-        "query": "seniors small apartments",
-        "queries": [
-          "seniors small apartments",
-          "Seniors in Small Apartments — 10 Things That Make Grocery Shopping EASIER",
-          "9 Things Happy Seniors in SMALL APARTMENTS Quietly Stop Doing",
-          "6 Places Happy Seniors in SMALL APARTMENTS Never Go in Winter"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UC4sJoLs6jdsghZJZBfK4VeA",
-          "title": "Apartment Life After 60",
-          "videoId": "7uSGtvWuYH0",
-          "views": 15836,
-          "creators": 1
-        },
-        "id": "en|US|stock_footage|seniors small apartments"
-      },
-      "date": "2026-12-13T19:03:40.860Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-13T19:03:40.860Z",
-        "entrants": [
-          {
-            "id": "UC4sJoLs6jdsghZJZBfK4VeA",
-            "title": "Apartment Life After 60",
-            "state": "growing",
-            "ordinary": 4814,
-            "firstInNiche": "2026-10-23T17:00:12.000Z"
-          }
-        ],
-        "rivals": 1,
-        "growing": 1,
-        "comparable": 1,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 14,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 6,
-      "eligible": 6,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 5,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UC4sJoLs6jdsghZJZBfK4VeA",
-          "title": "Apartment Life After 60"
-        }
-      ],
-      "partial": false
-    },
-    "pt|PT|3d_animation|acidente aereo": {
-      "version": 4,
-      "item": {
-        "niche": "aviation",
-        "label": "Авиакатастрофы · 3D-реконструкция",
-        "language": "pt",
-        "country": "PT",
-        "format": "3d_animation",
-        "query": "acidente aéreo",
-        "queries": [
-          "acidente aéreo",
-          "reconstituição 3d voo",
-          "desastre aéreo animação"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "pt|PT|3d_animation|acidente aereo"
-      },
-      "date": "2026-12-13T19:03:45.891Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-13T19:03:45.891Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 5.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 1,
-      "eligible": 1,
-      "hops": 1,
-      "searches": 5,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
     "es|ES|highlights|como duermen": {
       "version": 4,
       "item": {
@@ -1252,6 +990,79 @@
       "priorEntrants": 0,
       "rivals": [],
       "partial": false
+    },
+    "en|US|highlights|everyone wrong gta": {
+      "version": 4,
+      "item": {
+        "niche": "gaming",
+        "label": "Разбор сюжетного лора и деталей GTA · everyone wrong",
+        "language": "en",
+        "country": "US",
+        "format": "highlights",
+        "query": "everyone wrong gta",
+        "queries": [
+          "everyone wrong gta",
+          "Everyone Was WRONG About Raul In GTA 6",
+          "Everyone Is WRONG About Valentina In GTA 6"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCHg04YCCO9wuIWWxSEIKnuA",
+          "title": "Jason Pixel",
+          "videoId": "fw0r8qTmzIs",
+          "views": 783776,
+          "creators": 1
+        },
+        "id": "en|US|highlights|everyone wrong gta"
+      },
+      "date": "2026-12-21T11:46:04.257Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-21T11:46:04.257Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 4,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "samples": [],
+      "independent": false,
+      "topical": 0,
+      "orderedSearches": [
+        "everyone wrong gta",
+        "everyone wrong gta",
+        "Everyone Was WRONG About Raul In GTA 6",
+        "Everyone Is WRONG About Valentina In GTA 6",
+        "You Are Playing GTA 6 Wrong - How The Criminal Profile System",
+        "Secret Combat Mechanics in GTA 6 That Everyone Is Explaining Wrong"
+      ],
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 5,
+      "eligible": 5,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 3,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
     }
   },
   "opportunity_attempts": {
@@ -1273,6 +1084,7 @@
     "en|US|2d_animation|animated survival scenarios": "2026-12-18T10:30:01.609Z",
     "fr|FR|screencast_slides|any style make": "2026-12-18T10:30:01.609Z",
     "en|US|ai_video|not knowing movie": "2026-12-19T10:01:14.430Z",
-    "en|US|ai_illustrations|james webb": "2026-12-20T10:04:09.552Z"
+    "en|US|ai_illustrations|james webb": "2026-12-20T10:04:09.552Z",
+    "en|US|highlights|everyone wrong gta": "2026-12-21T11:45:52.867Z"
   }
 }
