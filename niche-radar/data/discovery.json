@@ -1,57 +1,14 @@
 {
-  "date": "2026-12-21T13:27:41.270Z",
-  "collected": "2026-12-21T11:34:55.518990Z",
+  "date": "2026-12-22T12:56:06.367Z",
+  "collected": "2026-12-22T11:04:35.117353Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 645,
-  "signals": 3,
+  "scanned": 702,
+  "signals": 2,
   "attempts": 0,
   "unavailable": false,
   "provider": false,
   "items": [
-    {
-      "anchor": {
-        "proof": {
-          "count": 3,
-          "min": 596871
-        },
-        "id": "UC8F0EhvNsgOvtAVCr4_47Mg",
-        "title": "IAmBeanz",
-        "subs": 5240,
-        "videoId": "3XBkQ6iA_84",
-        "videoTitle": "GTA 6 Feels Like Something's Off...",
-        "views": 1853518,
-        "published": "2026-11-21T19:36:53Z",
-        "first": "2026-11-18T13:50:18Z",
-        "ageKnown": true,
-        "measured": "2026-12-21",
-        "found": "2026-11-26",
-        "via": "gta lore mysteries explained",
-        "baseline": null,
-        "median": 670038,
-        "sample": 3,
-        "steady": true,
-        "jump": false,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "GB",
-      "format": "stock_footage",
-      "niche": "gaming",
-      "label": "Анализ видеоигр и геймдизайна",
-      "queries": [
-        "gta feels",
-        "feels something",
-        "something off"
-      ],
-      "source": "tube",
-      "id": "en|GB|stock_footage|gta feels",
-      "query": "gta feels",
-      "baseline": 4,
-      "examples": [],
-      "rank": 11.549891563731693,
-      "peers": []
-    },
     {
       "anchor": {
         "proof": {
