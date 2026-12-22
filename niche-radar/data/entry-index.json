@@ -2,70 +2,14 @@
   "channels": {},
   "attempts": {
     "UCmKjefsbN1_nOS0rIUdlo9Q": "2026-12-16T15:17:24.509Z",
-    "UCjw4TogAifphMJ8HfZpk22w": "2026-12-16T00:15:25.576Z",
-    "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-13T19:02:00.152Z",
+    "UCjw4TogAifphMJ8HfZpk22w": "2026-12-22T11:15:55.323Z",
+    "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-22T11:15:55.323Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-20T10:04:09.552Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-21T11:45:52.867Z",
     "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z",
     "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z"
   },
   "opportunities": {
-    "es|ES|highlights|como duermen": {
-      "version": 4,
-      "item": {
-        "niche": "engineering",
-        "label": "Жизнь и работа на экстремальных объектах · como duermen",
-        "language": "es",
-        "country": "ES",
-        "format": "highlights",
-        "query": "como duermen",
-        "queries": [
-          "como duermen",
-          "Cómo Duermen los Fareros en Medio del Océano con Tormenta",
-          "Cómo Duermen los Técnicos de Aerogeneradores en Medio del Océano",
-          "Cómo Duermen los Presos en una Cárcel de Rusia a -50ºC"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCec6FiGAHqzjTUgj7biUYMA",
-          "title": "Analisis Facil",
-          "videoId": "6xYuTep9nRk",
-          "views": 4123153,
-          "creators": 1
-        },
-        "id": "es|ES|highlights|como duermen"
-      },
-      "date": "2026-12-14T20:36:45.398Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-14T20:36:45.398Z",
-        "reason": "Сбор завершился частично. Нужен полный замер."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 2,
-      "eligible": 2,
-      "hops": 0,
-      "searches": 1,
-      "cloneChannels": 0,
-      "recentTitles": 1,
-      "weeklyPressure": null,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": true
-    },
     "es|ES|3d_animation|accidente aereo": {
       "version": 4,
       "item": {

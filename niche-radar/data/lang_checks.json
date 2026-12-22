@@ -1,14 +1,14 @@
 {
   "engineering|en": {
-    "channels": 15,
+    "channels": 13,
     "videos": 15,
     "query": "the engineering behind",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "AU",
+    "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-09"
+    "checked_at": "2026-12-22"
   },
   "geography|en": {
     "channels": 7,
@@ -777,15 +777,15 @@
     "checked_at": "2026-12-21"
   },
   "gardening|es": {
-    "channels": 1,
-    "videos": 2,
+    "channels": 2,
+    "videos": 3,
     "query": "cómo cultivar un huerto en casa",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-22"
   },
   "gear|en": {
     "channels": 24,
@@ -794,64 +794,64 @@
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "CA",
+    "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-22"
   },
   "reviews|en": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 6,
+    "videos": 7,
     "query": "watches ranked by popularity and price",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "CA",
-    "raw_videos": 17,
-    "checked_at": "2026-12-08"
+    "region_code": "NZ",
+    "raw_videos": 22,
+    "checked_at": "2026-12-22"
   },
   "reviews|es": {
-    "channels": 7,
-    "videos": 10,
+    "channels": 8,
+    "videos": 11,
     "query": "los mejores relojes baratos",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-22"
   },
   "fashion|en": {
-    "channels": 18,
-    "videos": 26,
+    "channels": 14,
+    "videos": 25,
     "query": "style tips for women over 60",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "CA",
+    "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-22"
   },
   "fashion|es": {
-    "channels": 3,
-    "videos": 3,
+    "channels": 4,
+    "videos": 4,
     "query": "moda para mujeres de 60 años",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-22"
   },
   "celebrities|en": {
-    "channels": 17,
+    "channels": 18,
     "videos": 20,
     "query": "the tragic story of the son of",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "CA",
+    "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-22"
   },
   "celebrities|es": {
     "channels": 6,
