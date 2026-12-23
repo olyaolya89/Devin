@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-22T12:56:06.367Z",
-  "collected": "2026-12-22T11:04:35.117353Z",
+  "date": "2026-12-23T12:36:34.597Z",
+  "collected": "2026-12-23T11:14:02.604460Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 702,
+  "scanned": 586,
   "signals": 2,
   "attempts": 0,
   "unavailable": false,
@@ -67,23 +67,23 @@
       "anchor": {
         "proof": {
           "count": 15,
-          "min": 25711
+          "min": 26141
         },
         "id": "UC_iZHiSZPWNWv2U9vxVpTFg",
         "title": "Colossal Feats",
-        "subs": 17400,
+        "subs": 18000,
         "videoId": "Vjy1MHpbqck",
         "videoTitle": "The Life of Technicians Among Giant Wind Turbines: 14 Days on the Open Sea",
-        "views": 1544344,
+        "views": 1582279,
         "published": "2026-11-29T10:48:41Z",
         "first": "2026-10-30T16:07:27Z",
         "ageKnown": true,
-        "measured": "2026-12-20",
+        "measured": "2026-12-23",
         "found": "2026-11-21",
-        "via": "the world's largest icebreaker a reactor",
-        "baseline": 324080.5,
-        "median": 695649,
-        "sample": 9,
+        "via": "inside the world's largest aircraft carrier",
+        "baseline": 323864,
+        "median": 522362,
+        "sample": 10,
         "steady": true,
         "jump": true,
         "breakout": true
@@ -103,7 +103,7 @@
       "query": "life inside",
       "baseline": 7,
       "examples": [],
-      "rank": 10.953060597840569,
+      "rank": 10.948923201050949,
       "peers": []
     }
   ],
