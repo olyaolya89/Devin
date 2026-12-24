@@ -6,275 +6,10 @@
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-22T11:15:55.323Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-20T10:04:09.552Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-21T11:45:52.867Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-17T10:59:05.733Z"
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-24T11:19:48.673Z",
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z"
   },
   "opportunities": {
-    "en|US|highlights|watch americans": {
-      "version": 4,
-      "item": {
-        "niche": "finance",
-        "label": "Кризис стоимости жизни в США · watch americans",
-        "language": "en",
-        "country": "US",
-        "format": "highlights",
-        "query": "watch americans",
-        "queries": [
-          "watch americans",
-          "Watch Americans Over 50 Get LAID OFF… Right Before Christmas",
-          "Watch Americans Over 50 Look Up Their Social Security… And Panic",
-          "Watch Americans RUIN Their Careers With One TikTok"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCNahngdAM3VT6cKBvaK5Ncw",
-          "title": "BROKE AMERICA",
-          "videoId": "vvTF90ZPut8",
-          "views": 143876,
-          "creators": 1
-        },
-        "id": "en|US|highlights|watch americans"
-      },
-      "date": "2026-12-16T15:17:24.885Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-16T15:17:24.885Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 14,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 4,
-      "eligible": 4,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
-    "de|DE|3d_animation|flugzeugabsturz rekonstruktion": {
-      "version": 4,
-      "item": {
-        "niche": "aviation",
-        "label": "Авиакатастрофы · 3D-реконструкция",
-        "language": "de",
-        "country": "DE",
-        "format": "3d_animation",
-        "query": "Flugzeugabsturz Rekonstruktion",
-        "queries": [
-          "Flugzeugabsturz Rekonstruktion",
-          "Flugzeugabsturz Animation",
-          "Flugunfall Rekonstruktion"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "de|DE|3d_animation|flugzeugabsturz rekonstruktion"
-      },
-      "date": "2026-12-16T15:17:29.096Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-16T15:17:29.096Z",
-        "entrants": [
-          {
-            "id": "UCqFEH6_pktGPWTkMLxylV5g",
-            "title": "So Geschah Es 3D",
-            "state": "low",
-            "ordinary": 455.5,
-            "firstInNiche": "2026-11-26T10:45:25.000Z"
-          }
-        ],
-        "rivals": 2,
-        "growing": 0,
-        "comparable": 1,
-        "unknown": 1,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 5.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 1
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 3,
-      "eligible": 3,
-      "hops": 0,
-      "searches": 4,
-      "cloneChannels": 0,
-      "recentTitles": 3,
-      "weeklyPressure": 0,
-      "priorEntrants": 2,
-      "rivals": [
-        {
-          "id": "UCeHj2BuySyM4Vq43NaYRe2w",
-          "title": "Sekundenbild"
-        },
-        {
-          "id": "UCqFEH6_pktGPWTkMLxylV5g",
-          "title": "So Geschah Es 3D"
-        }
-      ],
-      "partial": false
-    },
-    "en|US|stock_footage|doing make run": {
-      "version": 4,
-      "item": {
-        "niche": "auto",
-        "label": "Ремонт и обслуживание автомобилей Chevrolet · doing make",
-        "language": "en",
-        "country": "US",
-        "format": "stock_footage",
-        "query": "doing make run",
-        "queries": [
-          "doing make run",
-          "Doing This Will Make Your 5.3L Vortec V8 Run Like NEW Again",
-          "Doing This Will Make Your 5.3L EcoTec3 V8 Run Like NEW Again"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCqPvIRlCW4YMK-247PRm90A",
-          "title": "Chevy Mechanic",
-          "videoId": "RTufqPEJ0wY",
-          "views": 600029,
-          "creators": 1
-        },
-        "id": "en|US|stock_footage|doing make run"
-      },
-      "date": "2026-12-17T10:59:06.298Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-17T10:59:06.298Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 8,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 22,
-      "eligible": 22,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
-    "en|US|3d_animation|plane crash": {
-      "version": 4,
-      "item": {
-        "niche": "aviation",
-        "label": "Авиакатастрофы · 3D-реконструкция",
-        "language": "en",
-        "country": "US",
-        "format": "3d_animation",
-        "query": "plane crash",
-        "queries": [
-          "plane crash",
-          "air crash reconstruction",
-          "aviation accident animation"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "en|US|3d_animation|plane crash"
-      },
-      "date": "2026-12-17T10:59:13.463Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-17T10:59:13.463Z",
-        "entrants": [],
-        "rivals": 1,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 1,
-        "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 8,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [
-        {
-          "id": "UCBeZYVlqOeSSlrBSXl4aTig",
-          "title": "Pilot Debrief",
-          "video": "vQSz3PO-zA0"
-        }
-      ],
-      "checked": 13,
-      "eligible": 13,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 2,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UCOoq5MBZWfogVCVoM7wFrQg",
-          "title": "FlyWithPenguin–Cinematic Air Crash Reconstructions"
-        }
-      ],
-      "partial": false
-    },
     "en|US|2d_animation|animated survival scenarios": {
       "version": 4,
       "item": {
@@ -937,6 +672,141 @@
       "priorEntrants": 0,
       "rivals": [],
       "partial": false
+    },
+    "en|GB|stock_footage|nikola tesla": {
+      "version": 4,
+      "item": {
+        "niche": "religion",
+        "label": "Духовная война и демонология · nikola tesla",
+        "language": "en",
+        "country": "GB",
+        "format": "stock_footage",
+        "query": "nikola tesla",
+        "queries": [
+          "nikola tesla",
+          "Nikola Tesla Said A Demon Was Assigned To You The Day You",
+          "Nikola Tesla Said The Devil Sends Spirits To Watch You — And",
+          "Nikola Tesla Knew How Demons Speak To You - And Said It"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCDr87nnBoHk5x0It0J0FOCA",
+          "title": "Teslas Warning",
+          "videoId": "66xc7oxdrnA",
+          "views": 423474,
+          "creators": 1
+        },
+        "id": "en|GB|stock_footage|nikola tesla"
+      },
+      "date": "2026-12-24T11:20:00.286Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-24T11:20:00.286Z",
+        "entrants": [
+          {
+            "id": "UCDr87nnBoHk5x0It0J0FOCA",
+            "title": "Teslas Warning",
+            "state": "low",
+            "ordinary": 25700,
+            "firstInNiche": "2026-11-25T16:00:11.000Z"
+          }
+        ],
+        "rivals": 1,
+        "growing": 0,
+        "comparable": 1,
+        "unknown": 0,
+        "unknownFormat": 1,
+        "weekly": 0,
+        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 1
+      },
+      "samples": [
+        {
+          "id": "UCDr87nnBoHk5x0It0J0FOCA",
+          "subs": 15100,
+          "first": "2026-11-25T16:00:11Z",
+          "videos": [
+            [
+              "Br_OARynPc0",
+              "Demons Are Not What The Church Teaches — Tesla Explained What They Really Do To You",
+              884576,
+              "2026-12-08T21:00:18Z",
+              1160
+            ],
+            [
+              "66xc7oxdrnA",
+              "Nikola Tesla Said A Demon Was Assigned To You The Day You Were Born — And Revealed Its Signs",
+              423481,
+              "2026-12-01T23:15:31Z",
+              1134
+            ],
+            [
+              "UPP2DthSbww",
+              "Nikola Tesla Said The Devil Sends Spirits To Watch You — And Revealed How To Blind Them",
+              124558,
+              "2026-12-03T00:00:39Z",
+              1088
+            ],
+            [
+              "ni9hYQPDPCc",
+              "Nikola Tesla Said Demons Are After You — And Explained How To Notice Them",
+              45633,
+              "2026-12-19T14:48:48Z",
+              1122
+            ],
+            [
+              "TixvZsyahNA",
+              "7 Signs A Demon Has Followed Your Family For Generations — Tesla Saw Number 5 In His Own",
+              40902,
+              "2026-12-11T20:45:10Z",
+              1177
+            ]
+          ]
+        }
+      ],
+      "independent": false,
+      "topical": 2,
+      "orderedSearches": [
+        "nikola tesla",
+        "nikola tesla",
+        "Nikola Tesla Said A Demon Was Assigned To You The Day You",
+        "Nikola Tesla Said The Devil Sends Spirits To Watch You — And",
+        "Nikola Tesla Said Some People Are Protected In Their Sleep — And"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UC1rg897tHkx9qO3RfItz9MQ",
+          "title": "ThoughtSeed",
+          "video": "iFtZRN-agVA"
+        }
+      ],
+      "checked": 2,
+      "eligible": 2,
+      "hops": 1,
+      "searches": 5,
+      "cloneChannels": 0,
+      "recentTitles": 7,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCDr87nnBoHk5x0It0J0FOCA",
+          "title": "Teslas Warning"
+        }
+      ],
+      "partial": false
     }
   },
   "opportunity_attempts": {
@@ -960,6 +830,7 @@
     "en|US|ai_video|not knowing movie": "2026-12-19T10:01:14.430Z",
     "en|US|ai_illustrations|james webb": "2026-12-20T10:04:09.552Z",
     "en|US|highlights|everyone wrong gta": "2026-12-21T11:45:52.867Z",
-    "en|US|highlights|tactical knives": "2026-12-23T11:24:18.054Z"
+    "en|US|highlights|tactical knives": "2026-12-23T11:24:18.054Z",
+    "en|GB|stock_footage|nikola tesla": "2026-12-24T11:19:48.673Z"
   }
 }

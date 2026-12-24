@@ -33,15 +33,15 @@
     "checked_at": "2026-12-23"
   },
   "history|en": {
-    "channels": 17,
-    "videos": 20,
+    "channels": 16,
+    "videos": 17,
     "query": "history explained stick figures",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
+    "region_code": "US",
     "raw_videos": 50,
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-24"
   },
   "nostalgia_finance|en": {
     "channels": 4,
@@ -50,31 +50,31 @@
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
-    "raw_videos": 5,
-    "checked_at": "2026-12-11"
+    "region_code": "US",
+    "raw_videos": 4,
+    "checked_at": "2026-12-24"
   },
   "finance|en": {
-    "channels": 14,
-    "videos": 14,
+    "channels": 25,
+    "videos": 25,
     "query": "retirement mistakes explained",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
-    "raw_videos": 22,
-    "checked_at": "2026-12-11"
+    "region_code": "US",
+    "raw_videos": 42,
+    "checked_at": "2026-12-24"
   },
   "religion|en": {
     "channels": 16,
-    "videos": 18,
+    "videos": 17,
     "query": "every archangel explained",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
     "region_code": "US",
     "raw_videos": 30,
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-24"
   },
   "psychology|en": {
     "channels": 5,
@@ -927,41 +927,41 @@
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 4,
-    "checked_at": "2026-12-11"
+    "raw_videos": 3,
+    "checked_at": "2026-12-24"
   },
   "tech|en": {
-    "channels": 10,
-    "videos": 11,
+    "channels": 6,
+    "videos": 6,
     "query": "japan's new invention could replace oil",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
-    "raw_videos": 38,
-    "checked_at": "2026-12-11"
+    "region_code": "US",
+    "raw_videos": 30,
+    "checked_at": "2026-12-24"
   },
   "tech|es": {
-    "channels": 4,
-    "videos": 5,
+    "channels": 6,
+    "videos": 7,
     "query": "el nuevo invento que está sorprendiendo a todos",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-24"
   },
   "tech|de": {
     "channels": 7,
-    "videos": 11,
+    "videos": 12,
     "query": "neue erfindung schockiert alle",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
-    "region_code": "CH",
+    "region_code": "DE",
     "raw_videos": 33,
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-24"
   },
   "tech|pt": {
     "channels": 0,
