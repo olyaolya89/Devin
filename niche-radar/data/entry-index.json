@@ -6,186 +6,10 @@
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-22T11:15:55.323Z",
     "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-20T10:04:09.552Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-21T11:45:52.867Z",
-    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-24T11:19:48.673Z",
-    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-18T10:30:01.609Z"
+    "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-25T11:33:50.661Z",
+    "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-24T11:19:48.673Z"
   },
   "opportunities": {
-    "en|US|2d_animation|animated survival scenarios": {
-      "version": 4,
-      "item": {
-        "niche": "pov_stories",
-        "label": "Сценарии выживания в 2D-анимации",
-        "language": "en",
-        "country": "US",
-        "format": "2d_animation",
-        "query": "animated survival scenarios",
-        "queries": [
-          "animated survival scenarios",
-          "survive a city blackout",
-          "frozen city survival animation",
-          "survive trapped in a bunker"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "en|US|2d_animation|animated survival scenarios"
-      },
-      "date": "2026-12-18T10:30:01.649Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-18T10:30:01.649Z",
-        "entrants": [
-          {
-            "id": "UC1DCpKKoxsUpi_9dCy74Zfw",
-            "title": "Your Own Life",
-            "state": "low",
-            "ordinary": 25,
-            "firstInNiche": "2026-11-24T19:01:12.000Z"
-          }
-        ],
-        "rivals": 4,
-        "growing": 0,
-        "comparable": 1,
-        "unknown": 1,
-        "unknownFormat": 6,
-        "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 6.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 1
-      },
-      "inspected": 0,
-      "uncertain": [
-        {
-          "id": "UCewFhZHN-CeHeZaSwZIHmhA",
-          "title": "Stick Survival Log",
-          "video": "ZtJSRD92KA8"
-        },
-        {
-          "id": "UCXJj2UlyAF2dkxtBfWd8AzQ",
-          "title": "Trapped Inside",
-          "video": "ROFKCwwE6kM"
-        },
-        {
-          "id": "UC22ocqSQaOjaiL7zJj_lBQg",
-          "title": "Hundred Days In",
-          "video": "wPEQz_izpjs"
-        },
-        {
-          "id": "UCvfC56kK9NHpVf4Yn1uWHIA",
-          "title": "Ziggy Survives",
-          "video": "5Fo_W-nmw4E"
-        },
-        {
-          "id": "UCJtIXbwwTTakNOjP6qFfTgg",
-          "title": "Survival Origin Stories",
-          "video": "8EZK6i6lGq0"
-        },
-        {
-          "id": "UCvIDSAF8XEOMTzkrFIiWhkQ",
-          "title": "Last Protocol",
-          "video": "YXZRmMugjNQ"
-        }
-      ],
-      "checked": 29,
-      "eligible": 29,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 5,
-      "weeklyPressure": 1,
-      "priorEntrants": 1,
-      "rivals": [
-        {
-          "id": "UC1DCpKKoxsUpi_9dCy74Zfw",
-          "title": "Your Own Life"
-        },
-        {
-          "id": "UCWGf2hzgnlK3kLKj41ai5QQ",
-          "title": "Last Days Survival "
-        },
-        {
-          "id": "UCgu-5qA8bj5RohbRkpwHkzw",
-          "title": "Survival of the Stickest"
-        },
-        {
-          "id": "UChJjvWxqS_Mi4F7VJqbHMkA",
-          "title": "Day Zero Log"
-        }
-      ],
-      "partial": false
-    },
-    "fr|FR|screencast_slides|any style make": {
-      "version": 4,
-      "item": {
-        "niche": "tech",
-        "label": "Генерация 3D-видео нейросетями · any style",
-        "language": "fr",
-        "country": "FR",
-        "format": "screencast_slides",
-        "query": "any style make",
-        "queries": [
-          "any style make",
-          "How I Make ANY Style of Viral 3D Shorts with Antigravity for",
-          "How I Make ANY Style of Viral 3D Shorts with Claude for",
-          "How I Make ANY Style of 3D Viral Shorts with Antigravity for"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UCggu5KX1ZqFa2Ya4rAl6Inw",
-          "title": "Goretska AI",
-          "videoId": "JmR5zS42Bt8",
-          "views": 1159818,
-          "creators": 1
-        },
-        "id": "fr|FR|screencast_slides|any style make"
-      },
-      "date": "2026-12-18T10:31:59.006Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-18T10:31:59.006Z",
-        "entrants": [],
-        "rivals": 0,
-        "growing": 0,
-        "comparable": 0,
-        "unknown": 0,
-        "unknownFormat": 0,
-        "weekly": 0,
-        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 5.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "inspected": 0,
-      "uncertain": [],
-      "checked": 1,
-      "eligible": 1,
-      "hops": 1,
-      "searches": 5,
-      "cloneChannels": 0,
-      "recentTitles": 0,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [],
-      "partial": false
-    },
     "en|US|ai_video|not knowing movie": {
       "version": 4,
       "item": {
@@ -807,6 +631,79 @@
         }
       ],
       "partial": false
+    },
+    "en|US|3d_animation|new evidence gave": {
+      "version": 4,
+      "item": {
+        "niche": "science",
+        "label": "Палеонтология и доисторические животные · new evidence",
+        "language": "en",
+        "country": "US",
+        "format": "3d_animation",
+        "query": "new evidence gave",
+        "queries": [
+          "new evidence gave",
+          "This NEW Evidence Just Gave T. Rex a Terrifying Upgrade",
+          "This NEW Evidence Just Gave Mosasaurus a Terrifying Buff",
+          "This NEW Evidence Just Gave Spinosaurus a Terrifying Upgrade"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCumcc6xzvvvtfqjorMnLIrQ",
+          "title": "FossilPark",
+          "videoId": "xzoc7wIhF5c",
+          "views": 968855,
+          "creators": 1
+        },
+        "id": "en|US|3d_animation|new evidence gave"
+      },
+      "date": "2026-12-25T11:33:50.689Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-25T11:33:50.689Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 6,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "samples": [],
+      "independent": false,
+      "topical": 1,
+      "orderedSearches": [
+        "new evidence gave",
+        "new evidence gave",
+        "This NEW Evidence Just Gave T. Rex a Terrifying Upgrade",
+        "This NEW Evidence Just Gave Mosasaurus a Terrifying Buff",
+        "New Learjet Crash Evidence Raises Important Questions",
+        "New Evidence the Loch Ness Monster Actually Exists"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCaw6304hMq3dLN6_ojiDZPA",
+          "title": "PrimevalReport ",
+          "video": "yQG0qZ1doe4"
+        }
+      ],
+      "checked": 48,
+      "eligible": 53,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 0,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": true
     }
   },
   "opportunity_attempts": {

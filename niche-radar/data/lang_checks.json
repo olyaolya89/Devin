@@ -77,15 +77,15 @@
     "checked_at": "2026-12-24"
   },
   "psychology|en": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 8,
+    "videos": 9,
     "query": "stoic rules for life animated",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
-    "raw_videos": 21,
-    "checked_at": "2026-12-12"
+    "region_code": "GB",
+    "raw_videos": 28,
+    "checked_at": "2026-12-25"
   },
   "religion|es": {
     "channels": 1,
@@ -95,41 +95,41 @@
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 3,
-    "checked_at": "2026-12-12"
+    "raw_videos": 7,
+    "checked_at": "2026-12-25"
   },
   "psychology|es": {
-    "channels": 2,
-    "videos": 2,
+    "channels": 1,
+    "videos": 1,
     "query": "filosofía estoica explicada",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 31,
-    "checked_at": "2026-12-12"
+    "raw_videos": 20,
+    "checked_at": "2026-12-25"
   },
   "animals|en": {
-    "channels": 4,
-    "videos": 4,
+    "channels": 3,
+    "videos": 3,
     "query": "dog breeds ranked cutest to most dangerous",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
-    "raw_videos": 13,
-    "checked_at": "2026-12-12"
+    "region_code": "GB",
+    "raw_videos": 9,
+    "checked_at": "2026-12-25"
   },
   "animals|es": {
     "channels": 4,
-    "videos": 4,
+    "videos": 6,
     "query": "razas de perro más tiernas",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 36,
-    "checked_at": "2026-12-13"
+    "raw_videos": 43,
+    "checked_at": "2026-12-25"
   },
   "pov_stories|en": {
     "channels": 21,
@@ -971,19 +971,19 @@
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 2,
-    "checked_at": "2026-12-12"
+    "raw_videos": 3,
+    "checked_at": "2026-12-25"
   },
   "true_crime|es": {
-    "channels": 11,
-    "videos": 14,
+    "channels": 12,
+    "videos": 16,
     "query": "crímenes reales casos resueltos",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-25"
   },
   "animals|pt": {
     "channels": 0,
@@ -994,7 +994,7 @@
     "language": "pt",
     "region_code": "PT",
     "raw_videos": 50,
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-25"
   },
   "history|nl": {
     "channels": 1,
