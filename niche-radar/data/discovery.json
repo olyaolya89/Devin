@@ -1,68 +1,14 @@
 {
-  "date": "2026-12-24T12:44:06.610Z",
-  "collected": "2026-12-24T11:13:07.987371Z",
+  "date": "2026-12-25T12:31:48.542Z",
+  "collected": "2026-12-25T11:22:12.864115Z",
   "searches": 36,
   "excluded": 83,
-  "scanned": 570,
-  "signals": 2,
+  "scanned": 526,
+  "signals": 1,
   "attempts": 0,
   "unavailable": false,
   "provider": false,
   "items": [
-    {
-      "anchor": {
-        "proof": {
-          "count": 6,
-          "min": 8093
-        },
-        "id": "UCyIK0JjN1aKEE-3lvro4LvQ",
-        "title": "Luma Frame Al",
-        "subs": 3860,
-        "videoId": "shNz0CR6prY",
-        "videoTitle": "Her Uncle Stole Her Inheritance and Left Her in the Woods — 3 Years Later, He Came Begging",
-        "views": 1257777,
-        "published": "2026-12-04T18:32:17Z",
-        "first": "2026-11-20T14:18:25Z",
-        "ageKnown": true,
-        "measured": "2026-12-18",
-        "found": "2026-12-18",
-        "via": "your life after spending on a",
-        "baseline": null,
-        "median": 727353,
-        "sample": 3,
-        "steady": true,
-        "jump": false,
-        "breakout": true
-      },
-      "language": "en",
-      "country": "US",
-      "format": "ai_video",
-      "niche": "pov_stories",
-      "label": "Кинематографичные ИИ-драмы о предательстве и мести",
-      "queries": [
-        "daughter law",
-        "uncle stole",
-        "stole inheritance"
-      ],
-      "source": "tube",
-      "id": "en|US|ai_video|daughter law",
-      "query": "daughter law",
-      "baseline": 6.5,
-      "examples": [],
-      "rank": 11.514347112380387,
-      "peers": [
-        {
-          "id": "UC7Upp0hHBvb23_MIkPYDTLw",
-          "title": "Vein Drama",
-          "topic": "Кинематографичные AI-драмы и истории о мести",
-          "videoId": "LnB1F5zD6u0",
-          "videoTitle": "【NEW】They Tried to Bury This Cowboy, But He Came Back Stronger Than Ever!🤠",
-          "measured": "2026-11-28",
-          "subs": 3320,
-          "matching": 0
-        }
-      ]
-    },
     {
       "anchor": {
         "proof": {
