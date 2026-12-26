@@ -20,10 +20,10 @@ const lookup=new Map(),reports=new Map();
 let channels=[],markets,rates,db,mode,current,loading,version=0;
 const fetchData=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw Error();return r.json()};
 function load(){
- if(!loading)loading=Promise.all(['data/studio.json','data/discovery.json','collector/markets.json','collector/rpm_baseline.json', 'data/month.json'].map(fetchData)).then(([index,discovery,m,r,tracked])=>{
+ if(!loading)loading=Promise.all(['data/studio.json','data/discovery.json','collector/markets.json','collector/rpm_baseline.json', 'data/month.json','data/daily.json'].map(fetchData)).then(([index,discovery,m,r,tracked,daily])=>{
    markets={...m,pt:[...new Set([...m.pt,'BR'])]};rates=r;db=discovery;
    const indexed=new Map(index.rows.map(c=>[c.id,c]));
-   for(const c of tracked){
+   for(const c of [...tracked,...daily.rows]){
     if(c.faceless!==true||model.days(new Date().toISOString(),c.checked)>=30)continue;
     const min=Math.min(...c.videos.map(v=>v[2]));
     const proof=c.known&&c.videos.length>=3&&min>=5000&&min>c.subs?{min,count:c.videos.length}:null;
@@ -33,7 +33,7 @@ function load(){
    channels=[...indexed.values()].map(model.summarize).filter(c=>model.days(new Date().toISOString(),c.measured)<31);
    lookup.clear();
    for(const c of channels)lookup.set(c.id,c);
-   $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе';
+   $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе'+(daily.date?' • Поиск без привязки к теме '+date(daily.date)+' · запросов '+daily.searches+' · найдено каналов '+daily.found+' · проверено историй '+daily.checked+(daily.errors?' · неполный сбор':''):'');
    $('studioList').innerHTML=channels.map(c=>`<option value="${e(c.handle||c.id)}">${e(c.title)}</option>`).join('');
  }).catch(err=>{loading=null;throw err});
  return loading;
@@ -57,7 +57,7 @@ function month(){
  function draw(k){
   for(const b of $('monthTabs').children)b.classList.toggle('accent',b.dataset.group===k);
   $('monthNote').textContent=k==='watch'?'Слишком мало публикаций для вывода о стабильности.':'Сначала каналы с самым высоким результатом слабейшего ролика относительно подписчиков. Доходность и конкуренцию проверяйте отдельно.';
-  $('monthList').innerHTML=rows.filter(c=>c.group===k).map(c=>`<article class="card">${media(c.top)}<div class="content"><h3>${ext(c.id,c.title,true)}</h3><b>${e(c.label)}</b><p>${c.monthCount} за месяц · ${c.videos.length} всего длинных<br>${c.subs.toLocaleString('ru-RU')} подписчиков</p><p>Минимум ${ext(c.weakest[0],c.weakest[2].toLocaleString('ru-RU'))} · <b>×${(Math.floor(c.multiple*100)/100).toFixed(2)}</b></p><small>Без ведущего · ${c.checked?'NexLev':'анализ видео'} · замер ${date(c.measured)}</small><div class="studioTools">${auditButton(c)}${shortlist(c)}</div></div></article>`).join('')||'Подходящих каналов в свежих замерах нет.';
+  $('monthList').innerHTML=rows.filter(c=>c.group===k).map(c=>`<article class="card">${media(c.top)}<div class="content"><h3>${ext(c.id,c.title,true)}</h3><b>${e(c.label)}</b><p>${c.monthCount} за месяц · ${c.videos.length} всего длинных<br>${c.subs.toLocaleString('ru-RU')} подписчиков</p><p>Минимум ${ext(c.weakest[0],c.weakest[2].toLocaleString('ru-RU'))} · <b>×${(Math.floor(c.multiple*100)/100).toFixed(2)}</b></p><small>Без ведущего · ${c.checked&&c.source!=='daily'?'NexLev':'анализ видео'} · замер ${date(c.measured)}</small><div class="studioTools">${auditButton(c)}${shortlist(c)}</div></div></article>`).join('')||'Подходящих каналов в свежих замерах нет.';
  }
  $('monthTabs').onclick=ev=>{if(ev.target.dataset.group)draw(ev.target.dataset.group)};
  draw('new');
