@@ -4,7 +4,7 @@
   const { allowedMarket, channelLanguage, discoveryIsFresh, nicheFor, topicConfirmed, words } = window.NR_CATALOGUE_TOOLS;
   const analysis = window.NR_NICHE_ANALYSIS;
   const DAY = 86400000;
-  const MIN_RPM = 4;
+  const MIN_RPM = 2;
   const VERSION = 4;
   const STOP = new Set(('the a an how why what if to in on at for from with into about is are was were and or of this that ' +
     'your you they we i me her him his she their them when then can will could would did do does most best all every more ' +

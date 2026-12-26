@@ -33,7 +33,7 @@ function load(){
    channels=[...indexed.values()].map(model.summarize).filter(c=>model.days(new Date().toISOString(),c.measured)<31);
    lookup.clear();
    for(const c of channels)lookup.set(c.id,c);
-   $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе'+(daily.date?' • Поиск без привязки к теме '+date(daily.date)+(daily.categories?' · регионов '+daily.regionsChecked+' из '+daily.regions.length+' · поиск по категориям '+daily.categoriesSearched+' из '+Object.keys(daily.categories).length+' · с видео, включая чарты '+daily.categoriesWithVideos:'')+' · запросов '+daily.searches+' · найдено каналов '+daily.found+' · проверено историй '+daily.checked+(daily.errors?' · неполный сбор':''):'');
+   $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе'+(daily.date?' • Поиск без привязки к теме '+new Date(daily.date).toLocaleString('ru-RU',{dateStyle:'short',timeStyle:'short'})+' · прошли проверку в этом запуске '+daily.rows.filter(c=>c.measured===daily.date).length+(daily.categories?' · регионов '+daily.regionsChecked+' из '+daily.regions.length+' · поиск по категориям '+daily.categoriesSearched+' из '+Object.keys(daily.categories).length+' · с видео, включая чарты '+daily.categoriesWithVideos:'')+' · запросов '+daily.searches+' · найдено каналов '+daily.found+' · проверено историй '+daily.checked+(daily.errors?' · неполный сбор':''):'');
    $('studioList').innerHTML=channels.map(c=>`<option value="${e(c.handle||c.id)}">${e(c.title)}</option>`).join('');
  }).catch(err=>{loading=null;throw err});
  return loading;
@@ -52,15 +52,18 @@ const auditButton=c=>`<button class="accent" data-audit="${e(c.id)}">Разоб�
 function month(){
  const rows=channels.map(c=>model.monthly(c)).filter(Boolean).sort((a,b)=>b.multiple-a.multiple);
  msg.textContent='Только без ведущего в кадре. Каждый длинный выпуск за всю историю набрал от 5 000 просмотров и минимум втрое больше числа подписчиков. До 15 длинных публикаций за 30 дней. Формат оценивается по видео, возможны ошибки.';
- const filters=[['new','Новые · 3–15 видео'],['older','Есть более ранние видео'],['watch','Наблюдение · 1–2 за месяц']];
- panel.innerHTML='<div class="studioTools" id="monthTabs">'+filters.map(([k,t])=>'<button data-group="'+k+'">'+t+' ('+rows.filter(x=>x.group===k).length+')</button>').join('')+'</div><p id="monthNote"></p><div class="shelf" id="monthList"></div>';
+ const predictions=c=>(c.rpmSamples||[]).filter(s=>Number.isFinite(s.value)&&model.days(new Date().toISOString(),s.date)<90&&c.videos.some(v=>v[0]===s.id));
+ const qualifies=c=>c.group!=='watch'&&new Set(predictions(c).filter(s=>s.value>=engine.MIN_RPM).map(s=>s.id)).size>=2;
+ const matches=(c,k)=>k==='rpm'?qualifies(c):c.group===k;
+ const filters=[['rpm','RPM от $2'],['new','Новые · 3–15 видео'],['older','Есть более ранние видео'],['watch','Наблюдение · 1–2 за месяц']];
+ panel.innerHTML='<div class="studioTools" id="monthTabs">'+filters.map(([k,t])=>'<button data-group="'+k+'">'+t+' ('+rows.filter(x=>matches(x,k)).length+')</button>').join('')+'</div><p id="monthNote"></p><div class="shelf" id="monthList"></div>';
  function draw(k){
   for(const b of $('monthTabs').children)b.classList.toggle('accent',b.dataset.group===k);
-  $('monthNote').textContent=k==='watch'?'Слишком мало публикаций для вывода о стабильности.':'Сначала каналы с самым высоким результатом слабейшего ролика относительно подписчиков. Доходность и конкуренцию проверяйте отдельно.';
-  $('monthList').innerHTML=rows.filter(c=>c.group===k).map(c=>`<article class="card">${media(c.top)}<div class="content"><h3>${ext(c.id,c.title,true)}</h3><b>${e(c.label)}</b><p>${c.monthCount} за месяц · ${c.videos.length} всего длинных<br>${c.subs.toLocaleString('ru-RU')} подписчиков</p><p>Минимум ${ext(c.weakest[0],c.weakest[2].toLocaleString('ru-RU'))} · <b>×${(Math.floor(c.multiple*100)/100).toFixed(2)}</b></p><small>Без ведущего · ${c.checked&&c.source!=='daily'?'NexLev':'анализ видео'} · замер ${date(c.measured)}</small><div class="studioTools">${auditButton(c)}${shortlist(c)}</div></div></article>`).join('')||'Подходящих каналов в свежих замерах нет.';
+  $('monthNote').textContent=k==='rpm'?'На каждом из двух проверенных видео прогноз NexLev от $2 за тысячу просмотров. Это предварительный отбор каналов. Для рекомендации ниши нужны ещё два независимых конкурента с RPM от $2.':k==='watch'?'Слишком мало публикаций для вывода о стабильности.':'Сначала каналы с самым высоким результатом слабейшего ролика относительно подписчиков. Доходность и конкуренцию проверяйте отдельно.';
+  $('monthList').innerHTML=rows.filter(c=>matches(c,k)).map(c=>`<article class="card">${media(c.top)}<div class="content"><h3>${ext(c.id,c.title,true)}</h3><b>${e(c.label)}</b><p>${c.monthCount} за месяц · ${c.videos.length} всего длинных<br>${c.subs.toLocaleString('ru-RU')} подписчиков</p><p>Минимум ${ext(c.weakest[0],c.weakest[2].toLocaleString('ru-RU'))} · <b>×${(Math.floor(c.multiple*100)/100).toFixed(2)}</b></p><p>RPM · ${predictions(c).length?predictions(c).map(s=>ext(s.id,money(s.value))).join(' и ')+' · прогноз NexLev':'нет свежих оценок'}</p><small>Без ведущего · ${c.checked&&c.source!=='daily'?'NexLev':'анализ видео'} · замер ${date(c.measured)}</small><div class="studioTools">${auditButton(c)}${shortlist(c)}</div></div></article>`).join('')||'Подходящих каналов в свежих замерах нет.';
  }
  $('monthTabs').onclick=ev=>{if(ev.target.dataset.group)draw(ev.target.dataset.group)};
- draw('new');
+ draw(rows.some(qualifies)?'rpm':'new');
 }
 function hits(){
  const now=new Date().toISOString();
@@ -131,7 +134,7 @@ function audit(c,item){
  <small>¹ Приблизительно за весь срок с даты публикации. Текущая скорость неизвестна.</small></details>
  <h3>Подтемы внутри канала</h3>${angles.length?grid(['Сочетание слов','Роликов','Медиана','Лучший пример'],angles.map(a=>[e(a.phrase),a.vs.length,num(a.median),ext(a.vs[0][0],a.vs[0][1])])):'Нет повторяющихся словосочетаний в последних 15 названиях.'}
  ${groups(c)}
- <h3>План проверки</h3><p>${r&&engine.status(r)==='recommended'?'Тестовая серия допустима по текущим замерам.':'До запуска серии проверьте, растут ли хотя бы два независимых новичка и есть ли две оценки RPM от $4.'} ${trend?`Сравните «${e(angles[0].phrase)}» с «${e(angles[1]?.phrase||q)}» на роликах одинакового возраста.`:''}</p>
+ <h3>План проверки</h3><p>${r&&engine.status(r)==='recommended'?'Тестовая серия допустима по текущим замерам.':'До запуска серии проверьте, растут ли хотя бы два независимых новичка и есть ли две оценки RPM от $2.'} ${trend?`Сравните «${e(angles[0].phrase)}» с «${e(angles[1]?.phrase||q)}» на роликах одинакового возраста.`:''}</p>
  <p>${ranked[0]?`Разберите обещание в «${e(ranked[0][1])}». ${ranked.length>1?`Сравните со слабым «${e(ranked.at(-1)[1])}».`:''} Для первого теста смените объект истории, для второго — ракурс. Через 7 дней сопоставьте показы, CTR и удержание со своей медианой в Studio.`:''}</p>
  <h3>Новый замер конкурентов на YouTube</h3><form id="probeStudio" class="studioTools"><input id="pq" required aria-label="Запрос" value="${e(q)}"><select id="pm" required aria-label="Рынок"><option value="">Выберите рынок</option>${options(market,c.language+'|'+c.country)}</select><select id="pf" required aria-label="Формат"><option value="">Выберите формат</option>${options(Object.entries(styles).filter(([k])=>k!=='talking_head'),c.format)}</select><button class="accent">Искать конкурентов</button></form>
  <p id="probeInfo" role="status">Нужен ключ YouTube в настройках выше. Расходуется квота API.</p>
@@ -156,7 +159,7 @@ function compare(){
  panel.innerHTML=(list.length?grid(['Канал','Подниша','Рынок','Медиана','Конкуренты','RPM','Решение',''],list.map(c=>{
  const r=resultFor(c);return [`<button data-audit="${e(c.id)}">${e(c.title)}</button>`,e(c.label),e(c.country),num(c.typical),r?.rivals.length??'—',money(r?.rpm.observed),decision(r),shortlist(c)]
  })):'<button data-hits>Выбрать каналы из ленты →</button>')+
- '<h3>Экономика длинных видео</h3><p>Сценарий на месяц. Доход до налогов, без учёта старых публикаций.</p><div class="studioTools">'+['Роликов','Просмотров на выпуск','RPM, $','Расход на выпуск, $','Цель выручки, $'].map((l,i)=>`<label>${l}<input id="cost${i}" type=number min=0 step=any value="${[12,list[0]?.typical??8000,4,3.75,1000][i]}"></label>`).join('')+'</div><div id="economy"></div>';
+ '<h3>Экономика длинных видео</h3><p>Сценарий на месяц. Доход до налогов, без учёта старых публикаций.</p><div class="studioTools">'+['Роликов','Просмотров на выпуск','RPM, $','Расход на выпуск, $','Цель выручки, $'].map((l,i)=>`<label>${l}<input id="cost${i}" type=number min=0 step=any value="${[12,list[0]?.typical??8000,engine.MIN_RPM,3.75,1000][i]}"></label>`).join('')+'</div><div id="economy"></div>';
  const calc=()=>{const [n,v,r,b,g]=Array.from({length:5},(_,i)=>Math.max(0,+$('cost'+i).value));const income=n*v*r/1000;
  $('economy').innerHTML=stats([[money(income),'выручка'],[money(n*b),'расходы'],[money(income-n*b),'остаток'],[v*r?Math.ceil(g*1000/(v*r)):'—','выпусков для цели']])};
  for(let i=0;i<5;i++)$('cost'+i).oninput=calc;calc();
@@ -213,7 +216,7 @@ panel.onclick=ev=>{
 };
 for(const b of document.querySelectorAll('[data-studio]'))b.onclick=()=>show(b.dataset.studio);
 for(const id of ['discoverMode','feedMode'])$(id).addEventListener('click',()=>{version++;history.replaceState(null,'',location.pathname+location.search+(id==='discoverMode'?'#discover':'#feed'))});
-$('reload').addEventListener('click',()=>{if(!$('studio').hidden)location.reload()});
+$('reload').addEventListener('click',()=>{if(!$('studio').hidden){const u=new URL(location.href);u.searchParams.set('refresh',Date.now());location.replace(u.href)}});
 if(Object.hasOwn(label,location.hash.slice(1)))show(location.hash.slice(1));
 else if(!location.hash)show('month');
 else if(location.hash==='#feed')$('feedMode').click();

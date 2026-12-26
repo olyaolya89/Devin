@@ -12,7 +12,7 @@ const reasons={recommended:'Новички набирают просмотры, 
  crowded:'Приток новых каналов или число повторяющихся заголовков выше порога.',
  weak:'Недостаточная доля успешных новичков или индекс ниже 65.',
  cooling:'Среди вошедших за 45 дней растут меньше половины.',
- rpm_low:'Нет двух оценок от $4 или медиана ниже $4.',
+ rpm_low:'Нет двух оценок от $2 или медиана ниже $2.',
  pending:'Радар ещё не измерил конкуренцию по этой теме. Автоматический отбор идёт каждый день.',
  stale:'Данным больше недели. Перед решением нужен свежий замер.',
  insufficient:'Нужен повторный поиск или больше свежих заголовков и сопоставимых каналов.'};
@@ -58,11 +58,11 @@ function prepare(){
   });
   const screened=rows.filter(x=>x.item.mined);
   const low=rows.filter(x=>x.low);
-  $('autoReport').textContent='Повторяющихся тем · '+screened.length+'   /   Низкая конкуренция · '+low.length+'   /   Из них с RPM от $4 · '+low.filter(x=>x.status==='recommended').length;
+  $('autoReport').textContent='Повторяющихся тем · '+screened.length+'   /   Низкая конкуренция · '+low.length+'   /   Из них с RPM от $2 · '+low.filter(x=>x.status==='recommended').length;
   const count=s=>rows.filter(r=>r.status===s).length;
   $('funnel').innerHTML=[[data.scanned,'каналов вне витрины','all'],[data.signals,'каналов прошли все пороги','all'],
     [rows.filter(r=>r.result&&r.status!=='stale').length,'подниш с замером за неделю','measured'],
-    [count('recommended'),'хороший вход · RPM ≥ $4','recommended']]
+    [count('recommended'),'хороший вход · RPM ≥ $2','recommended']]
     .map(([n,label,key])=>`<button data-stage="${key}"><strong>${n}</strong>${label}</button>`).join('');
   $('scanDate').innerHTML=`<span class="live-dot"></span> Ежедневный автопоиск<strong>${date(data.date)} · ${new Date(data.date).toLocaleTimeString('ru',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Moscow'})} мск</strong><small>Сбор YouTube ${date(data.collected)} · запросов ${data.searches}<br>Исключено каналов витрины ${data.excluded}</small>`;
   $('scanNote').textContent=[data.unavailable?'YouTube прервал замер. Сохранили доступные данные.':'',
@@ -108,7 +108,7 @@ function render(){
   $('topics').innerHTML=filtered.slice(0,limit).map(card).join('');
   $('nextTopics').hidden=filtered.length<=limit;
   $('noTopics').hidden=filtered.length>0;
-  $('noTopics').textContent=stage==='low'?'Пока нет полных замеров, прошедших порог низкой конкуренции. Маленькая выборка не доказывает свободный вход.':['recommended','min'].includes(stage)?'По текущим фильтрам нет подниш с подтверждённым входом и RPM от $4. Откройте замеры конкурентов, чтобы увидеть причины.':'Нет совпадений. Попробуйте сбросить фильтры.';
+  $('noTopics').textContent=stage==='low'?'Пока нет полных замеров, прошедших порог низкой конкуренции. Маленькая выборка не доказывает свободный вход.':['recommended','min'].includes(stage)?'По текущим фильтрам нет подниш с подтверждённым входом и RPM от $2. Откройте замеры конкурентов, чтобы увидеть причины.':'Нет совпадений. Попробуйте сбросить фильтры.';
   for(const b of $('stages').querySelectorAll('button')) b.classList.toggle('on',b.dataset.stage===stage);
 }
 function detail({item:i,result:r,status,index}){

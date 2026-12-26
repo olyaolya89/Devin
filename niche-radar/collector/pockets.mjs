@@ -68,7 +68,7 @@ export function mineTopics(channels,excluded,markets,tools,model,rates,now){
     const baseline=model.rpmEvidence({...base,niche},[],[],rates).baseline;
     const sample=rows.map(x=>({id:x.c.id,title:x.c.title,videoId:x.top.id,views:x.top.views,
       measured:x.c.updated_at,strong:x.strong,titles:x.titles}));
-    const rank=6+2*Number(baseline>=4)+Math.min(3,good.length)+good.length/rows.length+
+    const rank=6+2*Number(baseline>=model.MIN_RPM)+Math.min(3,good.length)+good.length/rows.length+
       Number(rows.some(x=>x.titles>=2&&x.c.id!==c.id))+Math.log10(1+top.views/10000)-Math.log10(frequencies.get(phrase));
     pool.push({...base,source:'tube',label:(c.subniche_ru||niche)+' · '+phrase,niche,baseline,rank,queries,
       mined:true,sample,examples:[],anchor:{proof:tools.seriesProof(c),id:c.id,title:c.title,videoId:top.id,videoTitle:top.title,views:top.views,

@@ -24,7 +24,7 @@ const ids=['b','c'];
 const r={date,version:4,item:{anchor:{id:'a'},source:'tube'},rivals:ids.map(id=>({id})),partial:false,
  independent:true,hops:2,checked:4,eligible:4,uncertain:[],topical:2,recentTitles:8,weeklyPressure:0,cloneChannels:0,
  reading:{entrants:ids.map(id=>({id,state:'growing',firstInNiche:first}))},
- rpm:{observed:4,count:2,evidence:[{value:4},{value:4}]}};
+ rpm:{observed:2,count:2,evidence:[{value:2},{value:2}]}};
 const now=Date.parse(date);
 assert.equal(o.status(r,now),'recommended');
 assert.ok(o.lowCompetition(r,now));
@@ -32,7 +32,7 @@ for(const overrides of [{uncertain:[{}]},{partial:true},{checked:1},{hops:0},{to
  assert.ok(!o.lowCompetition({...r,...overrides},now));
 }
 assert.equal(o.status({...r,rpm:{count:0}},now),'rpm_unknown');
-assert.equal(o.status({...r,rpm:{count:2,observed:4,evidence:[{value:3},{value:5}]}},now),'rpm_low');
+assert.equal(o.status({...r,rpm:{count:2,observed:4,evidence:[{value:1.99},{value:6.01}]}},now),'rpm_low');
 assert.ok(!o.lowCompetition(r,now+9*86400000));
 
 

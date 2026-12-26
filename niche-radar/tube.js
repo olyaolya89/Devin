@@ -83,7 +83,7 @@ $('#close').onclick=()=>$('#detail').close();
 $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;limit=24;render()}};
 $('#reset').onclick=()=>{$('#filters').reset();$('#q').value='';tab='all';limit=24;render()};
 document.querySelector('#referenceFeed .quick').onclick=e=>{const p=e.target.dataset.preset;if(!p)return;$('#filters').reset();tab='all';
- if(p==='week')$('#days').value='7';if(p==='small')$('#maxSubs').value='10000';if(p==='hits')$('#minRatio').value='3';if(p==='rpm')$('#rpm').value='4';limit=24;render()};
+ if(p==='week')$('#days').value='7';if(p==='small')$('#maxSubs').value='10000';if(p==='hits')$('#minRatio').value='3';if(p==='rpm')$('#rpm').value='2';limit=24;render()};
 $('#grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.detail)return detail(b.dataset.detail);
  const kind=b.dataset.save?'saved':'liked',set=kind==='saved'?saved:liked,id=b.dataset.save||b.dataset.like;
  if(!id)return;set.has(id)?set.delete(id):set.add(id);

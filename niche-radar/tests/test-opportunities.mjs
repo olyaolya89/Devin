@@ -77,7 +77,7 @@ assert.equal(result.rpm.count, 2, 'broad and AI estimates cannot count as channe
 assert.equal(result.rpm.observed, 4.6);
 assert.equal(engine.status(result, now), 'recommended');
 assert.equal(engine.status({ ...result, rpm: { observed: 14, count: 1 } }, now), 'rpm_unknown');
-assert.equal(engine.status({ ...result, rpm: { observed: 3.99, count: 2 } }, now), 'rpm_low');
+assert.equal(engine.status({ ...result, rpm: { observed: 1.99, count: 2 } }, now), 'rpm_low');
 assert.equal(engine.status({ ...result, weeklyPressure: 6 }, now), 'crowded');
 assert.equal(engine.status({ ...result, cloneChannels: 5 }, now), 'crowded');
 assert.equal(engine.status({ ...result, hops: 0 }, now), 'insufficient');

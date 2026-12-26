@@ -68,7 +68,7 @@ export function groupSignals(signals, model, rates) {
     const id = item.id;
     if(groups.has(id)) { groups.get(id).examples.push(s.anchor); continue; }
     const baseline = model.rpmEvidence(s,[],[],rates).baseline;
-    groups.set(id,{...s,id,query:s.queries[0],baseline,examples:[],rank:rank+2*Number(baseline>=4)});
+    groups.set(id,{...s,id,query:s.queries[0],baseline,examples:[],rank:rank+2*Number(baseline>=model.MIN_RPM)});
   }
   return [...groups.values()].sort((a,b)=>b.rank-a.rank || a.id.localeCompare(b.id));
 }
