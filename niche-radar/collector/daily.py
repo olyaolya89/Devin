@@ -8,17 +8,99 @@ import collect
 import enrich
 
 BASE=Path(__file__).resolve().parents[1]/'data'
-CATEGORIES=[1,2,10,15,17,19,20,22,23,24,25,26,27,28,29]
-REGIONS=['US','GB','CA','AU','DE','FR','ES','IT','JP','KR','MX','IN','BR']
 DAY=dt.timedelta(days=1)
 
-def plan(now):
+
+def inventory(state,report,previous):
+    """Build the union of categories returned across all YouTube regions."""
+    try:
+        regions=sorted({x['snippet']['gl'] for x in collect.yt_get(
+            'i18nRegions',{'part':'snippet'},state)['items']})
+    except Exception:
+        regions=[]
+    if not regions:
+        regions=previous.get('regions') or ['US']
+        report['errors']+=1
+    report['regions']=regions
+    groups={}
+    ok=0
+    for region in regions:
+        try:
+            items=collect.yt_get('videoCategories',dict(part='snippet',regionCode=region,hl='ru'),state)['items']
+        except Exception:
+            report['errors']+=1
+            continue
+        ok+=1
+        for item in items:
+            sn=item['snippet']
+            g=groups.setdefault(item['id'],dict(title=sn['title'],regions=[],assignable=False))
+            g['regions'].append(region)
+            g['assignable'] |= bool(sn.get('assignable'))
+    if ok<len(regions):
+        for cid,g in previous.get('categories',{}).items():
+            if cid not in groups:
+                groups[cid]={key:g[key] for key in ('title','regions','assignable')}
+    report.update(categories=groups,regionsChecked=ok)
+    return groups
+
+
+def plan(now,groups,previous):
     n=now.date().toordinal()
-    for i,cat in enumerate(CATEGORIES):
-        region=REGIONS[(n+i)%len(REGIONS)]
-        yield dict(part='snippet',type='video',maxResults=50,regionCode=region,
-                   videoCategoryId=cat,order='viewCount',videoDuration=['medium','long'][(n+i)%2],
-                   publishedAfter=(now-DAY*[2,7,30][(n+i)%3]).isoformat())
+    def priority(cid):
+        last=previous.get('categories',{}).get(cid,{}).get('lastSearch','')
+        return (last,not groups[cid]['assignable'],(int(cid)+n)%101)
+    # No category restriction: also include videos without a useful category.
+    yield dict(part='snippet',type='video',maxResults=50,order='viewCount',
+               publishedAfter=(now-7*DAY).isoformat())
+    for cid in sorted(groups,key=priority):
+        regions=groups[cid]['regions']
+        k=n+int(cid)
+        yield dict(part='snippet',type='video',maxResults=50,regionCode=regions[k%len(regions)],
+                   videoCategoryId=cid,order='viewCount',videoDuration=['medium','long',None][k%3],
+                   publishedAfter=(now-DAY*[2,7,30][(k//3)%3]).isoformat())
+
+
+def discover(now,state,previous,report):
+    groups=inventory(state,report,previous)
+    ids={}
+    def add(items,category):
+        for v in items:
+            cid=v.get('snippet',{}).get('channelId')
+            if cid:ids.setdefault(cid,category)
+    exhausted=False
+    for params in plan(now,groups,previous):
+        cat=params.get('videoCategoryId')
+        group=groups.get(cat,{})
+        group['lastSearch']=previous.get('categories',{}).get(cat,{}).get('lastSearch','')
+        if not exhausted:
+            try:
+                result=collect.yt_get('search',{k:v for k,v in params.items() if v is not None},
+                                      state,cost=100,is_search=True)
+                report['searches']+=1
+                items=result.get('items',[])
+                group.update(lastSearch=now.date().isoformat(),searchVideos=len(items))
+                add(items,cat)
+            except collect.QuotaExhausted:
+                exhausted=True
+                report['quotaLimited']=True
+                report['errors']+=1
+            except Exception:
+                report['errors']+=1
+        if cat and not group.get('searchVideos'):
+            # Independent, cheaper public chart; never count it as a full search.
+            try:
+                chart=collect.yt_get('videos',dict(part='snippet',chart='mostPopular',
+                    regionCode=params['regionCode'],videoCategoryId=cat,maxResults=50),state)
+                items=chart.get('items',[])
+                group['chartVideos']=len(items)
+                add(items,cat)
+            except Exception:
+                group['chartUnavailable']=True
+    report['categoriesWithVideos']=sum(bool(g.get('searchVideos') or g.get('chartVideos')) for g in groups.values())
+    report['categoriesSearched']=sum('searchVideos' in g for g in groups.values())
+    report['found']=len(ids)
+    return ids
+
 
 def eligible(videos,subs,total,now):
     if not subs or len({v['id'] for v in videos})!=total or any(not v['duration_sec'] for v in videos):
@@ -38,27 +120,18 @@ def run():
     previous=json.loads(path.read_text('utf-8-sig')) if path.exists() else {}
     ids={}
     report=dict(date=now.isoformat(),searches=0,errors=0,checked=0,rows=[])
-    for params in plan(now):
-        try:
-            videos=collect.yt_get('search',params,state,cost=100,is_search=True)
-        except collect.QuotaExhausted:
-            report['errors']+=1
-            break
-        except Exception:
-            report['errors']+=1
-            continue
-        report['searches']+=1
-        for v in videos.get('items',[]):
-            cid=v['snippet'].get('channelId')
-            if cid:ids.setdefault(cid,params['videoCategoryId'])
-    report['found']=len(ids)
+    ids=discover(now,state,previous,report)
     old={x['id']:x for x in previous.get('rows',[]) if (now-dt.datetime.fromisoformat(x['measured']))<7*DAY}
     for cid in old:ids.setdefault(cid,0)
     catalog=json.loads((BASE/'channels.json').read_text('utf8'))['channels']
     for c in catalog:
         if 3<=(c.get('videos_count') or 0)<=30 and (c.get('first_video_at') or '')>=(now-30*DAY).date().isoformat():
             ids.setdefault(c['id'],0)
-    meta=collect.fetch_channels(list(ids),state)
+    try:
+        meta=collect.fetch_channels(list(ids),state)
+    except collect.QuotaExhausted:
+        report['errors']+=1
+        meta={}
     gate=enrich.RequestGate(5,time.monotonic()+300)
     reviews=0
     for cid in sorted(ids,key=lambda x:x not in old):
@@ -108,6 +181,6 @@ def run():
     report['rows']=list(old.values())
     report['reviews']=reviews
     path.write_text(json.dumps(report,ensure_ascii=False),encoding='utf8')
-    print({k:v for k,v in report.items() if k!='rows'},'qualified',len(old))
+    print({k:v for k,v in report.items() if k not in ('rows','regions','categories')},'qualified',len(old))
 
 if __name__=='__main__':run()

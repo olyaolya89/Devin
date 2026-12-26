@@ -33,7 +33,7 @@ function load(){
    channels=[...indexed.values()].map(model.summarize).filter(c=>model.days(new Date().toISOString(),c.measured)<31);
    lookup.clear();
    for(const c of channels)lookup.set(c.id,c);
-   $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе'+(daily.date?' • Поиск без привязки к теме '+date(daily.date)+' · запросов '+daily.searches+' · найдено каналов '+daily.found+' · проверено историй '+daily.checked+(daily.errors?' · неполный сбор':''):'');
+   $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе'+(daily.date?' • Поиск без привязки к теме '+date(daily.date)+(daily.categories?' · регионов '+daily.regionsChecked+' из '+daily.regions.length+' · поиск по категориям '+daily.categoriesSearched+' из '+Object.keys(daily.categories).length+' · с видео, включая чарты '+daily.categoriesWithVideos:'')+' · запросов '+daily.searches+' · найдено каналов '+daily.found+' · проверено историй '+daily.checked+(daily.errors?' · неполный сбор':''):'');
    $('studioList').innerHTML=channels.map(c=>`<option value="${e(c.handle||c.id)}">${e(c.title)}</option>`).join('');
  }).catch(err=>{loading=null;throw err});
  return loading;
