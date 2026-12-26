@@ -35,3 +35,11 @@ assert.equal(o.status({...r,rpm:{count:0}},now),'rpm_unknown');
 assert.equal(o.status({...r,rpm:{count:2,observed:4,evidence:[{value:3},{value:5}]}},now),'rpm_low');
 assert.ok(!o.lowCompetition(r,now+9*86400000));
 
+
+const fresh={...consistent,faceless:true};
+assert.equal(m.monthly(m.summarize(fresh),date).group,'new');
+for(const patch of [{faceless:false},{faceless:undefined},{subs:1700},{known:false},{subs:0},
+ {videos:Array.from({length:16},(_,i)=>['x'+i,'title',9000,'2026-12-10',360])}]){
+ assert.equal(m.monthly(m.summarize({...fresh,...patch}),date),null);
+}
+assert.equal(m.monthly(m.summarize({...fresh,checked:date,videos:fresh.videos.slice(1,3)}),date).group,'watch');

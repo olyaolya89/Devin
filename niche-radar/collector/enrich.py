@@ -56,12 +56,13 @@ SCHEMA = {
         "difficulty": {"type": "STRING", "enum": ["low", "medium", "high"]},
         "extra_monetization": {"type": "ARRAY", "items": {"type": "STRING", "enum": list(EXTRA)}},
         "has_ai_avatar": {"type": "BOOLEAN"},
+        "is_faceless": {"type": "BOOLEAN"},
         "production_styles": {"type": "ARRAY", "items": {"type": "STRING", "enum": list(STYLES)}},
         "production_mix": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
             "style": {"type": "STRING", "enum": list(STYLES)}, "share": {"type": "INTEGER"}}, "required": ["style", "share"]}},
         "categories": {"type": "ARRAY", "items": {"type": "STRING"}},
     },
-    "required": ["fits", "niche_key", "niche_ru", "notes_ru", "production_ru", "subniche_ru", "uses_ai", "difficulty", "extra_monetization"],
+    "required": ["is_faceless", "has_ai_avatar", "fits", "niche_key", "niche_ru", "notes_ru", "production_ru", "subniche_ru", "uses_ai", "difficulty", "extra_monetization"],
 }
 PROMPT = """Ты куратор каталога YouTube-ниш для русскоязычных авторов фейслес-каналов.
 Опиши нишу канала по-русски, конкретно, без воды и общих фраз.
@@ -95,6 +96,7 @@ subniche_ru — узкая подниша 2–6 слов, например «В�
 uses_ai: with — ИИ-картинки/видео/голос заметны, mix — частично, without — нет.
 difficulty: насколько трудно повторить формат одному автору.
 extra_monetization: только то, что явно видно в описании; иначе ["none"].
+is_faceless: true только если по видеоряду видно, что в кадре нет ведущего, в том числе цифрового. Архивные лица героев не являются ведущими. При сомнении false.
 has_ai_avatar: true, если в кадре ИИ-аватар/цифровой ведущий.
 production_styles: 1–3 основных стиля видеоряда, от главного к второстепенному.
 code_generated («производство кодом») — КАЖДЫЙ кадр нарисован программой (HTML canvas / Three.js / Remotion / Manim),
@@ -260,6 +262,7 @@ def apply(channel: dict[str, Any], result: dict[str, Any], *, watched: dict[str,
         channel["categories"] = categories
     if isinstance(result.get("has_ai_avatar"), bool):
         channel["has_ai_avatar"] = result["has_ai_avatar"]
+    channel["is_faceless"] = bool(watched and result.get("is_faceless") is True and not result.get("has_ai_avatar") and "talking_head" not in styles)
     channel["notes_source"] = "gemini+video" if watched else "gemini"
     channel["verified"] = bool(result.get("fits"))
     channel["reject_reason"] = "" if channel["verified"] else (result.get("reject_reason") or "").strip()

@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);
 const {num,date,esc:e,styles,languages}=window.TUBE;
 const model=window.RadarStudio,engine=window.NR_OPPORTUNITIES;
 const panel=$('studioPanel'),msg=$('studioMessage');
-const label={hits:'Radar Tube · Стабильные каналы',audit:'Разбор ниши и канала',compare:'Сравнение и план'};
+const label={month:'Без лица · 30 дней · ×3',hits:'Radar Tube · Стабильные каналы',audit:'Разбор ниши и канала',compare:'Сравнение и план'};
 const fmt=f=>styles[f]||f||'Формат неизвестен';
 const lang=l=>languages[l]||l?.toUpperCase()||'—';
 const money=v=>Number.isFinite(v)?'$'+v.toFixed(2):'—';
@@ -20,9 +20,17 @@ const lookup=new Map(),reports=new Map();
 let channels=[],markets,rates,db,mode,current,loading,version=0;
 const fetchData=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw Error();return r.json()};
 function load(){
- if(!loading)loading=Promise.all(['data/studio.json','data/discovery.json','collector/markets.json','collector/rpm_baseline.json'].map(fetchData)).then(([index,discovery,m,r])=>{
+ if(!loading)loading=Promise.all(['data/studio.json','data/discovery.json','collector/markets.json','collector/rpm_baseline.json', 'data/month.json'].map(fetchData)).then(([index,discovery,m,r,tracked])=>{
    markets={...m,pt:[...new Set([...m.pt,'BR'])]};rates=r;db=discovery;
-   channels=index.rows.map(model.summarize).filter(c=>model.days(new Date().toISOString(),c.measured)<31);
+   const indexed=new Map(index.rows.map(c=>[c.id,c]));
+   for(const c of tracked){
+    if(c.faceless!==true||model.days(new Date().toISOString(),c.checked)>=30)continue;
+    const min=Math.min(...c.videos.map(v=>v[2]));
+    const proof=c.known&&c.videos.length>=3&&min>=5000&&min>c.subs?{min,count:c.videos.length}:null;
+    const old=indexed.get(c.id);
+    if(!old||Date.parse(c.measured)>=Date.parse(old.measured))indexed.set(c.id,{...old,...c,proof});
+   }
+   channels=[...indexed.values()].map(model.summarize).filter(c=>model.days(new Date().toISOString(),c.measured)<31);
    lookup.clear();
    for(const c of channels)lookup.set(c.id,c);
    $('studioStamp').textContent='YouTube • '+date(index.date)+' • '+num(channels.length)+' каналов в индексе';
@@ -41,9 +49,22 @@ function resultFor(c,exact){
 const decision=r=>!r?'Нет свежего замера':({insufficient:'Недостаточно данных',early:'Ранний сигнал',crowded:'Перегрев',weak:'Мало растущих',cooling:'Рост замедляется',rpm_unknown:'Уточнить RPM',rpm_low:'RPM ниже порога',recommended:engine.lowCompetition(r)?'Хороший вход · мало конкурентов':'Вход возможен',stale:'Устарело'})[engine.status(r)];
 const shortlist=c=>`<button data-pick="${e(c.id)}">${chosen.has(c.id)?'✓ В сравнении':'＋ Сравнить'}</button>`;
 const auditButton=c=>`<button class="accent" data-audit="${e(c.id)}">Разобрать →</button>`;
+function month(){
+ const rows=channels.map(c=>model.monthly(c)).filter(Boolean).sort((a,b)=>b.multiple-a.multiple);
+ msg.textContent='Только без ведущего в кадре. Каждый длинный выпуск за всю историю набрал от 5 000 просмотров и минимум втрое больше числа подписчиков. До 15 длинных публикаций за 30 дней. Формат оценивается по видео, возможны ошибки.';
+ const filters=[['new','Новые · 3–15 видео'],['older','Есть более ранние видео'],['watch','Наблюдение · 1–2 за месяц']];
+ panel.innerHTML='<div class="studioTools" id="monthTabs">'+filters.map(([k,t])=>'<button data-group="'+k+'">'+t+' ('+rows.filter(x=>x.group===k).length+')</button>').join('')+'</div><p id="monthNote"></p><div class="shelf" id="monthList"></div>';
+ function draw(k){
+  for(const b of $('monthTabs').children)b.classList.toggle('accent',b.dataset.group===k);
+  $('monthNote').textContent=k==='watch'?'Слишком мало публикаций для вывода о стабильности.':'Сначала каналы с самым высоким результатом слабейшего ролика относительно подписчиков. Доходность и конкуренцию проверяйте отдельно.';
+  $('monthList').innerHTML=rows.filter(c=>c.group===k).map(c=>`<article class="card">${media(c.top)}<div class="content"><h3>${ext(c.id,c.title,true)}</h3><b>${e(c.label)}</b><p>${c.monthCount} за месяц · ${c.videos.length} всего длинных<br>${c.subs.toLocaleString('ru-RU')} подписчиков</p><p>Минимум ${ext(c.weakest[0],c.weakest[2].toLocaleString('ru-RU'))} · <b>×${(Math.floor(c.multiple*100)/100).toFixed(2)}</b></p><small>Без ведущего · ${c.checked?'NexLev':'анализ видео'} · замер ${date(c.measured)}</small><div class="studioTools">${auditButton(c)}${shortlist(c)}</div></div></article>`).join('')||'Подходящих каналов в свежих замерах нет.';
+ }
+ $('monthTabs').onclick=ev=>{if(ev.target.dataset.group)draw(ev.target.dataset.group)};
+ draw('new');
+}
 function hits(){
  const now=new Date().toISOString();
- const list=channels.filter(c=>c.hit&&!c.reference&&model.days(now,c.measured)<7).sort((a,b)=>b.top[2]-a.top[2]);
+ const list=channels.filter(c=>c.faceless===true&&c.hit&&!c.reference&&model.days(now,c.measured)<7).sort((a,b)=>b.top[2]-a.top[2]);
  msg.textContent='Каждое видео длиннее 3 минут набрало от 5 000 просмотров и больше числа подписчиков. Минимум три выпуска, история полная. Каналы до 25 тыс. подписчиков с видимой историей до 180 дней. Последний замер за неделю. Исключены каналы витрины и ручные примеры.';
  panel.innerHTML=`<div class="studioTools"><input id="hitSearch" placeholder="Поиск по теме или каналу" aria-label="Поиск хитов"><select id="hitLanguage" aria-label="Язык"><option value="">Все языки</option>${[...new Set(list.map(c=>c.language))].map(l=>`<option value="${e(l)}">${e(lang(l))}</option>`).join('')}</select><select id="hitOrder" aria-label="Сортировка"><option>По просмотрам</option><option>По множителю</option><option>Сначала маленькие</option></select></div><div id="hitList" class="shelf"></div>`;
  const draw=()=>{
@@ -171,12 +192,13 @@ async function show(next,ref,item){
  history.replaceState(null,'','#'+next);
  try{await load()}catch{msg.textContent='Не удалось загрузить индекс. Обновите страницу.';return}
  if(ticket!==version)return;
+ if(next==='month')return month();
  if(next==='hits')return hits();
  if(next==='compare')return compare();
  if(ref)return openChannel(ref,item);
  if(current)return audit(current,selected);
  msg.textContent='Выберите найденный канал или вставьте ссылку.';
- panel.innerHTML=channels.filter(c=>c.hit&&!c.reference&&model.days(new Date().toISOString(),c.measured)<7).slice(0,8).map(c=>`<p>${auditButton(c)} ${e(c.title)} · ${e(c.label)}</p>`).join('');
+ panel.innerHTML=channels.filter(c=>c.faceless===true&&c.hit&&!c.reference&&model.days(new Date().toISOString(),c.measured)<7).slice(0,8).map(c=>`<p>${auditButton(c)} ${e(c.title)} · ${e(c.label)}</p>`).join('');
 }
 window.openRadarChannel=(id,item)=>show('audit',id,item);
 $('lookup').onsubmit=ev=>{ev.preventDefault();show('audit',$('channelUrl').value.trim())};
@@ -190,8 +212,10 @@ panel.onclick=ev=>{
  if(mode==='compare')compare();else b.textContent=chosen.has(id)?'✓ В сравнении':'＋ Сравнить';
 };
 for(const b of document.querySelectorAll('[data-studio]'))b.onclick=()=>show(b.dataset.studio);
-for(const id of ['discoverMode','feedMode'])$(id).addEventListener('click',()=>{version++;history.replaceState(null,'',location.pathname+location.search)});
+for(const id of ['discoverMode','feedMode'])$(id).addEventListener('click',()=>{version++;history.replaceState(null,'',location.pathname+location.search+(id==='discoverMode'?'#discover':'#feed'))});
 $('reload').addEventListener('click',()=>{if(!$('studio').hidden)location.reload()});
 if(Object.hasOwn(label,location.hash.slice(1)))show(location.hash.slice(1));
+else if(!location.hash)show('month');
+else if(location.hash==='#feed')$('feedMode').click();
 })();
 

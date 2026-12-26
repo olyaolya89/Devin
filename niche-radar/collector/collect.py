@@ -39,7 +39,7 @@ ENRICHED_KEYS = (
     "production_mix",
     "notes_ru", "subniche_ru", "extra_monetization", "enriched_at", "notes_source",
     "uses_ai", "uses_ai_mode", "difficulty", "difficulty_ru", "production_methods_ru",
-    "has_ai_avatar", "production_styles", "categories", "verified", "reject_reason", "niche_ai_ru", "niche_ai",
+    "is_faceless", "has_ai_avatar", "production_styles", "categories", "verified", "reject_reason", "niche_ai_ru", "niche_ai",
     "topic_audit_version", "topic_audited_at",
 )
 

@@ -69,5 +69,17 @@ function angles(c){
  const seen=new Set();
  return ranked.filter(x=>{const key=x.vs.map(v=>v[0]).sort().join();if(seen.has(key))return false;seen.add(key);return true}).slice(0,4);
 }
-window.RadarStudio={summarize,related,cohort,alternatives,angles,terms,days};
+function monthly(c,now=new Date().toISOString()){
+ const age=days(now,c.measured);
+ if(c.faceless!==true||c.reference||!c.known||!(c.subs>0)||!(age>=0&&age<7)||
+    (c.checked&&!(days(now,c.checked)<30)))return null;
+ const vs=c.videos;
+ if(!vs.length||(!c.checked&&!c.proof)||vs.some(v=>!Number.isFinite(v[2])||v[2]<Math.max(5000,3*c.subs)||v[4]<=180))return null;
+ const recent=vs.filter(v=>days(now,v[3])>=0&&days(now,v[3])<=30);
+ if(!recent.length||recent.length>15)return null;
+ const weakest=vs.reduce((a,b)=>a[2]<b[2]?a:b);
+ return {...c,weakest,monthCount:recent.length,multiple:weakest[2]/c.subs,
+  top:recent.slice().sort((a,b)=>b[2]-a[2])[0],group:recent.length<3?'watch':recent.length===vs.length?'new':'older'};
+}
+window.RadarStudio={monthly,summarize,related,cohort,alternatives,angles,terms,days};
 })();
