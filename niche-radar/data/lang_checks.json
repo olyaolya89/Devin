@@ -133,25 +133,25 @@
   },
   "pov_stories|en": {
     "channels": 21,
-    "videos": 28,
+    "videos": 30,
     "query": "your life as every level of",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "GB",
+    "region_code": "CA",
     "raw_videos": 50,
-    "checked_at": "2026-12-13"
+    "checked_at": "2026-12-26"
   },
   "auto|en": {
-    "channels": 14,
-    "videos": 14,
+    "channels": 9,
+    "videos": 9,
     "query": "why this car failed explained",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "GB",
+    "region_code": "CA",
     "raw_videos": 50,
-    "checked_at": "2026-12-13"
+    "checked_at": "2026-12-26"
   },
   "collectibles|en": {
     "channels": 4,
@@ -161,8 +161,8 @@
     "market_verified": true,
     "language": "en",
     "region_code": "CA",
-    "raw_videos": 9,
-    "checked_at": "2026-12-14"
+    "raw_videos": 12,
+    "checked_at": "2026-12-26"
   },
   "true_crime|en": {
     "channels": 3,
@@ -997,15 +997,15 @@
     "checked_at": "2026-12-25"
   },
   "history|nl": {
-    "channels": 1,
-    "videos": 3,
+    "channels": 2,
+    "videos": 4,
     "query": "verborgen geschiedenis Nederlandse steden",
     "language_verified": true,
     "market_verified": true,
     "language": "nl",
-    "region_code": "BE",
-    "raw_videos": 5,
-    "checked_at": "2026-12-13"
+    "region_code": "NL",
+    "raw_videos": 7,
+    "checked_at": "2026-12-26"
   },
   "engineering|nl": {
     "channels": 0,
@@ -1014,20 +1014,20 @@
     "language_verified": true,
     "market_verified": true,
     "language": "nl",
-    "region_code": "BE",
+    "region_code": "NL",
     "raw_videos": 0,
-    "checked_at": "2026-12-13"
+    "checked_at": "2026-12-26"
   },
   "history|da": {
-    "channels": 0,
-    "videos": 0,
+    "channels": 1,
+    "videos": 1,
     "query": "glemt dansk historie dokumentar",
     "language_verified": true,
     "market_verified": true,
     "language": "da",
     "region_code": "DK",
-    "raw_videos": 1,
-    "checked_at": "2026-12-13"
+    "raw_videos": 2,
+    "checked_at": "2026-12-26"
   },
   "engineering|da": {
     "channels": 0,
@@ -1038,7 +1038,7 @@
     "language": "da",
     "region_code": "DK",
     "raw_videos": 0,
-    "checked_at": "2026-12-13"
+    "checked_at": "2026-12-26"
   },
   "history|fi": {
     "channels": 1,
@@ -1049,7 +1049,7 @@
     "language": "fi",
     "region_code": "FI",
     "raw_videos": 1,
-    "checked_at": "2026-12-13"
+    "checked_at": "2026-12-26"
   },
   "engineering|fi": {
     "channels": 0,

@@ -4,183 +4,12 @@
     "UCmKjefsbN1_nOS0rIUdlo9Q": "2026-12-23T11:24:18.054Z",
     "UCjw4TogAifphMJ8HfZpk22w": "2026-12-22T11:15:55.323Z",
     "UCyIYCV-JGBJrfeaezM1ST5w": "2026-12-22T11:15:55.323Z",
-    "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-20T10:04:09.552Z",
+    "UCYARYdLq9-UwcTzzMDF_v2Q": "2026-12-26T11:02:07.700Z",
     "UC9DltgGxltZs45koX1sDpdA": "2026-12-21T11:45:52.867Z",
     "UCtrNrW5RTVzL7Tj07EExLKg": "2026-12-25T11:33:50.661Z",
     "UCqX_HO1AR-1uNx9T41ID9IQ": "2026-12-24T11:19:48.673Z"
   },
   "opportunities": {
-    "en|US|ai_video|not knowing movie": {
-      "version": 4,
-      "item": {
-        "niche": "pov_stories",
-        "label": "ИИ-драмы и истории кармы · not knowing",
-        "language": "en",
-        "country": "US",
-        "format": "ai_video",
-        "query": "not knowing movie",
-        "queries": [
-          "not knowing movie",
-          "A Poor Black Chef Fed a Wounded Stranger, Not Knowing He Was",
-          "She Ripped an Old Widow's Wedding Dress—Not Knowing She Was the CEO's"
-        ],
-        "source": "catalogue",
-        "anchor": {
-          "id": "UC0paop3-bqDa6Fvq56wVnIQ",
-          "title": "Karma Never Forgets",
-          "videoId": "nzzmIwquGH8",
-          "views": 786107,
-          "creators": 1
-        },
-        "id": "en|US|ai_video|not knowing movie"
-      },
-      "date": "2026-12-19T10:01:14.469Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-19T10:01:14.469Z",
-        "entrants": [
-          {
-            "id": "UCiJstHrqvt_yCIJr-5a9uiQ",
-            "title": "Life Turns",
-            "state": "low",
-            "ordinary": 13582.5,
-            "firstInNiche": "2026-09-01T10:30:52.000Z"
-          }
-        ],
-        "rivals": 1,
-        "growing": 0,
-        "comparable": 1,
-        "unknown": 0,
-        "unknownFormat": 2,
-        "weekly": 0,
-        "reason": "У слишком многих сопоставимых по теме каналов формат не установлен."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 6.5,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "independent": false,
-      "topical": 3,
-      "orderedSearches": [
-        "not knowing movie",
-        "not knowing movie",
-        "A Poor Black Chef Fed a Wounded Stranger, Not Knowing He Was",
-        "She Ripped an Old Widow's Wedding Dress—Not Knowing She Was the CEO's",
-        "She Humiliated a Poor Man at the Car Dealership… Not Knowing He",
-        "\"Your Turn, Grandma.\" The Young Black Belt Laughed — Not Knowing She"
-      ],
-      "inspected": 0,
-      "uncertain": [
-        {
-          "id": "UCCNBUIEIZAXypvX0EmH0_ng",
-          "title": "Their Tragedy",
-          "video": "5vHw6o76yYU"
-        },
-        {
-          "id": "UCNIqCs7IYEk9QJfl4qCQbmA",
-          "title": "Their Tragedy",
-          "video": "mI5AkAo2DhM"
-        }
-      ],
-      "checked": 38,
-      "eligible": 38,
-      "hops": 2,
-      "searches": 6,
-      "cloneChannels": 0,
-      "recentTitles": 1,
-      "weeklyPressure": 0,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UCiJstHrqvt_yCIJr-5a9uiQ",
-          "title": "Life Turns"
-        }
-      ],
-      "partial": false
-    },
-    "en|US|stock_footage|living on remote islands documentary": {
-      "version": 4,
-      "item": {
-        "niche": "travel",
-        "label": "Жизнь на удалённых островах",
-        "language": "en",
-        "country": "US",
-        "format": "stock_footage",
-        "query": "living on remote islands documentary",
-        "queries": [
-          "living on remote islands documentary",
-          "living on American islands",
-          "life on a remote Alaska island",
-          "how people live on isolated islands"
-        ],
-        "source": "case_study",
-        "anchor": null,
-        "id": "en|US|stock_footage|living on remote islands documentary"
-      },
-      "date": "2026-12-19T10:01:25.140Z",
-      "reading": {
-        "version": 1,
-        "score": null,
-        "date": "2026-12-19T10:01:25.140Z",
-        "reason": "Сбор завершился частично. Нужен полный замер."
-      },
-      "rpm": {
-        "observed": null,
-        "baseline": 9,
-        "count": 0,
-        "evidence": []
-      },
-      "references": [],
-      "recent": {
-        "growing": 0,
-        "comparable": 0
-      },
-      "independent": false,
-      "topical": 4,
-      "orderedSearches": [
-        "living on remote islands documentary"
-      ],
-      "inspected": 0,
-      "uncertain": [
-        {
-          "id": "UCK18EAktpJh3yuKgRgvawGA",
-          "title": "Island Survival 365 ",
-          "video": "qWr4iY-n8Fg"
-        },
-        {
-          "id": "UC_BHm_-OY7pp9Dt5b8UXJWA",
-          "title": "Ultima Terra Travel",
-          "video": "Qy-IkNVUbIs"
-        }
-      ],
-      "checked": 12,
-      "eligible": 12,
-      "hops": 0,
-      "searches": 1,
-      "cloneChannels": 0,
-      "recentTitles": 11,
-      "weeklyPressure": null,
-      "priorEntrants": 0,
-      "rivals": [
-        {
-          "id": "UCWsxGuK2muBznCiOedgOw-Q",
-          "title": "Mindful Travel"
-        },
-        {
-          "id": "UC1APoCkcNBcRD6Mx9wTRkFg",
-          "title": "Remote Earth Journeys"
-        }
-      ],
-      "partial": true
-    },
     "en|US|ai_illustrations|james webb": {
       "version": 4,
       "item": {
@@ -704,6 +533,396 @@
       "priorEntrants": 0,
       "rivals": [],
       "partial": true
+    },
+    "en|CA|2d_animation|want meet": {
+      "version": 4,
+      "item": {
+        "niche": "animals",
+        "label": "Океанические хищники и глубоководные животные · want meet",
+        "language": "en",
+        "country": "CA",
+        "format": "2d_animation",
+        "query": "want meet",
+        "queries": [
+          "want meet",
+          "Why You'd Never Want To Meet A Sperm Whale",
+          "Why You'd Never Want To Meet Livyatan",
+          "Why You'd Never Want To Meet A False Killer Whale"
+        ],
+        "source": "catalogue",
+        "anchor": {
+          "id": "UCskKty8VpO8S7eLX0xU_u3A",
+          "title": "Depth Theory",
+          "videoId": "fGcgWaswMns",
+          "views": 10803461,
+          "creators": 1
+        },
+        "id": "en|CA|2d_animation|want meet"
+      },
+      "date": "2026-12-26T11:02:07.731Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-26T11:02:07.731Z",
+        "entrants": [],
+        "rivals": 0,
+        "growing": 0,
+        "comparable": 0,
+        "unknown": 0,
+        "unknownFormat": 0,
+        "weekly": 0,
+        "reason": "Нужно минимум пять сопоставимых новичков и данные по 70% активной выборки."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 4.5,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "samples": [],
+      "independent": false,
+      "topical": 0,
+      "orderedSearches": [
+        "want meet",
+        "want meet",
+        "Why You'd Never Want To Meet A Sperm Whale",
+        "Why You'd Never Want To Meet Livyatan"
+      ],
+      "inspected": 0,
+      "uncertain": [],
+      "checked": 2,
+      "eligible": 2,
+      "hops": 0,
+      "searches": 4,
+      "cloneChannels": 0,
+      "recentTitles": 1,
+      "weeklyPressure": 0,
+      "priorEntrants": 0,
+      "rivals": [],
+      "partial": false
+    },
+    "en|US|stock_footage|living on remote islands documentary": {
+      "version": 4,
+      "item": {
+        "niche": "travel",
+        "label": "Жизнь на удалённых островах",
+        "language": "en",
+        "country": "US",
+        "format": "stock_footage",
+        "query": "living on remote islands documentary",
+        "queries": [
+          "living on remote islands documentary",
+          "living on American islands",
+          "life on a remote Alaska island",
+          "how people live on isolated islands"
+        ],
+        "source": "case_study",
+        "anchor": null,
+        "id": "en|US|stock_footage|living on remote islands documentary"
+      },
+      "date": "2026-12-26T11:02:09.640Z",
+      "reading": {
+        "version": 1,
+        "score": null,
+        "date": "2026-12-26T11:02:09.640Z",
+        "reason": "Сбор завершился частично. Нужен полный замер."
+      },
+      "rpm": {
+        "observed": null,
+        "baseline": 9,
+        "count": 0,
+        "evidence": []
+      },
+      "references": [],
+      "recent": {
+        "growing": 0,
+        "comparable": 0
+      },
+      "samples": [
+        {
+          "id": "UCMqezKrzG1ky_YHiZwpAPhw",
+          "subs": 19300,
+          "first": "2026-07-10T16:02:47Z",
+          "videos": [
+            [
+              "2r0v_aNg0NU",
+              "Living in Corn Islands | How People Survive on Forgotten Caribbean Islands | 4K Travel Documentary",
+              64279,
+              "2026-12-19T12:01:32Z",
+              3461
+            ],
+            [
+              "c0YEwJjyDI4",
+              "Living in Tenerife | The World's Richest Island Despite an Active Volcano | 4K Travel Documentary",
+              60616,
+              "2026-11-12T12:18:23Z",
+              1969
+            ],
+            [
+              "WQhdhKFE28g",
+              "Living in the World's Loneliest House | Why Everyone Wants to Visit at Least Once | 4K Travel",
+              49016,
+              "2026-11-16T12:46:19Z",
+              1402
+            ],
+            [
+              "NNkw9N0YS3U",
+              "Living in Tubuai | The Tiny Island, Yet Polynesia’s Breadbasket | 4K Travel Documentary",
+              42744,
+              "2026-11-30T12:12:59Z",
+              2848
+            ],
+            [
+              "ulOG1y-UmyI",
+              "Living in Aitutaki | Why Nobody Visits the World's Most Beautiful Island | 4K Travel Documentary",
+              33301,
+              "2026-11-03T12:06:38Z",
+              1826
+            ]
+          ]
+        },
+        {
+          "id": "UCT9qa81AQCJntpyWOBFhMmQ",
+          "subs": 1530,
+          "first": "2026-08-24T11:01:30Z",
+          "videos": [
+            [
+              "k1tzrNfjRtA",
+              "Living in Antigua & Barbuda | How People Live on One of the Caribbean's Driest Islands | 4K",
+              22414,
+              "2026-12-04T15:03:47Z",
+              2062
+            ],
+            [
+              "jutstykPSVo",
+              "Living in Anegada | How People Live on an Island With No Hospital | 4K",
+              15332,
+              "2026-12-10T15:01:06Z",
+              2051
+            ],
+            [
+              "-thK3NNb5B8",
+              "Living in Turks & Caicos | How People Live on Islands Separated by a 7,000-Foot-Deep Channel | 4K",
+              6318,
+              "2026-12-12T15:17:03Z",
+              2026
+            ],
+            [
+              "knqcHFaHGWQ",
+              "Living in Tutuila | How Do People Live as the Land Beneath Them Slowly Sinks? | 4K",
+              4122,
+              "2026-11-30T15:15:16Z",
+              2168
+            ],
+            [
+              "LbxL7C7fYd0",
+              "Living in St. John | How People Live on USVI's Smallest Main Island, Where Basics Are Hard | 4K",
+              3635,
+              "2026-12-02T15:22:01Z",
+              2127
+            ]
+          ]
+        },
+        {
+          "id": "UC1APoCkcNBcRD6Mx9wTRkFg",
+          "subs": 9930,
+          "first": "2026-06-23T14:16:44Z",
+          "videos": [
+            [
+              "dPYsxN4RjiM",
+              "Living in Nome, Alaska | How Life Works on the Gold Beach at the Edge of America | 4K Documentary",
+              157438,
+              "2026-11-19T13:11:45Z",
+              2741
+            ],
+            [
+              "mdNIWcc22ok",
+              "Living on Pag-asa Island | How Life Works on an Island 4 Countries Claim | 4K Travel Documentary",
+              83077,
+              "2026-10-29T14:18:01Z",
+              2701
+            ],
+            [
+              "r9gByxSdyyw",
+              "Living in Gambell, Alaska | How Life Works Where Food Is Hunted and Flown In | 4K Travel Documentary",
+              56642,
+              "2026-11-10T14:15:35Z",
+              2699
+            ],
+            [
+              "7NJulb7aRTk",
+              "Living in Lanai | How Life Works Where One Billionaire Owns 98% of the Land | 4K Travel Documentary",
+              50443,
+              "2026-11-03T12:43:37Z",
+              2686
+            ],
+            [
+              "VOLsjko5XGg",
+              "Living on Kili | How Life Works on an Island Ships Can't Reach Four Months a Year | 4K",
+              46748,
+              "2026-12-13T12:27:19Z",
+              1912
+            ]
+          ]
+        },
+        {
+          "id": "UCWsxGuK2muBznCiOedgOw-Q",
+          "subs": 12300,
+          "first": "2026-09-08T14:54:22Z",
+          "videos": [
+            [
+              "-Qko1jVrJtw",
+              "Living in Guam | Where Filipinos Found the American Dream Few People Know About | 4K Travel",
+              1327466,
+              "2026-11-18T16:05:39Z",
+              2353
+            ],
+            [
+              "3l1Gdyi8ZbY",
+              "Living on Nagarao | How 833 People Survive on a Philippine Island Smaller Than 6 Football Fields |4K",
+              638714,
+              "2026-10-29T16:30:23Z",
+              2267
+            ],
+            [
+              "5p8ShPL7cPM",
+              "Living in Singapore | Asia's Richest Country Is Not What You Think | 4K Documentary",
+              388526,
+              "2026-12-08T17:31:03Z",
+              2242
+            ],
+            [
+              "8TYsAkxkfcY",
+              "Living in Dubai | The Billionaire City Isn't What You Think | 4K Travel Documentary",
+              249105,
+              "2026-12-20T15:11:44Z",
+              2240
+            ],
+            [
+              "j_OTZdGFq9A",
+              "Living in California | America's Most Filipino City Few People Know About | 4K",
+              162221,
+              "2026-12-22T15:43:13Z",
+              2389
+            ]
+          ]
+        }
+      ],
+      "independent": false,
+      "topical": 22,
+      "orderedSearches": [
+        "living on remote islands documentary",
+        "living on remote islands documentary",
+        "living on American islands",
+        "life on a remote Alaska island",
+        "Living in Tortola | How Life Works on a Caribbean Island Rebuilt",
+        "Exploring the Most Remote Island on Earth (15 Days Just to Get"
+      ],
+      "inspected": 0,
+      "uncertain": [
+        {
+          "id": "UCm5W9_hmGudsE-P88IwRPYg",
+          "title": "Beyond Isles",
+          "video": "bsBmRMtQZBY"
+        },
+        {
+          "id": "UCz7S7E_QWrIgGBgw4derk6g",
+          "title": "Worlds Off The Map",
+          "video": "r5SR38azeIc"
+        },
+        {
+          "id": "UCjBJer-ntQJUkKxlkgFZ2uQ",
+          "title": "Impossible Travelogue 99",
+          "video": "HHbWnEv2-4U"
+        },
+        {
+          "id": "UCx_XSIkEjsAOgAyrbto9xFg",
+          "title": "Travel DeepDive",
+          "video": "ZSZ-P5ZIZy0"
+        },
+        {
+          "id": "UCbkDagupJupSs2k2_ajne7Q",
+          "title": "Travel Lifestyle",
+          "video": "693xw7TZEoQ"
+        },
+        {
+          "id": "UCtjzIC4_bZ-Cm1phEIuXWSA",
+          "title": "TRAVEL SECRETS",
+          "video": "ozT1x_rCAko"
+        },
+        {
+          "id": "UCYzYGCZgqO9Llv49KSKwK8Q",
+          "title": "Choosing Alaska",
+          "video": "adaHoFnKuh0"
+        },
+        {
+          "id": "UCEDBiKJQmEWLjc3Sqz6npkA",
+          "title": "Dream Travel Life",
+          "video": "-bb4DxbAfYA"
+        },
+        {
+          "id": "UCmWHFfgKD9CUv5oQIueAhiQ",
+          "title": "Globe Habit",
+          "video": "pd3UEEsVSbM"
+        },
+        {
+          "id": "UCw7EHYAwMdD93MTyjx-JdOA",
+          "title": "Life on Earth",
+          "video": "PfMDIe2I220"
+        },
+        {
+          "id": "UCjZvBc3c7hFKfV7umU9FFAg",
+          "title": "Hidden World",
+          "video": "8rRMXrkgJpI"
+        },
+        {
+          "id": "UCK18EAktpJh3yuKgRgvawGA",
+          "title": "TD Nature Documentary",
+          "video": "qWr4iY-n8Fg"
+        },
+        {
+          "id": "UC_BHm_-OY7pp9Dt5b8UXJWA",
+          "title": "Ultima Terra Travel",
+          "video": "Qy-IkNVUbIs"
+        },
+        {
+          "id": "UCEpgDYwmXlXyZuNdknVLMPw",
+          "title": "Living The Unseen",
+          "video": "PCioLYT-QEA"
+        }
+      ],
+      "checked": 48,
+      "eligible": 51,
+      "hops": 2,
+      "searches": 6,
+      "cloneChannels": 0,
+      "recentTitles": 16,
+      "weeklyPressure": null,
+      "priorEntrants": 0,
+      "rivals": [
+        {
+          "id": "UCMqezKrzG1ky_YHiZwpAPhw",
+          "title": "Impossible Places Global"
+        },
+        {
+          "id": "UCT9qa81AQCJntpyWOBFhMmQ",
+          "title": "Travel Lives"
+        },
+        {
+          "id": "UC1APoCkcNBcRD6Mx9wTRkFg",
+          "title": "Remote Earth Journeys"
+        },
+        {
+          "id": "UCWsxGuK2muBznCiOedgOw-Q",
+          "title": "Mindful Travel"
+        }
+      ],
+      "partial": true
     }
   },
   "opportunity_attempts": {
@@ -728,6 +947,7 @@
     "en|US|ai_illustrations|james webb": "2026-12-20T10:04:09.552Z",
     "en|US|highlights|everyone wrong gta": "2026-12-21T11:45:52.867Z",
     "en|US|highlights|tactical knives": "2026-12-23T11:24:18.054Z",
-    "en|GB|stock_footage|nikola tesla": "2026-12-24T11:19:48.673Z"
+    "en|GB|stock_footage|nikola tesla": "2026-12-24T11:19:48.673Z",
+    "en|CA|2d_animation|want meet": "2026-12-26T11:02:07.700Z"
   }
 }
