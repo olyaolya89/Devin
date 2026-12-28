@@ -176,26 +176,26 @@
     "checked_at": "2026-12-27"
   },
   "relocation|en": {
-    "channels": 17,
-    "videos": 20,
+    "channels": 16,
+    "videos": 19,
     "query": "best countries to live and work 2026",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
     "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-28"
   },
   "nostalgia|en": {
-    "channels": 18,
-    "videos": 42,
+    "channels": 16,
+    "videos": 33,
     "query": "britain in the 70s nostalgia",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
     "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-28"
   },
   "science|ru": {
     "channels": 0,
@@ -216,37 +216,37 @@
     "checked_at": "2026-11-16"
   },
   "jewelry|en": {
-    "channels": 9,
-    "videos": 10,
+    "channels": 11,
+    "videos": 12,
     "query": "jewelry history explained",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
     "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-28"
   },
   "disasters|en": {
-    "channels": 16,
-    "videos": 23,
+    "channels": 17,
+    "videos": 25,
     "query": "natural disasters explained",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
     "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-28"
   },
   "lifehacks|en": {
-    "channels": 15,
-    "videos": 22,
+    "channels": 16,
+    "videos": 29,
     "query": "household life hacks that work",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
     "region_code": "NZ",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-28"
   },
   "history|es": {
     "channels": 2,
@@ -256,8 +256,8 @@
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 9,
-    "checked_at": "2026-12-16"
+    "raw_videos": 12,
+    "checked_at": "2026-12-28"
   },
   "nostalgia|de": {
     "channels": 0,
@@ -268,7 +268,7 @@
     "language": "de",
     "region_code": "AT",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-28"
   },
   "engineering|es": {
     "channels": 1,
@@ -278,8 +278,8 @@
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 2,
-    "checked_at": "2026-12-16"
+    "raw_videos": 9,
+    "checked_at": "2026-12-28"
   },
   "nostalgia|es": {
     "channels": 3,
