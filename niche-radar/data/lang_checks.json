@@ -290,7 +290,7 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-29"
   },
   "history|pt": {
     "channels": 0,
@@ -301,7 +301,7 @@
     "language": "pt",
     "region_code": "PT",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-29"
   },
   "geography|pt": {
     "channels": 0,
@@ -312,7 +312,7 @@
     "language": "pt",
     "region_code": "PT",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-29"
   },
   "relocation|pt": {
     "channels": 0,
@@ -322,30 +322,30 @@
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 44,
-    "checked_at": "2026-12-16"
+    "raw_videos": 48,
+    "checked_at": "2026-12-29"
   },
   "engineering|de": {
-    "channels": 6,
-    "videos": 28,
+    "channels": 8,
+    "videos": 37,
     "query": "japans neue erfindung",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
-    "region_code": "AT",
+    "region_code": "CH",
     "raw_videos": 50,
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-29"
   },
   "history|de": {
-    "channels": 12,
-    "videos": 38,
+    "channels": 11,
+    "videos": 37,
     "query": "zweiter weltkrieg geschichte doku",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
     "region_code": "CH",
     "raw_videos": 50,
-    "checked_at": "2026-12-17"
+    "checked_at": "2026-12-29"
   },
   "history|fr": {
     "channels": 3,
@@ -1129,25 +1129,25 @@
     "checked_at": "2026-12-27"
   },
   "history|ko": {
-    "channels": 3,
-    "videos": 11,
+    "channels": 4,
+    "videos": 22,
     "query": "잊혀진 한국 역사 다큐멘터리",
     "language_verified": true,
     "market_verified": true,
     "language": "ko",
     "region_code": "KR",
-    "raw_videos": 15,
-    "checked_at": "2026-12-16"
+    "raw_videos": 26,
+    "checked_at": "2026-12-29"
   },
   "engineering|ko": {
-    "channels": 1,
-    "videos": 1,
+    "channels": 0,
+    "videos": 0,
     "query": "한국 대형 건설 프로젝트 기술 이야기",
     "language_verified": true,
     "market_verified": true,
     "language": "ko",
     "region_code": "KR",
-    "raw_videos": 1,
-    "checked_at": "2026-12-16"
+    "raw_videos": 0,
+    "checked_at": "2026-12-29"
   }
 }
