@@ -354,42 +354,42 @@
     "language_verified": true,
     "market_verified": true,
     "language": "fr",
-    "region_code": "BE",
-    "raw_videos": 9,
-    "checked_at": "2026-12-17"
+    "region_code": "FR",
+    "raw_videos": 8,
+    "checked_at": "2026-12-30"
   },
   "engineering|fr": {
-    "channels": 4,
-    "videos": 4,
+    "channels": 5,
+    "videos": 5,
     "query": "les plus grandes machines du monde",
     "language_verified": true,
     "market_verified": true,
     "language": "fr",
-    "region_code": "BE",
-    "raw_videos": 23,
-    "checked_at": "2026-12-17"
+    "region_code": "FR",
+    "raw_videos": 21,
+    "checked_at": "2026-12-30"
   },
   "history|it": {
-    "channels": 11,
-    "videos": 11,
+    "channels": 15,
+    "videos": 15,
     "query": "storia d'italia che nessuno racconta",
     "language_verified": true,
     "market_verified": true,
     "language": "it",
-    "region_code": "CH",
-    "raw_videos": 18,
-    "checked_at": "2026-12-17"
+    "region_code": "IT",
+    "raw_videos": 28,
+    "checked_at": "2026-12-30"
   },
   "engineering|it": {
-    "channels": 9,
-    "videos": 9,
+    "channels": 4,
+    "videos": 4,
     "query": "le macchine più grandi del mondo",
     "language_verified": true,
     "market_verified": true,
     "language": "it",
-    "region_code": "CH",
-    "raw_videos": 47,
-    "checked_at": "2026-12-17"
+    "region_code": "IT",
+    "raw_videos": 50,
+    "checked_at": "2026-12-30"
   },
   "relocation|es": {
     "channels": 1,
@@ -400,21 +400,21 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 7,
-    "checked_at": "2026-12-17"
+    "checked_at": "2026-12-30"
   },
   "other|en": {
-    "channels": 16,
-    "videos": 21,
+    "channels": 17,
+    "videos": 20,
     "query": "every marvel villain ranked",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "IE",
+    "region_code": "US",
     "raw_videos": 50,
-    "checked_at": "2026-12-17"
+    "checked_at": "2026-12-30"
   },
   "science|es": {
-    "channels": 10,
+    "channels": 11,
     "videos": 12,
     "query": "lo que pasa en tu cuerpo al consumir",
     "language_verified": true,
@@ -422,18 +422,18 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-17"
+    "checked_at": "2026-12-30"
   },
   "lifehacks|es": {
-    "channels": 3,
-    "videos": 4,
+    "channels": 2,
+    "videos": 2,
     "query": "peinados para cabello fino después de los 60",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-18"
+    "checked_at": "2026-12-30"
   },
   "geography|es": {
     "channels": 6,
