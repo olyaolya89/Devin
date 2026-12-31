@@ -437,36 +437,36 @@
   },
   "geography|es": {
     "channels": 6,
-    "videos": 17,
+    "videos": 19,
     "query": "lugares prohibidos que no puedes visitar",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-18"
+    "checked_at": "2026-12-31"
   },
   "finance|es": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 7,
+    "videos": 7,
     "query": "negocios invisibles que ganan más",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 41,
-    "checked_at": "2026-12-18"
+    "raw_videos": 44,
+    "checked_at": "2026-12-31"
   },
   "lifehacks|de": {
-    "channels": 5,
-    "videos": 7,
+    "channels": 1,
+    "videos": 2,
     "query": "pflanzen die deinen boden vergiften",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
-    "region_code": "DE",
-    "raw_videos": 15,
-    "checked_at": "2026-12-18"
+    "region_code": "AT",
+    "raw_videos": 4,
+    "checked_at": "2026-12-31"
   },
   "science|pt": {
     "channels": 0,
@@ -477,7 +477,7 @@
     "language": "pt",
     "region_code": "PT",
     "raw_videos": 50,
-    "checked_at": "2026-12-18"
+    "checked_at": "2026-12-31"
   },
   "disasters|pt": {
     "channels": 0,
@@ -487,41 +487,41 @@
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 11,
-    "checked_at": "2026-12-18"
+    "raw_videos": 10,
+    "checked_at": "2026-12-31"
   },
   "military|en": {
-    "channels": 23,
-    "videos": 44,
+    "channels": 22,
+    "videos": 43,
     "query": "what boot camp does to a recruit",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "US",
+    "region_code": "GB",
     "raw_videos": 50,
-    "checked_at": "2026-12-18"
+    "checked_at": "2026-12-31"
   },
   "military|es": {
-    "channels": 3,
-    "videos": 3,
+    "channels": 5,
+    "videos": 5,
     "query": "la batalla olvidada de la segunda guerra mundial",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 47,
-    "checked_at": "2026-12-18"
+    "raw_videos": 50,
+    "checked_at": "2026-12-31"
   },
   "military|de": {
     "channels": 15,
-    "videos": 47,
+    "videos": 46,
     "query": "zweiter weltkrieg dokumentation geschichte",
     "language_verified": true,
     "market_verified": true,
     "language": "de",
     "region_code": "AT",
     "raw_videos": 50,
-    "checked_at": "2026-12-19"
+    "checked_at": "2026-12-31"
   },
   "aviation|en": {
     "channels": 22,
