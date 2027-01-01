@@ -530,31 +530,31 @@
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "GB",
+    "region_code": "CA",
     "raw_videos": 50,
-    "checked_at": "2026-12-19"
+    "checked_at": "2027-01-01"
   },
   "aviation|fr": {
-    "channels": 9,
-    "videos": 14,
+    "channels": 7,
+    "videos": 11,
     "query": "les secrets de l'aviation",
     "language_verified": true,
     "market_verified": true,
     "language": "fr",
-    "region_code": "LU",
+    "region_code": "BE",
     "raw_videos": 50,
-    "checked_at": "2026-12-19"
+    "checked_at": "2027-01-01"
   },
   "aviation|es": {
-    "channels": 6,
-    "videos": 8,
+    "channels": 4,
+    "videos": 6,
     "query": "accidente aéreo explicado",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-19"
+    "checked_at": "2027-01-01"
   },
   "earth_science|en": {
     "channels": 5,
