@@ -557,59 +557,59 @@
     "checked_at": "2027-01-01"
   },
   "earth_science|en": {
-    "channels": 5,
-    "videos": 5,
+    "channels": 3,
+    "videos": 3,
     "query": "the ground opened up and no one told you",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "GB",
-    "raw_videos": 10,
-    "checked_at": "2026-12-19"
+    "region_code": "AU",
+    "raw_videos": 7,
+    "checked_at": "2027-01-02"
   },
   "earth_science|pt": {
-    "channels": 0,
-    "videos": 0,
+    "channels": 2,
+    "videos": 2,
     "query": "o que existe embaixo da terra",
     "language_verified": true,
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 49,
-    "checked_at": "2026-12-19"
+    "raw_videos": 50,
+    "checked_at": "2027-01-02"
   },
   "earth_science|es": {
-    "channels": 4,
-    "videos": 4,
+    "channels": 3,
+    "videos": 3,
     "query": "el volcán que podría despertar",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
-    "raw_videos": 35,
-    "checked_at": "2026-12-19"
+    "raw_videos": 34,
+    "checked_at": "2027-01-02"
   },
   "real_estate|en": {
-    "channels": 14,
-    "videos": 28,
+    "channels": 16,
+    "videos": 29,
     "query": "dirt cheap farmhouses with land for sale",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "GB",
+    "region_code": "AU",
     "raw_videos": 50,
-    "checked_at": "2026-12-19"
+    "checked_at": "2027-01-02"
   },
   "real_estate|es": {
-    "channels": 6,
-    "videos": 20,
+    "channels": 7,
+    "videos": 24,
     "query": "casas baratas con terreno en venta",
     "language_verified": true,
     "market_verified": true,
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-20"
+    "checked_at": "2027-01-02"
   },
   "real_estate|pt": {
     "channels": 0,
@@ -619,19 +619,19 @@
     "market_verified": true,
     "language": "pt",
     "region_code": "PT",
-    "raw_videos": 11,
-    "checked_at": "2026-12-20"
+    "raw_videos": 18,
+    "checked_at": "2027-01-02"
   },
   "education|en": {
     "channels": 20,
-    "videos": 33,
+    "videos": 34,
     "query": "learn english with an easy story",
     "language_verified": true,
     "market_verified": true,
     "language": "en",
-    "region_code": "CA",
+    "region_code": "AU",
     "raw_videos": 50,
-    "checked_at": "2026-12-20"
+    "checked_at": "2027-01-02"
   },
   "education|es": {
     "channels": 0,
@@ -642,7 +642,7 @@
     "language": "es",
     "region_code": "ES",
     "raw_videos": 50,
-    "checked_at": "2026-12-20"
+    "checked_at": "2027-01-02"
   },
   "education|pt": {
     "channels": 0,
